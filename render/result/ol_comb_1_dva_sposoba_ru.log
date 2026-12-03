@@ -1,1563 +1,0 @@
-Manim Community v0.19.0
-
-Animation 0: FadeIn(Text('Олимпиада: Комбинаторика · 1/3')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Олимпиада: Комбинаторика · 1/3')), etc.:  42%|████▏     | 10/24 [00:00<00:00, 95.21it/s]Animation 0: FadeIn(Text('Олимпиада: Комбинаторика · 1/3')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 89.48it/s]                                                                                                                  [12/03/26 14:04:21] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/1739308149_328310237                         
-                             9_223132457.mp4'                                   
-[12/03/26 14:04:22] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_647121949_                         
-                             2742915960.mp4'                                    
-Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  60%|██████    | 9/15 [00:00<00:00, 81.63it/s]                                                                                                                 INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_1617813270                         
-                             _1101682277.mp4'                                   
-Animation 3: FadeIn(Text('Олимпиада: Комбинаторика · 1/3 · Подсчёт двумя способами')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Олимпиада: Комбинаторика · 1/3 · Подсчёт двумя способами')), etc.:  21%|██        | 5/24 [00:00<00:00, 40.58it/s]Animation 3: FadeIn(Text('Олимпиада: Комбинаторика · 1/3 · Подсчёт двумя способами')), etc.:  42%|████▏     | 10/24 [00:00<00:00, 39.86it/s]Animation 3: FadeIn(Text('Олимпиада: Комбинаторика · 1/3 · Подсчёт двумя способами')), etc.:  58%|█████▊    | 14/24 [00:00<00:00, 39.08it/s]Animation 3: FadeIn(Text('Олимпиада: Комбинаторика · 1/3 · Подсчёт двумя способами')), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 38.75it/s]Animation 3: FadeIn(Text('Олимпиада: Комбинаторика · 1/3 · Подсчёт двумя способами')), etc.:  92%|█████████▏| 22/24 [00:00<00:00, 38.44it/s]                                                                                                                                            [12/03/26 14:04:23] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_3447765772                         
-                             _1666280314.mp4'                                   
-Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 78.79it/s]                                                                                                           [12/03/26 14:04:24] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_3426416041                         
-                             _636394247.mp4'                                    
-                    INFO     Writing G=12,\ \ B=\,? to   tex_file_writing.py:111
-                             media/Tex/1ace09009608af5f.                        
-                             tex                                                
-Animation 5: Write(MathTex('G=12,\\ \\ B=\\,?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('G=12,\\ \\ B=\\,?')):  44%|████▍     | 8/18 [00:00<00:00, 73.61it/s]Animation 5: Write(MathTex('G=12,\\ \\ B=\\,?')):  89%|████████▉ | 16/18 [00:00<00:00, 69.62it/s]                                                                                                 [12/03/26 14:04:25] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_3557813738                         
-                             _1940522118.mp4'                                   
-[12/03/26 14:04:26] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_1187863667                         
-                             _3429834172.mp4'                                   
-Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  29%|██▉       | 7/24 [00:00<00:00, 68.85it/s]Animation 7: LaggedStart(Group), etc.:  58%|█████▊    | 14/24 [00:00<00:00, 66.98it/s]Animation 7: LaggedStart(Group), etc.:  88%|████████▊ | 21/24 [00:00<00:00, 61.86it/s]                                                                                      [12/03/26 14:04:27] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_2780650706                         
-                             _3245872772.mp4'                                   
-                    INFO     Writing B=18\ ? to          tex_file_writing.py:111
-                             media/Tex/4377d3dcfc0a7637.                        
-                             tex                                                
-Animation 8: Write(MathTex('B=18\\ ?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 8: Write(MathTex('B=18\\ ?')):  44%|████▍     | 8/18 [00:00<00:00, 76.50it/s]Animation 8: Write(MathTex('B=18\\ ?')):  89%|████████▉ | 16/18 [00:00<00:00, 73.06it/s]                                                                                        [12/03/26 14:04:28] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_3263357100                         
-                             _2393019255.mp4'                                   
-[12/03/26 14:04:30] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_2156438181                         
-                             _1046475038.mp4'                                   
-Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 64.94it/s]                                                                                                      INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_1068690201                         
-                             _3668547547.mp4'                                   
-Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 76.09it/s]Animation 11: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 68.77it/s]Animation 11: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 66.06it/s]                                                                                       [12/03/26 14:04:31] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_2820576201                         
-                             _553877718.mp4'                                    
-Animation 12: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  47%|████▋     | 7/15 [00:00<00:00, 64.37it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 62.32it/s]                                                                                                   [12/03/26 14:04:32] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_1952710669                         
-                             _2158163568.mp4'                                   
-[12/03/26 14:04:33] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_4279660326                         
-                             _1286726624.mp4'                                   
-Animation 14: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 66.17it/s]                                                                                                      INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_2796334532                         
-                             _2382165021.mp4'                                   
-Animation 15: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 15: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 67.36it/s]Animation 15: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 63.39it/s]Animation 15: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 60.67it/s]                                                                                                 [12/03/26 14:04:34] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_3423726764                         
-                             _3135798573.mp4'                                   
-[12/03/26 14:04:36] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_2231578887                         
-                             _877727731.mp4'                                    
-Animation 17: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 17: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 33.01it/s]Animation 17: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 32.53it/s]Animation 17: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 32.31it/s]                                                                                     [12/03/26 14:04:37] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_2065463961                         
-                             _3202495933.mp4'                                   
-[12/03/26 14:04:38] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch1RU/171096253_1437581473                         
-                             _428916935.mp4'                                    
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             Ocomb1Ch1RU.mp4'                                   
-                                                                                
-                    INFO     Rendered Ocomb1Ch1RU                   scene.py:255
-                             Played 19 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Пары дружбы')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Пары дружбы')):  29%|██▉       | 7/24 [00:00<00:00, 62.67it/s]Animation 0: Write(Text('Пары дружбы')):  58%|█████▊    | 14/24 [00:00<00:00, 62.17it/s]Animation 0: Write(Text('Пары дружбы')):  88%|████████▊ | 21/24 [00:00<00:00, 61.33it/s]                                                                                        [12/03/26 14:04:39] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/1739308149_112730077                         
-                             6_1922305547.mp4'                                  
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 80.48it/s]                                                                                                           [12/03/26 14:04:40] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_3426416041                         
-                             _2120264827.mp4'                                   
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_1545338636                         
-                             _3080799218.mp4'                                   
-                    INFO     Writing B to                tex_file_writing.py:111
-                             media/Tex/d82288bb87e99d59.                        
-                             tex                                                
-                    INFO     Writing G to                tex_file_writing.py:111
-                             media/Tex/75195d7d73f5eab7.                        
-                             tex                                                
-Animation 3: FadeIn(VGroup of 13 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: FadeIn(VGroup of 13 submobjects):  44%|████▍     | 8/18 [00:00<00:00, 73.28it/s]Animation 3: FadeIn(VGroup of 13 submobjects):  89%|████████▉ | 16/18 [00:00<00:00, 73.68it/s]                                                                                              [12/03/26 14:04:41] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_1606124784                         
-                             _4128235612.mp4'                                   
-[12/03/26 14:04:42] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_5923941_31                         
-                             82462137.mp4'                                      
-                    INFO     Writing 12\cdot2=24 to      tex_file_writing.py:111
-                             media/Tex/14c6d1fa072dac8f.                        
-                             tex                                                
-Animation 5: Write(MathTex('12\\cdot2=24')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('12\\cdot2=24')):  44%|████▍     | 8/18 [00:00<00:00, 76.81it/s]Animation 5: Write(MathTex('12\\cdot2=24')):  89%|████████▉ | 16/18 [00:00<00:00, 73.78it/s]                                                                                            [12/03/26 14:04:43] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_3950876049                         
-                             _2960083083.mp4'                                   
-[12/03/26 14:04:45] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_1480813634                         
-                             _3470274689.mp4'                                   
-                    INFO     Writing B\cdot3 to          tex_file_writing.py:111
-                             media/Tex/d08cbb18ea95139e.                        
-                             tex                                                
-Animation 7: Write(MathTex('B\\cdot3')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('B\\cdot3')):  44%|████▍     | 8/18 [00:00<00:00, 77.61it/s]Animation 7: Write(MathTex('B\\cdot3')):  89%|████████▉ | 16/18 [00:00<00:00, 73.39it/s]                                                                                        [12/03/26 14:04:46] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_2038544380                         
-                             _714425364.mp4'                                    
-[12/03/26 14:04:47] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_93030369_3                         
-                             396197872.mp4'                                     
-                    INFO     Writing 3B=24\ \Rightarrow\ tex_file_writing.py:111
-                             B=8 to                                             
-                             media/Tex/7bcf2662a1e3b6fa.                        
-                             tex                                                
-Animation 9: Write(MathTex('3B=24\\ \\Rightarrow\\ B=8')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('3B=24\\ \\Rightarrow\\ B=8')):  44%|████▍     | 8/18 [00:00<00:00, 72.89it/s]Animation 9: Write(MathTex('3B=24\\ \\Rightarrow\\ B=8')):  89%|████████▉ | 16/18 [00:00<00:00, 67.21it/s]                                                                                                          [12/03/26 14:04:48] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_1515564301                         
-                             _2945741542.mp4'                                   
-Animation 10: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 77.57it/s]                                                                                                       INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_1858351854                         
-                             _1505420376.mp4'                                   
-[12/03/26 14:04:50] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_1937838786                         
-                             _2412502756.mp4'                                   
-Animation 12: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 12: CharacterMotion(MrsY of 8 submobjects):  75%|███████▌  | 9/12 [00:00<00:00, 86.89it/s]                                                                                                                        INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_3652313007                         
-                             _3134881095.mp4'                                   
-[12/03/26 14:04:51] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_93516965_1                         
-                             424887146.mp4'                                     
-Animation 14: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 14: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 59.30it/s]Animation 14: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 59.69it/s]                                                                                     [12/03/26 14:04:52] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_561013350_                         
-                             2696702691.mp4'                                    
-                    INFO     Writing 4N=10\cdot6\        tex_file_writing.py:111
-                             \Rightarrow\ N=\,? to                              
-                             media/Tex/4dbba006877a36f4.                        
-                             tex                                                
-Animation 15: Write(MathTex('4N=10\\cdot6\\ \\Rightarrow\\ N=\\,?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 15: Write(MathTex('4N=10\\cdot6\\ \\Rightarrow\\ N=\\,?')):  44%|████▍     | 8/18 [00:00<00:00, 70.36it/s]Animation 15: Write(MathTex('4N=10\\cdot6\\ \\Rightarrow\\ N=\\,?')):  89%|████████▉ | 16/18 [00:00<00:00, 67.87it/s]                                                                                                                     [12/03/26 14:04:53] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_4286433262                         
-                             _128000164.mp4'                                    
-Animation 16: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 16: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 78.93it/s]                                                                                                       INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_1423163983                         
-                             _3694531749.mp4'                                   
-[12/03/26 14:04:55] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_2589985403                         
-                             _3541871042.mp4'                                   
-Animation 18: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 18: FadeIn(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 62.89it/s]                                                                                                                INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_3814355016                         
-                             _2501937992.mp4'                                   
-[12/03/26 14:04:56] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_3877907558                         
-                             _1647106187.mp4'                                   
-Animation 20: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 20: FadeOut(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 62.48it/s]                                                                                                                 INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_2552217848                         
-                             _3404233667.mp4'                                   
-[12/03/26 14:04:57] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_2594443121                         
-                             _2290671415.mp4'                                   
-                    INFO     Writing N=15 to             tex_file_writing.py:111
-                             media/Tex/fea75cb5d8c5461a.                        
-                             tex                                                
-Animation 22: Write(MathTex('N=15')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 22: Write(MathTex('N=15')):  44%|████▍     | 8/18 [00:00<00:00, 72.06it/s]Animation 22: Write(MathTex('N=15')):  89%|████████▉ | 16/18 [00:00<00:00, 71.16it/s]                                                                                     [12/03/26 14:04:58] INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_2332763287                         
-                             _4173830821.mp4'                                   
-Animation 23: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 23: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 76.19it/s]                                                                                                       INFO     Animation 23 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_2688822780                         
-                             _2015177749.mp4'                                   
-[12/03/26 14:05:00] INFO     Animation 24 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_3538697347                         
-                             _3399519079.mp4'                                   
-Animation 25: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 25: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 65.85it/s]Animation 25: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 61.61it/s]Animation 25: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 58.41it/s]Animation 25: Create(SurroundingRectangle), etc.: 100%|██████████| 27/27 [00:00<00:00, 56.78it/s]                                                                                                 [12/03/26 14:05:01] INFO     Animation 25 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_861226922_                         
-                             3855880563.mp4'                                    
-[12/03/26 14:05:03] INFO     Animation 26 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_2535776856                         
-                             _4001455656.mp4'                                   
-Animation 27: FadeOut(MathTex('4N=10\\cdot6\\ \\Rightarrow\\ N=\\,?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 27: FadeOut(MathTex('4N=10\\cdot6\\ \\Rightarrow\\ N=\\,?')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 48.79it/s]Animation 27: FadeOut(MathTex('4N=10\\cdot6\\ \\Rightarrow\\ N=\\,?')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 49.37it/s]Animation 27: FadeOut(MathTex('4N=10\\cdot6\\ \\Rightarrow\\ N=\\,?')), etc.: 100%|██████████| 15/15 [00:00<00:00, 48.78it/s]                                                                                                                             [12/03/26 14:05:04] INFO     Animation 27 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_3946696046                         
-                             _4292829311.mp4'                                   
-                    INFO     Animation 28 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch2RU/171096253_758121000_                         
-                             1234225060.mp4'                                    
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             Ocomb1Ch2RU.mp4'                                   
-                                                                                
-                    INFO     Rendered Ocomb1Ch2RU                   scene.py:255
-                             Played 29 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Рукопожатия')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Рукопожатия')):  29%|██▉       | 7/24 [00:00<00:00, 63.62it/s]Animation 0: Write(Text('Рукопожатия')):  58%|█████▊    | 14/24 [00:00<00:00, 63.64it/s]Animation 0: Write(Text('Рукопожатия')):  88%|████████▊ | 21/24 [00:00<00:00, 60.76it/s]                                                                                        [12/03/26 14:05:06] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/1739308149_383779615                         
-                             6_1922305547.mp4'                                  
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 77.74it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_3426416041                         
-                             _2994126491.mp4'                                   
-[12/03/26 14:05:07] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_1545338636                         
-                             _2891323175.mp4'                                   
-                    INFO     Writing d_1,\ d_2,\ \dots,\ tex_file_writing.py:111
-                             d_n to                                             
-                             media/Tex/a70d634f407225c8.                        
-                             tex                                                
-Animation 3: Write(MathTex('d_1,\\ d_2,\\ \\dots,\\ d_n')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('d_1,\\ d_2,\\ \\dots,\\ d_n')):  44%|████▍     | 8/18 [00:00<00:00, 71.13it/s]Animation 3: Write(MathTex('d_1,\\ d_2,\\ \\dots,\\ d_n')):  89%|████████▉ | 16/18 [00:00<00:00, 68.55it/s]                                                                                                           [12/03/26 14:05:08] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_333571538_                         
-                             1344750691.mp4'                                    
-[12/03/26 14:05:09] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_1890562995                         
-                             _4186202045.mp4'                                   
-                    INFO     Writing d_1+d_2+\dots+d_n   tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/33c86a43a1daf764.                        
-                             tex                                                
-Animation 5: Write(MathTex('d_1+d_2+\\dots+d_n')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('d_1+d_2+\\dots+d_n')):  44%|████▍     | 8/18 [00:00<00:00, 70.86it/s]Animation 5: Write(MathTex('d_1+d_2+\\dots+d_n')):  89%|████████▉ | 16/18 [00:00<00:00, 68.26it/s]                                                                                                                      INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_1175410072                         
-                             _3483054261.mp4'                                   
-[12/03/26 14:05:11] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_3464235520                         
-                             _1791769207.mp4'                                   
-                    INFO     Writing =2E to              tex_file_writing.py:111
-                             media/Tex/64e3e685914b9777.                        
-                             tex                                                
-Animation 7: Write(MathTex('=2E')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('=2E')):  44%|████▍     | 8/18 [00:00<00:00, 76.47it/s]Animation 7: Write(MathTex('=2E')):  89%|████████▉ | 16/18 [00:00<00:00, 73.31it/s]                                                                                   [12/03/26 14:05:12] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_3857491699                         
-                             _1484282220.mp4'                                   
-[12/03/26 14:05:13] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_3380713960                         
-                             _3572877479.mp4'                                   
-                    INFO     Writing 5\cdot3=15\ne2E to  tex_file_writing.py:111
-                             media/Tex/a6067b130d0a9d01.                        
-                             tex                                                
-Animation 9: Write(MathTex('5\\cdot3=15\\ne2E')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('5\\cdot3=15\\ne2E')):  44%|████▍     | 8/18 [00:00<00:00, 72.22it/s]Animation 9: Write(MathTex('5\\cdot3=15\\ne2E')):  89%|████████▉ | 16/18 [00:00<00:00, 69.51it/s]                                                                                                 [12/03/26 14:05:14] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_2444364238                         
-                             _2153846872.mp4'                                   
-[12/03/26 14:05:15] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_3817972147                         
-                             _3430115884.mp4'                                   
-Animation 11: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 55.08it/s]Animation 11: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 54.79it/s]                                                                                     [12/03/26 14:05:16] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_1137249011                         
-                             _3972726440.mp4'                                   
-                    INFO     Writing 4\cdot3=12 to       tex_file_writing.py:111
-                             media/Tex/b71a59bfac770c78.                        
-                             tex                                                
-Animation 12: Write(MathTex('4\\cdot3=12')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('4\\cdot3=12')):  44%|████▍     | 8/18 [00:00<00:00, 75.45it/s]Animation 12: Write(MathTex('4\\cdot3=12')):  89%|████████▉ | 16/18 [00:00<00:00, 71.88it/s]                                                                                                                INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_949918616_                         
-                             1100056703.mp4'                                    
-                    INFO     Writing E=12 to             tex_file_writing.py:111
-                             media/Tex/b8e8613074cbd7e8.                        
-                             tex                                                
-Animation 13: Write(MathTex('E=12')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('E=12')):  44%|████▍     | 8/18 [00:00<00:00, 76.22it/s]Animation 13: Write(MathTex('E=12')):  89%|████████▉ | 16/18 [00:00<00:00, 76.08it/s]                                                                                     [12/03/26 14:05:17] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_208747003_                         
-                             3438400623.mp4'                                    
-Animation 14: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 14: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 76.05it/s]Animation 14: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 69.66it/s]Animation 14: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 65.32it/s]                                                                                       [12/03/26 14:05:18] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_71820476_1                         
-                             203798337.mp4'                                     
-[12/03/26 14:05:19] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_850203660_                         
-                             1287297561.mp4'                                    
-Animation 16: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 16: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 62.38it/s]                                                                                  [12/03/26 14:05:20] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_3602574137                         
-                             _2575924656.mp4'                                   
-Animation 17: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 17: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 77.48it/s]Animation 17: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 71.12it/s]Animation 17: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 67.65it/s]                                                                                       [12/03/26 14:05:21] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_2244494930                         
-                             _1683404271.mp4'                                   
-Animation 18: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: Create(Cross of 2 submobjects), etc.:  40%|████      | 6/15 [00:00<00:00, 55.13it/s]Animation 18: Create(Cross of 2 submobjects), etc.:  87%|████████▋ | 13/15 [00:00<00:00, 59.75it/s]                                                                                                                       INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_2949820883                         
-                             _1061780205.mp4'                                   
-[12/03/26 14:05:22] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_1149098337                         
-                             _3837415081.mp4'                                   
-Animation 20: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 20: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 63.83it/s]                                                                                  [12/03/26 14:05:23] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_4028526841                         
-                             _363193612.mp4'                                    
-                    INFO     Writing E=\dfrac{12}{2}=6   tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/d0768f06d8656e01.                        
-                             tex                                                
-Animation 21: Write(MathTex('E=\\dfrac{12}{2}=6')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 21: Write(MathTex('E=\\dfrac{12}{2}=6')):  44%|████▍     | 8/18 [00:00<00:00, 73.82it/s]Animation 21: Write(MathTex('E=\\dfrac{12}{2}=6')):  89%|████████▉ | 16/18 [00:00<00:00, 71.24it/s]                                                                                                   [12/03/26 14:05:24] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_1438045222                         
-                             _297862496.mp4'                                    
-Animation 22: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 22: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 75.49it/s]                                                                                                       INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_2033694852                         
-                             _3463049742.mp4'                                   
-[12/03/26 14:05:25] INFO     Animation 23 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_264221546_                         
-                             2941503105.mp4'                                    
-Animation 24: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 24: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 65.69it/s]Animation 24: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 61.79it/s]Animation 24: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 57.74it/s]Animation 24: Create(SurroundingRectangle), etc.: 100%|██████████| 27/27 [00:00<00:00, 55.36it/s]                                                                                                 [12/03/26 14:05:26] INFO     Animation 24 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_994061191_                         
-                             3194106322.mp4'                                    
-[12/03/26 14:05:28] INFO     Animation 25 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_3862454322                         
-                             _807996237.mp4'                                    
-Animation 26: FadeOut(MathTex('4\\cdot3=12')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 26: FadeOut(MathTex('4\\cdot3=12')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 46.64it/s]Animation 26: FadeOut(MathTex('4\\cdot3=12')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 47.06it/s]Animation 26: FadeOut(MathTex('4\\cdot3=12')), etc.: 100%|██████████| 15/15 [00:00<00:00, 46.19it/s]                                                                                                    [12/03/26 14:05:29] INFO     Animation 26 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_3555635056                         
-                             _587203518.mp4'                                    
-[12/03/26 14:05:30] INFO     Animation 27 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch3RU/171096253_2103370250                         
-                             _733458202.mp4'                                    
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             Ocomb1Ch3RU.mp4'                                   
-                                                                                
-                    INFO     Rendered Ocomb1Ch3RU                   scene.py:255
-                             Played 28 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Сумма 1 + 2 + … + n')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Сумма 1 + 2 + … + n')):  29%|██▉       | 7/24 [00:00<00:00, 63.54it/s]Animation 0: Write(Text('Сумма 1 + 2 + … + n')):  58%|█████▊    | 14/24 [00:00<00:00, 62.98it/s]Animation 0: Write(Text('Сумма 1 + 2 + … + n')):  88%|████████▊ | 21/24 [00:00<00:00, 62.03it/s]                                                                                                [12/03/26 14:05:31] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/1739308149_164916473                         
-                             _1922305547.mp4'                                   
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 78.13it/s]                                                                                                           [12/03/26 14:05:32] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_3426416041                         
-                             _1496547002.mp4'                                   
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_1545338636                         
-                             _3748166212.mp4'                                   
-                    INFO     Writing 1+2+\dots+n to      tex_file_writing.py:111
-                             media/Tex/7729695b84af5a2b.                        
-                             tex                                                
-Animation 3: Write(MathTex('1+2+\\dots+n')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('1+2+\\dots+n')):  44%|████▍     | 8/18 [00:00<00:00, 73.18it/s]Animation 3: Write(MathTex('1+2+\\dots+n')):  89%|████████▉ | 16/18 [00:00<00:00, 71.05it/s]                                                                                            [12/03/26 14:05:33] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_3333257829                         
-                             _1305368137.mp4'                                   
-[12/03/26 14:05:34] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_1121170262                         
-                             _4183646436.mp4'                                   
-Animation 5: FadeIn(VGroup of 10 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 10 submobjects):  44%|████▍     | 8/18 [00:00<00:00, 74.59it/s]Animation 5: FadeIn(VGroup of 10 submobjects):  89%|████████▉ | 16/18 [00:00<00:00, 73.41it/s]                                                                                                                  INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_616048543_                         
-                             4203483834.mp4'                                    
-[12/03/26 14:05:36] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_3576090102                         
-                             _416314573.mp4'                                    
-Animation 7: FadeOut(VGroup of 10 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 7: FadeOut(VGroup of 10 submobjects):  67%|██████▋   | 8/12 [00:00<00:00, 73.26it/s]                                                                                                                  INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_2986491891                         
-                             _574691022.mp4'                                    
-Animation 8: FadeIn(VGroup of 20 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 8: FadeIn(VGroup of 20 submobjects):  39%|███▉      | 7/18 [00:00<00:00, 69.42it/s]Animation 8: FadeIn(VGroup of 20 submobjects):  78%|███████▊  | 14/18 [00:00<00:00, 68.48it/s]                                                                                              [12/03/26 14:05:37] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_913603158_                         
-                             1875775972.mp4'                                    
-[12/03/26 14:05:38] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_3323696599                         
-                             _3029271788.mp4'                                   
-                    INFO     Writing 2S=n(n+1) to        tex_file_writing.py:111
-                             media/Tex/50c62e134dd8904d.                        
-                             tex                                                
-Animation 10: Write(MathTex('2S=n(n+1)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 10: Write(MathTex('2S=n(n+1)')):  44%|████▍     | 8/18 [00:00<00:00, 74.65it/s]Animation 10: Write(MathTex('2S=n(n+1)')):  89%|████████▉ | 16/18 [00:00<00:00, 71.90it/s]                                                                                          [12/03/26 14:05:39] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_1037009767                         
-                             _127531753.mp4'                                    
-[12/03/26 14:05:41] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_2521929527                         
-                             _1216725130.mp4'                                   
-                    INFO     Writing S_{100}=5050 to     tex_file_writing.py:111
-                             media/Tex/b2b0aeafaab2028a.                        
-                             tex                                                
-Animation 12: Write(MathTex('S_{100}=5050')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('S_{100}=5050')):  44%|████▍     | 8/18 [00:00<00:00, 71.93it/s]Animation 12: Write(MathTex('S_{100}=5050')):  89%|████████▉ | 16/18 [00:00<00:00, 69.97it/s]                                                                                             [12/03/26 14:05:42] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_1493695225                         
-                             _3715759130.mp4'                                   
-Animation 13: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 77.45it/s]                                                                                                       INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_1858351854                         
-                             _2042084613.mp4'                                   
-[12/03/26 14:05:45] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_534405624_                         
-                             885341968.mp4'                                     
-Animation 15: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 15: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 68.90it/s]Animation 15: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 64.99it/s]Animation 15: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 61.80it/s]                                                                                                 [12/03/26 14:05:46] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_1544142144                         
-                             _1294937508.mp4'                                   
-[12/03/26 14:05:48] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_3801218702                         
-                             _1760964547.mp4'                                   
-Animation 17: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 17: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 44.70it/s]Animation 17: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 44.68it/s]Animation 17: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 44.57it/s]                                                                                     [12/03/26 14:05:49] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_4066811717                         
-                             _2892612583.mp4'                                   
-                    INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch4RU/171096253_3898349776                         
-                             _3120638507.mp4'                                   
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             Ocomb1Ch4RU.mp4'                                   
-                                                                                
-                    INFO     Rendered Ocomb1Ch4RU                   scene.py:255
-                             Played 19 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Мини-итог: два подсчёта')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: два подсчёта')):  25%|██▌       | 6/24 [00:00<00:00, 58.32it/s]Animation 0: Write(Text('Мини-итог: два подсчёта')):  50%|█████     | 12/24 [00:00<00:00, 57.24it/s]Animation 0: Write(Text('Мини-итог: два подсчёта')):  75%|███████▌  | 18/24 [00:00<00:00, 57.00it/s]Animation 0: Write(Text('Мини-итог: два подсчёта')): 100%|██████████| 24/24 [00:00<00:00, 56.12it/s]                                                                                                    [12/03/26 14:05:51] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/1739308149_104795484                         
-                             4_1922305547.mp4'                                  
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 78.19it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_3426416041                         
-                             _1906150337.mp4'                                   
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_1545338636                         
-                             _4195238756.mp4'                                   
-Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  60%|██████    | 9/15 [00:00<00:00, 80.99it/s]                                                                             [12/03/26 14:05:52] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_2505968722                         
-                             _3751690149.mp4'                                   
-Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  44%|████▍     | 8/18 [00:00<00:00, 70.28it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  89%|████████▉ | 16/18 [00:00<00:00, 66.89it/s]                                                                                             [12/03/26 14:05:53] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_3343446328                         
-                             _841693596.mp4'                                    
-Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 53.67it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 55.33it/s]                                                                                                                 INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_1815662924                         
-                             _3626909000.mp4'                                   
-[12/03/26 14:05:54] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_2694487254                         
-                             _4021473485.mp4'                                   
-Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 66.41it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 66.10it/s]                                                                                             [12/03/26 14:05:55] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_3320729460                         
-                             _446012340.mp4'                                    
-[12/03/26 14:05:56] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_2514843149                         
-                             _1238595419.mp4'                                   
-Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 57.86it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 57.62it/s]                                                                                             [12/03/26 14:05:57] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_3648214708                         
-                             _3226658075.mp4'                                   
-[12/03/26 14:05:58] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_1564937541                         
-                             _1155366085.mp4'                                   
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 66.88it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 67.77it/s]                                                                                              [12/03/26 14:05:59] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_2086808897                         
-                             _1853843077.mp4'                                   
-[12/03/26 14:06:00] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_2440231767                         
-                             _1861793932.mp4'                                   
-Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  75%|███████▌  | 9/12 [00:00<00:00, 87.88it/s]                                                                                                                        INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_3652313007                         
-                             _1262107429.mp4'                                   
-[12/03/26 14:06:01] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_4240202593                         
-                             _3777563104.mp4'                                   
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 71.41it/s]                                                                                   [12/03/26 14:06:02] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_1858351854                         
-                             _503434135.mp4'                                    
-[12/03/26 14:06:03] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_3914319080                         
-                             _2224265833.mp4'                                   
-Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  75%|███████▌  | 9/12 [00:00<00:00, 81.85it/s]                                                                                                    [12/03/26 14:06:04] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_3652313007                         
-                             _1708892102.mp4'                                   
-[12/03/26 14:06:06] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_1456850782                         
-                             _3069916463.mp4'                                   
-Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  47%|████▋     | 7/15 [00:00<00:00, 61.33it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 59.48it/s]                                                                                                     [12/03/26 14:06:07] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_2424099910                         
-                             _973877301.mp4'                                    
-[12/03/26 14:06:08] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_1972735489                         
-                             _926962483.mp4'                                    
-Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 31.99it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 31.63it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 31.42it/s]                                                                                               [12/03/26 14:06:10] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_1380934557                         
-                             _906809105.mp4'                                    
-                    INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch5RU/171096253_2162000620                         
-                             _2756400455.mp4'                                   
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             Ocomb1Ch5RU.mp4'                                   
-                                                                                
-                    INFO     Rendered Ocomb1Ch5RU                   scene.py:255
-                             Played 23 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  25%|██▌       | 6/24 [00:00<00:00, 59.57it/s]Animation 0: Write(Text('Домашнее задание')):  54%|█████▍    | 13/24 [00:00<00:00, 59.82it/s]Animation 0: Write(Text('Домашнее задание')):  79%|███████▉  | 19/24 [00:00<00:00, 58.93it/s]                                                                                             [12/03/26 14:06:12] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/1739308149_267664873                         
-                             _1922305547.mp4'                                   
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 76.26it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_3426416041                         
-                             _3650017561.mp4'                                   
-[12/03/26 14:06:13] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_1545338636                         
-                             _97877319.mp4'                                     
-Animation 3: FadeIn(Text('1. В клубе каждый знаком ровно с 5\nдругими. Может ли в клубе быть 7\nчеловек?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. В клубе каждый знаком ровно с 5\nдругими. Может ли в клубе быть 7\nчеловек?')):  21%|██        | 5/24 [00:00<00:00, 30.09it/s]Animation 3: FadeIn(Text('1. В клубе каждый знаком ровно с 5\nдругими. Может ли в клубе быть 7\nчеловек?')):  42%|████▏     | 10/24 [00:00<00:00, 35.61it/s]Animation 3: FadeIn(Text('1. В клубе каждый знаком ровно с 5\nдругими. Может ли в клубе быть 7\nчеловек?')):  58%|█████▊    | 14/24 [00:00<00:00, 37.12it/s]Animation 3: FadeIn(Text('1. В клубе каждый знаком ровно с 5\nдругими. Может ли в клубе быть 7\nчеловек?')):  75%|███████▌  | 18/24 [00:00<00:00, 37.14it/s]Animation 3: FadeIn(Text('1. В клубе каждый знаком ровно с 5\nдругими. Может ли в клубе быть 7\nчеловек?')):  92%|█████████▏| 22/24 [00:00<00:00, 37.19it/s]                                                                                                                                                            [12/03/26 14:06:14] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_1606329519                         
-                             _2978610326.mp4'                                   
-[12/03/26 14:06:16] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_708472386_                         
-                             2100026555.mp4'                                    
-Animation 5: FadeIn(Text('2. 10 мальчиков, каждый дружит с 3\nдевочками; каждая девочка дружит с 5\nмальчиками. Сколько девочек?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. 10 мальчиков, каждый дружит с 3\nдевочками; каждая девочка дружит с 5\nмальчиками. Сколько девочек?')):  17%|█▋        | 4/24 [00:00<00:00, 36.20it/s]Animation 5: FadeIn(Text('2. 10 мальчиков, каждый дружит с 3\nдевочками; каждая девочка дружит с 5\nмальчиками. Сколько девочек?')):  33%|███▎      | 8/24 [00:00<00:00, 35.21it/s]Animation 5: FadeIn(Text('2. 10 мальчиков, каждый дружит с 3\nдевочками; каждая девочка дружит с 5\nмальчиками. Сколько девочек?')):  50%|█████     | 12/24 [00:00<00:00, 34.71it/s]Animation 5: FadeIn(Text('2. 10 мальчиков, каждый дружит с 3\nдевочками; каждая девочка дружит с 5\nмальчиками. Сколько девочек?')):  67%|██████▋   | 16/24 [00:00<00:00, 34.26it/s]Animation 5: FadeIn(Text('2. 10 мальчиков, каждый дружит с 3\nдевочками; каждая девочка дружит с 5\nмальчиками. Сколько девочек?')):  83%|████████▎ | 20/24 [00:00<00:00, 34.06it/s]Animation 5: FadeIn(Text('2. 10 мальчиков, каждый дружит с 3\nдевочками; каждая девочка дружит с 5\nмальчиками. Сколько девочек?')): 100%|██████████| 24/24 [00:00<00:00, 34.03it/s]                                                                                                                                                                                    [12/03/26 14:06:17] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_1429029344                         
-                             _2836079149.mp4'                                   
-[12/03/26 14:06:19] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_208257950_                         
-                             3452855448.mp4'                                    
-Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  29%|██▉       | 7/24 [00:00<00:00, 64.40it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  58%|█████▊    | 14/24 [00:00<00:00, 61.51it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  88%|████████▊ | 21/24 [00:00<00:00, 56.62it/s]                                                                                                        [12/03/26 14:06:20] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_1642816795                         
-                             _2537415579.mp4'                                   
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  25%|██▌       | 6/24 [00:00<00:00, 45.09it/s]Animation 8: LaggedStart(Group), etc.:  54%|█████▍    | 13/24 [00:00<00:00, 56.96it/s]Animation 8: LaggedStart(Group), etc.:  79%|███████▉  | 19/24 [00:00<00:00, 56.40it/s]                                                                                      [12/03/26 14:06:22] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_1130552642                         
-                             _1929214874.mp4'                                   
-Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 76.08it/s]                                                                                  [12/03/26 14:06:23] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_2107394781                         
-                             _1225419103.mp4'                                   
-                    INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_757451802_                         
-                             749622686.mp4'                                     
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  19%|█▉        | 4/21 [00:00<00:00, 35.61it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  38%|███▊      | 8/21 [00:00<00:00, 35.63it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  57%|█████▋    | 12/21 [00:00<00:00, 35.42it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  76%|███████▌  | 16/21 [00:00<00:00, 35.15it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  95%|█████████▌| 20/21 [00:00<00:00, 34.58it/s]                                                                                              [12/03/26 14:06:25] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_1193114670                         
-                             _4285177529.mp4'                                   
-[12/03/26 14:06:27] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_2812146516                         
-                             _447608968.mp4'                                    
-Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 68.16it/s]                                                                                  [12/03/26 14:06:28] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_2620450562                         
-                             _1583923449.mp4'                                   
-Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  14%|█▍        | 6/42 [00:00<00:00, 58.60it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  29%|██▊       | 12/42 [00:00<00:00, 59.08it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  45%|████▌     | 19/42 [00:00<00:00, 59.71it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  60%|█████▉    | 25/42 [00:00<00:00, 59.59it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  74%|███████▍  | 31/42 [00:00<00:00, 59.32it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  90%|█████████ | 38/42 [00:00<00:00, 59.91it/s]                                                                                                              [12/03/26 14:06:30] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_1429538574                         
-                             _3910195441.mp4'                                   
-[12/03/26 14:06:32] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_1523445373                         
-                             _3716047026.mp4'                                   
-Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  13%|█▎        | 2/15 [00:00<00:00, 16.11it/s]Animation 16: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 16.06it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 15.99it/s]Animation 16: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 16.12it/s]Animation 16: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 16.12it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 16.14it/s]Animation 16: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 16.06it/s]                                                                                     [12/03/26 14:06:35] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_3527506498                         
-                             _3586108847.mp4'                                   
-                    INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             partial_movie_files/Ocomb1                         
-                             Ch6RU/171096253_4282598345                         
-                             _1719495651.mp4'                                   
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_comb_1_dva_s                         
-                             posoba/media/videos/ol_com                         
-                             b_1_dva_sposoba_ru/720p30/                         
-                             Ocomb1Ch6RU.mp4'                                   
-                                                                                
-                    INFO     Rendered Ocomb1Ch6RU                   scene.py:255
-                             Played 18 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
-  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      58. 29.100 / 58. 29.100
-  libavcodec     60. 31.102 / 60. 31.102
-  libavformat    60. 16.100 / 60. 16.100
-  libavdevice    60.  3.100 / 60.  3.100
-  libavfilter     9. 12.100 /  9. 12.100
-  libswscale      7.  5.100 /  7.  5.100
-  libswresample   4. 12.100 /  4. 12.100
-  libpostproc    57.  3.100 / 57.  3.100
-[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55f244ba1800] Auto-inserting h264_mp4toannexb bitstream filter
-Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ol_comb_1_dva_sposoba/final/ol_comb_1_dva_sposoba_ru_list.txt':
-  Duration: N/A, start: 0.000000, bitrate: 140 kb/s
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 140 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ol_comb_1_dva_sposoba/final/ol_comb_1_dva_sposoba_ru.mp4':
-  Metadata:
-    encoder         : Lavf60.16.100
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 140 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Stream mapping:
-  Stream #0:0 -> #0:0 (copy)
-Press [q] to stop, [?] for help
-size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x55f244ba1800] Auto-inserting h264_mp4toannexb bitstream filter
-    Last message repeated 4 times
-[out#0/mp4 @ 0x55f244c27ac0] video:5070kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.528122%
-size=    5198kB time=00:04:52.80 bitrate= 145.4kbits/s speed=3.4e+03x    
-=== Ocomb1Ch1RU
-=== Ocomb1Ch2RU
-=== Ocomb1Ch3RU
-=== Ocomb1Ch4RU
-=== Ocomb1Ch5RU
-=== Ocomb1Ch6RU
-Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ol_comb_1_dva_sposoba/final/ol_comb_1_dva_sposoba_ru.mp4  (4:53)
-0:00 Сколько мальчиков?
-0:42 Пары дружбы
-1:52 Рукопожатия
-2:49 Сумма 1 + 2 + … + n
-3:44 Мини-итог: два подсчёта
-4:24 Домашнее задание

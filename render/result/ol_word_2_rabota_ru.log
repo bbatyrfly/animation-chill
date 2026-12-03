@@ -1,1451 +1,0 @@
-Manim Community v0.19.0
-
-Animation 0: FadeIn(Text('Олимпиада: Олимпиадные текстовые задачи · 2/3')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Олимпиада: Олимпиадные текстовые задачи · 2/3')), etc.:  46%|████▌     | 11/24 [00:00<00:00, 106.72it/s]Animation 0: FadeIn(Text('Олимпиада: Олимпиадные текстовые задачи · 2/3')), etc.:  92%|█████████▏| 22/24 [00:00<00:00, 100.52it/s]                                                                                                                                  [12/03/26 14:21:27] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1739                         
-                             308149_2047447257_22313245                         
-                             7.mp4'                                             
-[12/03/26 14:21:28] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_647121949_1326328495                         
-                             .mp4'                                              
-Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 113.51it/s]                                                                                               [12/03/26 14:21:29] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_3465573811_110168227                         
-                             7.mp4'                                             
-Animation 3: FadeIn(Text('Олимпиада: Олимпиадные текстовые задачи · 2/3 · Работа')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Олимпиада: Олимпиадные текстовые задачи · 2/3 · Работа')), etc.:  25%|██▌       | 6/24 [00:00<00:00, 49.92it/s]Animation 3: FadeIn(Text('Олимпиада: Олимпиадные текстовые задачи · 2/3 · Работа')), etc.:  46%|████▌     | 11/24 [00:00<00:00, 49.66it/s]Animation 3: FadeIn(Text('Олимпиада: Олимпиадные текстовые задачи · 2/3 · Работа')), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 48.74it/s]Animation 3: FadeIn(Text('Олимпиада: Олимпиадные текстовые задачи · 2/3 · Работа')), etc.:  88%|████████▊ | 21/24 [00:00<00:00, 47.18it/s]                                                                                                                                          [12/03/26 14:21:30] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_1410361015_166628031                         
-                             4.mp4'                                             
-Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_3426416041_51318875.                         
-                             mp4'                                               
-                    INFO     Writing 5,\ 5,\ 5\ \to\ ?,\ tex_file_writing.py:111
-                             100,\ 100 to                                       
-                             media/Tex/a1d36c290d41ee8c.                        
-                             tex                                                
-Animation 5: Write(MathTex('5,\\ 5,\\ 5\\ \\to\\ ?,\\ 100,\\ 100')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('5,\\ 5,\\ 5\\ \\to\\ ?,\\ 100,\\ 100')):  50%|█████     | 9/18 [00:00<00:00, 86.87it/s]Animation 5: Write(MathTex('5,\\ 5,\\ 5\\ \\to\\ ?,\\ 100,\\ 100')): 100%|██████████| 18/18 [00:00<00:00, 83.99it/s]                                                                                                                    [12/03/26 14:21:31] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_2125516151_341925219                         
-                             2.mp4'                                             
-[12/03/26 14:21:32] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_941081817_157921030.                         
-                             mp4'                                               
-Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 73.07it/s]Animation 7: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 68.08it/s]Animation 7: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 66.24it/s]                                                                                      [12/03/26 14:21:33] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_3439784912_778699369                         
-                             .mp4'                                              
-                    INFO     Writing 100 to              tex_file_writing.py:111
-                             media/Tex/9916f31dc33d5397.                        
-                             tex                                                
-Animation 8: Write(MathTex('100')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 8: Write(MathTex('100')):  56%|█████▌    | 10/18 [00:00<00:00, 94.01it/s]                                                                                   [12/03/26 14:21:34] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_1813306145_231345555                         
-                             5.mp4'                                             
-[12/03/26 14:21:36] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_256643428_1325681118                         
-                             .mp4'                                              
-Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 78.10it/s]                                                                                                      INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_648383145_3409780877                         
-                             .mp4'                                              
-Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  42%|████▏     | 10/24 [00:00<00:00, 91.34it/s]Animation 11: LaggedStart(Group), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 82.83it/s]                                                                                       [12/03/26 14:21:37] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_958619562_1060221213                         
-                             .mp4'                                              
-Animation 12: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  60%|██████    | 9/15 [00:00<00:00, 80.75it/s]                                                                                                                      INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_1895637905_107059029                         
-                             3.mp4'                                             
-                    INFO     Writing 5 to                tex_file_writing.py:111
-                             media/Tex/5683d89f396abe50.                        
-                             tex                                                
-Animation 13: Write(MathTex('5')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('5')):  56%|█████▌    | 10/18 [00:00<00:00, 94.53it/s]                                                                                  [12/03/26 14:21:38] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_3103734477_612477924                         
-                             .mp4'                                              
-[12/03/26 14:21:39] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_797755506_3763401491                         
-                             .mp4'                                              
-Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 73.47it/s]                                                                                                      INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_2195498769_312130516                         
-                             7.mp4'                                             
-Animation 16: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 16: Create(SurroundingRectangle), etc.:  33%|███▎      | 9/27 [00:00<00:00, 81.06it/s]Animation 16: Create(SurroundingRectangle), etc.:  67%|██████▋   | 18/27 [00:00<00:00, 75.62it/s]Animation 16: Create(SurroundingRectangle), etc.:  96%|█████████▋| 26/27 [00:00<00:00, 71.76it/s]                                                                                                 [12/03/26 14:21:40] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_936449291_16745642.m                         
-                             p4'                                                
-[12/03/26 14:21:42] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_3135682965_848943563                         
-                             .mp4'                                              
-Animation 18: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 40.64it/s]Animation 18: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 41.33it/s]Animation 18: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 40.84it/s]                                                                                     [12/03/26 14:21:43] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_793653853_797257910.                         
-                             mp4'                                               
-                    INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch1RU/1710                         
-                             96253_1619386755_194995107                         
-                             5.mp4'                                             
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/Oword2Ch1R                         
-                             U.mp4'                                             
-                                                                                
-                    INFO     Rendered Oword2Ch1RU                   scene.py:255
-                             Played 20 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Работа одного')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Работа одного')):  33%|███▎      | 8/24 [00:00<00:00, 79.19it/s]Animation 0: Write(Text('Работа одного')):  71%|███████   | 17/24 [00:00<00:00, 82.22it/s]                                                                                          [12/03/26 14:21:44] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1739                         
-                             308149_1023440301_33377773                         
-                             92.mp4'                                            
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:21:45] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_3426416041_219396910                         
-                             8.mp4'                                             
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_1545338636_211626082                         
-                             4.mp4'                                             
-                    INFO     Writing 1\ \to\ 1\ \ (5) to tex_file_writing.py:111
-                             media/Tex/6f6717b97cc575ca.                        
-                             tex                                                
-Animation 3: Write(MathTex('1\\ \\to\\ 1\\ \\ (5)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('1\\ \\to\\ 1\\ \\ (5)')):  44%|████▍     | 8/18 [00:00<00:00, 77.61it/s]Animation 3: Write(MathTex('1\\ \\to\\ 1\\ \\ (5)')):  89%|████████▉ | 16/18 [00:00<00:00, 75.97it/s]                                                                                                     [12/03/26 14:21:46] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_1002957758_320596014                         
-                             9.mp4'                                             
-[12/03/26 14:21:47] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_622765995_3892762510                         
-                             .mp4'                                              
-                    INFO     Writing \dfrac{100}{5}=20   tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/83a4036083e2d6ac.                        
-                             tex                                                
-Animation 5: Write(MathTex('\\dfrac{100}{5}=20')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\dfrac{100}{5}=20')):  56%|█████▌    | 10/18 [00:00<00:00, 91.71it/s]                                                                                                  [12/03/26 14:21:48] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_1073919463_860106559                         
-                             .mp4'                                              
-[12/03/26 14:21:49] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_1689892902_268484320                         
-                             8.mp4'                                             
-                    INFO     Writing \dfrac{100}{20}=5   tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/6cfdfe3efb55d5ac.                        
-                             tex                                                
-Animation 7: Write(MathTex('\\dfrac{100}{20}=5')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('\\dfrac{100}{20}=5')):  56%|█████▌    | 10/18 [00:00<00:00, 90.74it/s]                                                                                                                      INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_582904577_2295765210                         
-                             .mp4'                                              
-[12/03/26 14:21:51] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_678627690_195549521.                         
-                             mp4'                                               
-Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 95.66it/s]                                                                                                       INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_1858351854_284467618                         
-                             .mp4'                                              
-[12/03/26 14:21:52] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_906715686_2571784390                         
-                             .mp4'                                              
-Animation 11: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 79.79it/s]                                                                                    [12/03/26 14:21:53] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_1601059976_404549418                         
-                             7.mp4'                                             
-                    INFO     Writing 3,\ 3,\ 3\ \to\ 6,\ tex_file_writing.py:111
-                             6,\ ? to                                           
-                             media/Tex/9d5bc98d38de43d5.                        
-                             tex                                                
-Animation 12: Write(MathTex('3,\\ 3,\\ 3\\ \\to\\ 6,\\ 6,\\ ?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('3,\\ 3,\\ 3\\ \\to\\ 6,\\ 6,\\ ?')):  50%|█████     | 9/18 [00:00<00:00, 88.65it/s]Animation 12: Write(MathTex('3,\\ 3,\\ 3\\ \\to\\ 6,\\ 6,\\ ?')): 100%|██████████| 18/18 [00:00<00:00, 85.65it/s]                                                                                                                                     INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_252325064_2544889680                         
-                             .mp4'                                              
-Animation 13: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 96.19it/s]                                                                                    [12/03/26 14:21:54] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_1423163983_423048621                         
-                             5.mp4'                                             
-[12/03/26 14:21:55] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_3959875184_228296354                         
-                             0.mp4'                                             
-Animation 15: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: FadeIn(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 78.42it/s]                                                                                                                INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_3814355016_74668412.                         
-                             mp4'                                               
-[12/03/26 14:21:56] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_3877907558_200766979                         
-                             3.mp4'                                             
-Animation 17: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 17: FadeOut(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 76.14it/s]                                                                                                                 INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_2552217848_159898114                         
-                             9.mp4'                                             
-[12/03/26 14:21:57] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_1134260036_201301483                         
-                             6.mp4'                                             
-                    INFO     Writing 6\cdot2=12 to       tex_file_writing.py:111
-                             media/Tex/bfe01c67057a9200.                        
-                             tex                                                
-Animation 19: Write(MathTex('6\\cdot2=12')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 19: Write(MathTex('6\\cdot2=12')):  56%|█████▌    | 10/18 [00:00<00:00, 91.38it/s]                                                                                                                INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_3777173375_111517403                         
-                             3.mp4'                                             
-[12/03/26 14:21:59] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_2265081783_134610240                         
-                             0.mp4'                                             
-Animation 21: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 21: Create(SurroundingRectangle), etc.:  33%|███▎      | 9/27 [00:00<00:00, 79.78it/s]Animation 21: Create(SurroundingRectangle), etc.:  63%|██████▎   | 17/27 [00:00<00:00, 74.62it/s]Animation 21: Create(SurroundingRectangle), etc.:  93%|█████████▎| 25/27 [00:00<00:00, 70.39it/s]                                                                                                 [12/03/26 14:22:00] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_3333245885_797437567                         
-                             .mp4'                                              
-[12/03/26 14:22:02] INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_2737178909_853452898                         
-                             .mp4'                                              
-Animation 23: FadeOut(MathTex('3,\\ 3,\\ 3\\ \\to\\ 6,\\ 6,\\ ?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 23: FadeOut(MathTex('3,\\ 3,\\ 3\\ \\to\\ 6,\\ 6,\\ ?')), etc.:  47%|████▋     | 7/15 [00:00<00:00, 62.71it/s]Animation 23: FadeOut(MathTex('3,\\ 3,\\ 3\\ \\to\\ 6,\\ 6,\\ ?')), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 62.81it/s]                                                                                                                                             INFO     Animation 23 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_498812627_1381246447                         
-                             .mp4'                                              
-                    INFO     Animation 24 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch2RU/1710                         
-                             96253_3191118846_247466765                         
-                             3.mp4'                                             
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/Oword2Ch2R                         
-                             U.mp4'                                             
-                                                                                
-[12/03/26 14:22:03] INFO     Rendered Oword2Ch2RU                   scene.py:255
-                             Played 25 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Вместе и по очереди')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Вместе и по очереди')):  33%|███▎      | 8/24 [00:00<00:00, 76.27it/s]Animation 0: Write(Text('Вместе и по очереди')):  67%|██████▋   | 16/24 [00:00<00:00, 76.83it/s]Animation 0: Write(Text('Вместе и по очереди')): 100%|██████████| 24/24 [00:00<00:00, 75.28it/s]                                                                                                [12/03/26 14:22:04] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1739                         
-                             308149_1940577675_33377773                         
-                             92.mp4'                                            
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_3426416041_212462443                         
-                             .mp4'                                              
-[12/03/26 14:22:05] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_2498644238_138273366                         
-                             7.mp4'                                             
-                    INFO     Writing 6,\qquad 12{,}5 to  tex_file_writing.py:111
-                             media/Tex/cd650185df498938.                        
-                             tex                                                
-Animation 3: Write(MathTex('6,\\qquad 12{,}5')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('6,\\qquad 12{,}5')):  56%|█████▌    | 10/18 [00:00<00:00, 93.14it/s]                                                                                                                    INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_4096046468_351241418                         
-                             0.mp4'                                             
-[12/03/26 14:22:07] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_2171152363_323280960                         
-                             .mp4'                                              
-                    INFO     Writing                     tex_file_writing.py:111
-                             \dfrac1x+\dfrac1y=\dfrac16                         
-                             to                                                 
-                             media/Tex/51417ead59cbfcc4.                        
-                             tex                                                
-Animation 5: Write(MathTex('\\dfrac1x+\\dfrac1y=\\dfrac16')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\dfrac1x+\\dfrac1y=\\dfrac16')):  50%|█████     | 9/18 [00:00<00:00, 89.84it/s]Animation 5: Write(MathTex('\\dfrac1x+\\dfrac1y=\\dfrac16')): 100%|██████████| 18/18 [00:00<00:00, 86.05it/s]                                                                                                             [12/03/26 14:22:08] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_197275427_1906468190                         
-                             .mp4'                                              
-[12/03/26 14:22:10] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_831798132_2038349571                         
-                             .mp4'                                              
-                    INFO     Writing \dfrac x2+\dfrac    tex_file_writing.py:111
-                             y2=12{,}5 to                                       
-                             media/Tex/a30fb548b9ef6b05.                        
-                             tex                                                
-Animation 7: Write(MathTex('\\dfrac x2+\\dfrac y2=12{,}5')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('\\dfrac x2+\\dfrac y2=12{,}5')):  50%|█████     | 9/18 [00:00<00:00, 88.23it/s]Animation 7: Write(MathTex('\\dfrac x2+\\dfrac y2=12{,}5')): 100%|██████████| 18/18 [00:00<00:00, 84.75it/s]                                                                                                            [12/03/26 14:22:11] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_1472389136_216780187                         
-                             .mp4'                                              
-[12/03/26 14:22:13] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_3330898884_235550089                         
-                             9.mp4'                                             
-                    INFO     Writing x+y=25,\ xy=150\    tex_file_writing.py:111
-                             \Rightarrow\ 10,\ 15 to                            
-                             media/Tex/4399a60b152d1ed0.                        
-                             tex                                                
-Animation 9: Write(MathTex('x+y=25,\\ xy=150\\ \\Rightarrow\\ 10,\\ 15')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('x+y=25,\\ xy=150\\ \\Rightarrow\\ 10,\\ 15')):  44%|████▍     | 8/18 [00:00<00:00, 78.07it/s]Animation 9: Write(MathTex('x+y=25,\\ xy=150\\ \\Rightarrow\\ 10,\\ 15')):  89%|████████▉ | 16/18 [00:00<00:00, 73.96it/s]                                                                                                                                              INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_3810154355_347762268                         
-                             9.mp4'                                             
-Animation 10: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 96.72it/s]                                                                                    [12/03/26 14:22:14] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_1858351854_181557781                         
-                             0.mp4'                                             
-[12/03/26 14:22:16] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_3890827209_173660047                         
-                             .mp4'                                              
-Animation 12: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 12: LaggedStart(Group), etc.:  42%|████▏     | 10/24 [00:00<00:00, 89.66it/s]Animation 12: LaggedStart(Group), etc.:  79%|███████▉  | 19/24 [00:00<00:00, 81.27it/s]                                                                                       [12/03/26 14:22:17] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_3605951673_212839371                         
-                             6.mp4'                                             
-[12/03/26 14:22:18] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_2914171517_838273497                         
-                             .mp4'                                              
-Animation 14: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 67.45it/s]                                                                                                      INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_3686177843_134187582                         
-                             6.mp4'                                             
-Animation 15: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 15: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 78.13it/s]Animation 15: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 71.57it/s]Animation 15: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 67.51it/s]                                                                                       [12/03/26 14:22:19] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_3141080693_696477049                         
-                             .mp4'                                              
-Animation 16: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 16: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 84.34it/s]                                                                                   [12/03/26 14:22:20] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_1196610272_427079173                         
-                             5.mp4'                                             
-[12/03/26 14:22:21] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_3609276966_110313877                         
-                             4.mp4'                                             
-Animation 18: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 18: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 66.68it/s]                                                                                                      INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_2544047476_109745280                         
-                             9.mp4'                                             
-Animation 19: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 19: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 69.44it/s]Animation 19: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 67.10it/s]Animation 19: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 63.82it/s]                                                                                                 [12/03/26 14:22:22] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_4280816603_891692469                         
-                             .mp4'                                              
-[12/03/26 14:22:25] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_722240887_1453974511                         
-                             .mp4'                                              
-Animation 21: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 49.15it/s]Animation 21: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 49.00it/s]                                                                                                         INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_3667688292_356867393                         
-                             0.mp4'                                             
-[12/03/26 14:22:26] INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch3RU/1710                         
-                             96253_1278161826_101759205                         
-                             9.mp4'                                             
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/Oword2Ch3R                         
-                             U.mp4'                                             
-                                                                                
-                    INFO     Rendered Oword2Ch3RU                   scene.py:255
-                             Played 23 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Сливная труба')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Сливная труба')):  33%|███▎      | 8/24 [00:00<00:00, 77.36it/s]Animation 0: Write(Text('Сливная труба')):  67%|██████▋   | 16/24 [00:00<00:00, 78.14it/s]Animation 0: Write(Text('Сливная труба')): 100%|██████████| 24/24 [00:00<00:00, 76.43it/s]                                                                                          [12/03/26 14:22:27] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1739                         
-                             308149_2105415607_33377773                         
-                             92.mp4'                                            
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:22:28] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_3426416041_303727968                         
-                             6.mp4'                                             
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_1545338636_172679097                         
-                             3.mp4'                                             
-                    INFO     Writing 3,\ \ 6,\ \ -4 to   tex_file_writing.py:111
-                             media/Tex/d11c05500d5c15bb.                        
-                             tex                                                
-Animation 3: Write(MathTex('3,\\ \\ 6,\\ \\ -4')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('3,\\ \\ 6,\\ \\ -4')):  56%|█████▌    | 10/18 [00:00<00:00, 92.09it/s]                                                                                                                      INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_2859154957_178259523                         
-                             6.mp4'                                             
-[12/03/26 14:22:30] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_859385254_3283106058                         
-                             .mp4'                                              
-                    INFO     Writing                     tex_file_writing.py:111
-                             \dfrac13+\dfrac16-\dfrac14                         
-                             to                                                 
-                             media/Tex/74acdb42dd1251ea.                        
-                             tex                                                
-Animation 5: Write(MathTex('\\dfrac13+\\dfrac16-\\dfrac14')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\dfrac13+\\dfrac16-\\dfrac14')):  50%|█████     | 9/18 [00:00<00:00, 88.65it/s]Animation 5: Write(MathTex('\\dfrac13+\\dfrac16-\\dfrac14')): 100%|██████████| 18/18 [00:00<00:00, 82.39it/s]                                                                                                             [12/03/26 14:22:31] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_902038214_2022329595                         
-                             .mp4'                                              
-[12/03/26 14:22:32] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_3354271762_292266581                         
-                             8.mp4'                                             
-                    INFO     Writing                     tex_file_writing.py:111
-                             =\dfrac{4+2-3}{12}=\dfrac14                        
-                             to                                                 
-                             media/Tex/355015a45f822a76.                        
-                             tex                                                
-Animation 7: Write(MathTex('=\\dfrac{4+2-3}{12}=\\dfrac14')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('=\\dfrac{4+2-3}{12}=\\dfrac14')):  50%|█████     | 9/18 [00:00<00:00, 87.19it/s]Animation 7: Write(MathTex('=\\dfrac{4+2-3}{12}=\\dfrac14')): 100%|██████████| 18/18 [00:00<00:00, 83.67it/s]                                                                                                             [12/03/26 14:22:33] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_3497577322_419741374                         
-                             9.mp4'                                             
-[12/03/26 14:22:35] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_608884629_3215471463                         
-                             .mp4'                                              
-                    INFO     Writing t=4 to              tex_file_writing.py:111
-                             media/Tex/9811d1694e7d58d1.                        
-                             tex                                                
-Animation 9: Write(MathTex('t=4')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('t=4')):  56%|█████▌    | 10/18 [00:00<00:00, 94.14it/s]                                                                                   [12/03/26 14:22:36] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_3575255264_455099603                         
-                             .mp4'                                              
-Animation 10: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 88.93it/s]                                                                                                       INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_1858351854_253636926                         
-                             1.mp4'                                             
-                    INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_4017501019_286464990                         
-                             8.mp4'                                             
-Animation 12: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 12: Create(SurroundingRectangle), etc.:  33%|███▎      | 9/27 [00:00<00:00, 87.01it/s]Animation 12: Create(SurroundingRectangle), etc.:  67%|██████▋   | 18/27 [00:00<00:00, 82.97it/s]Animation 12: Create(SurroundingRectangle), etc.: 100%|██████████| 27/27 [00:00<00:00, 80.13it/s]                                                                                                 [12/03/26 14:22:37] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_396514640_2310810647                         
-                             .mp4'                                              
-[12/03/26 14:22:38] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_3587716812_288864017                         
-                             1.mp4'                                             
-Animation 14: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 14: FadeOut(Mobject), etc.:  47%|████▋     | 7/15 [00:00<00:00, 65.78it/s]Animation 14: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 65.70it/s]                                                                                     [12/03/26 14:22:39] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_3954343528_111519135                         
-                             4.mp4'                                             
-                    INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch4RU/1710                         
-                             96253_3625592889_429051325                         
-                             3.mp4'                                             
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/Oword2Ch4R                         
-                             U.mp4'                                             
-                                                                                
-                    INFO     Rendered Oword2Ch4RU                   scene.py:255
-                             Played 16 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Мини-итог: работа')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: работа')):  33%|███▎      | 8/24 [00:00<00:00, 76.65it/s]Animation 0: Write(Text('Мини-итог: работа')):  67%|██████▋   | 16/24 [00:00<00:00, 77.68it/s]Animation 0: Write(Text('Мини-итог: работа')): 100%|██████████| 24/24 [00:00<00:00, 76.59it/s]                                                                                              [12/03/26 14:22:41] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1739                         
-                             308149_3431956345_33377773                         
-                             92.mp4'                                            
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_3426416041_225424197                         
-                             7.mp4'                                             
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_1545338636_325523520                         
-                             7.mp4'                                             
-Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  67%|██████▋   | 10/15 [00:00<00:00, 99.58it/s]                                                                              [12/03/26 14:22:42] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_2505968722_825549854                         
-                             .mp4'                                              
-Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  50%|█████     | 9/18 [00:00<00:00, 87.05it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.: 100%|██████████| 18/18 [00:00<00:00, 85.05it/s]                                                                                                                 INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_3679668672_289640314                         
-                             2.mp4'                                             
-Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 70.36it/s]                                                                                            [12/03/26 14:22:43] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_3907992951_422655548                         
-                             3.mp4'                                             
-                    INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_351792034_4088987624                         
-                             .mp4'                                              
-Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 67.85it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 67.00it/s]                                                                                             [12/03/26 14:22:44] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_1435728108_402967641                         
-                             4.mp4'                                             
-[12/03/26 14:22:45] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_1003115731_645344955                         
-                             .mp4'                                              
-Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 75.51it/s]                                                                                                                INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_4066693085_208807687                         
-                             5.mp4'                                             
-[12/03/26 14:22:46] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_4126650957_244542132                         
-                             5.mp4'                                             
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  60%|██████    | 9/15 [00:00<00:00, 83.85it/s]                                                                                             [12/03/26 14:22:47] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_2411162730_848567951                         
-                             .mp4'                                              
-[12/03/26 14:22:48] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_3655125207_311178841                         
-                             9.mp4'                                             
-Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects): 100%|██████████| 12/12 [00:00<00:00, 113.11it/s]                                                                                                                          INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_93910481_344249823.m                         
-                             p4'                                                
-[12/03/26 14:22:49] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_581107416_977728524.                         
-                             mp4'                                               
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 95.43it/s]                                                                                                        INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_1858351854_412698731                         
-                             8.mp4'                                             
-[12/03/26 14:22:50] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_1419933541_386681539                         
-                             5.mp4'                                             
-Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects): 100%|██████████| 12/12 [00:00<00:00, 110.75it/s]                                                                                                      [12/03/26 14:22:51] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_93910481_117435192.m                         
-                             p4'                                                
-[12/03/26 14:22:52] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_1370881836_330819269                         
-                             7.mp4'                                             
-Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 78.10it/s]                                                                                                                        INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_1101089667_169518054                         
-                             2.mp4'                                             
-[12/03/26 14:22:54] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_3927303747_765146815                         
-                             .mp4'                                              
-Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 35.89it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 36.15it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 35.72it/s]                                                                                               [12/03/26 14:22:55] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_3663305225_169527799                         
-                             .mp4'                                              
-                    INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch5RU/1710                         
-                             96253_2598325369_397208712                         
-                             5.mp4'                                             
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/Oword2Ch5R                         
-                             U.mp4'                                             
-                                                                                
-                    INFO     Rendered Oword2Ch5RU                   scene.py:255
-                             Played 23 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  33%|███▎      | 8/24 [00:00<00:00, 78.55it/s]Animation 0: Write(Text('Домашнее задание')):  71%|███████   | 17/24 [00:00<00:00, 80.47it/s]                                                                                             [12/03/26 14:22:57] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1739                         
-                             308149_2703619515_33377773                         
-                             92.mp4'                                            
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 89.13it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_3426416041_190621805                         
-                             5.mp4'                                             
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_1545338636_309496299                         
-                             3.mp4'                                             
-Animation 3: FadeIn(Text('1. Бассейн наполняется первой трубой за\n4 ч, второй — за 12 ч, а третья сливает\nего за 6 ч. За сколько часов наполнится\nбассейн, если открыть все три?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. Бассейн наполняется первой трубой за\n4 ч, второй — за 12 ч, а третья сливает\nего за 6 ч. За сколько часов наполнится\nбассейн, если открыть все три?')):  17%|█▋        | 4/24 [00:00<00:00, 36.49it/s]Animation 3: FadeIn(Text('1. Бассейн наполняется первой трубой за\n4 ч, второй — за 12 ч, а третья сливает\nего за 6 ч. За сколько часов наполнится\nбассейн, если открыть все три?')):  33%|███▎      | 8/24 [00:00<00:00, 36.14it/s]Animation 3: FadeIn(Text('1. Бассейн наполняется первой трубой за\n4 ч, второй — за 12 ч, а третья сливает\nего за 6 ч. За сколько часов наполнится\nбассейн, если открыть все три?')):  50%|█████     | 12/24 [00:00<00:00, 36.12it/s]Animation 3: FadeIn(Text('1. Бассейн наполняется первой трубой за\n4 ч, второй — за 12 ч, а третья сливает\nего за 6 ч. За сколько часов наполнится\nбассейн, если открыть все три?')):  67%|██████▋   | 16/24 [00:00<00:00, 35.61it/s]Animation 3: FadeIn(Text('1. Бассейн наполняется первой трубой за\n4 ч, второй — за 12 ч, а третья сливает\nего за 6 ч. За сколько часов наполнится\nбассейн, если открыть все три?')):  83%|████████▎ | 20/24 [00:00<00:00, 35.46it/s]Animation 3: FadeIn(Text('1. Бассейн наполняется первой трубой за\n4 ч, второй — за 12 ч, а третья сливает\nего за 6 ч. За сколько часов наполнится\nбассейн, если открыть все три?')): 100%|██████████| 24/24 [00:00<00:00, 35.42it/s]                                                                                                                                                                                                                                       [12/03/26 14:22:59] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_3898874846_277679766                         
-                             3.mp4'                                             
-[12/03/26 14:23:01] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_2344351281_370703830                         
-                             8.mp4'                                             
-Animation 5: FadeIn(Text('2. 3 курицы за 3 дня несут 3 яйца.\nСколько яиц снесут 6 кур за 6 дней?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. 3 курицы за 3 дня несут 3 яйца.\nСколько яиц снесут 6 кур за 6 дней?')):  21%|██        | 5/24 [00:00<00:00, 47.11it/s]Animation 5: FadeIn(Text('2. 3 курицы за 3 дня несут 3 яйца.\nСколько яиц снесут 6 кур за 6 дней?')):  42%|████▏     | 10/24 [00:00<00:00, 45.18it/s]Animation 5: FadeIn(Text('2. 3 курицы за 3 дня несут 3 яйца.\nСколько яиц снесут 6 кур за 6 дней?')):  62%|██████▎   | 15/24 [00:00<00:00, 44.28it/s]Animation 5: FadeIn(Text('2. 3 курицы за 3 дня несут 3 яйца.\nСколько яиц снесут 6 кур за 6 дней?')):  83%|████████▎ | 20/24 [00:00<00:00, 44.24it/s]                                                                                                                                                     [12/03/26 14:23:03] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_1408840758_571782566                         
-                             .mp4'                                              
-[12/03/26 14:23:04] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_869716834_3662365584                         
-                             .mp4'                                              
-Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  33%|███▎      | 8/24 [00:00<00:00, 73.58it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  67%|██████▋   | 16/24 [00:00<00:00, 68.79it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  96%|█████████▌| 23/24 [00:00<00:00, 65.24it/s]                                                                                                        [12/03/26 14:23:06] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_1642816795_360346640                         
-                             9.mp4'                                             
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  42%|████▏     | 10/24 [00:00<00:00, 94.30it/s]Animation 8: LaggedStart(Group), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 84.60it/s]                                                                                      [12/03/26 14:23:07] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_1130552642_378017070                         
-                             5.mp4'                                             
-Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 95.53it/s]                                                                                                       INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_2107394781_295198494                         
-                             0.mp4'                                             
-[12/03/26 14:23:08] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_2482255472_171228265                         
-                             3.mp4'                                             
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  33%|███▎      | 7/21 [00:00<00:00, 60.47it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  67%|██████▋   | 14/21 [00:00<00:00, 62.66it/s]Animation 11: FadeIn(VGroup of 2 submobjects): 100%|██████████| 21/21 [00:00<00:00, 62.14it/s]                                                                                              [12/03/26 14:23:09] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_3116740772_420884395                         
-                             8.mp4'                                             
-[12/03/26 14:23:11] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_4274016601_424881389                         
-                             6.mp4'                                             
-Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group): 100%|██████████| 9/9 [00:00<00:00, 86.74it/s]                                                                                  [12/03/26 14:23:12] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_2620450562_200956578                         
-                             6.mp4'                                             
-Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  19%|█▉        | 8/42 [00:00<00:00, 76.11it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  38%|███▊      | 16/42 [00:00<00:00, 75.40it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  57%|█████▋    | 24/42 [00:00<00:00, 74.55it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  76%|███████▌  | 32/42 [00:00<00:00, 73.57it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  95%|█████████▌| 40/42 [00:00<00:00, 73.63it/s]                                                                                                              [12/03/26 14:23:13] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_3286144809_113220185                         
-                             5.mp4'                                             
-[12/03/26 14:23:14] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_802489156_3563231610                         
-                             .mp4'                                              
-Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 21.46it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 21.39it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 21.37it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 21.37it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 21.22it/s]                                                                                     [12/03/26 14:23:16] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_2901538664_273777884                         
-                             5.mp4'                                             
-[12/03/26 14:23:17] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/partial_mo                         
-                             vie_files/Oword2Ch6RU/1710                         
-                             96253_3359066417_443057219                         
-                             .mp4'                                              
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_word_2_rabot                         
-                             a/media/videos/ol_word_2_r                         
-                             abota_ru/720p30/Oword2Ch6R                         
-                             U.mp4'                                             
-                                                                                
-                    INFO     Rendered Oword2Ch6RU                   scene.py:255
-                             Played 18 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
-  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      58. 29.100 / 58. 29.100
-  libavcodec     60. 31.102 / 60. 31.102
-  libavformat    60. 16.100 / 60. 16.100
-  libavdevice    60.  3.100 / 60.  3.100
-  libavfilter     9. 12.100 /  9. 12.100
-  libswscale      7.  5.100 /  7.  5.100
-  libswresample   4. 12.100 /  4. 12.100
-  libpostproc    57.  3.100 / 57.  3.100
-[mov,mp4,m4a,3gp,3g2,mj2 @ 0x559838e9f700] Auto-inserting h264_mp4toannexb bitstream filter
-Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ol_word_2_rabota/final/ol_word_2_rabota_ru_list.txt':
-  Duration: N/A, start: 0.000000, bitrate: 132 kb/s
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 132 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ol_word_2_rabota/final/ol_word_2_rabota_ru.mp4':
-  Metadata:
-    encoder         : Lavf60.16.100
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 132 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Stream mapping:
-  Stream #0:0 -> #0:0 (copy)
-Press [q] to stop, [?] for help
-size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x559838e9f700] Auto-inserting h264_mp4toannexb bitstream filter
-    Last message repeated 4 times
-[out#0/mp4 @ 0x559838ea1540] video:4810kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.606226%
-size=    4935kB time=00:04:45.80 bitrate= 141.5kbits/s speed=1.6e+03x    
-=== Oword2Ch1RU
-=== Oword2Ch2RU
-=== Oword2Ch3RU
-=== Oword2Ch4RU
-=== Oword2Ch5RU
-=== Oword2Ch6RU
-Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ol_word_2_rabota/final/ol_word_2_rabota_ru.mp4  (4:46)
-0:00 5 кошек и 5 мышей
-0:43 Работа одного
-1:44 Вместе и по очереди
-3:02 Сливная труба
-3:44 Мини-итог: работа
-4:11 Домашнее задание

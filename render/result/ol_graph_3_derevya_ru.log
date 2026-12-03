@@ -1,1491 +1,0 @@
-Manim Community v0.19.0
-
-Animation 0: FadeIn(Text('Олимпиада: Графы · 3/3')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Олимпиада: Графы · 3/3')), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 151.59it/s]                                                                                                           [12/03/26 14:10:25] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /1739308149_837125533_2231                         
-                             32457.mp4'                                         
-                    INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_1743292595_2819                         
-                             546077.mp4'                                        
-Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]                                                                                                         INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_292606680_11016                         
-                             82277.mp4'                                         
-Animation 3: FadeIn(Text('Олимпиада: Графы · 3/3 · Деревья')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Олимпиада: Графы · 3/3 · Деревья')), etc.:  25%|██▌       | 6/24 [00:00<00:00, 55.95it/s]Animation 3: FadeIn(Text('Олимпиада: Графы · 3/3 · Деревья')), etc.:  50%|█████     | 12/24 [00:00<00:00, 55.22it/s]Animation 3: FadeIn(Text('Олимпиада: Графы · 3/3 · Деревья')), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 54.11it/s]Animation 3: FadeIn(Text('Олимпиада: Графы · 3/3 · Деревья')), etc.: 100%|██████████| 24/24 [00:00<00:00, 53.55it/s]                                                                                                                    [12/03/26 14:10:26] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_3490467757_1666                         
-                             280314.mp4'                                        
-Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:10:27] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_3426416041_2372                         
-                             495665.mp4'                                        
-Animation 5: FadeIn(VGroup of 48 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 48 submobjects):  44%|████▍     | 8/18 [00:00<00:00, 76.77it/s]Animation 5: FadeIn(VGroup of 48 submobjects):  89%|████████▉ | 16/18 [00:00<00:00, 75.58it/s]                                                                                                                  INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_1310341498_3259                         
-                             763216.mp4'                                        
-[12/03/26 14:10:28] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_327945219_41951                         
-                             33672.mp4'                                         
-Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 81.02it/s]Animation 7: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 75.88it/s]                                                                                      [12/03/26 14:10:29] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_1938153275_2756                         
-                             188542.mp4'                                        
-Animation 8: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 8: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.92it/s]                                                                                                       INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_992055284_15635                         
-                             33903.mp4'                                         
-[12/03/26 14:10:31] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_3438516634_2641                         
-                             560940.mp4'                                        
-Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 72.79it/s]                                                                                                      INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_3615152257_3405                         
-                             056140.mp4'                                        
-Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.72it/s]Animation 11: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 82.14it/s]                                                                                       [12/03/26 14:10:32] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_120342729_20170                         
-                             49808.mp4'                                         
-                    INFO     Writing 47 to               tex_file_writing.py:111
-                             media/Tex/8b40d05ff82a3485.                        
-                             tex                                                
-Animation 12: Write(MathTex('47')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('47')):  50%|█████     | 9/18 [00:00<00:00, 89.22it/s]Animation 12: Write(MathTex('47')): 100%|██████████| 18/18 [00:00<00:00, 88.15it/s]                                                                                                       INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_1363004321_1320                         
-                             327782.mp4'                                        
-[12/03/26 14:10:33] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_3493506650_2602                         
-                             267022.mp4'                                        
-Animation 14: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group): 100%|██████████| 9/9 [00:00<00:00, 80.56it/s]                                                                                                      INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_2825487200_2998                         
-                             28523.mp4'                                         
-Animation 15: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 15: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 77.90it/s]Animation 15: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 75.46it/s]Animation 15: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 72.39it/s]                                                                                                 [12/03/26 14:10:34] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_1832496348_1994                         
-                             102430.mp4'                                        
-[12/03/26 14:10:36] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_3020589881_4250                         
-                             412957.mp4'                                        
-Animation 17: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 17: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 44.67it/s]Animation 17: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 45.05it/s]Animation 17: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 44.94it/s]                                                                                     [12/03/26 14:10:37] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_4008133288_3866                         
-                             212907.mp4'                                        
-                    INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch1RU                         
-                             /171096253_1437581473_6254                         
-                             64571.mp4'                                         
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/Ograph                         
-                             3Ch1RU.mp4'                                        
-                                                                                
-                    INFO     Rendered Ograph3Ch1RU                  scene.py:255
-                             Played 19 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Дерево: n − 1 ребро')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Дерево: n − 1 ребро')):  33%|███▎      | 8/24 [00:00<00:00, 75.73it/s]Animation 0: Write(Text('Дерево: n − 1 ребро')):  67%|██████▋   | 16/24 [00:00<00:00, 77.62it/s]Animation 0: Write(Text('Дерево: n − 1 ребро')): 100%|██████████| 24/24 [00:00<00:00, 77.11it/s]                                                                                                [12/03/26 14:10:38] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /1739308149_3847465032_220                         
-                             6630424.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:10:39] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_3426416041_5446                         
-                             48493.mp4'                                         
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_1545338636_6093                         
-                             47815.mp4'                                         
-Animation 3: FadeIn(VGroup of 13 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: FadeIn(VGroup of 13 submobjects):  50%|█████     | 9/18 [00:00<00:00, 87.92it/s]Animation 3: FadeIn(VGroup of 13 submobjects): 100%|██████████| 18/18 [00:00<00:00, 86.50it/s]                                                                                                                  INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_1424056366_8645                         
-                             4800.mp4'                                          
-[12/03/26 14:10:40] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_898257998_24846                         
-                             30201.mp4'                                         
-                    INFO     Writing E=n-1 to            tex_file_writing.py:111
-                             media/Tex/99648b479bb079ce.                        
-                             tex                                                
-Animation 5: Write(MathTex('E=n-1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('E=n-1')):  50%|█████     | 9/18 [00:00<00:00, 87.61it/s]Animation 5: Write(MathTex('E=n-1')): 100%|██████████| 18/18 [00:00<00:00, 86.06it/s]                                                                                     [12/03/26 14:10:41] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_2339830532_2768                         
-                             518927.mp4'                                        
-[12/03/26 14:10:42] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_3772607271_1488                         
-                             184205.mp4'                                        
-Animation 7: FadeOut(VGroup of 13 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 7: FadeOut(VGroup of 13 submobjects):  75%|███████▌  | 9/12 [00:00<00:00, 83.15it/s]                                                                                                                  INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_3591669507_3511                         
-                             180778.mp4'                                        
-                    INFO     Writing 1 to                tex_file_writing.py:111
-                             media/Tex/6ecf9f51170c1a70.                        
-                             tex                                                
-Animation 8: FadeIn(VGroup of 14 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 8: FadeIn(VGroup of 14 submobjects):  50%|█████     | 9/18 [00:00<00:00, 85.99it/s]Animation 8: FadeIn(VGroup of 14 submobjects): 100%|██████████| 18/18 [00:00<00:00, 84.08it/s]                                                                                              [12/03/26 14:10:43] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_2835189458_1469                         
-                             222612.mp4'                                        
-[12/03/26 14:10:45] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_2952119872_1120                         
-                             554167.mp4'                                        
-                    INFO     Writing                     tex_file_writing.py:111
-                             (n,\,E)\to(n-1,\,E-1) to                           
-                             media/Tex/43caa5643daf1ecc.                        
-                             tex                                                
-Animation 10: Write(MathTex('(n,\\,E)\\to(n-1,\\,E-1)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 10: Write(MathTex('(n,\\,E)\\to(n-1,\\,E-1)')):  44%|████▍     | 8/18 [00:00<00:00, 77.36it/s]Animation 10: Write(MathTex('(n,\\,E)\\to(n-1,\\,E-1)')):  89%|████████▉ | 16/18 [00:00<00:00, 73.04it/s]                                                                                                         [12/03/26 14:10:46] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_81321443_100604                         
-                             1772.mp4'                                          
-[12/03/26 14:10:47] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_1415173616_1874                         
-                             046757.mp4'                                        
-                    INFO     Writing n-E=1 to            tex_file_writing.py:111
-                             media/Tex/d201db57d1f6f1fe.                        
-                             tex                                                
-Animation 12: Write(MathTex('n-E=1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('n-E=1')):  50%|█████     | 9/18 [00:00<00:00, 86.25it/s]Animation 12: Write(MathTex('n-E=1')): 100%|██████████| 18/18 [00:00<00:00, 84.46it/s]                                                                                      [12/03/26 14:10:48] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_4190701141_2776                         
-                             149803.mp4'                                        
-[12/03/26 14:10:49] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_2117820387_2349                         
-                             473441.mp4'                                        
-Animation 14: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 14: FadeOut(Mobject), etc.:  47%|████▋     | 7/15 [00:00<00:00, 67.12it/s]Animation 14: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 67.34it/s]                                                                                     [12/03/26 14:10:50] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_335085310_24928                         
-                             90966.mp4'                                         
-Animation 15: FadeIn(VGroup of 13 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 15: FadeIn(VGroup of 13 submobjects):  50%|█████     | 9/18 [00:00<00:00, 86.68it/s]Animation 15: FadeIn(VGroup of 13 submobjects): 100%|██████████| 18/18 [00:00<00:00, 85.52it/s]                                                                                                                   INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_1424056366_2093                         
-                             091628.mp4'                                        
-                    INFO     Writing n=7:\ \ E=\,? to    tex_file_writing.py:111
-                             media/Tex/9967120a1a46087a.                        
-                             tex                                                
-Animation 16: Write(MathTex('n=7:\\ \\ E=\\,?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 16: Write(MathTex('n=7:\\ \\ E=\\,?')):  50%|█████     | 9/18 [00:00<00:00, 86.42it/s]Animation 16: Write(MathTex('n=7:\\ \\ E=\\,?')): 100%|██████████| 18/18 [00:00<00:00, 84.58it/s]                                                                                                 [12/03/26 14:10:51] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_835883593_51017                         
-                             288.mp4'                                           
-Animation 17: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.95it/s]                                                                                                        INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_554549594_31409                         
-                             98053.mp4'                                         
-[12/03/26 14:10:52] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_149812800_98618                         
-                             7363.mp4'                                          
-Animation 19: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 19: FadeIn(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 74.06it/s]                                                                                                                INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_3814355016_3176                         
-                             844793.mp4'                                        
-[12/03/26 14:10:53] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_3877907558_3072                         
-                             394209.mp4'                                        
-Animation 21: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 21: FadeOut(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 73.71it/s]                                                                                                                 INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_2552217848_3048                         
-                             735354.mp4'                                        
-                    INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_467198231_32069                         
-                             91371.mp4'                                         
-                    INFO     Writing E=6 to              tex_file_writing.py:111
-                             media/Tex/481a468f500194ba.                        
-                             tex                                                
-Animation 23: Write(MathTex('E=6')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 23: Write(MathTex('E=6')):  50%|█████     | 9/18 [00:00<00:00, 87.85it/s]Animation 23: Write(MathTex('E=6')): 100%|██████████| 18/18 [00:00<00:00, 81.17it/s]                                                                                    [12/03/26 14:10:54] INFO     Animation 23 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_2804672788_1921                         
-                             447198.mp4'                                        
-Animation 24: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 24: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 92.13it/s]                                                                                                        INFO     Animation 24 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_2688822780_2055                         
-                             804324.mp4'                                        
-[12/03/26 14:10:55] INFO     Animation 25 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_2639997797_2639                         
-                             283550.mp4'                                        
-Animation 26: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 26: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 77.89it/s]Animation 26: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 74.27it/s]Animation 26: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 72.43it/s]                                                                                                 [12/03/26 14:10:56] INFO     Animation 26 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_2008444410_3794                         
-                             709179.mp4'                                        
-[12/03/26 14:10:58] INFO     Animation 27 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_3487174717_2863                         
-                             628927.mp4'                                        
-Animation 28: FadeOut(VGroup of 13 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 28: FadeOut(VGroup of 13 submobjects), etc.:  47%|████▋     | 7/15 [00:00<00:00, 60.73it/s]Animation 28: FadeOut(VGroup of 13 submobjects), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 60.77it/s]                                                                                                                          INFO     Animation 28 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_824942591_11648                         
-                             93229.mp4'                                         
-[12/03/26 14:10:59] INFO     Animation 29 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch2RU                         
-                             /171096253_4056240568_2947                         
-                             658989.mp4'                                        
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/Ograph                         
-                             3Ch2RU.mp4'                                        
-                                                                                
-                    INFO     Rendered Ograph3Ch2RU                  scene.py:255
-                             Played 30 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Шоколадка и разломы')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Шоколадка и разломы')):  33%|███▎      | 8/24 [00:00<00:00, 72.69it/s]Animation 0: Write(Text('Шоколадка и разломы')):  67%|██████▋   | 16/24 [00:00<00:00, 72.25it/s]Animation 0: Write(Text('Шоколадка и разломы')): 100%|██████████| 24/24 [00:00<00:00, 71.11it/s]                                                                                                [12/03/26 14:11:00] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /1739308149_2547023303_220                         
-                             6630424.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_3426416041_2107                         
-                             26739.mp4'                                         
-[12/03/26 14:11:01] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_1545338636_4054                         
-                             869013.mp4'                                        
-Animation 3: FadeIn(VGroup of 48 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: FadeIn(VGroup of 48 submobjects):  44%|████▍     | 8/18 [00:00<00:00, 75.52it/s]Animation 3: FadeIn(VGroup of 48 submobjects):  89%|████████▉ | 16/18 [00:00<00:00, 74.77it/s]                                                                                                                  INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_1310341498_3326                         
-                             633645.mp4'                                        
-                    INFO     Writing 1\ \to\ 48 to       tex_file_writing.py:111
-                             media/Tex/536c41199169f094.                        
-                             tex                                                
-Animation 4: Write(MathTex('1\\ \\to\\ 48')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: Write(MathTex('1\\ \\to\\ 48')):  50%|█████     | 9/18 [00:00<00:00, 87.23it/s]Animation 4: Write(MathTex('1\\ \\to\\ 48')): 100%|██████████| 18/18 [00:00<00:00, 86.29it/s]                                                                                             [12/03/26 14:11:02] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_2983234848_2520                         
-                             274047.mp4'                                        
-[12/03/26 14:11:03] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_963969965_29959                         
-                             94848.mp4'                                         
-                    INFO     Writing k\ \to\ k+1 to      tex_file_writing.py:111
-                             media/Tex/de4fd553e6d3b56f.                        
-                             tex                                                
-Animation 6: Write(MathTex('k\\ \\to\\ k+1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 6: Write(MathTex('k\\ \\to\\ k+1')):  50%|█████     | 9/18 [00:00<00:00, 86.05it/s]Animation 6: Write(MathTex('k\\ \\to\\ k+1')): 100%|██████████| 18/18 [00:00<00:00, 84.61it/s]                                                                                                                  INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_2574879709_2494                         
-                             770215.mp4'                                        
-[12/03/26 14:11:05] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_2299822965_1049                         
-                             056234.mp4'                                        
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 88.04it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.55it/s]                                                                                                          INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_1166699125_2159                         
-                             08171.mp4'                                         
-[12/03/26 14:11:06] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_1342746215_2791                         
-                             153173.mp4'                                        
-Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 76.47it/s]                                                                                  [12/03/26 14:11:07] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_2419759103_8509                         
-                             38919.mp4'                                         
-Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 83.17it/s]Animation 11: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 77.05it/s]                                                                                       [12/03/26 14:11:08] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_1008688557_3909                         
-                             913859.mp4'                                        
-[12/03/26 14:11:09] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_338183350_22557                         
-                             40590.mp4'                                         
-Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 73.69it/s]                                                                                                      INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_3644440287_3450                         
-                             446059.mp4'                                        
-                    INFO     Writing 48-1=47 to          tex_file_writing.py:111
-                             media/Tex/8c3857227509cd1a.                        
-                             tex                                                
-Animation 14: Write(MathTex('48-1=47')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: Write(MathTex('48-1=47')):  50%|█████     | 9/18 [00:00<00:00, 84.71it/s]Animation 14: Write(MathTex('48-1=47')): 100%|██████████| 18/18 [00:00<00:00, 85.43it/s]                                                                                        [12/03/26 14:11:10] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_4078767008_2476                         
-                             003234.mp4'                                        
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.99it/s]                                                                                                        INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_70020011_130590                         
-                             3279.mp4'                                          
-[12/03/26 14:11:12] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_1465664307_8961                         
-                             31731.mp4'                                         
-Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 105.58it/s]                                                                                                                          INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_204461219_31298                         
-                             62996.mp4'                                         
-[12/03/26 14:11:13] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_1270111078_3849                         
-                             73193.mp4'                                         
-Animation 19: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 19: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 73.88it/s]Animation 19: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 70.15it/s]Animation 19: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 67.06it/s]                                                                                                 [12/03/26 14:11:14] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_1273583883_3329                         
-                             38928.mp4'                                         
-[12/03/26 14:11:16] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_95642345_271892                         
-                             5433.mp4'                                          
-Animation 21: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 51.25it/s]Animation 21: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 50.02it/s]                                                                                     [12/03/26 14:11:17] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_311993063_39469                         
-                             34907.mp4'                                         
-                    INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch3RU                         
-                             /171096253_566748531_26065                         
-                             35253.mp4'                                         
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/Ograph                         
-                             3Ch3RU.mp4'                                        
-                                                                                
-                    INFO     Rendered Ograph3Ch3RU                  scene.py:255
-                             Played 23 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Связность')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Связность')):  33%|███▎      | 8/24 [00:00<00:00, 75.24it/s]Animation 0: Write(Text('Связность')):  67%|██████▋   | 16/24 [00:00<00:00, 75.94it/s]Animation 0: Write(Text('Связность')): 100%|██████████| 24/24 [00:00<00:00, 75.68it/s]                                                                                      [12/03/26 14:11:18] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /1739308149_4289842057_220                         
-                             6630424.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:11:19] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_3426416041_4146                         
-                             612888.mp4'                                        
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_1545338636_1305                         
-                             083761.mp4'                                        
-Animation 3: FadeIn(VGroup of 10 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: FadeIn(VGroup of 10 submobjects):  50%|█████     | 9/18 [00:00<00:00, 88.70it/s]Animation 3: FadeIn(VGroup of 10 submobjects): 100%|██████████| 18/18 [00:00<00:00, 87.11it/s]                                                                                                                  INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_3857088870_7477                         
-                             09234.mp4'                                         
-[12/03/26 14:11:20] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_898257998_68639                         
-                             7600.mp4'                                          
-                    INFO     Writing 10\ \to\ 1 to       tex_file_writing.py:111
-                             media/Tex/a5a8d04cffe20410.                        
-                             tex                                                
-Animation 5: Write(MathTex('10\\ \\to\\ 1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('10\\ \\to\\ 1')):  50%|█████     | 9/18 [00:00<00:00, 87.54it/s]Animation 5: Write(MathTex('10\\ \\to\\ 1')): 100%|██████████| 18/18 [00:00<00:00, 86.21it/s]                                                                                             [12/03/26 14:11:21] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_3009853917_9091                         
-                             59347.mp4'                                         
-[12/03/26 14:11:22] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_3158539972_4171                         
-                             016334.mp4'                                        
-                    INFO     Writing k\ \to\ \ge k-1 to  tex_file_writing.py:111
-                             media/Tex/1d2061acc5da4925.                        
-                             tex                                                
-Animation 7: Write(MathTex('k\\ \\to\\ \\ge k-1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('k\\ \\to\\ \\ge k-1')):  50%|█████     | 9/18 [00:00<00:00, 86.36it/s]Animation 7: Write(MathTex('k\\ \\to\\ \\ge k-1')): 100%|██████████| 18/18 [00:00<00:00, 79.13it/s]                                                                                                   [12/03/26 14:11:23] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_1864198554_1966                         
-                             086798.mp4'                                        
-[12/03/26 14:11:24] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_1536723751_1357                         
-                             672240.mp4'                                        
-Animation 9: FadeOut(VGroup of 10 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: FadeOut(VGroup of 10 submobjects):  67%|██████▋   | 8/12 [00:00<00:00, 79.76it/s]                                                                                                                  INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_2225235903_1323                         
-                             882765.mp4'                                        
-Animation 10: FadeIn(VGroup of 19 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 10: FadeIn(VGroup of 19 submobjects):  50%|█████     | 9/18 [00:00<00:00, 82.52it/s]Animation 10: FadeIn(VGroup of 19 submobjects): 100%|██████████| 18/18 [00:00<00:00, 77.48it/s]                                                                                               [12/03/26 14:11:25] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_3300261639_3673                         
-                             407010.mp4'                                        
-                    INFO     Writing 10-1=9 to           tex_file_writing.py:111
-                             media/Tex/d334b87331fb971e.                        
-                             tex                                                
-Animation 11: Write(MathTex('10-1=9')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('10-1=9')):  50%|█████     | 9/18 [00:00<00:00, 86.65it/s]Animation 11: Write(MathTex('10-1=9')): 100%|██████████| 18/18 [00:00<00:00, 84.51it/s]                                                                                                           INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_2294712645_3985                         
-                             285204.mp4'                                        
-[12/03/26 14:11:27] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_732655113_25366                         
-                             83226.mp4'                                         
-Animation 13: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.27it/s]                                                                                                        INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_1858351854_3175                         
-                             34717.mp4'                                         
-[12/03/26 14:11:28] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_2740401872_1122                         
-                             289039.mp4'                                        
-Animation 15: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 15: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 79.48it/s]Animation 15: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 76.51it/s]Animation 15: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 73.22it/s]                                                                                                 [12/03/26 14:11:29] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_2040106978_3911                         
-                             922735.mp4'                                        
-[12/03/26 14:11:31] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_2014200286_3241                         
-                             854993.mp4'                                        
-Animation 17: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 17: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 59.99it/s]Animation 17: FadeOut(Mobject), etc.:  87%|████████▋ | 13/15 [00:00<00:00, 60.30it/s]                                                                                                         INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_3575271102_1187                         
-                             408239.mp4'                                        
-                    INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch4RU                         
-                             /171096253_3380529599_2621                         
-                             432482.mp4'                                        
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/Ograph                         
-                             3Ch4RU.mp4'                                        
-                                                                                
-                    INFO     Rendered Ograph3Ch4RU                  scene.py:255
-                             Played 19 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Мини-итог: деревья')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: деревья')):  33%|███▎      | 8/24 [00:00<00:00, 73.87it/s]Animation 0: Write(Text('Мини-итог: деревья')):  67%|██████▋   | 16/24 [00:00<00:00, 75.44it/s]Animation 0: Write(Text('Мини-итог: деревья')): 100%|██████████| 24/24 [00:00<00:00, 74.32it/s]                                                                                               [12/03/26 14:11:33] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /1739308149_1950287538_220                         
-                             6630424.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_3426416041_1290                         
-                             314552.mp4'                                        
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_1545338636_2047                         
-                             699989.mp4'                                        
-Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  67%|██████▋   | 10/15 [00:00<00:00, 93.35it/s]                                                                              [12/03/26 14:11:34] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_2505968722_2717                         
-                             209392.mp4'                                        
-Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  50%|█████     | 9/18 [00:00<00:00, 82.44it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.: 100%|██████████| 18/18 [00:00<00:00, 80.89it/s]                                                                                                                 INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_3992989937_3592                         
-                             179217.mp4'                                        
-Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 68.39it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 67.93it/s]                                                                                             [12/03/26 14:11:35] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_3587101073_1304                         
-                             14819.mp4'                                         
-Animation 6: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 6: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 67.73it/s]Animation 6: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 67.52it/s]                                                                                                                 INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_2433458886_1470                         
-                             971274.mp4'                                        
-[12/03/26 14:11:37] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_743961940_38486                         
-                             87023.mp4'                                         
-Animation 8: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 8: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 75.09it/s]                                                                                                                INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_1160238930_1426                         
-                             579620.mp4'                                        
-[12/03/26 14:11:38] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_966697249_15212                         
-                             31591.mp4'                                         
-Animation 10: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 10: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 72.40it/s]                                                                                             [12/03/26 14:11:39] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_2307601541_2911                         
-                             793323.mp4'                                        
-[12/03/26 14:11:40] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_994374621_40599                         
-                             71029.mp4'                                         
-Animation 12: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 12: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 107.08it/s]                                                                                                      [12/03/26 14:11:41] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_3652313007_3492                         
-                             697952.mp4'                                        
-                    INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_1517428266_3525                         
-                             348536.mp4'                                        
-Animation 14: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.17it/s]                                                                                    [12/03/26 14:11:42] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_1858351854_3285                         
-                             420639.mp4'                                        
-[12/03/26 14:11:43] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_3294504626_8077                         
-                             74211.mp4'                                         
-Animation 16: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 16: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 106.60it/s]                                                                                                                          INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_3652313007_3546                         
-                             378777.mp4'                                        
-[12/03/26 14:11:44] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_4222074004_9926                         
-                             26949.mp4'                                         
-Animation 18: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeIn(Text('Сделай скриншот!')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 71.58it/s]                                                                                                    [12/03/26 14:11:45] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_2625981795_1873                         
-                             836489.mp4'                                        
-[12/03/26 14:11:47] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_552052400_89462                         
-                             7201.mp4'                                          
-Animation 20: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 20: FadeOut(Text('Мини-итог')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 34.91it/s]Animation 20: FadeOut(Text('Мини-итог')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 35.34it/s]Animation 20: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 35.11it/s]                                                                                               [12/03/26 14:11:48] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_3888086932_2003                         
-                             051267.mp4'                                        
-                    INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch5RU                         
-                             /171096253_3419857901_8718                         
-                             57541.mp4'                                         
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/Ograph                         
-                             3Ch5RU.mp4'                                        
-                                                                                
-                    INFO     Rendered Ograph3Ch5RU                  scene.py:255
-                             Played 22 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  33%|███▎      | 8/24 [00:00<00:00, 73.74it/s]Animation 0: Write(Text('Домашнее задание')):  67%|██████▋   | 16/24 [00:00<00:00, 73.49it/s]Animation 0: Write(Text('Домашнее задание')): 100%|██████████| 24/24 [00:00<00:00, 72.15it/s]                                                                                             [12/03/26 14:11:50] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /1739308149_2337827336_220                         
-                             6630424.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_3426416041_1011                         
-                             752732.mp4'                                        
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_1545338636_1724                         
-                             940619.mp4'                                        
-Animation 3: FadeIn(Text('1. Плитку шоколада 5 × 7 ломают на\nдольки. Сколько разломов понадобится?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. Плитку шоколада 5 × 7 ломают на\nдольки. Сколько разломов понадобится?')):  25%|██▌       | 6/24 [00:00<00:00, 51.07it/s]Animation 3: FadeIn(Text('1. Плитку шоколада 5 × 7 ломают на\nдольки. Сколько разломов понадобится?')):  50%|█████     | 12/24 [00:00<00:00, 49.02it/s]Animation 3: FadeIn(Text('1. Плитку шоколада 5 × 7 ломают на\nдольки. Сколько разломов понадобится?')):  71%|███████   | 17/24 [00:00<00:00, 48.08it/s]Animation 3: FadeIn(Text('1. Плитку шоколада 5 × 7 ломают на\nдольки. Сколько разломов понадобится?')):  92%|█████████▏| 22/24 [00:00<00:00, 47.53it/s]                                                                                                                                                       [12/03/26 14:11:51] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_3830813129_2014                         
-                             510466.mp4'                                        
-[12/03/26 14:11:52] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_2130033123_2260                         
-                             024242.mp4'                                        
-Animation 5: FadeIn(Text('2. Сколько рёбер в дереве с 25\nвершинами?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. Сколько рёбер в дереве с 25\nвершинами?')):  29%|██▉       | 7/24 [00:00<00:00, 61.39it/s]Animation 5: FadeIn(Text('2. Сколько рёбер в дереве с 25\nвершинами?')):  58%|█████▊    | 14/24 [00:00<00:00, 60.92it/s]Animation 5: FadeIn(Text('2. Сколько рёбер в дереве с 25\nвершинами?')):  88%|████████▊ | 21/24 [00:00<00:00, 58.43it/s]                                                                                                                        [12/03/26 14:11:53] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_2849912647_1441                         
-                             706165.mp4'                                        
-[12/03/26 14:11:54] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_1134446070_2949                         
-                             47128.mp4'                                         
-Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  33%|███▎      | 8/24 [00:00<00:00, 76.72it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  67%|██████▋   | 16/24 [00:00<00:00, 72.65it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')): 100%|██████████| 24/24 [00:00<00:00, 69.09it/s]                                                                                                        [12/03/26 14:11:55] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_1642816795_9281                         
-                             18466.mp4'                                         
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 89.02it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 82.06it/s]                                                                                      [12/03/26 14:11:56] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_1130552642_1639                         
-                             808916.mp4'                                        
-Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 89.80it/s]                                                                                                      INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_2107394781_6161                         
-                             50229.mp4'                                         
-[12/03/26 14:11:57] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_167939412_45504                         
-                             6255.mp4'                                          
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  29%|██▊       | 6/21 [00:00<00:00, 59.36it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  57%|█████▋    | 12/21 [00:00<00:00, 59.30it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  86%|████████▌ | 18/21 [00:00<00:00, 58.27it/s]                                                                                              [12/03/26 14:11:58] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_363333245_23433                         
-                             76638.mp4'                                         
-[12/03/26 14:11:59] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_3407144809_1979                         
-                             543394.mp4'                                        
-Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 79.37it/s]                                                                                  [12/03/26 14:12:00] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_2620450562_2224                         
-                             225315.mp4'                                        
-Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  19%|█▉        | 8/42 [00:00<00:00, 71.40it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  38%|███▊      | 16/42 [00:00<00:00, 68.23it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  57%|█████▋    | 24/42 [00:00<00:00, 70.51it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  76%|███████▌  | 32/42 [00:00<00:00, 69.86it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  95%|█████████▌| 40/42 [00:00<00:00, 71.19it/s]                                                                                                              [12/03/26 14:12:01] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_3286144809_9360                         
-                             3302.mp4'                                          
-[12/03/26 14:12:02] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_1633360525_1254                         
-                             239181.mp4'                                        
-Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 27.22it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 27.42it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 27.67it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 27.70it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 27.63it/s]                                                                                     [12/03/26 14:12:03] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_3960564967_1867                         
-                             848437.mp4'                                        
-[12/03/26 14:12:04] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/partia                         
-                             l_movie_files/Ograph3Ch6RU                         
-                             /171096253_1437581473_7265                         
-                             93181.mp4'                                         
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_graph_3_dere                         
-                             vya/media/videos/ol_graph_                         
-                             3_derevya_ru/720p30/Ograph                         
-                             3Ch6RU.mp4'                                        
-                                                                                
-                    INFO     Rendered Ograph3Ch6RU                  scene.py:255
-                             Played 18 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
-  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      58. 29.100 / 58. 29.100
-  libavcodec     60. 31.102 / 60. 31.102
-  libavformat    60. 16.100 / 60. 16.100
-  libavdevice    60.  3.100 / 60.  3.100
-  libavfilter     9. 12.100 /  9. 12.100
-  libswscale      7.  5.100 /  7.  5.100
-  libswresample   4. 12.100 /  4. 12.100
-  libpostproc    57.  3.100 / 57.  3.100
-[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55d5b143b740] Auto-inserting h264_mp4toannexb bitstream filter
-Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ol_graph_3_derevya/final/ol_graph_3_derevya_ru_list.txt':
-  Duration: N/A, start: 0.000000, bitrate: 118 kb/s
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 118 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ol_graph_3_derevya/final/ol_graph_3_derevya_ru.mp4':
-  Metadata:
-    encoder         : Lavf60.16.100
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 118 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Stream mapping:
-  Stream #0:0 -> #0:0 (copy)
-Press [q] to stop, [?] for help
-size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x55d5b143b740] Auto-inserting h264_mp4toannexb bitstream filter
-    Last message repeated 4 times
-[out#0/mp4 @ 0x55d5b14c1b40] video:4268kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.874941%
-size=    4390kB time=00:04:39.76 bitrate= 128.6kbits/s speed=4.88e+03x    
-=== Ograph3Ch1RU
-=== Ograph3Ch2RU
-=== Ograph3Ch3RU
-=== Ograph3Ch4RU
-=== Ograph3Ch5RU
-=== Ograph3Ch6RU
-Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ol_graph_3_derevya/final/ol_graph_3_derevya_ru.mp4  (4:40)
-0:00 Шоколадка 6 × 8
-0:39 Дерево: n − 1 ребро
-1:50 Шоколадка и разломы
-2:45 Связность
-3:37 Мини-итог: деревья
-4:18 Домашнее задание

@@ -1,1448 +1,0 @@
-Manim Community v0.19.0
-
-Animation 0: FadeIn(Text('Олимпиада: Бүтін сандардағы теңдеулер және ЕҮОБ · 3/3')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Олимпиада: Бүтін сандардағы теңдеулер және ЕҮОБ · 3/3')), etc.:  38%|███▊      | 9/24 [00:00<00:00, 85.64it/s]Animation 0: FadeIn(Text('Олимпиада: Бүтін сандардағы теңдеулер және ЕҮОБ · 3/3')), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.33it/s]                                                                                                                                         [12/03/26 14:00:49] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /1739308149_2819354447_223                         
-                             132457.mp4'                                        
-[12/03/26 14:00:50] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_3559281382_1577                         
-                             157558.mp4'                                        
-Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  60%|██████    | 9/15 [00:00<00:00, 81.47it/s]                                                                                                                 INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_818578981_11016                         
-                             82277.mp4'                                         
-Animation 3: FadeIn(Text('Олимпиада: Бүтін сандардағы теңдеулер және ЕҮОБ · 3/3 · Қалдықтарды іріктеу')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Олимпиада: Бүтін сандардағы теңдеулер және ЕҮОБ · 3/3 · Қалдықтарды іріктеу')), etc.:  21%|██        | 5/24 [00:00<00:00, 42.87it/s]Animation 3: FadeIn(Text('Олимпиада: Бүтін сандардағы теңдеулер және ЕҮОБ · 3/3 · Қалдықтарды іріктеу')), etc.:  42%|████▏     | 10/24 [00:00<00:00, 41.69it/s]Animation 3: FadeIn(Text('Олимпиада: Бүтін сандардағы теңдеулер және ЕҮОБ · 3/3 · Қалдықтарды іріктеу')), etc.:  62%|██████▎   | 15/24 [00:00<00:00, 41.40it/s]Animation 3: FadeIn(Text('Олимпиада: Бүтін сандардағы теңдеулер және ЕҮОБ · 3/3 · Қалдықтарды іріктеу')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 40.92it/s]                                                                                                                                                               [12/03/26 14:00:51] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_3418891531_1666                         
-                             280314.mp4'                                        
-Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:00:52] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_3426416041_1818                         
-                             410258.mp4'                                        
-                    INFO     Writing x^2+y^2=2027 to     tex_file_writing.py:111
-                             media/Tex/d10ab02efec50c19.                        
-                             tex                                                
-Animation 5: Write(MathTex('x^2+y^2=2027')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('x^2+y^2=2027')):  50%|█████     | 9/18 [00:00<00:00, 82.42it/s]Animation 5: Write(MathTex('x^2+y^2=2027')): 100%|██████████| 18/18 [00:00<00:00, 79.06it/s]                                                                                                                INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_1500578592_2598                         
-                             672813.mp4'                                        
-[12/03/26 14:00:54] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_73112923_126658                         
-                             9617.mp4'                                          
-Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 81.12it/s]Animation 7: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 74.56it/s]                                                                                                          INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_1260385007_2981                         
-                             803410.mp4'                                        
-                    INFO     Writing x=0,1,2,\dots,45 to tex_file_writing.py:111
-                             media/Tex/b1442e7b3d08550f.                        
-                             tex                                                
-Animation 8: Write(MathTex('x=0,1,2,\\dots,45')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 8: Write(MathTex('x=0,1,2,\\dots,45')):  50%|█████     | 9/18 [00:00<00:00, 81.49it/s]Animation 8: Write(MathTex('x=0,1,2,\\dots,45')): 100%|██████████| 18/18 [00:00<00:00, 80.17it/s]                                                                                                 [12/03/26 14:00:55] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_1917278331_1213                         
-                             638713.mp4'                                        
-[12/03/26 14:00:57] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_3778792396_1704                         
-                             27583.mp4'                                         
-Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 67.80it/s]                                                                                  [12/03/26 14:00:58] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_1309620576_3942                         
-                             012178.mp4'                                        
-Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.68it/s]Animation 11: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 79.76it/s]                                                                                                           INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_214470424_12305                         
-                             29316.mp4'                                         
-Animation 12: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 70.86it/s]                                                                                                  [12/03/26 14:00:59] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_139627938_29277                         
-                             4807.mp4'                                          
-                    INFO     Writing 0,1,2\ \ne\ 3\pmod  tex_file_writing.py:111
-                             4 to                                               
-                             media/Tex/4ca13c7a8de2f11e.                        
-                             tex                                                
-Animation 13: Write(MathTex('0,1,2\\ \\ne\\ 3\\pmod 4')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('0,1,2\\ \\ne\\ 3\\pmod 4')):  50%|█████     | 9/18 [00:00<00:00, 82.18it/s]Animation 13: Write(MathTex('0,1,2\\ \\ne\\ 3\\pmod 4')): 100%|██████████| 18/18 [00:00<00:00, 78.92it/s]                                                                                                         [12/03/26 14:01:00] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_2498786655_2329                         
-                             839709.mp4'                                        
-[12/03/26 14:01:02] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_2888596900_9823                         
-                             58489.mp4'                                         
-Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 75.65it/s]                                                                                                      INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_1987187299_3514                         
-                             133878.mp4'                                        
-Animation 16: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 16: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 74.53it/s]Animation 16: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 71.73it/s]Animation 16: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 69.25it/s]                                                                                                 [12/03/26 14:01:03] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_3040537736_1006                         
-                             285631.mp4'                                        
-[12/03/26 14:01:05] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_2234815694_8503                         
-                             38786.mp4'                                         
-Animation 18: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 33.64it/s]Animation 18: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 34.08it/s]Animation 18: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 34.03it/s]                                                                                     [12/03/26 14:01:06] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_2732697869_3045                         
-                             129868.mp4'                                        
-[12/03/26 14:01:07] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch1KZ                         
-                             /171096253_3898349776_1403                         
-                             851727.mp4'                                        
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/Odioph                         
-                             3Ch1KZ.mp4'                                        
-                                                                                
-                    INFO     Rendered Odioph3Ch1KZ                  scene.py:255
-                             Played 20 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Модуль бойынша квадраттар')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Модуль бойынша квадраттар')):  33%|███▎      | 8/24 [00:00<00:00, 70.30it/s]Animation 0: Write(Text('Модуль бойынша квадраттар')):  67%|██████▋   | 16/24 [00:00<00:00, 69.99it/s]Animation 0: Write(Text('Модуль бойынша квадраттар')):  96%|█████████▌| 23/24 [00:00<00:00, 68.70it/s]                                                                                                      [12/03/26 14:01:08] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /1739308149_1066126482_202                         
-                             2305480.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 89.92it/s]                                                                                                           [12/03/26 14:01:09] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_3426416041_1270                         
-                             418419.mp4'                                        
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_3501317687_3993                         
-                             613645.mp4'                                        
-Animation 3: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 3: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 107.12it/s]                                                                                                     [12/03/26 14:01:10] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_93910481_103951                         
-                             1752.mp4'                                          
-[12/03/26 14:01:11] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_1724365056_1262                         
-                             350114.mp4'                                        
-                    INFO     Writing m to                tex_file_writing.py:111
-                             media/Tex/0ce1028f715753f4.                        
-                             tex                                                
-                    INFO     Writing x^2\bmod m to       tex_file_writing.py:111
-                             media/Tex/85e43d9666a1bfbd.                        
-                             tex                                                
-                    INFO     Writing 3 to                tex_file_writing.py:111
-                             media/Tex/8de07035cb22c903.                        
-                             tex                                                
-                    INFO     Writing 0,\,1 to            tex_file_writing.py:111
-                             media/Tex/004c7f43c739395e.                        
-                             tex                                                
-Animation 5: FadeIn(VGroup of 8 submobjects):   0%|          | 0/27 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 8 submobjects):  30%|██▉       | 8/27 [00:00<00:00, 73.64it/s]Animation 5: FadeIn(VGroup of 8 submobjects):  59%|█████▉    | 16/27 [00:00<00:00, 74.03it/s]Animation 5: FadeIn(VGroup of 8 submobjects):  89%|████████▉ | 24/27 [00:00<00:00, 74.12it/s]                                                                                             [12/03/26 14:01:12] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_1308790078_2246                         
-                             765822.mp4'                                        
-[12/03/26 14:01:14] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_3301405332_1976                         
-                             33150.mp4'                                         
-Animation 7: FadeOut(VGroup of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 7: FadeOut(VGroup of 8 submobjects):  67%|██████▋   | 8/12 [00:00<00:00, 77.60it/s]                                                                                             [12/03/26 14:01:15] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_874962425_77039                         
-                             5634.mp4'                                          
-                    INFO     Writing 4 to                tex_file_writing.py:111
-                             media/Tex/31d3165490bf3404.                        
-                             tex                                                
-Animation 8: FadeIn(VGroup of 12 submobjects):   0%|          | 0/27 [00:00<?, ?it/s]Animation 8: FadeIn(VGroup of 12 submobjects):  30%|██▉       | 8/27 [00:00<00:00, 74.38it/s]Animation 8: FadeIn(VGroup of 12 submobjects):  59%|█████▉    | 16/27 [00:00<00:00, 70.81it/s]Animation 8: FadeIn(VGroup of 12 submobjects):  89%|████████▉ | 24/27 [00:00<00:00, 68.80it/s]                                                                                              [12/03/26 14:01:16] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_3028559710_1860                         
-                             196267.mp4'                                        
-[12/03/26 14:01:17] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_2145138286_1167                         
-                             221691.mp4'                                        
-Animation 10: FadeOut(VGroup of 12 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 10: FadeOut(VGroup of 12 submobjects):  67%|██████▋   | 8/12 [00:00<00:00, 74.10it/s]                                                                                               [12/03/26 14:01:18] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_484029454_36682                         
-                             15967.mp4'                                         
-                    INFO     Writing 8 to                tex_file_writing.py:111
-                             media/Tex/b47c9feb1c667bc8.                        
-                             tex                                                
-                    INFO     Writing 0,\,1,\,4 to        tex_file_writing.py:111
-                             media/Tex/b38d60a458a9d300.                        
-                             tex                                                
-Animation 11: FadeIn(VGroup of 16 submobjects):   0%|          | 0/27 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 16 submobjects):  30%|██▉       | 8/27 [00:00<00:00, 70.67it/s]Animation 11: FadeIn(VGroup of 16 submobjects):  59%|█████▉    | 16/27 [00:00<00:00, 69.79it/s]Animation 11: FadeIn(VGroup of 16 submobjects):  85%|████████▌ | 23/27 [00:00<00:00, 68.87it/s]                                                                                               [12/03/26 14:01:19] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_2672988862_3731                         
-                             016266.mp4'                                        
-[12/03/26 14:01:21] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_330800385_25894                         
-                             89160.mp4'                                         
-Animation 13: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 13: FadeOut(Mobject), etc.:  47%|████▋     | 7/15 [00:00<00:00, 69.24it/s]Animation 13: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 69.28it/s]                                                                                                         INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_1604441210_3673                         
-                             864510.mp4'                                        
-                    INFO     Writing x^2\bmod 5=\,? to   tex_file_writing.py:111
-                             media/Tex/3acb2f331d16686a.                        
-                             tex                                                
-Animation 14: Write(MathTex('x^2\\bmod 5=\\,?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: Write(MathTex('x^2\\bmod 5=\\,?')):  44%|████▍     | 8/18 [00:00<00:00, 78.98it/s]Animation 14: Write(MathTex('x^2\\bmod 5=\\,?')):  89%|████████▉ | 16/18 [00:00<00:00, 75.02it/s]                                                                                                 [12/03/26 14:01:22] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_533790273_11007                         
-                             18507.mp4'                                         
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 87.73it/s]                                                                                   [12/03/26 14:01:23] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_554549594_31906                         
-                             12698.mp4'                                         
-[12/03/26 14:01:24] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_3501182311_3884                         
-                             729575.mp4'                                        
-Animation 17: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 17: FadeIn(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 70.56it/s]                                                                                                                INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_2187327724_4063                         
-                             182208.mp4'                                        
-[12/03/26 14:01:25] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_3877907558_1191                         
-                             660991.mp4'                                        
-Animation 19: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 19: FadeOut(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 69.74it/s]                                                                                                                 INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_2050921402_2834                         
-                             344012.mp4'                                        
-                    INFO     Writing 0,\ 1,\ 4 to        tex_file_writing.py:111
-                             media/Tex/4da8dd36b2c1513e.                        
-                             tex                                                
-Animation 20: Write(MathTex('0,\\ 1,\\ 4')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 20: Write(MathTex('0,\\ 1,\\ 4')):  50%|█████     | 9/18 [00:00<00:00, 86.69it/s]Animation 20: Write(MathTex('0,\\ 1,\\ 4')): 100%|██████████| 18/18 [00:00<00:00, 84.78it/s]                                                                                            [12/03/26 14:01:26] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_62720703_104294                         
-                             3246.mp4'                                          
-[12/03/26 14:01:28] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_3170714568_3202                         
-                             805924.mp4'                                        
-Animation 22: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 22: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 72.41it/s]Animation 22: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 68.03it/s]Animation 22: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 64.30it/s]                                                                                                 [12/03/26 14:01:29] INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_570539223_35799                         
-                             83354.mp4'                                         
-[12/03/26 14:01:31] INFO     Animation 23 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_1534078894_1905                         
-                             646327.mp4'                                        
-Animation 24: FadeOut(MathTex('x^2\\bmod 5=\\,?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 24: FadeOut(MathTex('x^2\\bmod 5=\\,?')), etc.:  40%|████      | 6/15 [00:00<00:00, 56.24it/s]Animation 24: FadeOut(MathTex('x^2\\bmod 5=\\,?')), etc.:  80%|████████  | 12/15 [00:00<00:00, 56.62it/s]                                                                                                         [12/03/26 14:01:32] INFO     Animation 24 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_2209415142_1340                         
-                             752510.mp4'                                        
-                    INFO     Animation 25 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch2KZ                         
-                             /171096253_2937892366_1163                         
-                             03156.mp4'                                         
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/Odioph                         
-                             3Ch2KZ.mp4'                                        
-                                                                                
-                    INFO     Rendered Odioph3Ch2KZ                  scene.py:255
-                             Played 26 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Шешім жоқ')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Шешім жоқ')):  33%|███▎      | 8/24 [00:00<00:00, 78.04it/s]Animation 0: Write(Text('Шешім жоқ')):  67%|██████▋   | 16/24 [00:00<00:00, 78.09it/s]Animation 0: Write(Text('Шешім жоқ')): 100%|██████████| 24/24 [00:00<00:00, 77.82it/s]                                                                                      [12/03/26 14:01:33] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /1739308149_2144857674_202                         
-                             2305480.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:01:34] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_3426416041_1169                         
-                             78699.mp4'                                         
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_1545338636_1658                         
-                             082726.mp4'                                        
-                    INFO     Writing                     tex_file_writing.py:111
-                             x^2+y^2\equiv0,1,2\ne3 to                          
-                             media/Tex/386644e8b7d238a1.                        
-                             tex                                                
-Animation 3: Write(MathTex('x^2+y^2\\equiv0,1,2\\ne3')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('x^2+y^2\\equiv0,1,2\\ne3')):  50%|█████     | 9/18 [00:00<00:00, 82.50it/s]Animation 3: Write(MathTex('x^2+y^2\\equiv0,1,2\\ne3')): 100%|██████████| 18/18 [00:00<00:00, 79.21it/s]                                                                                                        [12/03/26 14:01:35] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_1785767335_3287                         
-                             523933.mp4'                                        
-[12/03/26 14:01:37] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_4034099663_3794                         
-                             041900.mp4'                                        
-                    INFO     Writing x^2=3y+2:\ \        tex_file_writing.py:111
-                             x^2\equiv2\pmod 3\ \times                          
-                             to                                                 
-                             media/Tex/fa2d1fb0946eb1f6.                        
-                             tex                                                
-Animation 5: Write(MathTex('x^2=3y+2:\\ \\ x^2\\equiv2\\pmod 3\\ \\times')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('x^2=3y+2:\\ \\ x^2\\equiv2\\pmod 3\\ \\times')):  44%|████▍     | 8/18 [00:00<00:00, 78.22it/s]Animation 5: Write(MathTex('x^2=3y+2:\\ \\ x^2\\equiv2\\pmod 3\\ \\times')):  89%|████████▉ | 16/18 [00:00<00:00, 77.70it/s]                                                                                                                            [12/03/26 14:01:38] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_3518685974_8736                         
-                             43457.mp4'                                         
-[12/03/26 14:01:40] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_1731000847_1039                         
-                             819654.mp4'                                        
-                    INFO     Writing x\le100\            tex_file_writing.py:111
-                             \Rightarrow\ \nexists to                           
-                             media/Tex/3495191465337c5f.                        
-                             tex                                                
-Animation 7: Write(MathTex('x\\le100\\ \\Rightarrow\\ \\nexists')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('x\\le100\\ \\Rightarrow\\ \\nexists')):  50%|█████     | 9/18 [00:00<00:00, 86.26it/s]Animation 7: Write(MathTex('x\\le100\\ \\Rightarrow\\ \\nexists')): 100%|██████████| 18/18 [00:00<00:00, 85.52it/s]                                                                                                                   [12/03/26 14:01:41] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_393654778_19512                         
-                             44052.mp4'                                         
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 84.28it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 79.75it/s]                                                                                                          INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_3675196709_3609                         
-                             715959.mp4'                                        
-[12/03/26 14:01:43] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_1965932588_2398                         
-                             852176.mp4'                                        
-Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 75.57it/s]                                                                                  [12/03/26 14:01:44] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_2313041888_3388                         
-                             413243.mp4'                                        
-Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.50it/s]Animation 11: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 82.94it/s]                                                                                                           INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_3687418358_1915                         
-                             48629.mp4'                                         
-Animation 12: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 73.53it/s]                                                                                                  [12/03/26 14:01:45] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_4076197622_3161                         
-                             139706.mp4'                                        
-Animation 13: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.63it/s]                                                                                    [12/03/26 14:01:46] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_380261465_16924                         
-                             89313.mp4'                                         
-[12/03/26 14:01:47] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_1538461903_2525                         
-                             908793.mp4'                                        
-Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 78.01it/s]                                                                                  [12/03/26 14:01:48] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_885696126_16798                         
-                             72162.mp4'                                         
-                    INFO     Writing                     tex_file_writing.py:111
-                             \forall\,x\in\mathbb{Z} to                         
-                             media/Tex/d2a44f71033118b4.                        
-                             tex                                                
-Animation 16: Write(MathTex('\\forall\\,x\\in\\mathbb{Z}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 16: Write(MathTex('\\forall\\,x\\in\\mathbb{Z}')):  50%|█████     | 9/18 [00:00<00:00, 87.77it/s]Animation 16: Write(MathTex('\\forall\\,x\\in\\mathbb{Z}')): 100%|██████████| 18/18 [00:00<00:00, 80.88it/s]                                                                                                                                INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_1367150183_3091                         
-                             48578.mp4'                                         
-[12/03/26 14:01:50] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_1324062700_3184                         
-                             012636.mp4'                                        
-Animation 18: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 18: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 79.22it/s]Animation 18: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 77.14it/s]Animation 18: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 75.04it/s]                                                                                                 [12/03/26 14:01:51] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_24536244_124987                         
-                             1425.mp4'                                          
-[12/03/26 14:01:53] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_602766726_38764                         
-                             14639.mp4'                                         
-Animation 20: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 20: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 50.38it/s]Animation 20: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 50.89it/s]                                                                                     [12/03/26 14:01:54] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_1402962894_1066                         
-                             890700.mp4'                                        
-                    INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch3KZ                         
-                             /171096253_1300122511_3497                         
-                             913608.mp4'                                        
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/Odioph                         
-                             3Ch3KZ.mp4'                                        
-                                                                                
-                    INFO     Rendered Odioph3Ch3KZ                  scene.py:255
-                             Played 22 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Модульді қалай таңдаймыз')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Модульді қалай таңдаймыз')):  33%|███▎      | 8/24 [00:00<00:00, 72.37it/s]Animation 0: Write(Text('Модульді қалай таңдаймыз')):  67%|██████▋   | 16/24 [00:00<00:00, 72.73it/s]Animation 0: Write(Text('Модульді қалай таңдаймыз')): 100%|██████████| 24/24 [00:00<00:00, 70.58it/s]                                                                                                     [12/03/26 14:01:56] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /1739308149_3984638728_202                         
-                             2305480.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_3426416041_2585                         
-                             185592.mp4'                                        
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_1545338636_2156                         
-                             913028.mp4'                                        
-                    INFO     Writing x^2,\ \ x^3,\ \dots tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/e525fc064ee35e4b.                        
-                             tex                                                
-Animation 3: Write(MathTex('x^2,\\ \\ x^3,\\ \\dots')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('x^2,\\ \\ x^3,\\ \\dots')):  50%|█████     | 9/18 [00:00<00:00, 84.31it/s]Animation 3: Write(MathTex('x^2,\\ \\ x^3,\\ \\dots')): 100%|██████████| 18/18 [00:00<00:00, 82.81it/s]                                                                                                       [12/03/26 14:01:57] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_3828709738_2580                         
-                             324405.mp4'                                        
-[12/03/26 14:01:58] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_2832888290_1301                         
-                             580294.mp4'                                        
-                    INFO     Writing x^2:\ \ 3,\ 4,\ 8   tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/0a1a9682ace2dcab.                        
-                             tex                                                
-Animation 5: Write(MathTex('x^2:\\ \\ 3,\\ 4,\\ 8')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('x^2:\\ \\ 3,\\ 4,\\ 8')):  50%|█████     | 9/18 [00:00<00:00, 85.05it/s]Animation 5: Write(MathTex('x^2:\\ \\ 3,\\ 4,\\ 8')): 100%|██████████| 18/18 [00:00<00:00, 78.06it/s]                                                                                                     [12/03/26 14:01:59] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_1027509673_8955                         
-                             48401.mp4'                                         
-[12/03/26 14:02:00] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_2162589787_9137                         
-                             22621.mp4'                                         
-                    INFO     Writing x^3\bmod7:\         tex_file_writing.py:111
-                             0,1,6;\quad x^3\bmod9:\                            
-                             0,1,8 to                                           
-                             media/Tex/eead807f295e1f9a.                        
-                             tex                                                
-Animation 7: Write(MathTex('x^3\\bmod7:\\ 0,1,6;\\quad x^3\\bmod9:\\ 0,1,8')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('x^3\\bmod7:\\ 0,1,6;\\quad x^3\\bmod9:\\ 0,1,8')):  44%|████▍     | 8/18 [00:00<00:00, 75.52it/s]Animation 7: Write(MathTex('x^3\\bmod7:\\ 0,1,6;\\quad x^3\\bmod9:\\ 0,1,8')):  89%|████████▉ | 16/18 [00:00<00:00, 69.02it/s]                                                                                                                              [12/03/26 14:02:01] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_3514847708_3569                         
-                             459819.mp4'                                        
-[12/03/26 14:02:03] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_1367218036_8333                         
-                             59986.mp4'                                         
-Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 92.46it/s]                                                                                                       INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_1858351854_2363                         
-                             325744.mp4'                                        
-[12/03/26 14:02:05] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_3365028760_2237                         
-                             203852.mp4'                                        
-Animation 11: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 11: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 77.69it/s]Animation 11: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 73.64it/s]Animation 11: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 69.91it/s]                                                                                                 [12/03/26 14:02:06] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_3718370987_4078                         
-                             916601.mp4'                                        
-[12/03/26 14:02:07] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_2359129955_7669                         
-                             36524.mp4'                                         
-Animation 13: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 13: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 51.32it/s]Animation 13: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 51.87it/s]                                                                                     [12/03/26 14:02:08] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_678665833_37810                         
-                             78380.mp4'                                         
-                    INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch4KZ                         
-                             /171096253_243634445_24096                         
-                             94227.mp4'                                         
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/Odioph                         
-                             3Ch4KZ.mp4'                                        
-                                                                                
-                    INFO     Rendered Odioph3Ch4KZ                  scene.py:255
-                             Played 15 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Қорытынды: қалдықтар')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Қорытынды: қалдықтар')):  33%|███▎      | 8/24 [00:00<00:00, 71.60it/s]Animation 0: Write(Text('Қорытынды: қалдықтар')):  67%|██████▋   | 16/24 [00:00<00:00, 70.77it/s]Animation 0: Write(Text('Қорытынды: қалдықтар')): 100%|██████████| 24/24 [00:00<00:00, 68.89it/s]                                                                                                 [12/03/26 14:02:10] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /1739308149_2741353155_202                         
-                             2305480.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_3426416041_3457                         
-                             56827.mp4'                                         
-[12/03/26 14:02:11] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_1545338636_3809                         
-                             294578.mp4'                                        
-Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  67%|██████▋   | 10/15 [00:00<00:00, 93.77it/s]                                                                                                  INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_2505968722_4076                         
-                             376276.mp4'                                        
-Animation 4: FadeIn(Text('Қысқаша қорытынды')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Қысқаша қорытынды')), etc.:  44%|████▍     | 8/18 [00:00<00:00, 72.61it/s]Animation 4: FadeIn(Text('Қысқаша қорытынды')), etc.:  89%|████████▉ | 16/18 [00:00<00:00, 69.78it/s]                                                                                                     [12/03/26 14:02:12] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_2957130706_2624                         
-                             451353.mp4'                                        
-Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 70.75it/s]                                                                                            [12/03/26 14:02:13] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_647751510_25186                         
-                             08966.mp4'                                         
-                    INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_1375329361_3460                         
-                             16136.mp4'                                         
-Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 69.18it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 69.11it/s]                                                                                             [12/03/26 14:02:14] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_2023973398_3397                         
-                             754416.mp4'                                        
-[12/03/26 14:02:15] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_225744964_39212                         
-                             4913.mp4'                                          
-Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 76.10it/s]                                                                                            [12/03/26 14:02:16] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_683601737_36385                         
-                             03555.mp4'                                         
-[12/03/26 14:02:17] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_3523299040_3104                         
-                             454587.mp4'                                        
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 69.38it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 69.58it/s]                                                                                              [12/03/26 14:02:18] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_1226591640_3325                         
-                             940476.mp4'                                        
-[12/03/26 14:02:19] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_1500739288_1544                         
-                             237641.mp4'                                        
-Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 106.81it/s]                                                                                                                          INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_93910481_142099                         
-                             1485.mp4'                                          
-[12/03/26 14:02:20] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_2692295356_2082                         
-                             600768.mp4'                                        
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.84it/s]                                                                                    [12/03/26 14:02:21] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_1858351854_2376                         
-                             418226.mp4'                                        
-[12/03/26 14:02:22] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_834517148_11772                         
-                             11616.mp4'                                         
-Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 106.89it/s]                                                                                                                          INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_93910481_263453                         
-                             2492.mp4'                                          
-[12/03/26 14:02:24] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_3534141650_2852                         
-                             337924.mp4'                                        
-Animation 19: FadeIn(Text('Скриншот жаса!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Скриншот жаса!')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 75.32it/s]                                                                                                  [12/03/26 14:02:25] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_190699767_31595                         
-                             55555.mp4'                                         
-[12/03/26 14:02:26] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_1014212089_1442                         
-                             604933.mp4'                                        
-Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 34.29it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 34.72it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:  80%|████████  | 12/15 [00:00<00:00, 34.81it/s]                                                                                                       [12/03/26 14:02:27] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_3053424347_1889                         
-                             500759.mp4'                                        
-[12/03/26 14:02:28] INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch5KZ                         
-                             /171096253_2162000620_3914                         
-                             070343.mp4'                                        
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/Odioph                         
-                             3Ch5KZ.mp4'                                        
-                                                                                
-                    INFO     Rendered Odioph3Ch5KZ                  scene.py:255
-                             Played 23 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Үй тапсырмасы')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Үй тапсырмасы')):  33%|███▎      | 8/24 [00:00<00:00, 73.98it/s]Animation 0: Write(Text('Үй тапсырмасы')):  67%|██████▋   | 16/24 [00:00<00:00, 73.57it/s]Animation 0: Write(Text('Үй тапсырмасы')): 100%|██████████| 24/24 [00:00<00:00, 71.42it/s]                                                                                          [12/03/26 14:02:29] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /1739308149_1907312950_202                         
-                             2305480.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 89.96it/s]                                                                                                           [12/03/26 14:02:30] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_3426416041_3261                         
-                             883453.mp4'                                        
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_1545338636_4290                         
-                             980577.mp4'                                        
-Animation 3: FadeIn(Text('1. x² − 3y² = 2 болатын бүтін x және y\nбар ма?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. x² − 3y² = 2 болатын бүтін x және y\nбар ма?')):  29%|██▉       | 7/24 [00:00<00:00, 63.45it/s]Animation 3: FadeIn(Text('1. x² − 3y² = 2 болатын бүтін x және y\nбар ма?')):  58%|█████▊    | 14/24 [00:00<00:00, 63.02it/s]Animation 3: FadeIn(Text('1. x² − 3y² = 2 болатын бүтін x және y\nбар ма?')):  88%|████████▊ | 21/24 [00:00<00:00, 62.11it/s]                                                                                                                             [12/03/26 14:02:31] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_3084746300_3334                         
-                             336708.mp4'                                        
-[12/03/26 14:02:32] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_2811306353_3292                         
-                             661216.mp4'                                        
-Animation 5: FadeIn(Text('2. n² + n + 1 саны 5-ке бөлінетін\nнатурал n бар ма?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. n² + n + 1 саны 5-ке бөлінетін\nнатурал n бар ма?')):  29%|██▉       | 7/24 [00:00<00:00, 60.37it/s]Animation 5: FadeIn(Text('2. n² + n + 1 саны 5-ке бөлінетін\nнатурал n бар ма?')):  58%|█████▊    | 14/24 [00:00<00:00, 60.06it/s]Animation 5: FadeIn(Text('2. n² + n + 1 саны 5-ке бөлінетін\nнатурал n бар ма?')):  88%|████████▊ | 21/24 [00:00<00:00, 59.07it/s]                                                                                                                                  [12/03/26 14:02:33] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_3221374043_2882                         
-                             330353.mp4'                                        
-[12/03/26 14:02:34] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_1974836848_1305                         
-                             639918.mp4'                                        
-Animation 7: Write(Text('Жауабын пікірге жаз!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Жауабын пікірге жаз!')):  33%|███▎      | 8/24 [00:00<00:00, 79.01it/s]Animation 7: Write(Text('Жауабын пікірге жаз!')):  67%|██████▋   | 16/24 [00:00<00:00, 76.17it/s]Animation 7: Write(Text('Жауабын пікірге жаз!')): 100%|██████████| 24/24 [00:00<00:00, 73.32it/s]                                                                                                 [12/03/26 14:02:35] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_972721898_26791                         
-                             98038.mp4'                                         
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.66it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.17it/s]                                                                                      [12/03/26 14:02:36] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_4126898194_1870                         
-                             819567.mp4'                                        
-Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 89.72it/s]                                                                                  [12/03/26 14:02:37] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_2107394781_2640                         
-                             355253.mp4'                                        
-                    INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_4261608624_2443                         
-                             436797.mp4'                                        
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  24%|██▍       | 5/21 [00:00<00:00, 45.35it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  48%|████▊     | 10/21 [00:00<00:00, 45.96it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  71%|███████▏  | 15/21 [00:00<00:00, 45.91it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  95%|█████████▌| 20/21 [00:00<00:00, 45.61it/s]                                                                                              [12/03/26 14:02:39] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_2991260353_2992                         
-                             76559.mp4'                                         
-[12/03/26 14:02:40] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_948215926_28482                         
-                             13332.mp4'                                         
-Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 78.36it/s]                                                                                  [12/03/26 14:02:41] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_1978124208_3647                         
-                             61053.mp4'                                         
-Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  19%|█▉        | 8/42 [00:00<00:00, 71.66it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  38%|███▊      | 16/42 [00:00<00:00, 67.89it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  55%|█████▍    | 23/42 [00:00<00:00, 66.75it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  71%|███████▏  | 30/42 [00:00<00:00, 66.23it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  90%|█████████ | 38/42 [00:00<00:00, 67.64it/s]                                                                                                              [12/03/26 14:02:43] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_1933585988_3351                         
-                             859758.mp4'                                        
-[12/03/26 14:02:44] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_578549432_25848                         
-                             19869.mp4'                                         
-Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 27.47it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 27.43it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 27.22it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 27.19it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 27.14it/s]                                                                                     [12/03/26 14:02:45] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_1668605035_2826                         
-                             548013.mp4'                                        
-[12/03/26 14:02:46] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/partia                         
-                             l_movie_files/Odioph3Ch6KZ                         
-                             /171096253_338617609_42713                         
-                             28816.mp4'                                         
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_dioph_3_osta                         
-                             tki/media/videos/ol_dioph_                         
-                             3_ostatki_kz/720p30/Odioph                         
-                             3Ch6KZ.mp4'                                        
-                                                                                
-                    INFO     Rendered Odioph3Ch6KZ                  scene.py:255
-                             Played 18 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
-  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      58. 29.100 / 58. 29.100
-  libavcodec     60. 31.102 / 60. 31.102
-  libavformat    60. 16.100 / 60. 16.100
-  libavdevice    60.  3.100 / 60.  3.100
-  libavfilter     9. 12.100 /  9. 12.100
-  libswscale      7.  5.100 /  7.  5.100
-  libswresample   4. 12.100 /  4. 12.100
-  libpostproc    57.  3.100 / 57.  3.100
-[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55b299cf4740] Auto-inserting h264_mp4toannexb bitstream filter
-Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ol_dioph_3_ostatki/final/ol_dioph_3_ostatki_kz_list.txt':
-  Duration: N/A, start: 0.000000, bitrate: 129 kb/s
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 129 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ol_dioph_3_ostatki/final/ol_dioph_3_ostatki_kz.mp4':
-  Metadata:
-    encoder         : Lavf60.16.100
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 129 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Stream mapping:
-  Stream #0:0 -> #0:0 (copy)
-Press [q] to stop, [?] for help
-size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x55b299cf4740] Auto-inserting h264_mp4toannexb bitstream filter
-    Last message repeated 4 times
-[out#0/mp4 @ 0x55b299cfb600] video:5217kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.519304%
-size=    5348kB time=00:04:59.80 bitrate= 146.1kbits/s speed=4.74e+03x    
-=== Odioph3Ch1KZ
-=== Odioph3Ch2KZ
-=== Odioph3Ch3KZ
-=== Odioph3Ch4KZ
-=== Odioph3Ch5KZ
-=== Odioph3Ch6KZ
-Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ol_dioph_3_ostatki/final/ol_dioph_3_ostatki_kz.mp4  (5:00)
-0:00 x² + y² = 2027
-0:53 Модуль бойынша квадраттар
-2:00 Шешім жоқ
-3:10 Модульді қалай таңдаймыз
-3:50 Қорытынды: қалдықтар
-4:29 Үй тапсырмасы

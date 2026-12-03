@@ -1,1535 +1,0 @@
-Manim Community v0.19.0
-
-Animation 0: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3')), etc.:  21%|██        | 5/24 [00:00<00:00, 48.79it/s]Animation 0: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3')), etc.:  54%|█████▍    | 13/24 [00:00<00:00, 64.25it/s]Animation 0: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 66.48it/s]                                                                                                                 [12/03/26 14:13:17] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             39308149_1288129189_223132                         
-                             457.mp4'                                           
-[12/03/26 14:13:18] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_3861476852_2918117                         
-                             444.mp4'                                           
-Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 69.32it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 68.11it/s]                                                                                              [12/03/26 14:13:19] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_318791539_11016822                         
-                             77.mp4'                                            
-Animation 3: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3 · Бағалау және мысал')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3 · Бағалау және мысал')), etc.:  12%|█▎        | 3/24 [00:00<00:00, 28.43it/s]Animation 3: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3 · Бағалау және мысал')), etc.:  25%|██▌       | 6/24 [00:00<00:00, 27.80it/s]Animation 3: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3 · Бағалау және мысал')), etc.:  38%|███▊      | 9/24 [00:00<00:00, 27.54it/s]Animation 3: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3 · Бағалау және мысал')), etc.:  50%|█████     | 12/24 [00:00<00:00, 27.33it/s]Animation 3: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3 · Бағалау және мысал')), etc.:  62%|██████▎   | 15/24 [00:00<00:00, 27.09it/s]Animation 3: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3 · Бағалау және мысал')), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 26.69it/s]Animation 3: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3 · Бағалау және мысал')), etc.:  88%|████████▊ | 21/24 [00:00<00:00, 26.19it/s]Animation 3: FadeIn(Text('Олимпиада: Теңсіздіктер · 2/3 · Бағалау және мысал')), etc.: 100%|██████████| 24/24 [00:00<00:00, 26.07it/s]                                                                                                                                      [12/03/26 14:13:21] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_2532961769_1666280                         
-                             314.mp4'                                           
-Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:  67%|██████▋   | 6/9 [00:00<00:00, 56.51it/s]                                                                                                                               INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_3426416041_1806233                         
-                             3.mp4'                                             
-                    INFO     Writing                     tex_file_writing.py:111
-                             10=a_1+\dots+a_k,\quad                             
-                             a_1\cdots a_k\to\max to                            
-                             media/Tex/12dc30ebdff187e5.                        
-                             tex                                                
-Animation 5: Write(MathTex('10=a_1+\\dots+a_k,\\quad a_1\\cdots a_k\\to\\max')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('10=a_1+\\dots+a_k,\\quad a_1\\cdots a_k\\to\\max')):  28%|██▊       | 5/18 [00:00<00:00, 46.18it/s]Animation 5: Write(MathTex('10=a_1+\\dots+a_k,\\quad a_1\\cdots a_k\\to\\max')):  56%|█████▌    | 10/18 [00:00<00:00, 44.82it/s]Animation 5: Write(MathTex('10=a_1+\\dots+a_k,\\quad a_1\\cdots a_k\\to\\max')):  83%|████████▎ | 15/18 [00:00<00:00, 44.66it/s]                                                                                                                                [12/03/26 14:13:23] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_653798302_13483134                         
-                             90.mp4'                                            
-[12/03/26 14:13:24] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_3276630745_6686802                         
-                             78.mp4'                                            
-Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  25%|██▌       | 6/24 [00:00<00:00, 55.25it/s]Animation 7: LaggedStart(Group), etc.:  50%|█████     | 12/24 [00:00<00:00, 52.88it/s]Animation 7: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 50.97it/s]Animation 7: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 49.86it/s]                                                                                      [12/03/26 14:13:25] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_2221131170_3824097                         
-                             74.mp4'                                            
-                    INFO     Writing 5+5:\ \ 25 to       tex_file_writing.py:111
-                             media/Tex/9925b8481daff387.                        
-                             tex                                                
-Animation 8: Write(MathTex('5+5:\\ \\ 25')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 8: Write(MathTex('5+5:\\ \\ 25')):  33%|███▎      | 6/18 [00:00<00:00, 53.34it/s]Animation 8: Write(MathTex('5+5:\\ \\ 25')):  67%|██████▋   | 12/18 [00:00<00:00, 52.92it/s]Animation 8: Write(MathTex('5+5:\\ \\ 25')): 100%|██████████| 18/18 [00:00<00:00, 51.85it/s]                                                                                            [12/03/26 14:13:27] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_64360207_262578889                         
-                             3.mp4'                                             
-[12/03/26 14:13:28] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_1863185929_3741953                         
-                             053.mp4'                                           
-Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  56%|█████▌    | 5/9 [00:00<00:00, 49.86it/s]                                                                                  [12/03/26 14:13:29] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_801377470_42002244                         
-                             87.mp4'                                            
-Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  25%|██▌       | 6/24 [00:00<00:00, 55.62it/s]Animation 11: LaggedStart(Group), etc.:  50%|█████     | 12/24 [00:00<00:00, 53.31it/s]Animation 11: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 49.27it/s]Animation 11: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 47.27it/s]                                                                                       [12/03/26 14:13:30] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_3880796535_2467796                         
-                             870.mp4'                                           
-Animation 12: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  33%|███▎      | 5/15 [00:00<00:00, 47.43it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 45.82it/s]Animation 12: Create(Cross of 2 submobjects), etc.: 100%|██████████| 15/15 [00:00<00:00, 44.16it/s]                                                                                                   [12/03/26 14:13:31] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_2031908594_2531097                         
-                             786.mp4'                                           
-                    INFO     Writing 3+3+4:\ \ 36 to     tex_file_writing.py:111
-                             media/Tex/9ad6b41653361bbf.                        
-                             tex                                                
-Animation 13: Write(MathTex('3+3+4:\\ \\ 36')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('3+3+4:\\ \\ 36')):  33%|███▎      | 6/18 [00:00<00:00, 51.97it/s]Animation 13: Write(MathTex('3+3+4:\\ \\ 36')):  67%|██████▋   | 12/18 [00:00<00:00, 50.58it/s]Animation 13: Write(MathTex('3+3+4:\\ \\ 36')): 100%|██████████| 18/18 [00:00<00:00, 49.98it/s]                                                                                               [12/03/26 14:13:32] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_285554666_31641223                         
-                             88.mp4'                                            
-[12/03/26 14:13:34] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_1616074608_2701747                         
-                             867.mp4'                                           
-Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  56%|█████▌    | 5/9 [00:00<00:00, 49.10it/s]                                                                                  [12/03/26 14:13:35] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_2619033071_5261698                         
-                             56.mp4'                                            
-Animation 16: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 16: Create(SurroundingRectangle), etc.:  19%|█▊        | 5/27 [00:00<00:00, 49.20it/s]Animation 16: Create(SurroundingRectangle), etc.:  37%|███▋      | 10/27 [00:00<00:00, 48.80it/s]Animation 16: Create(SurroundingRectangle), etc.:  56%|█████▌    | 15/27 [00:00<00:00, 47.84it/s]Animation 16: Create(SurroundingRectangle), etc.:  74%|███████▍  | 20/27 [00:00<00:00, 46.92it/s]Animation 16: Create(SurroundingRectangle), etc.:  93%|█████████▎| 25/27 [00:00<00:00, 46.25it/s]                                                                                                 [12/03/26 14:13:36] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_1020354905_2796569                         
-                             491.mp4'                                           
-[12/03/26 14:13:39] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_1675699748_4032600                         
-                             627.mp4'                                           
-Animation 18: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 22.73it/s]Animation 18: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 22.58it/s]Animation 18: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 22.50it/s]Animation 18: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 22.13it/s]Animation 18: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 21.80it/s]                                                                                     [12/03/26 14:13:41] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_3477920418_3030218                         
-                             096.mp4'                                           
-                    INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch1KZ/17                         
-                             1096253_1619386755_4299101                         
-                             7.mp4'                                             
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/Oineq2Ch                         
-                             1KZ.mp4'                                           
-                                                                                
-                    INFO     Rendered Oineq2Ch1KZ                   scene.py:255
-                             Played 20 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Үшмүшенің ең кіші мәні')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Үшмүшенің ең кіші мәні')):  21%|██        | 5/24 [00:00<00:00, 44.33it/s]Animation 0: Write(Text('Үшмүшенің ең кіші мәні')):  42%|████▏     | 10/24 [00:00<00:00, 44.12it/s]Animation 0: Write(Text('Үшмүшенің ең кіші мәні')):  62%|██████▎   | 15/24 [00:00<00:00, 43.60it/s]Animation 0: Write(Text('Үшмүшенің ең кіші мәні')):  83%|████████▎ | 20/24 [00:00<00:00, 43.38it/s]                                                                                                   [12/03/26 14:13:43] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             39308149_3960588620_168224                         
-                             7105.mp4'                                          
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  67%|██████▋   | 6/9 [00:00<00:00, 55.03it/s]                                                                                                           [12/03/26 14:13:44] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_3426416041_3362401                         
-                             430.mp4'                                           
-[12/03/26 14:13:45] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_3473300875_2471491                         
-                             620.mp4'                                           
-                    INFO     Writing x^2-6x+10\to\min to tex_file_writing.py:111
-                             media/Tex/0c8920a755b2d773.                        
-                             tex                                                
-Animation 3: Write(MathTex('x^2-6x+10\\to\\min')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('x^2-6x+10\\to\\min')):  33%|███▎      | 6/18 [00:00<00:00, 51.57it/s]Animation 3: Write(MathTex('x^2-6x+10\\to\\min')):  67%|██████▋   | 12/18 [00:00<00:00, 51.37it/s]Animation 3: Write(MathTex('x^2-6x+10\\to\\min')): 100%|██████████| 18/18 [00:00<00:00, 49.74it/s]                                                                                                  [12/03/26 14:13:46] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_1647854664_8859988                         
-                             89.mp4'                                            
-[12/03/26 14:13:47] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_3104040747_2777212                         
-                             788.mp4'                                           
-                    INFO     Writing =(x-3)^2+1 to       tex_file_writing.py:111
-                             media/Tex/d82f65aca5562954.                        
-                             tex                                                
-Animation 5: Write(MathTex('=(x-3)^2+1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('=(x-3)^2+1')):  33%|███▎      | 6/18 [00:00<00:00, 53.73it/s]Animation 5: Write(MathTex('=(x-3)^2+1')):  67%|██████▋   | 12/18 [00:00<00:00, 53.23it/s]Animation 5: Write(MathTex('=(x-3)^2+1')): 100%|██████████| 18/18 [00:00<00:00, 51.66it/s]                                                                                          [12/03/26 14:13:49] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_2472085437_2417227                         
-                             025.mp4'                                           
-[12/03/26 14:13:51] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_468431204_12537657                         
-                             8.mp4'                                             
-                    INFO     Writing \ge1 to             tex_file_writing.py:111
-                             media/Tex/9a87e6f3fa3e4a1f.                        
-                             tex                                                
-Animation 7: Write(MathTex('\\ge1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('\\ge1')):  33%|███▎      | 6/18 [00:00<00:00, 57.40it/s]Animation 7: Write(MathTex('\\ge1')):  67%|██████▋   | 12/18 [00:00<00:00, 56.97it/s]Animation 7: Write(MathTex('\\ge1')): 100%|██████████| 18/18 [00:00<00:00, 55.60it/s]                                                                                     [12/03/26 14:13:52] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_3010246498_1887999                         
-                             120.mp4'                                           
-[12/03/26 14:13:53] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_3114543369_3273476                         
-                             677.mp4'                                           
-                    INFO     Writing x=3:\ \ 1 to        tex_file_writing.py:111
-                             media/Tex/55ba939f0f1ea9d0.                        
-                             tex                                                
-Animation 9: Write(MathTex('x=3:\\ \\ 1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('x=3:\\ \\ 1')):  33%|███▎      | 6/18 [00:00<00:00, 55.21it/s]Animation 9: Write(MathTex('x=3:\\ \\ 1')):  67%|██████▋   | 12/18 [00:00<00:00, 54.37it/s]Animation 9: Write(MathTex('x=3:\\ \\ 1')): 100%|██████████| 18/18 [00:00<00:00, 53.59it/s]                                                                                           [12/03/26 14:13:55] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_1268268807_1811016                         
-                             507.mp4'                                           
-[12/03/26 14:13:56] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_798769138_17186479                         
-                             51.mp4'                                            
-                    INFO     Writing \min=1 to           tex_file_writing.py:111
-                             media/Tex/cd40e1308d226677.                        
-                             tex                                                
-Animation 11: Write(MathTex('\\min=1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('\\min=1')):  33%|███▎      | 6/18 [00:00<00:00, 55.33it/s]Animation 11: Write(MathTex('\\min=1')):  67%|██████▋   | 12/18 [00:00<00:00, 54.29it/s]Animation 11: Write(MathTex('\\min=1')): 100%|██████████| 18/18 [00:00<00:00, 53.25it/s]                                                                                        [12/03/26 14:13:57] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_3619454482_3914192                         
-                             625.mp4'                                           
-Animation 12: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 12: AnimationGroup(Group):  50%|█████     | 6/12 [00:00<00:00, 55.27it/s]Animation 12: AnimationGroup(Group): 100%|██████████| 12/12 [00:00<00:00, 55.93it/s]                                                                                    [12/03/26 14:13:58] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_1858351854_1681645                         
-                             144.mp4'                                           
-[12/03/26 14:14:00] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_2718244658_3873421                         
-                             167.mp4'                                           
-Animation 14: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 14: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 42.16it/s]Animation 14: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 42.36it/s]Animation 14: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 41.71it/s]                                                                                     [12/03/26 14:14:01] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_2027850791_1964988                         
-                             639.mp4'                                           
-                    INFO     Writing x^2+4x+7\to\min to  tex_file_writing.py:111
-                             media/Tex/2b9975f26fc7e728.                        
-                             tex                                                
-Animation 15: Write(MathTex('x^2+4x+7\\to\\min')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 15: Write(MathTex('x^2+4x+7\\to\\min')):  33%|███▎      | 6/18 [00:00<00:00, 51.88it/s]Animation 15: Write(MathTex('x^2+4x+7\\to\\min')):  67%|██████▋   | 12/18 [00:00<00:00, 50.86it/s]Animation 15: Write(MathTex('x^2+4x+7\\to\\min')): 100%|██████████| 18/18 [00:00<00:00, 49.61it/s]                                                                                                  [12/03/26 14:14:02] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_2468095479_1018853                         
-                             468.mp4'                                           
-Animation 16: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 16: AnimationGroup(Group):  50%|█████     | 6/12 [00:00<00:00, 58.53it/s]Animation 16: AnimationGroup(Group): 100%|██████████| 12/12 [00:00<00:00, 57.98it/s]                                                                                                        INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_1423163983_7907115                         
-                             80.mp4'                                            
-[12/03/26 14:14:04] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_1972812616_4283592                         
-                             217.mp4'                                           
-Animation 18: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 18: FadeIn(VGroup of 2 submobjects):  56%|█████▌    | 5/9 [00:00<00:00, 44.96it/s]                                                                                            [12/03/26 14:14:05] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_2187327724_1667117                         
-                             420.mp4'                                           
-                    INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_3877907558_1265868                         
-                             787.mp4'                                           
-Animation 20: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 20: FadeOut(VGroup of 2 submobjects):  56%|█████▌    | 5/9 [00:00<00:00, 43.84it/s]                                                                                             [12/03/26 14:14:06] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_2050921402_2668153                         
-                             087.mp4'                                           
-                    INFO     Writing (x+2)^2+3\ge3 to    tex_file_writing.py:111
-                             media/Tex/98642fd2f945c176.                        
-                             tex                                                
-Animation 21: Write(MathTex('(x+2)^2+3\\ge3')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 21: Write(MathTex('(x+2)^2+3\\ge3')):  33%|███▎      | 6/18 [00:00<00:00, 52.43it/s]Animation 21: Write(MathTex('(x+2)^2+3\\ge3')):  67%|██████▋   | 12/18 [00:00<00:00, 51.45it/s]Animation 21: Write(MathTex('(x+2)^2+3\\ge3')): 100%|██████████| 18/18 [00:00<00:00, 50.56it/s]                                                                                               [12/03/26 14:14:07] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_1439072255_2362598                         
-                             086.mp4'                                           
-[12/03/26 14:14:09] INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_1732337174_7337423                         
-                             81.mp4'                                            
-Animation 23: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 23: Create(SurroundingRectangle), etc.:  19%|█▊        | 5/27 [00:00<00:00, 49.69it/s]Animation 23: Create(SurroundingRectangle), etc.:  37%|███▋      | 10/27 [00:00<00:00, 48.67it/s]Animation 23: Create(SurroundingRectangle), etc.:  56%|█████▌    | 15/27 [00:00<00:00, 47.30it/s]Animation 23: Create(SurroundingRectangle), etc.:  74%|███████▍  | 20/27 [00:00<00:00, 46.48it/s]Animation 23: Create(SurroundingRectangle), etc.:  93%|█████████▎| 25/27 [00:00<00:00, 45.82it/s]                                                                                                 [12/03/26 14:14:11] INFO     Animation 23 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_1813501833_2902990                         
-                             913.mp4'                                           
-[12/03/26 14:14:13] INFO     Animation 24 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_2154617387_5839887                         
-                             14.mp4'                                            
-Animation 25: FadeOut(MathTex('x^2+4x+7\\to\\min')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 25: FadeOut(MathTex('x^2+4x+7\\to\\min')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 38.47it/s]Animation 25: FadeOut(MathTex('x^2+4x+7\\to\\min')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 37.36it/s]Animation 25: FadeOut(MathTex('x^2+4x+7\\to\\min')), etc.:  80%|████████  | 12/15 [00:00<00:00, 37.53it/s]                                                                                                          [12/03/26 14:14:14] INFO     Animation 25 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_2526875785_8112904                         
-                             8.mp4'                                             
-[12/03/26 14:14:15] INFO     Animation 26 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch2KZ/17                         
-                             1096253_1085484672_3370928                         
-                             628.mp4'                                           
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/Oineq2Ch                         
-                             2KZ.mp4'                                           
-                                                                                
-                    INFO     Rendered Oineq2Ch2KZ                   scene.py:255
-                             Played 27 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Қай бөліктер тиімді')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Қай бөліктер тиімді')):  21%|██        | 5/24 [00:00<00:00, 42.44it/s]Animation 0: Write(Text('Қай бөліктер тиімді')):  42%|████▏     | 10/24 [00:00<00:00, 41.03it/s]Animation 0: Write(Text('Қай бөліктер тиімді')):  62%|██████▎   | 15/24 [00:00<00:00, 41.99it/s]Animation 0: Write(Text('Қай бөліктер тиімді')):  83%|████████▎ | 20/24 [00:00<00:00, 42.10it/s]                                                                                                [12/03/26 14:14:17] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             39308149_3497759973_168224                         
-                             7105.mp4'                                          
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  67%|██████▋   | 6/9 [00:00<00:00, 54.78it/s]                                                                                                           [12/03/26 14:14:18] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_3426416041_3258485                         
-                             490.mp4'                                           
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_1545338636_1908681                         
-                             402.mp4'                                           
-                    INFO     Writing 10=a_1+\dots+a_k to tex_file_writing.py:111
-                             media/Tex/5ee9dbe6e18ee7d0.                        
-                             tex                                                
-Animation 3: Write(MathTex('10=a_1+\\dots+a_k')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('10=a_1+\\dots+a_k')):  33%|███▎      | 6/18 [00:00<00:00, 51.80it/s]Animation 3: Write(MathTex('10=a_1+\\dots+a_k')):  67%|██████▋   | 12/18 [00:00<00:00, 50.86it/s]Animation 3: Write(MathTex('10=a_1+\\dots+a_k')): 100%|██████████| 18/18 [00:00<00:00, 49.41it/s]                                                                                                 [12/03/26 14:14:19] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_806591745_21145459                         
-                             99.mp4'                                            
-[12/03/26 14:14:21] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_2498914482_2104220                         
-                             400.mp4'                                           
-                    INFO     Writing k\ge5:\ \ k<2(k-2)  tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/4c15d03eeec6f89e.                        
-                             tex                                                
-Animation 5: Write(MathTex('k\\ge5:\\ \\ k<2(k-2)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('k\\ge5:\\ \\ k<2(k-2)')):  33%|███▎      | 6/18 [00:00<00:00, 51.00it/s]Animation 5: Write(MathTex('k\\ge5:\\ \\ k<2(k-2)')):  67%|██████▋   | 12/18 [00:00<00:00, 50.01it/s]Animation 5: Write(MathTex('k\\ge5:\\ \\ k<2(k-2)')): 100%|██████████| 18/18 [00:00<00:00, 47.20it/s]                                                                                                     [12/03/26 14:14:22] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_1694509308_1980227                         
-                             535.mp4'                                           
-[12/03/26 14:14:26] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_2544009163_1608807                         
-                             637.mp4'                                           
-                    INFO     Writing 1\ \times,\quad     tex_file_writing.py:111
-                             4=2\cdot2 to                                       
-                             media/Tex/76923104d4bfcf86.                        
-                             tex                                                
-Animation 7: Write(MathTex('1\\ \\times,\\quad 4=2\\cdot2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('1\\ \\times,\\quad 4=2\\cdot2')):  33%|███▎      | 6/18 [00:00<00:00, 53.11it/s]Animation 7: Write(MathTex('1\\ \\times,\\quad 4=2\\cdot2')):  67%|██████▋   | 12/18 [00:00<00:00, 52.86it/s]Animation 7: Write(MathTex('1\\ \\times,\\quad 4=2\\cdot2')): 100%|██████████| 18/18 [00:00<00:00, 52.02it/s]                                                                                                             [12/03/26 14:14:27] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_630042852_17695322                         
-                             20.mp4'                                            
-[12/03/26 14:14:29] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_3497739696_3685331                         
-                             701.mp4'                                           
-                    INFO     Writing                     tex_file_writing.py:111
-                             2\cdot2\cdot2=8<9=3\cdot3                          
-                             to                                                 
-                             media/Tex/47bd6a24906fdc6f.                        
-                             tex                                                
-Animation 9: Write(MathTex('2\\cdot2\\cdot2=8<9=3\\cdot3')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('2\\cdot2\\cdot2=8<9=3\\cdot3')):  33%|███▎      | 6/18 [00:00<00:00, 51.98it/s]Animation 9: Write(MathTex('2\\cdot2\\cdot2=8<9=3\\cdot3')):  67%|██████▋   | 12/18 [00:00<00:00, 51.76it/s]Animation 9: Write(MathTex('2\\cdot2\\cdot2=8<9=3\\cdot3')): 100%|██████████| 18/18 [00:00<00:00, 49.19it/s]                                                                                                            [12/03/26 14:14:30] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_494143063_31379870                         
-                             11.mp4'                                            
-[12/03/26 14:14:33] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_2235619371_1961798                         
-                             354.mp4'                                           
-                    INFO     Writing                     tex_file_writing.py:111
-                             3\cdot3\cdot2\cdot2=36 to                          
-                             media/Tex/d83a53e03485b4dd.                        
-                             tex                                                
-Animation 11: Write(MathTex('3\\cdot3\\cdot2\\cdot2=36')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('3\\cdot3\\cdot2\\cdot2=36')):  33%|███▎      | 6/18 [00:00<00:00, 50.69it/s]Animation 11: Write(MathTex('3\\cdot3\\cdot2\\cdot2=36')):  67%|██████▋   | 12/18 [00:00<00:00, 51.47it/s]Animation 11: Write(MathTex('3\\cdot3\\cdot2\\cdot2=36')): 100%|██████████| 18/18 [00:00<00:00, 50.85it/s]                                                                                                          [12/03/26 14:14:35] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_973178479_65116992                         
-                             0.mp4'                                             
-Animation 12: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 12: AnimationGroup(Group):  50%|█████     | 6/12 [00:00<00:00, 57.77it/s]Animation 12: AnimationGroup(Group): 100%|██████████| 12/12 [00:00<00:00, 56.38it/s]                                                                                                        INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_1858351854_6986880                         
-                             45.mp4'                                            
-[12/03/26 14:14:38] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_3325778911_1276992                         
-                             272.mp4'                                           
-Animation 14: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 14: LaggedStart(Group), etc.:  25%|██▌       | 6/24 [00:00<00:00, 50.07it/s]Animation 14: LaggedStart(Group), etc.:  50%|█████     | 12/24 [00:00<00:00, 51.18it/s]Animation 14: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 49.14it/s]Animation 14: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 48.31it/s]                                                                                       [12/03/26 14:14:39] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_2469784443_3948570                         
-                             290.mp4'                                           
-[12/03/26 14:14:41] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_1802069476_1255618                         
-                             97.mp4'                                            
-Animation 16: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 16: AnimationGroup(Group):  56%|█████▌    | 5/9 [00:00<00:00, 49.73it/s]                                                                                  [12/03/26 14:14:42] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_1634377472_2269167                         
-                             228.mp4'                                           
-Animation 17: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 17: LaggedStart(Group), etc.:  25%|██▌       | 6/24 [00:00<00:00, 54.35it/s]Animation 17: LaggedStart(Group), etc.:  50%|█████     | 12/24 [00:00<00:00, 52.87it/s]Animation 17: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 49.85it/s]Animation 17: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 48.59it/s]                                                                                       [12/03/26 14:14:43] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_2913059612_2258282                         
-                             728.mp4'                                           
-Animation 18: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 18: AnimationGroup(Group):  50%|█████     | 6/12 [00:00<00:00, 56.99it/s]Animation 18: AnimationGroup(Group): 100%|██████████| 12/12 [00:00<00:00, 57.13it/s]                                                                                    [12/03/26 14:14:44] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_1196610272_1777906                         
-                             691.mp4'                                           
-[12/03/26 14:14:45] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_3788964533_3854015                         
-                             472.mp4'                                           
-Animation 20: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 20: AnimationGroup(Group):  56%|█████▌    | 5/9 [00:00<00:00, 49.65it/s]                                                                                  [12/03/26 14:14:46] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_2354186454_1866321                         
-                             157.mp4'                                           
-Animation 21: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 21: Create(SurroundingRectangle), etc.:  19%|█▊        | 5/27 [00:00<00:00, 49.41it/s]Animation 21: Create(SurroundingRectangle), etc.:  37%|███▋      | 10/27 [00:00<00:00, 49.04it/s]Animation 21: Create(SurroundingRectangle), etc.:  56%|█████▌    | 15/27 [00:00<00:00, 47.47it/s]Animation 21: Create(SurroundingRectangle), etc.:  74%|███████▍  | 20/27 [00:00<00:00, 46.27it/s]Animation 21: Create(SurroundingRectangle), etc.:  93%|█████████▎| 25/27 [00:00<00:00, 45.45it/s]                                                                                                 [12/03/26 14:14:47] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_2235402623_2532233                         
-                             697.mp4'                                           
-[12/03/26 14:14:51] INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_2527118909_1723037                         
-                             395.mp4'                                           
-Animation 23: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 23: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 31.38it/s]Animation 23: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 31.34it/s]Animation 23: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 31.40it/s]                                                                                     [12/03/26 14:14:52] INFO     Animation 23 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_2783036627_9693138                         
-                             09.mp4'                                            
-[12/03/26 14:14:53] INFO     Animation 24 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch3KZ/17                         
-                             1096253_77429956_727113396                         
-                             .mp4'                                              
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/Oineq2Ch                         
-                             3KZ.mp4'                                           
-                                                                                
-                    INFO     Rendered Oineq2Ch3KZ                   scene.py:255
-                             Played 25 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Жауапты қалай жазамыз')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Жауапты қалай жазамыз')):  21%|██        | 5/24 [00:00<00:00, 43.91it/s]Animation 0: Write(Text('Жауапты қалай жазамыз')):  42%|████▏     | 10/24 [00:00<00:00, 43.48it/s]Animation 0: Write(Text('Жауапты қалай жазамыз')):  62%|██████▎   | 15/24 [00:00<00:00, 44.34it/s]Animation 0: Write(Text('Жауапты қалай жазамыз')):  83%|████████▎ | 20/24 [00:00<00:00, 43.43it/s]                                                                                                  [12/03/26 14:14:55] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             39308149_3981107459_168224                         
-                             7105.mp4'                                          
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  67%|██████▋   | 6/9 [00:00<00:00, 58.16it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_3426416041_2233709                         
-                             723.mp4'                                           
-[12/03/26 14:14:56] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_1545338636_1822493                         
-                             625.mp4'                                           
-Animation 3: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 3: CharacterMotion(MrsY of 8 submobjects):  58%|█████▊    | 7/12 [00:00<00:00, 68.98it/s]                                                                                                                       INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_93910481_42288987.                         
-                             mp4'                                               
-[12/03/26 14:14:58] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_108261619_29217394                         
-                             51.mp4'                                            
-Animation 5: FadeIn(Text('Жауабы:')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: FadeIn(Text('Жауабы:')):  33%|███▎      | 6/18 [00:00<00:00, 51.66it/s]Animation 5: FadeIn(Text('Жауабы:')):  67%|██████▋   | 12/18 [00:00<00:00, 51.99it/s]Animation 5: FadeIn(Text('Жауабы:')): 100%|██████████| 18/18 [00:00<00:00, 51.07it/s]                                                                                     [12/03/26 14:14:59] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_2865994962_2802679                         
-                             264.mp4'                                           
-                    INFO     Writing 36 to               tex_file_writing.py:111
-                             media/Tex/d0e784b6d4f1631a.                        
-                             tex                                                
-Animation 6: Write(MathTex('36')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 6: Write(MathTex('36')):  33%|███▎      | 6/18 [00:00<00:00, 56.22it/s]Animation 6: Write(MathTex('36')):  67%|██████▋   | 12/18 [00:00<00:00, 54.32it/s]Animation 6: Write(MathTex('36')): 100%|██████████| 18/18 [00:00<00:00, 53.36it/s]                                                                                  [12/03/26 14:15:00] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_3187561055_3239825                         
-                             463.mp4'                                           
-                    INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_1114231417_3311946                         
-                             560.mp4'                                           
-Animation 8: FadeIn(Text('Бағалау:')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 8: FadeIn(Text('Бағалау:')):  33%|███▎      | 6/18 [00:00<00:00, 51.95it/s]Animation 8: FadeIn(Text('Бағалау:')):  67%|██████▋   | 12/18 [00:00<00:00, 52.44it/s]Animation 8: FadeIn(Text('Бағалау:')): 100%|██████████| 18/18 [00:00<00:00, 51.48it/s]                                                                                      [12/03/26 14:15:01] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_2525646561_1952453                         
-                             854.mp4'                                           
-                    INFO     Writing a_i\in\{2,3\},\     tex_file_writing.py:111
-                             \#2\le2\ \Rightarrow\ \le36                        
-                             to                                                 
-                             media/Tex/4f58b6bfa73f6fe2.                        
-                             tex                                                
-Animation 9: Write(MathTex('a_i\\in\\{2,3\\},\\ \\#2\\le2\\ \\Rightarrow\\ \\le36')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('a_i\\in\\{2,3\\},\\ \\#2\\le2\\ \\Rightarrow\\ \\le36')):  28%|██▊       | 5/18 [00:00<00:00, 49.51it/s]Animation 9: Write(MathTex('a_i\\in\\{2,3\\},\\ \\#2\\le2\\ \\Rightarrow\\ \\le36')):  56%|█████▌    | 10/18 [00:00<00:00, 49.02it/s]Animation 9: Write(MathTex('a_i\\in\\{2,3\\},\\ \\#2\\le2\\ \\Rightarrow\\ \\le36')):  83%|████████▎ | 15/18 [00:00<00:00, 47.62it/s]                                                                                                                                     [12/03/26 14:15:02] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_1595155584_1996193                         
-                             94.mp4'                                            
-[12/03/26 14:15:04] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_2932802140_2220479                         
-                             524.mp4'                                           
-Animation 11: FadeIn(Text('Мысал:')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: FadeIn(Text('Мысал:')):  33%|███▎      | 6/18 [00:00<00:00, 53.09it/s]Animation 11: FadeIn(Text('Мысал:')):  67%|██████▋   | 12/18 [00:00<00:00, 52.83it/s]Animation 11: FadeIn(Text('Мысал:')): 100%|██████████| 18/18 [00:00<00:00, 52.01it/s]                                                                                     [12/03/26 14:15:05] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_3344635957_2114209                         
-                             844.mp4'                                           
-                    INFO     Writing 3+3+4=10,\ \        tex_file_writing.py:111
-                             3\cdot3\cdot4=36 to                                
-                             media/Tex/a9fd61a92e5e9d02.                        
-                             tex                                                
-Animation 12: Write(MathTex('3+3+4=10,\\ \\ 3\\cdot3\\cdot4=36')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('3+3+4=10,\\ \\ 3\\cdot3\\cdot4=36')):  33%|███▎      | 6/18 [00:00<00:00, 50.28it/s]Animation 12: Write(MathTex('3+3+4=10,\\ \\ 3\\cdot3\\cdot4=36')):  67%|██████▋   | 12/18 [00:00<00:00, 49.27it/s]Animation 12: Write(MathTex('3+3+4=10,\\ \\ 3\\cdot3\\cdot4=36')):  94%|█████████▍| 17/18 [00:00<00:00, 48.51it/s]                                                                                                                  [12/03/26 14:15:07] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_645988898_43657171                         
-                             5.mp4'                                             
-[12/03/26 14:15:08] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_2340239414_3919252                         
-                             301.mp4'                                           
-Animation 14: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group):  50%|█████     | 6/12 [00:00<00:00, 58.23it/s]Animation 14: AnimationGroup(Group): 100%|██████████| 12/12 [00:00<00:00, 57.46it/s]                                                                                    [12/03/26 14:15:09] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_554549594_27409137                         
-                             69.mp4'                                            
-[12/03/26 14:15:10] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_2546290720_3268431                         
-                             070.mp4'                                           
-Animation 16: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 16: Create(SurroundingRectangle), etc.:  19%|█▊        | 5/27 [00:00<00:00, 49.48it/s]Animation 16: Create(SurroundingRectangle), etc.:  37%|███▋      | 10/27 [00:00<00:00, 48.80it/s]Animation 16: Create(SurroundingRectangle), etc.:  56%|█████▌    | 15/27 [00:00<00:00, 47.17it/s]Animation 16: Create(SurroundingRectangle), etc.:  74%|███████▍  | 20/27 [00:00<00:00, 45.54it/s]Animation 16: Create(SurroundingRectangle), etc.:  93%|█████████▎| 25/27 [00:00<00:00, 44.54it/s]                                                                                                 [12/03/26 14:15:12] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_1529196510_3745258                         
-                             007.mp4'                                           
-[12/03/26 14:15:14] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_1947139229_2954935                         
-                             684.mp4'                                           
-Animation 18: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 28.76it/s]Animation 18: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 28.75it/s]Animation 18: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 28.62it/s]Animation 18: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 28.57it/s]Animation 18: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 28.44it/s]                                                                                     [12/03/26 14:15:15] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_90762087_194391448                         
-                             9.mp4'                                             
-                    INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch4KZ/17                         
-                             1096253_283590137_22939428                         
-                             53.mp4'                                            
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-[12/03/26 14:15:16] INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/Oineq2Ch                         
-                             4KZ.mp4'                                           
-                                                                                
-                    INFO     Rendered Oineq2Ch4KZ                   scene.py:255
-                             Played 20 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Қорытынды: бағалау және мысал')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Қорытынды: бағалау және мысал')):  21%|██        | 5/24 [00:00<00:00, 42.84it/s]Animation 0: Write(Text('Қорытынды: бағалау және мысал')):  42%|████▏     | 10/24 [00:00<00:00, 42.01it/s]Animation 0: Write(Text('Қорытынды: бағалау және мысал')):  62%|██████▎   | 15/24 [00:00<00:00, 40.79it/s]Animation 0: Write(Text('Қорытынды: бағалау және мысал')):  83%|████████▎ | 20/24 [00:00<00:00, 39.80it/s]Animation 0: Write(Text('Қорытынды: бағалау және мысал')): 100%|██████████| 24/24 [00:00<00:00, 39.19it/s]                                                                                                          [12/03/26 14:15:18] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             39308149_3089452257_168224                         
-                             7105.mp4'                                          
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  67%|██████▋   | 6/9 [00:00<00:00, 56.64it/s]                                                                                                           [12/03/26 14:15:19] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_3426416041_1196941                         
-                             64.mp4'                                            
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_1545338636_2873264                         
-                             643.mp4'                                           
-Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  40%|████      | 6/15 [00:00<00:00, 58.68it/s]Animation 3: FadeOut(Mobject):  80%|████████  | 12/15 [00:00<00:00, 58.87it/s]                                                                              [12/03/26 14:15:20] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_2505968722_3038567                         
-                             956.mp4'                                           
-Animation 4: FadeIn(Text('Қысқаша қорытынды')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Қысқаша қорытынды')), etc.:  28%|██▊       | 5/18 [00:00<00:00, 44.97it/s]Animation 4: FadeIn(Text('Қысқаша қорытынды')), etc.:  56%|█████▌    | 10/18 [00:00<00:00, 44.67it/s]Animation 4: FadeIn(Text('Қысқаша қорытынды')), etc.:  83%|████████▎ | 15/18 [00:00<00:00, 43.76it/s]                                                                                                     [12/03/26 14:15:21] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_2508172574_4089684                         
-                             278.mp4'                                           
-Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  33%|███▎      | 5/15 [00:00<00:00, 45.97it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  67%|██████▋   | 10/15 [00:00<00:00, 46.19it/s]Animation 5: FadeIn(VGroup of 2 submobjects): 100%|██████████| 15/15 [00:00<00:00, 45.99it/s]                                                                                             [12/03/26 14:15:22] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_913931443_19948067                         
-                             98.mp4'                                            
-[12/03/26 14:15:23] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_252225838_23912524                         
-                             61.mp4'                                            
-Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  33%|███▎      | 5/15 [00:00<00:00, 46.29it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  67%|██████▋   | 10/15 [00:00<00:00, 46.63it/s]Animation 7: FadeIn(VGroup of 2 submobjects): 100%|██████████| 15/15 [00:00<00:00, 46.42it/s]                                                                                             [12/03/26 14:15:24] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_809698020_35343263                         
-                             1.mp4'                                             
-[12/03/26 14:15:25] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_2721693832_3598009                         
-                             852.mp4'                                           
-Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  33%|███▎      | 5/15 [00:00<00:00, 43.45it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  67%|██████▋   | 10/15 [00:00<00:00, 43.63it/s]Animation 9: FadeIn(VGroup of 2 submobjects): 100%|██████████| 15/15 [00:00<00:00, 43.51it/s]                                                                                             [12/03/26 14:15:26] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_212823155_39749797                         
-                             1.mp4'                                             
-[12/03/26 14:15:27] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_3944574561_1251307                         
-                             010.mp4'                                           
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  33%|███▎      | 5/15 [00:00<00:00, 44.63it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  67%|██████▋   | 10/15 [00:00<00:00, 44.50it/s]Animation 11: FadeIn(VGroup of 2 submobjects): 100%|██████████| 15/15 [00:00<00:00, 44.46it/s]                                                                                              [12/03/26 14:15:28] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_1801637948_2483725                         
-                             165.mp4'                                           
-[12/03/26 14:15:29] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_2387561412_2363085                         
-                             205.mp4'                                           
-Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  58%|█████▊    | 7/12 [00:00<00:00, 68.04it/s]                                                                                                    [12/03/26 14:15:30] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_3652313007_1441210                         
-                             069.mp4'                                           
-[12/03/26 14:15:31] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_3260643447_4017388                         
-                             622.mp4'                                           
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  50%|█████     | 6/12 [00:00<00:00, 56.18it/s]Animation 15: AnimationGroup(Group): 100%|██████████| 12/12 [00:00<00:00, 56.87it/s]                                                                                    [12/03/26 14:15:32] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_1858351854_1569324                         
-                             325.mp4'                                           
-[12/03/26 14:15:34] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_112917499_42420988                         
-                             51.mp4'                                            
-Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  58%|█████▊    | 7/12 [00:00<00:00, 67.48it/s]                                                                                                    [12/03/26 14:15:35] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_3652313007_5109340                         
-                             30.mp4'                                            
-[12/03/26 14:15:36] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_234196994_12396745                         
-                             38.mp4'                                            
-Animation 19: FadeIn(Text('Скриншот жаса!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Скриншот жаса!')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 47.42it/s]Animation 19: FadeIn(Text('Скриншот жаса!')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 47.64it/s]Animation 19: FadeIn(Text('Скриншот жаса!')), etc.: 100%|██████████| 15/15 [00:00<00:00, 47.86it/s]                                                                                                   [12/03/26 14:15:38] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_3444331632_4986892                         
-                             7.mp4'                                             
-[12/03/26 14:15:40] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_1667875850_1273152                         
-                             147.mp4'                                           
-Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:  20%|██        | 3/15 [00:00<00:00, 21.48it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:  40%|████      | 6/15 [00:00<00:00, 21.17it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:  60%|██████    | 9/15 [00:00<00:00, 20.99it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:  80%|████████  | 12/15 [00:00<00:00, 20.97it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.: 100%|██████████| 15/15 [00:00<00:00, 20.96it/s]                                                                                                       [12/03/26 14:15:42] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_2225980058_3172482                         
-                             908.mp4'                                           
-                    INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch5KZ/17                         
-                             1096253_566748531_19647520                         
-                             47.mp4'                                            
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/Oineq2Ch                         
-                             5KZ.mp4'                                           
-                                                                                
-                    INFO     Rendered Oineq2Ch5KZ                   scene.py:255
-                             Played 23 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Үй тапсырмасы')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Үй тапсырмасы')):  21%|██        | 5/24 [00:00<00:00, 45.97it/s]Animation 0: Write(Text('Үй тапсырмасы')):  42%|████▏     | 10/24 [00:00<00:00, 46.34it/s]Animation 0: Write(Text('Үй тапсырмасы')):  62%|██████▎   | 15/24 [00:00<00:00, 44.54it/s]Animation 0: Write(Text('Үй тапсырмасы')):  83%|████████▎ | 20/24 [00:00<00:00, 44.44it/s]                                                                                          [12/03/26 14:15:44] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             39308149_1907312950_168224                         
-                             7105.mp4'                                          
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  67%|██████▋   | 6/9 [00:00<00:00, 56.78it/s]                                                                                                           [12/03/26 14:15:45] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_3426416041_2013658                         
-                             841.mp4'                                           
-[12/03/26 14:15:46] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_1545338636_4087900                         
-                             369.mp4'                                           
-Animation 3: FadeIn(Text('1. Қосындысы 12-ге тең натурал сандардың\nең үлкен көбейтіндісін тап.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. Қосындысы 12-ге тең натурал сандардың\nең үлкен көбейтіндісін тап.')):  17%|█▋        | 4/24 [00:00<00:00, 31.78it/s]Animation 3: FadeIn(Text('1. Қосындысы 12-ге тең натурал сандардың\nең үлкен көбейтіндісін тап.')):  33%|███▎      | 8/24 [00:00<00:00, 31.60it/s]Animation 3: FadeIn(Text('1. Қосындысы 12-ге тең натурал сандардың\nең үлкен көбейтіндісін тап.')):  50%|█████     | 12/24 [00:00<00:00, 31.54it/s]Animation 3: FadeIn(Text('1. Қосындысы 12-ге тең натурал сандардың\nең үлкен көбейтіндісін тап.')):  67%|██████▋   | 16/24 [00:00<00:00, 31.13it/s]Animation 3: FadeIn(Text('1. Қосындысы 12-ге тең натурал сандардың\nең үлкен көбейтіндісін тап.')):  83%|████████▎ | 20/24 [00:00<00:00, 30.75it/s]Animation 3: FadeIn(Text('1. Қосындысы 12-ге тең натурал сандардың\nең үлкен көбейтіндісін тап.')): 100%|██████████| 24/24 [00:00<00:00, 30.62it/s]                                                                                                                                                   [12/03/26 14:15:47] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_1000428864_3680757                         
-                             385.mp4'                                           
-[12/03/26 14:15:49] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_2783693924_3148748                         
-                             269.mp4'                                           
-Animation 5: FadeIn(Text('2. (x − 1)² + (x − 5)² өрнегінің ең кіші\nмәнін тап.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. (x − 1)² + (x − 5)² өрнегінің ең кіші\nмәнін тап.')):  17%|█▋        | 4/24 [00:00<00:00, 39.11it/s]Animation 5: FadeIn(Text('2. (x − 1)² + (x − 5)² өрнегінің ең кіші\nмәнін тап.')):  33%|███▎      | 8/24 [00:00<00:00, 39.06it/s]Animation 5: FadeIn(Text('2. (x − 1)² + (x − 5)² өрнегінің ең кіші\nмәнін тап.')):  50%|█████     | 12/24 [00:00<00:00, 39.17it/s]Animation 5: FadeIn(Text('2. (x − 1)² + (x − 5)² өрнегінің ең кіші\nмәнін тап.')):  67%|██████▋   | 16/24 [00:00<00:00, 38.70it/s]Animation 5: FadeIn(Text('2. (x − 1)² + (x − 5)² өрнегінің ең кіші\nмәнін тап.')):  83%|████████▎ | 20/24 [00:00<00:00, 38.45it/s]Animation 5: FadeIn(Text('2. (x − 1)² + (x − 5)² өрнегінің ең кіші\nмәнін тап.')): 100%|██████████| 24/24 [00:00<00:00, 38.16it/s]                                                                                                                                  [12/03/26 14:15:50] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_2333604166_8893988                         
-                             04.mp4'                                            
-[12/03/26 14:15:52] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_1371240765_1101273                         
-                             079.mp4'                                           
-Animation 7: Write(Text('Жауабын пікірге жаз!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Жауабын пікірге жаз!')):  21%|██        | 5/24 [00:00<00:00, 49.13it/s]Animation 7: Write(Text('Жауабын пікірге жаз!')):  42%|████▏     | 10/24 [00:00<00:00, 48.57it/s]Animation 7: Write(Text('Жауабын пікірге жаз!')):  62%|██████▎   | 15/24 [00:00<00:00, 45.76it/s]Animation 7: Write(Text('Жауабын пікірге жаз!')):  83%|████████▎ | 20/24 [00:00<00:00, 43.55it/s]                                                                                                 [12/03/26 14:15:53] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_972721898_30281192                         
-                             37.mp4'                                            
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  25%|██▌       | 6/24 [00:00<00:00, 55.11it/s]Animation 8: LaggedStart(Group), etc.:  50%|█████     | 12/24 [00:00<00:00, 53.36it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 48.88it/s]Animation 8: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 46.54it/s]                                                                                      [12/03/26 14:15:55] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_4126898194_3849157                         
-                             607.mp4'                                           
-Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  50%|█████     | 6/12 [00:00<00:00, 56.33it/s]Animation 9: AnimationGroup(Group): 100%|██████████| 12/12 [00:00<00:00, 56.41it/s]                                                                                   [12/03/26 14:15:56] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_2107394781_3700796                         
-                             930.mp4'                                           
-[12/03/26 14:15:57] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_3267576767_9254913                         
-                             94.mp4'                                            
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  14%|█▍        | 3/21 [00:00<00:00, 28.30it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  29%|██▊       | 6/21 [00:00<00:00, 28.45it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  43%|████▎     | 9/21 [00:00<00:00, 28.56it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  57%|█████▋    | 12/21 [00:00<00:00, 28.38it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  71%|███████▏  | 15/21 [00:00<00:00, 27.70it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  86%|████████▌ | 18/21 [00:00<00:00, 27.25it/s]Animation 11: FadeIn(VGroup of 2 submobjects): 100%|██████████| 21/21 [00:00<00:00, 27.04it/s]                                                                                              [12/03/26 14:15:59] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_4036376942_2557910                         
-                             325.mp4'                                           
-[12/03/26 14:16:01] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_3705324619_8736976                         
-                             38.mp4'                                            
-Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  56%|█████▌    | 5/9 [00:00<00:00, 47.17it/s]                                                                                  [12/03/26 14:16:02] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_1978124208_3706461                         
-                             060.mp4'                                           
-Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  12%|█▏        | 5/42 [00:00<00:00, 43.96it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  24%|██▍       | 10/42 [00:00<00:00, 44.39it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  36%|███▌      | 15/42 [00:00<00:00, 44.47it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  48%|████▊     | 20/42 [00:00<00:00, 44.61it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  60%|█████▉    | 25/42 [00:00<00:00, 44.73it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  71%|███████▏  | 30/42 [00:00<00:00, 43.90it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  83%|████████▎ | 35/42 [00:00<00:00, 42.51it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  95%|█████████▌| 40/42 [00:00<00:00, 41.41it/s]                                                                                                              [12/03/26 14:16:04] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_2142695302_1514031                         
-                             830.mp4'                                           
-[12/03/26 14:16:06] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_4265098520_2759881                         
-                             800.mp4'                                           
-Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  13%|█▎        | 2/15 [00:00<00:00, 15.47it/s]Animation 16: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 15.51it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 15.59it/s]Animation 16: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 15.64it/s]Animation 16: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 15.67it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 15.71it/s]Animation 16: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 15.63it/s]                                                                                     [12/03/26 14:16:09] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_14241336_423177396                         
-                             5.mp4'                                             
-                    INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/partial_                         
-                             movie_files/Oineq2Ch6KZ/17                         
-                             1096253_1485920303_2623232                         
-                             158.mp4'                                           
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_2_otsen                         
-                             ka/media/videos/ol_ineq_2_                         
-                             otsenka_kz/720p30/Oineq2Ch                         
-                             6KZ.mp4'                                           
-                                                                                
-                    INFO     Rendered Oineq2Ch6KZ                   scene.py:255
-                             Played 18 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
-  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      58. 29.100 / 58. 29.100
-  libavcodec     60. 31.102 / 60. 31.102
-  libavformat    60. 16.100 / 60. 16.100
-  libavdevice    60.  3.100 / 60.  3.100
-  libavfilter     9. 12.100 /  9. 12.100
-  libswscale      7.  5.100 /  7.  5.100
-  libswresample   4. 12.100 /  4. 12.100
-  libpostproc    57.  3.100 / 57.  3.100
-[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5649b82a6740] Auto-inserting h264_mp4toannexb bitstream filter
-Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ol_ineq_2_otsenka/final/ol_ineq_2_otsenka_kz_list.txt':
-  Duration: N/A, start: 0.000000, bitrate: 140 kb/s
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 140 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ol_ineq_2_otsenka/final/ol_ineq_2_otsenka_kz.mp4':
-  Metadata:
-    encoder         : Lavf60.16.100
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 140 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Stream mapping:
-  Stream #0:0 -> #0:0 (copy)
-Press [q] to stop, [?] for help
-size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x5649b82a6740] Auto-inserting h264_mp4toannexb bitstream filter
-    Last message repeated 4 times
-[out#0/mp4 @ 0x5649b82a83c0] video:4959kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.672301%
-size=    5091kB time=00:05:01.76 bitrate= 138.2kbits/s speed=2.6e+03x    
-=== Oineq2Ch1KZ
-=== Oineq2Ch2KZ
-=== Oineq2Ch3KZ
-=== Oineq2Ch4KZ
-=== Oineq2Ch5KZ
-=== Oineq2Ch6KZ
-Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ol_ineq_2_otsenka/final/ol_ineq_2_otsenka_kz.mp4  (5:02)
-0:00 Қосынды 10 — ең үлкен көбейтінді
-0:43 Үшмүшенің ең кіші мәні
-1:54 Қай бөліктер тиімді
-3:26 Жауапты қалай жазамыз
-4:02 Қорытынды: бағалау және мысал
-4:35 Үй тапсырмасы

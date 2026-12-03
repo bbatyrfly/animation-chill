@@ -1,1424 +1,0 @@
-Manim Community v0.19.0
-
-Animation 0: FadeIn(Text('Олимпиада: Турниры и таблицы · 1/3')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Олимпиада: Турниры и таблицы · 1/3')), etc.:  33%|███▎      | 8/24 [00:00<00:00, 78.23it/s]Animation 0: FadeIn(Text('Олимпиада: Турниры и таблицы · 1/3')), etc.:  71%|███████   | 17/24 [00:00<00:00, 84.84it/s]                                                                                                                      [12/03/26 14:20:25] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             1739308149_1162392288_2231                         
-                             32457.mp4'                                         
-                    INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_4118170433_66267                         
-                             4627.mp4'                                          
-Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  73%|███████▎  | 11/15 [00:00<00:00, 100.22it/s]                                                                                               [12/03/26 14:20:26] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_2106714458_11016                         
-                             82277.mp4'                                         
-Animation 3: FadeIn(Text('Олимпиада: Турниры и таблицы · 1/3 · Круговые турниры')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Олимпиада: Турниры и таблицы · 1/3 · Круговые турниры')), etc.:  17%|█▋        | 4/24 [00:00<00:00, 39.82it/s]Animation 3: FadeIn(Text('Олимпиада: Турниры и таблицы · 1/3 · Круговые турниры')), etc.:  33%|███▎      | 8/24 [00:00<00:00, 38.49it/s]Animation 3: FadeIn(Text('Олимпиада: Турниры и таблицы · 1/3 · Круговые турниры')), etc.:  50%|█████     | 12/24 [00:00<00:00, 36.94it/s]Animation 3: FadeIn(Text('Олимпиада: Турниры и таблицы · 1/3 · Круговые турниры')), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 36.07it/s]Animation 3: FadeIn(Text('Олимпиада: Турниры и таблицы · 1/3 · Круговые турниры')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 35.57it/s]Animation 3: FadeIn(Text('Олимпиада: Турниры и таблицы · 1/3 · Круговые турниры')), etc.: 100%|██████████| 24/24 [00:00<00:00, 35.29it/s]                                                                                                                                         [12/03/26 14:20:27] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_170504246_166628                         
-                             0314.mp4'                                          
-Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 79.19it/s]                                                                                                           [12/03/26 14:20:28] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_3426416041_83373                         
-                             5567.mp4'                                          
-                    INFO     Writing n=10:\ \ ? to       tex_file_writing.py:111
-                             media/Tex/fa9a3e0630df4d9e.                        
-                             tex                                                
-Animation 5: Write(MathTex('n=10:\\ \\ ?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('n=10:\\ \\ ?')):  44%|████▍     | 8/18 [00:00<00:00, 73.90it/s]Animation 5: Write(MathTex('n=10:\\ \\ ?')):  89%|████████▉ | 16/18 [00:00<00:00, 73.69it/s]                                                                                            [12/03/26 14:20:29] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_3553012419_13165                         
-                             06256.mp4'                                         
-[12/03/26 14:20:30] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_2581787640_36495                         
-                             22067.mp4'                                         
-Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 76.91it/s]Animation 7: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 72.23it/s]Animation 7: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 70.21it/s]                                                                                      [12/03/26 14:20:31] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_2587934035_37786                         
-                             92812.mp4'                                         
-                    INFO     Writing 10\cdot9=90 to      tex_file_writing.py:111
-                             media/Tex/5f6a30ff394c53c4.                        
-                             tex                                                
-Animation 8: Write(MathTex('10\\cdot9=90')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 8: Write(MathTex('10\\cdot9=90')):  44%|████▍     | 8/18 [00:00<00:00, 74.37it/s]Animation 8: Write(MathTex('10\\cdot9=90')):  89%|████████▉ | 16/18 [00:00<00:00, 72.83it/s]                                                                                                                INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_3221596623_32823                         
-                             55308.mp4'                                         
-[12/03/26 14:20:32] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_2108364768_32963                         
-                             98413.mp4'                                         
-Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 71.94it/s]                                                                                  [12/03/26 14:20:33] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_1151681711_16019                         
-                             92992.mp4'                                         
-Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 77.10it/s]Animation 11: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 69.87it/s]Animation 11: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 64.98it/s]                                                                                       [12/03/26 14:20:34] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_2675182915_81968                         
-                             9373.mp4'                                          
-Animation 12: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  47%|████▋     | 7/15 [00:00<00:00, 62.07it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 60.36it/s]                                                                                                   [12/03/26 14:20:35] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_1904976282_70161                         
-                             7743.mp4'                                          
-                    INFO     Writing \dfrac{90}{2}=45 to tex_file_writing.py:111
-                             media/Tex/865acdfb9bcc82f5.                        
-                             tex                                                
-Animation 13: Write(MathTex('\\dfrac{90}{2}=45')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('\\dfrac{90}{2}=45')):  44%|████▍     | 8/18 [00:00<00:00, 74.19it/s]Animation 13: Write(MathTex('\\dfrac{90}{2}=45')):  89%|████████▉ | 16/18 [00:00<00:00, 72.11it/s]                                                                                                                      INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_1706396017_82732                         
-                             3149.mp4'                                          
-[12/03/26 14:20:37] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_465881190_424946                         
-                             8500.mp4'                                          
-Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 62.86it/s]                                                                                                      INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_1301888985_25941                         
-                             86345.mp4'                                         
-Animation 16: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 16: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 70.82it/s]Animation 16: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 67.41it/s]Animation 16: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 64.37it/s]                                                                                                 [12/03/26 14:20:38] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_2854479954_91367                         
-                             4501.mp4'                                          
-[12/03/26 14:20:40] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_81850420_2154938                         
-                             603.mp4'                                           
-Animation 18: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 33.02it/s]Animation 18: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 33.03it/s]Animation 18: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 33.02it/s]                                                                                     [12/03/26 14:20:41] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_2703635082_17259                         
-                             92855.mp4'                                         
-[12/03/26 14:20:42] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch1RU/                         
-                             171096253_1619386755_22135                         
-                             27255.mp4'                                         
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/Otour1                         
-                             Ch1RU.mp4'                                         
-                                                                                
-                    INFO     Rendered Otour1Ch1RU                   scene.py:255
-                             Played 20 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Число игр')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Число игр')):  29%|██▉       | 7/24 [00:00<00:00, 67.29it/s]Animation 0: Write(Text('Число игр')):  62%|██████▎   | 15/24 [00:00<00:00, 69.08it/s]Animation 0: Write(Text('Число игр')):  96%|█████████▌| 23/24 [00:00<00:00, 70.52it/s]                                                                                      [12/03/26 14:20:43] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             1739308149_2765128154_9409                         
-                             76255.mp4'                                         
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 80.52it/s]                                                                                                           [12/03/26 14:20:44] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_3426416041_19469                         
-                             89315.mp4'                                         
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_1545338636_12520                         
-                             02561.mp4'                                         
-                    INFO     Writing \{A,\,B\} to        tex_file_writing.py:111
-                             media/Tex/266c3631f6aec642.                        
-                             tex                                                
-Animation 3: Write(MathTex('\\{A,\\,B\\}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('\\{A,\\,B\\}')):  44%|████▍     | 8/18 [00:00<00:00, 75.64it/s]Animation 3: Write(MathTex('\\{A,\\,B\\}')):  89%|████████▉ | 16/18 [00:00<00:00, 72.36it/s]                                                                                            [12/03/26 14:20:45] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_3082279752_40656                         
-                             29798.mp4'                                         
-                    INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_209489567_888983                         
-                             034.mp4'                                           
-                    INFO     Writing \dfrac{n(n-1)}{2}   tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/c9ea4b3ca7480119.                        
-                             tex                                                
-Animation 5: Write(MathTex('\\dfrac{n(n-1)}{2}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\dfrac{n(n-1)}{2}')):  44%|████▍     | 8/18 [00:00<00:00, 74.17it/s]Animation 5: Write(MathTex('\\dfrac{n(n-1)}{2}')):  89%|████████▉ | 16/18 [00:00<00:00, 71.47it/s]                                                                                                  [12/03/26 14:20:46] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_83168266_9474010                         
-                             29.mp4'                                            
-[12/03/26 14:20:48] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_686634460_144639                         
-                             9723.mp4'                                          
-                    INFO     Writing                     tex_file_writing.py:111
-                             \dfrac{10\cdot9}{2}=45 to                          
-                             media/Tex/4830f74c109a2445.                        
-                             tex                                                
-Animation 7: Write(MathTex('\\dfrac{10\\cdot9}{2}=45')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('\\dfrac{10\\cdot9}{2}=45')):  44%|████▍     | 8/18 [00:00<00:00, 74.84it/s]Animation 7: Write(MathTex('\\dfrac{10\\cdot9}{2}=45')):  89%|████████▉ | 16/18 [00:00<00:00, 71.71it/s]                                                                                                        [12/03/26 14:20:49] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_4247336881_14927                         
-                             03383.mp4'                                         
-[12/03/26 14:20:50] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_3976820246_42526                         
-                             36439.mp4'                                         
-Animation 9: FadeIn(VGroup of 36 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 36 submobjects):  39%|███▉      | 7/18 [00:00<00:00, 69.42it/s]Animation 9: FadeIn(VGroup of 36 submobjects):  78%|███████▊  | 14/18 [00:00<00:00, 66.74it/s]                                                                                              [12/03/26 14:20:51] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_3717336134_11899                         
-                             77006.mp4'                                         
-[12/03/26 14:20:53] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_1409145547_23998                         
-                             45980.mp4'                                         
-Animation 11: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 56.66it/s]Animation 11: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 56.43it/s]                                                                                                         INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_910056032_229562                         
-                             9889.mp4'                                          
-                    INFO     Writing n=6:\ \ ? to        tex_file_writing.py:111
-                             media/Tex/92967845baf23550.                        
-                             tex                                                
-Animation 12: Write(MathTex('n=6:\\ \\ ?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('n=6:\\ \\ ?')):  44%|████▍     | 8/18 [00:00<00:00, 77.25it/s]Animation 12: Write(MathTex('n=6:\\ \\ ?')):  89%|████████▉ | 16/18 [00:00<00:00, 76.81it/s]                                                                                            [12/03/26 14:20:54] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_24364915_3438275                         
-                             409.mp4'                                           
-Animation 13: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 80.54it/s]                                                                                   [12/03/26 14:20:55] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_554549594_266353                         
-                             0579.mp4'                                          
-                    INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_3761872667_60532                         
-                             2413.mp4'                                          
-Animation 15: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: FadeIn(VGroup of 2 submobjects):  67%|██████▋   | 6/9 [00:00<00:00, 59.07it/s]                                                                                            [12/03/26 14:20:56] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_3814355016_17427                         
-                             60526.mp4'                                         
-                    INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_3877907558_37257                         
-                             81802.mp4'                                         
-Animation 17: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 17: FadeOut(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 63.88it/s]                                                                                             [12/03/26 14:20:57] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_2552217848_31444                         
-                             30621.mp4'                                         
-                    INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_4147687011_18337                         
-                             09244.mp4'                                         
-                    INFO     Writing                     tex_file_writing.py:111
-                             \dfrac{6\cdot5}{2}=15 to                           
-                             media/Tex/c1749dea72ce4c66.                        
-                             tex                                                
-Animation 19: Write(MathTex('\\dfrac{6\\cdot5}{2}=15')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 19: Write(MathTex('\\dfrac{6\\cdot5}{2}=15')):  44%|████▍     | 8/18 [00:00<00:00, 76.02it/s]Animation 19: Write(MathTex('\\dfrac{6\\cdot5}{2}=15')):  89%|████████▉ | 16/18 [00:00<00:00, 74.60it/s]                                                                                                        [12/03/26 14:20:58] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_2220597113_22922                         
-                             5553.mp4'                                          
-[12/03/26 14:20:59] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_696228513_362778                         
-                             447.mp4'                                           
-Animation 21: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 21: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 70.04it/s]Animation 21: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 64.25it/s]Animation 21: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 60.19it/s]                                                                                                 [12/03/26 14:21:00] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_1866699239_17724                         
-                             14410.mp4'                                         
-[12/03/26 14:21:01] INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_4266880671_91131                         
-                             2745.mp4'                                          
-Animation 23: FadeOut(MathTex('n=6:\\ \\ ?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 23: FadeOut(MathTex('n=6:\\ \\ ?')), etc.:  40%|████      | 6/15 [00:00<00:00, 56.49it/s]Animation 23: FadeOut(MathTex('n=6:\\ \\ ?')), etc.:  80%|████████  | 12/15 [00:00<00:00, 56.20it/s]                                                                                                    [12/03/26 14:21:02] INFO     Animation 23 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_2178578430_11006                         
-                             34902.mp4'                                         
-                    INFO     Animation 24 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch2RU/                         
-                             171096253_1300122511_31704                         
-                             4159.mp4'                                          
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/Otour1                         
-                             Ch2RU.mp4'                                         
-                                                                                
-                    INFO     Rendered Otour1Ch2RU                   scene.py:255
-                             Played 25 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Сумма очков')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Сумма очков')):  29%|██▉       | 7/24 [00:00<00:00, 66.24it/s]Animation 0: Write(Text('Сумма очков')):  62%|██████▎   | 15/24 [00:00<00:00, 69.02it/s]Animation 0: Write(Text('Сумма очков')):  92%|█████████▏| 22/24 [00:00<00:00, 66.60it/s]                                                                                        [12/03/26 14:21:04] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             1739308149_3455466941_9409                         
-                             76255.mp4'                                         
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 79.48it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_3426416041_40620                         
-                             14655.mp4'                                         
-[12/03/26 14:21:05] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_1545338636_32334                         
-                             1951.mp4'                                          
-                    INFO     Writing                     tex_file_writing.py:111
-                             1+0=\frac12+\frac12=1 to                           
-                             media/Tex/bcf18f9138557e8f.                        
-                             tex                                                
-Animation 3: Write(MathTex('1+0=\\frac12+\\frac12=1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('1+0=\\frac12+\\frac12=1')):  44%|████▍     | 8/18 [00:00<00:00, 72.97it/s]Animation 3: Write(MathTex('1+0=\\frac12+\\frac12=1')):  89%|████████▉ | 16/18 [00:00<00:00, 70.32it/s]                                                                                                                           INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_688422713_346246                         
-                             0393.mp4'                                          
-[12/03/26 14:21:07] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_1978012418_66064                         
-                             681.mp4'                                           
-                    INFO     Writing \Sigma=45 to        tex_file_writing.py:111
-                             media/Tex/3faea703afe271eb.                        
-                             tex                                                
-Animation 5: Write(MathTex('\\Sigma=45')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\Sigma=45')):  44%|████▍     | 8/18 [00:00<00:00, 75.89it/s]Animation 5: Write(MathTex('\\Sigma=45')):  89%|████████▉ | 16/18 [00:00<00:00, 71.07it/s]                                                                                          [12/03/26 14:21:08] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_3212557683_19461                         
-                             42389.mp4'                                         
-[12/03/26 14:21:10] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_254696690_198321                         
-                             2546.mp4'                                          
-                    INFO     Writing 3+0=3,\quad 1+1=2   tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/0b871ee2f602a571.                        
-                             tex                                                
-Animation 7: Write(MathTex('3+0=3,\\quad 1+1=2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('3+0=3,\\quad 1+1=2')):  44%|████▍     | 8/18 [00:00<00:00, 71.80it/s]Animation 7: Write(MathTex('3+0=3,\\quad 1+1=2')):  89%|████████▉ | 16/18 [00:00<00:00, 68.50it/s]                                                                                                                      INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_3219620310_13015                         
-                             83048.mp4'                                         
-[12/03/26 14:21:12] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_311191964_378473                         
-                             4453.mp4'                                          
-Animation 9: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 9: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 73.02it/s]Animation 9: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 66.21it/s]Animation 9: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 63.16it/s]                                                                                      [12/03/26 14:21:13] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_647601363_415171                         
-                             7421.mp4'                                          
-[12/03/26 14:21:14] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_2695788350_18372                         
-                             66832.mp4'                                         
-Animation 11: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 63.04it/s]                                                                                                      INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_1186158854_25958                         
-                             87861.mp4'                                         
-Animation 12: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 12: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 76.97it/s]Animation 12: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 71.52it/s]Animation 12: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 67.45it/s]                                                                                       [12/03/26 14:21:15] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_1567791454_21835                         
-                             93710.mp4'                                         
-                    INFO     Writing \Sigma=3G-D to      tex_file_writing.py:111
-                             media/Tex/57a3648bac3d3385.                        
-                             tex                                                
-Animation 13: Write(MathTex('\\Sigma=3G-D')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('\\Sigma=3G-D')):  44%|████▍     | 8/18 [00:00<00:00, 75.82it/s]Animation 13: Write(MathTex('\\Sigma=3G-D')):  89%|████████▉ | 16/18 [00:00<00:00, 74.57it/s]                                                                                             [12/03/26 14:21:16] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_4096571271_18200                         
-                             24212.mp4'                                         
-Animation 14: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 81.16it/s]                                                                                   [12/03/26 14:21:17] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_70020011_6696798                         
-                             36.mp4'                                            
-[12/03/26 14:21:18] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_1598227441_37333                         
-                             94403.mp4'                                         
-Animation 16: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 16: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 63.78it/s]                                                                                                      INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_527810269_846056                         
-                             729.mp4'                                           
-Animation 17: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 17: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 68.16it/s]Animation 17: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 66.21it/s]Animation 17: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 63.72it/s]                                                                                                 [12/03/26 14:21:19] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_4157942687_90273                         
-                             2507.mp4'                                          
-[12/03/26 14:21:22] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_1882319092_11389                         
-                             30627.mp4'                                         
-Animation 19: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 47.27it/s]Animation 19: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 47.22it/s]Animation 19: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 47.37it/s]                                                                                                         INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_3162877110_13980                         
-                             95030.mp4'                                         
-[12/03/26 14:21:23] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch3RU/                         
-                             171096253_3389503690_31374                         
-                             20502.mp4'                                         
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/Otour1                         
-                             Ch3RU.mp4'                                         
-                                                                                
-                    INFO     Rendered Otour1Ch3RU                   scene.py:255
-                             Played 21 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Границы суммы в футболе')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Границы суммы в футболе')):  29%|██▉       | 7/24 [00:00<00:00, 61.30it/s]Animation 0: Write(Text('Границы суммы в футболе')):  58%|█████▊    | 14/24 [00:00<00:00, 60.07it/s]Animation 0: Write(Text('Границы суммы в футболе')):  88%|████████▊ | 21/24 [00:00<00:00, 58.43it/s]                                                                                                    [12/03/26 14:21:24] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             1739308149_2878181374_9409                         
-                             76255.mp4'                                         
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 79.93it/s]                                                                                                           [12/03/26 14:21:25] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_3426416041_17744                         
-                             13950.mp4'                                         
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_1545338636_31675                         
-                             68020.mp4'                                         
-                    INFO     Writing G=15 to             tex_file_writing.py:111
-                             media/Tex/8a32f03927b80821.                        
-                             tex                                                
-Animation 3: Write(MathTex('G=15')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('G=15')):  44%|████▍     | 8/18 [00:00<00:00, 77.60it/s]Animation 3: Write(MathTex('G=15')):  89%|████████▉ | 16/18 [00:00<00:00, 75.05it/s]                                                                                    [12/03/26 14:21:26] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_3849111150_21190                         
-                             80465.mp4'                                         
-[12/03/26 14:21:27] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_1121170262_30116                         
-                             89815.mp4'                                         
-                    INFO     Writing D=0:\ \ 45 to       tex_file_writing.py:111
-                             media/Tex/3aa44fbb84db3598.                        
-                             tex                                                
-Animation 5: Write(MathTex('D=0:\\ \\ 45')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('D=0:\\ \\ 45')):  44%|████▍     | 8/18 [00:00<00:00, 76.09it/s]Animation 5: Write(MathTex('D=0:\\ \\ 45')):  89%|████████▉ | 16/18 [00:00<00:00, 73.19it/s]                                                                                                                INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_2155644440_26931                         
-                             5424.mp4'                                          
-[12/03/26 14:21:29] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_1732821054_33197                         
-                             56811.mp4'                                         
-                    INFO     Writing D=15:\ \ 30 to      tex_file_writing.py:111
-                             media/Tex/e1cd5936e4b61494.                        
-                             tex                                                
-Animation 7: Write(MathTex('D=15:\\ \\ 30')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('D=15:\\ \\ 30')):  44%|████▍     | 8/18 [00:00<00:00, 70.61it/s]Animation 7: Write(MathTex('D=15:\\ \\ 30')):  89%|████████▉ | 16/18 [00:00<00:00, 70.66it/s]                                                                                                                 INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_1163884809_39172                         
-                             68918.mp4'                                         
-[12/03/26 14:21:31] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_2371661374_20375                         
-                             06214.mp4'                                         
-                    INFO     Writing 30\le\Sigma\le45 to tex_file_writing.py:111
-                             media/Tex/b9f488b4e2fc41b0.                        
-                             tex                                                
-Animation 9: Write(MathTex('30\\le\\Sigma\\le45')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('30\\le\\Sigma\\le45')):  44%|████▍     | 8/18 [00:00<00:00, 75.25it/s]Animation 9: Write(MathTex('30\\le\\Sigma\\le45')):  89%|████████▉ | 16/18 [00:00<00:00, 71.58it/s]                                                                                                                       INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_3035799641_31724                         
-                             12334.mp4'                                         
-Animation 10: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 79.75it/s]                                                                                   [12/03/26 14:21:32] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_1858351854_28049                         
-                             70265.mp4'                                         
-[12/03/26 14:21:34] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_1738946171_99646                         
-                             7433.mp4'                                          
-Animation 12: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 12: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 67.73it/s]Animation 12: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 65.11it/s]Animation 12: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 61.35it/s]                                                                                                 [12/03/26 14:21:35] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_583138162_253357                         
-                             0305.mp4'                                          
-[12/03/26 14:21:36] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_4170549549_10172                         
-                             43496.mp4'                                         
-Animation 14: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 14: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 48.26it/s]Animation 14: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 47.19it/s]Animation 14: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 45.34it/s]                                                                                     [12/03/26 14:21:37] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_932337537_351465                         
-                             9765.mp4'                                          
-                    INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch4RU/                         
-                             171096253_115429278_379332                         
-                             4813.mp4'                                          
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/Otour1                         
-                             Ch4RU.mp4'                                         
-                                                                                
-                    INFO     Rendered Otour1Ch4RU                   scene.py:255
-                             Played 16 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Мини-итог: круговые турниры')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: круговые турниры')):  25%|██▌       | 6/24 [00:00<00:00, 59.41it/s]Animation 0: Write(Text('Мини-итог: круговые турниры')):  50%|█████     | 12/24 [00:00<00:00, 58.76it/s]Animation 0: Write(Text('Мини-итог: круговые турниры')):  75%|███████▌  | 18/24 [00:00<00:00, 56.55it/s]Animation 0: Write(Text('Мини-итог: круговые турниры')): 100%|██████████| 24/24 [00:00<00:00, 55.21it/s]                                                                                                        [12/03/26 14:21:39] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             1739308149_2086610350_9409                         
-                             76255.mp4'                                         
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 75.52it/s]                                                                                                           [12/03/26 14:21:40] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_3426416041_28729                         
-                             29005.mp4'                                         
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_1545338636_14843                         
-                             28882.mp4'                                         
-Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  60%|██████    | 9/15 [00:00<00:00, 80.94it/s]                                                                                                 INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_2505968722_18476                         
-                             70617.mp4'                                         
-Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  44%|████▍     | 8/18 [00:00<00:00, 70.92it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  89%|████████▉ | 16/18 [00:00<00:00, 68.49it/s]                                                                                             [12/03/26 14:21:41] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_3012683507_28857                         
-                             98274.mp4'                                         
-Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 71.15it/s]                                                                                            [12/03/26 14:21:42] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_881700302_177745                         
-                             863.mp4'                                           
-[12/03/26 14:21:43] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_2694487254_30538                         
-                             99176.mp4'                                         
-Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 63.28it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 63.07it/s]                                                                                                                 INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_3762386887_15765                         
-                             14620.mp4'                                         
-[12/03/26 14:21:44] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_1589413541_25556                         
-                             94827.mp4'                                         
-Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 63.11it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 62.95it/s]                                                                                             [12/03/26 14:21:45] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_478493401_301408                         
-                             2308.mp4'                                          
-[12/03/26 14:21:46] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_3032942387_40064                         
-                             47515.mp4'                                         
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 59.32it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 59.70it/s]                                                                                              [12/03/26 14:21:47] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_1750160358_27985                         
-                             37706.mp4'                                         
-[12/03/26 14:21:48] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_3629845452_40139                         
-                             65208.mp4'                                         
-Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  83%|████████▎ | 10/12 [00:00<00:00, 93.47it/s]                                                                                                     [12/03/26 14:21:49] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_93910481_4113661                         
-                             135.mp4'                                           
-                    INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_583703168_308591                         
-                             3359.mp4'                                          
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 79.82it/s]                                                                                   [12/03/26 14:21:50] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_1858351854_46955                         
-                             9579.mp4'                                          
-[12/03/26 14:21:51] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_200172393_803605                         
-                             520.mp4'                                           
-Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  67%|██████▋   | 8/12 [00:00<00:00, 78.03it/s]                                                                                                    [12/03/26 14:21:52] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_93910481_2297650                         
-                             28.mp4'                                            
-[12/03/26 14:21:53] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_3233019289_10901                         
-                             46483.mp4'                                         
-Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  47%|████▋     | 7/15 [00:00<00:00, 63.54it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 63.09it/s]                                                                                                     [12/03/26 14:21:54] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_1631371918_16030                         
-                             52331.mp4'                                         
-[12/03/26 14:21:56] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_969062549_293594                         
-                             84.mp4'                                            
-Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 32.51it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 31.91it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 31.48it/s]                                                                                               [12/03/26 14:21:57] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_696270012_504137                         
-                             822.mp4'                                           
-                    INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch5RU/                         
-                             171096253_2162000620_60055                         
-                             734.mp4'                                           
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-[12/03/26 14:21:58] INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/Otour1                         
-                             Ch5RU.mp4'                                         
-                                                                                
-                    INFO     Rendered Otour1Ch5RU                   scene.py:255
-                             Played 23 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  29%|██▉       | 7/24 [00:00<00:00, 63.42it/s]Animation 0: Write(Text('Домашнее задание')):  58%|█████▊    | 14/24 [00:00<00:00, 64.67it/s]Animation 0: Write(Text('Домашнее задание')):  88%|████████▊ | 21/24 [00:00<00:00, 62.43it/s]                                                                                             [12/03/26 14:21:59] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             1739308149_267664873_94097                         
-                             6255.mp4'                                          
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 81.50it/s]                                                                                                           [12/03/26 14:22:00] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_3426416041_84515                         
-                             0969.mp4'                                          
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_1545338636_52097                         
-                             5035.mp4'                                          
-Animation 3: FadeIn(Text('1. 12 шахматистов играют по круговой\nсистеме (1, ½, 0). Сколько очков\nразыграно всего?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. 12 шахматистов играют по круговой\nсистеме (1, ½, 0). Сколько очков\nразыграно всего?')):  17%|█▋        | 4/24 [00:00<00:00, 39.68it/s]Animation 3: FadeIn(Text('1. 12 шахматистов играют по круговой\nсистеме (1, ½, 0). Сколько очков\nразыграно всего?')):  33%|███▎      | 8/24 [00:00<00:00, 39.50it/s]Animation 3: FadeIn(Text('1. 12 шахматистов играют по круговой\nсистеме (1, ½, 0). Сколько очков\nразыграно всего?')):  50%|█████     | 12/24 [00:00<00:00, 39.07it/s]Animation 3: FadeIn(Text('1. 12 шахматистов играют по круговой\nсистеме (1, ½, 0). Сколько очков\nразыграно всего?')):  67%|██████▋   | 16/24 [00:00<00:00, 32.39it/s]Animation 3: FadeIn(Text('1. 12 шахматистов играют по круговой\nсистеме (1, ½, 0). Сколько очков\nразыграно всего?')):  83%|████████▎ | 20/24 [00:00<00:00, 33.74it/s]Animation 3: FadeIn(Text('1. 12 шахматистов играют по круговой\nсистеме (1, ½, 0). Сколько очков\nразыграно всего?')): 100%|██████████| 24/24 [00:00<00:00, 34.77it/s]                                                                                                                                                                      [12/03/26 14:22:01] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_2107845694_42003                         
-                             31587.mp4'                                         
-[12/03/26 14:22:03] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_2130033123_35249                         
-                             9572.mp4'                                          
-Animation 5: FadeIn(Text('2. В турнире 5 команд по круговой\nсистеме (3 очка за победу, 1 за ничью).\nМожет ли сумма всех очков быть равна 29?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. В турнире 5 команд по круговой\nсистеме (3 очка за победу, 1 за ничью).\nМожет ли сумма всех очков быть равна 29?')):  17%|█▋        | 4/24 [00:00<00:00, 34.81it/s]Animation 5: FadeIn(Text('2. В турнире 5 команд по круговой\nсистеме (3 очка за победу, 1 за ничью).\nМожет ли сумма всех очков быть равна 29?')):  33%|███▎      | 8/24 [00:00<00:00, 34.50it/s]Animation 5: FadeIn(Text('2. В турнире 5 команд по круговой\nсистеме (3 очка за победу, 1 за ничью).\nМожет ли сумма всех очков быть равна 29?')):  50%|█████     | 12/24 [00:00<00:00, 34.01it/s]Animation 5: FadeIn(Text('2. В турнире 5 команд по круговой\nсистеме (3 очка за победу, 1 за ничью).\nМожет ли сумма всех очков быть равна 29?')):  67%|██████▋   | 16/24 [00:00<00:00, 33.67it/s]Animation 5: FadeIn(Text('2. В турнире 5 команд по круговой\nсистеме (3 очка за победу, 1 за ничью).\nМожет ли сумма всех очков быть равна 29?')):  83%|████████▎ | 20/24 [00:00<00:00, 33.54it/s]Animation 5: FadeIn(Text('2. В турнире 5 команд по круговой\nсистеме (3 очка за победу, 1 за ничью).\nМожет ли сумма всех очков быть равна 29?')): 100%|██████████| 24/24 [00:00<00:00, 33.38it/s]                                                                                                                                                                                                  [12/03/26 14:22:04] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_3252508090_37591                         
-                             16682.mp4'                                         
-[12/03/26 14:22:07] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_3004956726_38380                         
-                             8391.mp4'                                          
-Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  29%|██▉       | 7/24 [00:00<00:00, 66.41it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  58%|█████▊    | 14/24 [00:00<00:00, 62.22it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  88%|████████▊ | 21/24 [00:00<00:00, 58.78it/s]                                                                                                        [12/03/26 14:22:08] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_1642816795_24468                         
-                             35167.mp4'                                         
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 78.14it/s]Animation 8: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 72.24it/s]Animation 8: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 69.22it/s]                                                                                      [12/03/26 14:22:09] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_1130552642_50256                         
-                             9486.mp4'                                          
-Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 79.10it/s]                                                                                  [12/03/26 14:22:10] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_2107394781_27263                         
-                             96602.mp4'                                         
-[12/03/26 14:22:11] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_62939569_1292345                         
-                             908.mp4'                                           
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  24%|██▍       | 5/21 [00:00<00:00, 43.66it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  48%|████▊     | 10/21 [00:00<00:00, 42.15it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  71%|███████▏  | 15/21 [00:00<00:00, 40.96it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  95%|█████████▌| 20/21 [00:00<00:00, 40.47it/s]                                                                                              [12/03/26 14:22:13] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_521948148_981301                         
-                             875.mp4'                                           
-[12/03/26 14:22:14] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_305552948_247244                         
-                             3475.mp4'                                          
-Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 70.86it/s]                                                                                  [12/03/26 14:22:16] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_2620450562_37884                         
-                             82476.mp4'                                         
-Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  17%|█▋        | 7/42 [00:00<00:00, 62.23it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  33%|███▎      | 14/42 [00:00<00:00, 62.57it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  50%|█████     | 21/42 [00:00<00:00, 62.29it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  67%|██████▋   | 28/42 [00:00<00:00, 62.15it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  83%|████████▎ | 35/42 [00:00<00:00, 62.47it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.: 100%|██████████| 42/42 [00:00<00:00, 62.75it/s]                                                                                                              [12/03/26 14:22:17] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_1429538574_17193                         
-                             04102.mp4'                                         
-[12/03/26 14:22:19] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_2976323424_34158                         
-                             66327.mp4'                                         
-Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  13%|█▎        | 2/15 [00:00<00:00, 16.80it/s]Animation 16: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 16.86it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 16.82it/s]Animation 16: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 16.88it/s]Animation 16: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 16.93it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 16.96it/s]Animation 16: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 16.89it/s]                                                                                     [12/03/26 14:22:21] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_400841261_529247                         
-                             080.mp4'                                           
-[12/03/26 14:22:22] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/partia                         
-                             l_movie_files/Otour1Ch6RU/                         
-                             171096253_2826825460_82844                         
-                             0327.mp4'                                          
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_tour_1_krugo                         
-                             vye/media/videos/ol_tour_1                         
-                             _krugovye_ru/720p30/Otour1                         
-                             Ch6RU.mp4'                                         
-                                                                                
-                    INFO     Rendered Otour1Ch6RU                   scene.py:255
-                             Played 18 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
-  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      58. 29.100 / 58. 29.100
-  libavcodec     60. 31.102 / 60. 31.102
-  libavformat    60. 16.100 / 60. 16.100
-  libavdevice    60.  3.100 / 60.  3.100
-  libavfilter     9. 12.100 /  9. 12.100
-  libswscale      7.  5.100 /  7.  5.100
-  libswresample   4. 12.100 /  4. 12.100
-  libpostproc    57.  3.100 / 57.  3.100
-[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55e2d71a6740] Auto-inserting h264_mp4toannexb bitstream filter
-Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ol_tour_1_krugovye/final/ol_tour_1_krugovye_ru_list.txt':
-  Duration: N/A, start: 0.000000, bitrate: 162 kb/s
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 162 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ol_tour_1_krugovye/final/ol_tour_1_krugovye_ru.mp4':
-  Metadata:
-    encoder         : Lavf60.16.100
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 162 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Stream mapping:
-  Stream #0:0 -> #0:0 (copy)
-Press [q] to stop, [?] for help
-size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x55e2d71a6740] Auto-inserting h264_mp4toannexb bitstream filter
-    Last message repeated 4 times
-[out#0/mp4 @ 0x55e2d722ca00] video:4561kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.381656%
-size=    4669kB time=00:04:07.76 bitrate= 154.4kbits/s speed=2.88e+03x    
-=== Otour1Ch1RU
-=== Otour1Ch2RU
-=== Otour1Ch3RU
-=== Otour1Ch4RU
-=== Otour1Ch5RU
-=== Otour1Ch6RU
-Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ol_tour_1_krugovye/final/ol_tour_1_krugovye_ru.mp4  (4:08)
-0:00 10 шахматистов, каждый с каждым
-0:37 Число игр
-1:31 Сумма очков
-2:25 Границы суммы в футболе
-2:59 Мини-итог: круговые турниры
-3:37 Домашнее задание

@@ -1,1527 +1,0 @@
-Manim Community v0.19.0
-
-Animation 0: FadeIn(Text('Олимпиада: Неравенства · 1/3')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Олимпиада: Неравенства · 1/3')), etc.:  50%|█████     | 12/24 [00:00<00:00, 115.15it/s]Animation 0: FadeIn(Text('Олимпиада: Неравенства · 1/3')), etc.: 100%|██████████| 24/24 [00:00<00:00, 109.80it/s]                                                                                                                 [12/03/26 14:09:34] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             39308149_538235154_2231324                         
-                             57.mp4'                                            
-[12/03/26 14:09:35] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_647121949_29408474                         
-                             83.mp4'                                            
-Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 110.56it/s]                                                                                                                   INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_3810161313_1101682                         
-                             277.mp4'                                           
-Animation 3: FadeIn(Text('Олимпиада: Неравенства · 1/3 · Неравенство о средних')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Олимпиада: Неравенства · 1/3 · Неравенство о средних')), etc.:  21%|██        | 5/24 [00:00<00:00, 48.31it/s]Animation 3: FadeIn(Text('Олимпиада: Неравенства · 1/3 · Неравенство о средних')), etc.:  42%|████▏     | 10/24 [00:00<00:00, 45.86it/s]Animation 3: FadeIn(Text('Олимпиада: Неравенства · 1/3 · Неравенство о средних')), etc.:  62%|██████▎   | 15/24 [00:00<00:00, 44.34it/s]Animation 3: FadeIn(Text('Олимпиада: Неравенства · 1/3 · Неравенство о средних')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 43.29it/s]                                                                                                                                        [12/03/26 14:09:36] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_3975678086_1666280                         
-                             314.mp4'                                           
-Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:09:37] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_3426416041_1628574                         
-                             187.mp4'                                           
-                    INFO     Writing 2(a+b)=20,\quad     tex_file_writing.py:111
-                             ab\to\max to                                       
-                             media/Tex/a72db92ab2d4793c.                        
-                             tex                                                
-Animation 5: Write(MathTex('2(a+b)=20,\\quad ab\\to\\max')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('2(a+b)=20,\\quad ab\\to\\max')):  44%|████▍     | 8/18 [00:00<00:00, 79.77it/s]Animation 5: Write(MathTex('2(a+b)=20,\\quad ab\\to\\max')):  89%|████████▉ | 16/18 [00:00<00:00, 77.00it/s]                                                                                                                                INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_1234555242_3850648                         
-                             076.mp4'                                           
-[12/03/26 14:09:38] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_2812093580_1510434                         
-                             452.mp4'                                           
-Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 84.44it/s]Animation 7: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 76.61it/s]                                                                                      [12/03/26 14:09:39] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_1933794806_2850567                         
-                             203.mp4'                                           
-                    INFO     Writing 9 to                tex_file_writing.py:111
-                             media/Tex/d994363fa45e89a1.                        
-                             tex                                                
-Animation 8: FadeIn(VGroup of 5 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 8: FadeIn(VGroup of 5 submobjects):  50%|█████     | 9/18 [00:00<00:00, 85.76it/s]Animation 8: FadeIn(VGroup of 5 submobjects): 100%|██████████| 18/18 [00:00<00:00, 85.08it/s]                                                                                             [12/03/26 14:09:40] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_863645196_88441445                         
-                             0.mp4'                                             
-                    INFO     Writing 9\cdot1=9 to        tex_file_writing.py:111
-                             media/Tex/7c6f2376d36bda5f.                        
-                             tex                                                
-Animation 9: Write(MathTex('9\\cdot1=9')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('9\\cdot1=9')):  50%|█████     | 9/18 [00:00<00:00, 83.90it/s]Animation 9: Write(MathTex('9\\cdot1=9')): 100%|██████████| 18/18 [00:00<00:00, 82.91it/s]                                                                                          [12/03/26 14:09:41] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_1428157524_1133111                         
-                             526.mp4'                                           
-                    INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_3164428118_1244974                         
-                             323.mp4'                                           
-Animation 11: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 77.83it/s]                                                                                  [12/03/26 14:09:42] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_3942523037_3525186                         
-                             163.mp4'                                           
-Animation 12: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 12: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 84.93it/s]Animation 12: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 76.93it/s]                                                                                       [12/03/26 14:09:43] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_4228529491_2020852                         
-                             594.mp4'                                           
-Animation 13: FadeOut(VGroup of 5 submobjects), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: FadeOut(VGroup of 5 submobjects), etc.:  58%|█████▊    | 7/12 [00:00<00:00, 69.44it/s]                                                                                                                        INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_1006862010_2396355                         
-                             875.mp4'                                           
-                    INFO     Writing 25 to               tex_file_writing.py:111
-                             media/Tex/72ccab385e7852ab.                        
-                             tex                                                
-Animation 14: FadeIn(VGroup of 5 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: FadeIn(VGroup of 5 submobjects):  50%|█████     | 9/18 [00:00<00:00, 86.15it/s]Animation 14: FadeIn(VGroup of 5 submobjects): 100%|██████████| 18/18 [00:00<00:00, 81.11it/s]                                                                                              [12/03/26 14:09:44] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_1283964590_1964518                         
-                             689.mp4'                                           
-[12/03/26 14:09:45] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_3169027025_2171220                         
-                             600.mp4'                                           
-Animation 16: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 16: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 73.50it/s]                                                                                  [12/03/26 14:09:46] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_3636573548_3705222                         
-                             306.mp4'                                           
-Animation 17: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 17: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 76.08it/s]Animation 17: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 71.76it/s]Animation 17: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 68.94it/s]                                                                                                                     INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_1391041951_1500258                         
-                             234.mp4'                                           
-[12/03/26 14:09:48] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_2239196164_1689209                         
-                             906.mp4'                                           
-Animation 19: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 38.25it/s]Animation 19: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 38.29it/s]Animation 19: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 37.82it/s]                                                                                     [12/03/26 14:09:49] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_1279342021_4258662                         
-                             989.mp4'                                           
-                    INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch1RU/17                         
-                             1096253_1415411562_3406308                         
-                             983.mp4'                                           
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/Oineq1Ch                         
-                             1RU.mp4'                                           
-                                                                                
-                    INFO     Rendered Oineq1Ch1RU                   scene.py:255
-                             Played 21 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Среднее арифметическое и геометрическое')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Среднее арифметическое и геометрическое')):  29%|██▉       | 7/24 [00:00<00:00, 63.64it/s]Animation 0: Write(Text('Среднее арифметическое и геометрическое')):  58%|█████▊    | 14/24 [00:00<00:00, 62.28it/s]Animation 0: Write(Text('Среднее арифметическое и геометрическое')):  88%|████████▊ | 21/24 [00:00<00:00, 60.19it/s]                                                                                                                    [12/03/26 14:09:51] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             39308149_3593313402_413367                         
-                             2602.mp4'                                          
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_3426416041_3773118                         
-                             066.mp4'                                           
-[12/03/26 14:09:52] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_3748717750_6162754                         
-                             92.mp4'                                            
-                    INFO     Writing                     tex_file_writing.py:111
-                             \dfrac{a+b}{2}\ge\sqrt{ab}                         
-                             to                                                 
-                             media/Tex/33ce3f77a6013913.                        
-                             tex                                                
-Animation 3: Write(MathTex('\\dfrac{a+b}{2}\\ge\\sqrt{ab}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('\\dfrac{a+b}{2}\\ge\\sqrt{ab}')):  50%|█████     | 9/18 [00:00<00:00, 83.66it/s]Animation 3: Write(MathTex('\\dfrac{a+b}{2}\\ge\\sqrt{ab}')): 100%|██████████| 18/18 [00:00<00:00, 81.63it/s]                                                                                                             [12/03/26 14:09:53] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_1386881301_9951467                         
-                             98.mp4'                                            
-[12/03/26 14:09:54] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_3899614943_3247842                         
-                             907.mp4'                                           
-                    INFO     Writing a+b-2\sqrt{ab}\ge0  tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/663c23535794c625.                        
-                             tex                                                
-Animation 5: Write(MathTex('a+b-2\\sqrt{ab}\\ge0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('a+b-2\\sqrt{ab}\\ge0')):  50%|█████     | 9/18 [00:00<00:00, 82.40it/s]Animation 5: Write(MathTex('a+b-2\\sqrt{ab}\\ge0')): 100%|██████████| 18/18 [00:00<00:00, 80.19it/s]                                                                                                    [12/03/26 14:09:55] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_1346157876_1296453                         
-                             538.mp4'                                           
-[12/03/26 14:09:56] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_3364593434_4242803                         
-                             970.mp4'                                           
-                    INFO     Writing (\sqrt a-\sqrt      tex_file_writing.py:111
-                             b)^2\ge0\ \ \checkmark to                          
-                             media/Tex/921826cccfca2ea4.                        
-                             tex                                                
-Animation 7: Write(MathTex('(\\sqrt a-\\sqrt b)^2\\ge0\\ \\ \\checkmark')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('(\\sqrt a-\\sqrt b)^2\\ge0\\ \\ \\checkmark')):  50%|█████     | 9/18 [00:00<00:00, 83.32it/s]Animation 7: Write(MathTex('(\\sqrt a-\\sqrt b)^2\\ge0\\ \\ \\checkmark')): 100%|██████████| 18/18 [00:00<00:00, 79.28it/s]                                                                                                                           [12/03/26 14:09:57] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_156470851_13517987                         
-                             40.mp4'                                            
-[12/03/26 14:09:58] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_590222328_33336645                         
-                             94.mp4'                                            
-                    INFO     Writing =\ \Leftrightarrow\ tex_file_writing.py:111
-                             a=b to                                             
-                             media/Tex/b516098a7662bfef.                        
-                             tex                                                
-Animation 9: Write(MathTex('=\\ \\Leftrightarrow\\ a=b')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('=\\ \\Leftrightarrow\\ a=b')):  50%|█████     | 9/18 [00:00<00:00, 86.37it/s]Animation 9: Write(MathTex('=\\ \\Leftrightarrow\\ a=b')): 100%|██████████| 18/18 [00:00<00:00, 84.69it/s]                                                                                                          [12/03/26 14:09:59] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_146882679_39382977                         
-                             33.mp4'                                            
-[12/03/26 14:10:00] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_955322536_35610890                         
-                             61.mp4'                                            
-Animation 11: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 47.56it/s]Animation 11: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 57.85it/s]                                                                                     [12/03/26 14:10:01] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_3667489955_4067336                         
-                             823.mp4'                                           
-                    INFO     Writing a=4,\ b=9 to        tex_file_writing.py:111
-                             media/Tex/47491f715df0afd1.                        
-                             tex                                                
-Animation 12: Write(MathTex('a=4,\\ b=9')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('a=4,\\ b=9')):  50%|█████     | 9/18 [00:00<00:00, 84.64it/s]Animation 12: Write(MathTex('a=4,\\ b=9')): 100%|██████████| 18/18 [00:00<00:00, 82.72it/s]                                                                                           [12/03/26 14:10:02] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_2653582436_1435095                         
-                             958.mp4'                                           
-Animation 13: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 89.56it/s]                                                                                                       INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_554549594_35173947                         
-                             35.mp4'                                            
-[12/03/26 14:10:03] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_3989202034_3613088                         
-                             282.mp4'                                           
-Animation 15: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: FadeIn(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 73.76it/s]                                                                                            [12/03/26 14:10:04] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_3814355016_1981347                         
-                             11.mp4'                                            
-[12/03/26 14:10:05] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_3877907558_1011826                         
-                             283.mp4'                                           
-Animation 17: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 17: FadeOut(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 73.31it/s]                                                                                                                 INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_2552217848_3263327                         
-                             943.mp4'                                           
-                    INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_622233536_33049081                         
-                             22.mp4'                                            
-                    INFO     Writing                     tex_file_writing.py:111
-                             \dfrac{13}{2}=6{,}5\ \ge\                          
-                             \sqrt{36}=6 to                                     
-                             media/Tex/59fc070d424c33ae.                        
-                             tex                                                
-Animation 19: Write(MathTex('\\dfrac{13}{2}=6{,}5\\ \\ge\\ \\sqrt{36}=6')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 19: Write(MathTex('\\dfrac{13}{2}=6{,}5\\ \\ge\\ \\sqrt{36}=6')):  50%|█████     | 9/18 [00:00<00:00, 81.26it/s]Animation 19: Write(MathTex('\\dfrac{13}{2}=6{,}5\\ \\ge\\ \\sqrt{36}=6')): 100%|██████████| 18/18 [00:00<00:00, 78.00it/s]                                                                                                                           [12/03/26 14:10:06] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_1285910497_9181262                         
-                             86.mp4'                                            
-Animation 20: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 20: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 89.79it/s]                                                                                   [12/03/26 14:10:07] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_2688822780_1154074                         
-                             853.mp4'                                           
-[12/03/26 14:10:08] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_1694426835_3802614                         
-                             311.mp4'                                           
-Animation 22: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 22: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 78.71it/s]Animation 22: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 74.22it/s]Animation 22: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 68.82it/s]                                                                                                 [12/03/26 14:10:09] INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_4214094554_1650136                         
-                             682.mp4'                                           
-[12/03/26 14:10:11] INFO     Animation 23 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_1638347603_2106182                         
-                             851.mp4'                                           
-Animation 24: FadeOut(MathTex('a=4,\\ b=9')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 24: FadeOut(MathTex('a=4,\\ b=9')), etc.:  40%|████      | 6/15 [00:00<00:00, 58.43it/s]Animation 24: FadeOut(MathTex('a=4,\\ b=9')), etc.:  80%|████████  | 12/15 [00:00<00:00, 59.24it/s]                                                                                                   [12/03/26 14:10:12] INFO     Animation 24 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_2647039357_2793560                         
-                             384.mp4'                                           
-                    INFO     Animation 25 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch2RU/17                         
-                             1096253_3003979340_1601695                         
-                             654.mp4'                                           
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/Oineq1Ch                         
-                             2RU.mp4'                                           
-                                                                                
-                    INFO     Rendered Oineq1Ch2RU                   scene.py:255
-                             Played 26 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Картинка: полуокружность')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Картинка: полуокружность')):  29%|██▉       | 7/24 [00:00<00:00, 68.86it/s]Animation 0: Write(Text('Картинка: полуокружность')):  58%|█████▊    | 14/24 [00:00<00:00, 69.27it/s]Animation 0: Write(Text('Картинка: полуокружность')):  88%|████████▊ | 21/24 [00:00<00:00, 67.66it/s]                                                                                                     [12/03/26 14:10:13] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             39308149_3980772657_413367                         
-                             2602.mp4'                                          
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 88.99it/s]                                                                                                           [12/03/26 14:10:14] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_3426416041_2241941                         
-                             610.mp4'                                           
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_1545338636_2217814                         
-                             474.mp4'                                           
-Animation 3: FadeIn(VGroup of 28 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: FadeIn(VGroup of 28 submobjects):  50%|█████     | 9/18 [00:00<00:00, 82.53it/s]Animation 3: FadeIn(VGroup of 28 submobjects): 100%|██████████| 18/18 [00:00<00:00, 81.40it/s]                                                                                              [12/03/26 14:10:15] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_1307644358_2293985                         
-                             401.mp4'                                           
-[12/03/26 14:10:16] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_3228542261_2387171                         
-                             815.mp4'                                           
-Animation 5: FadeOut(VGroup of 28 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 5: FadeOut(VGroup of 28 submobjects):  75%|███████▌  | 9/12 [00:00<00:00, 82.92it/s]                                                                                                                  INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_1426454198_1432631                         
-                             866.mp4'                                           
-Animation 6: FadeIn(VGroup of 29 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 6: FadeIn(VGroup of 29 submobjects):  50%|█████     | 9/18 [00:00<00:00, 81.10it/s]Animation 6: FadeIn(VGroup of 29 submobjects): 100%|██████████| 18/18 [00:00<00:00, 75.70it/s]                                                                                              [12/03/26 14:10:17] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_3303767827_2026166                         
-                             204.mp4'                                           
-                    INFO     Writing R=\dfrac{a+b}{2} to tex_file_writing.py:111
-                             media/Tex/7f2c5ef2df52c852.                        
-                             tex                                                
-Animation 7: Write(MathTex('R=\\dfrac{a+b}{2}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('R=\\dfrac{a+b}{2}')):  50%|█████     | 9/18 [00:00<00:00, 83.98it/s]Animation 7: Write(MathTex('R=\\dfrac{a+b}{2}')): 100%|██████████| 18/18 [00:00<00:00, 78.06it/s]                                                                                                                     INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_938882901_67397868                         
-                             4.mp4'                                             
-[12/03/26 14:10:18] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_2389097421_3856205                         
-                             03.mp4'                                            
-Animation 9: FadeOut(VGroup of 29 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: FadeOut(VGroup of 29 submobjects):  67%|██████▋   | 8/12 [00:00<00:00, 76.68it/s]                                                                                              [12/03/26 14:10:19] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_462910782_12700462                         
-                             84.mp4'                                            
-                    INFO     Writing a to                tex_file_writing.py:111
-                             media/Tex/8bb2a9c5ac9d5a80.                        
-                             tex                                                
-                    INFO     Writing b to                tex_file_writing.py:111
-                             media/Tex/54d4a631621012a2.                        
-                             tex                                                
-                    INFO     Writing \sqrt{ab} to        tex_file_writing.py:111
-                             media/Tex/ac66162a31db632c.                        
-                             tex                                                
-                    INFO     Writing \tfrac{a+b}{2} to   tex_file_writing.py:111
-                             media/Tex/5ff0c44ada395cad.                        
-                             tex                                                
-Animation 10: FadeIn(VGroup of 34 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 10: FadeIn(VGroup of 34 submobjects):  44%|████▍     | 8/18 [00:00<00:00, 73.16it/s]Animation 10: FadeIn(VGroup of 34 submobjects):  89%|████████▉ | 16/18 [00:00<00:00, 72.67it/s]                                                                                               [12/03/26 14:10:20] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_877816316_60784472                         
-                             2.mp4'                                             
-                    INFO     Writing h=\sqrt{ab} to      tex_file_writing.py:111
-                             media/Tex/13edf929e79cf262.                        
-                             tex                                                
-Animation 11: Write(MathTex('h=\\sqrt{ab}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('h=\\sqrt{ab}')):  50%|█████     | 9/18 [00:00<00:00, 85.01it/s]Animation 11: Write(MathTex('h=\\sqrt{ab}')): 100%|██████████| 18/18 [00:00<00:00, 83.16it/s]                                                                                             [12/03/26 14:10:21] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_2040884320_3614324                         
-                             553.mp4'                                           
-[12/03/26 14:10:23] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_3139067349_5218280                         
-                             09.mp4'                                            
-                    INFO     Writing h\le R to           tex_file_writing.py:111
-                             media/Tex/19f79a72fb3a26ff.                        
-                             tex                                                
-Animation 13: Write(MathTex('h\\le R')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('h\\le R')):  50%|█████     | 9/18 [00:00<00:00, 86.21it/s]Animation 13: Write(MathTex('h\\le R')): 100%|██████████| 18/18 [00:00<00:00, 83.44it/s]                                                                                                            INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_822749501_25470755                         
-                             33.mp4'                                            
-[12/03/26 14:10:25] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_2415007088_4067693                         
-                             580.mp4'                                           
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.87it/s]                                                                                                        INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_1858351854_3496295                         
-                             779.mp4'                                           
-[12/03/26 14:10:26] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_3815829903_1591877                         
-                             985.mp4'                                           
-Animation 17: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 17: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 74.91it/s]Animation 17: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 71.26it/s]Animation 17: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 67.77it/s]                                                                                                 [12/03/26 14:10:27] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_2394418797_3519097                         
-                             037.mp4'                                           
-[12/03/26 14:10:29] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_2390335943_9779220                         
-                             97.mp4'                                            
-Animation 19: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 51.24it/s]Animation 19: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 44.27it/s]                                                                                     [12/03/26 14:10:30] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_2195267756_3175511                         
-                             161.mp4'                                           
-                    INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch3RU/17                         
-                             1096253_3781235197_3095823                         
-                             070.mp4'                                           
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/Oineq1Ch                         
-                             3RU.mp4'                                           
-                                                                                
-                    INFO     Rendered Oineq1Ch3RU                   scene.py:255
-                             Played 21 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Применения')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Применения')):  33%|███▎      | 8/24 [00:00<00:00, 76.77it/s]Animation 0: Write(Text('Применения')):  71%|███████   | 17/24 [00:00<00:00, 79.10it/s]                                                                                       [12/03/26 14:10:32] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             39308149_3421063444_413367                         
-                             2602.mp4'                                          
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_3426416041_3161771                         
-                             590.mp4'                                           
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_1545338636_6490912                         
-                             03.mp4'                                            
-                    INFO     Writing                     tex_file_writing.py:111
-                             x+\dfrac1x\ge2\sqrt{x\cdot\                        
-                             frac1x}=2 to                                       
-                             media/Tex/f018fb03c230a935.                        
-                             tex                                                
-Animation 3: Write(MathTex('x+\\dfrac1x\\ge2\\sqrt{x\\cdot\\frac1x}=2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('x+\\dfrac1x\\ge2\\sqrt{x\\cdot\\frac1x}=2')):  50%|█████     | 9/18 [00:00<00:00, 79.32it/s]Animation 3: Write(MathTex('x+\\dfrac1x\\ge2\\sqrt{x\\cdot\\frac1x}=2')):  94%|█████████▍| 17/18 [00:00<00:00, 77.48it/s]                                                                                                                         [12/03/26 14:10:33] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_3682295251_3080933                         
-                             444.mp4'                                           
-[12/03/26 14:10:35] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_3208899483_1197167                         
-                             577.mp4'                                           
-                    INFO     Writing                     tex_file_writing.py:111
-                             ab\le\left(\dfrac{a+b}{2}\r                        
-                             ight)^2=25 to                                      
-                             media/Tex/b0dbc46c87389d18.                        
-                             tex                                                
-Animation 5: Write(MathTex('ab\\le\\left(\\dfrac{a+b}{2}\\right)^2=25')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('ab\\le\\left(\\dfrac{a+b}{2}\\right)^2=25')):  50%|█████     | 9/18 [00:00<00:00, 80.88it/s]Animation 5: Write(MathTex('ab\\le\\left(\\dfrac{a+b}{2}\\right)^2=25')): 100%|██████████| 18/18 [00:00<00:00, 78.11it/s]                                                                                                                                             INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_736654300_10569708                         
-                             80.mp4'                                            
-[12/03/26 14:10:37] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_2645015729_1588118                         
-                             52.mp4'                                            
-                    INFO     Writing a=b=5 to            tex_file_writing.py:111
-                             media/Tex/5f35e9db1566c9b5.                        
-                             tex                                                
-Animation 7: Write(MathTex('a=b=5')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('a=b=5')):  50%|█████     | 9/18 [00:00<00:00, 85.57it/s]Animation 7: Write(MathTex('a=b=5')): 100%|██████████| 18/18 [00:00<00:00, 83.06it/s]                                                                                     [12/03/26 14:10:38] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_3283676316_1840554                         
-                             443.mp4'                                           
-[12/03/26 14:10:39] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_627289890_28114313                         
-                             76.mp4'                                            
-                    INFO     Writing x=-1:\ \ -2\ge2\ ?  tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/586429a3ed3f5b43.                        
-                             tex                                                
-Animation 9: Write(MathTex('x=-1:\\ \\ -2\\ge2\\ ?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('x=-1:\\ \\ -2\\ge2\\ ?')):  50%|█████     | 9/18 [00:00<00:00, 81.39it/s]Animation 9: Write(MathTex('x=-1:\\ \\ -2\\ge2\\ ?')): 100%|██████████| 18/18 [00:00<00:00, 79.30it/s]                                                                                                      [12/03/26 14:10:40] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_226824804_39153572                         
-                             51.mp4'                                            
-Animation 10: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 10: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 84.68it/s]Animation 10: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 79.61it/s]                                                                                       [12/03/26 14:10:41] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_3925957717_2517697                         
-                             627.mp4'                                           
-[12/03/26 14:10:42] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_1436981793_3364032                         
-                             764.mp4'                                           
-Animation 12: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 12: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 77.27it/s]                                                                                  [12/03/26 14:10:43] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_2039349930_4787590                         
-                             54.mp4'                                            
-Animation 13: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 13: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 86.83it/s]Animation 13: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.96it/s]                                                                                                           INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_2176913821_1722350                         
-                             61.mp4'                                            
-Animation 14: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 14: Create(Cross of 2 submobjects), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 77.49it/s]                                                                                                  [12/03/26 14:10:44] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_2460521436_2285182                         
-                             889.mp4'                                           
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 88.56it/s]                                                                                                       INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_380261465_29976672                         
-                             27.mp4'                                            
-[12/03/26 14:10:45] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_3874184506_3013926                         
-                             019.mp4'                                           
-Animation 17: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 17: AnimationGroup(Group): 100%|██████████| 9/9 [00:00<00:00, 83.85it/s]                                                                                  [12/03/26 14:10:46] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_4286039167_3495823                         
-                             420.mp4'                                           
-Animation 18: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 18: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 79.52it/s]Animation 18: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 76.90it/s]Animation 18: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 73.86it/s]                                                                                                 [12/03/26 14:10:47] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_3743483512_2083985                         
-                             986.mp4'                                           
-[12/03/26 14:10:49] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_3385711441_3185270                         
-                             144.mp4'                                           
-Animation 20: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 20: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 53.51it/s]Animation 20: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 53.93it/s]                                                                                                         INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_2224282202_1452819                         
-                             468.mp4'                                           
-[12/03/26 14:10:50] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch4RU/17                         
-                             1096253_364298075_29634863                         
-                             1.mp4'                                             
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/Oineq1Ch                         
-                             4RU.mp4'                                           
-                                                                                
-                    INFO     Rendered Oineq1Ch4RU                   scene.py:255
-                             Played 22 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Мини-итог: неравенство о средних')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: неравенство о средних')):  29%|██▉       | 7/24 [00:00<00:00, 66.07it/s]Animation 0: Write(Text('Мини-итог: неравенство о средних')):  58%|█████▊    | 14/24 [00:00<00:00, 65.71it/s]Animation 0: Write(Text('Мини-итог: неравенство о средних')):  88%|████████▊ | 21/24 [00:00<00:00, 63.73it/s]                                                                                                             [12/03/26 14:10:51] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             39308149_2352958020_413367                         
-                             2602.mp4'                                          
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 89.61it/s]                                                                                                           [12/03/26 14:10:52] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_3426416041_6796507                         
-                             0.mp4'                                             
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_1545338636_2002943                         
-                             902.mp4'                                           
-Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  67%|██████▋   | 10/15 [00:00<00:00, 92.65it/s]                                                                                                  INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_2505968722_2091752                         
-                             100.mp4'                                           
-Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  50%|█████     | 9/18 [00:00<00:00, 81.25it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.: 100%|██████████| 18/18 [00:00<00:00, 79.11it/s]                                                                                             [12/03/26 14:10:53] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_3026356218_3381423                         
-                             370.mp4'                                           
-Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 79.37it/s]                                                                                            [12/03/26 14:10:54] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_1758921386_3465489                         
-                             640.mp4'                                           
-                    INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_351792034_34154649                         
-                             47.mp4'                                            
-Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 74.24it/s]                                                                                            [12/03/26 14:10:55] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_1211332516_1478972                         
-                             535.mp4'                                           
-                    INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_3510850404_5587916                         
-                             40.mp4'                                            
-Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 76.54it/s]                                                                                            [12/03/26 14:10:56] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_2382369426_2785306                         
-                             744.mp4'                                           
-[12/03/26 14:10:57] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_3962596169_2975929                         
-                             004.mp4'                                           
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 77.84it/s]                                                                                                                 INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_2263712607_3054812                         
-                             974.mp4'                                           
-[12/03/26 14:10:58] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_972741185_10352374                         
-                             54.mp4'                                            
-Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 105.13it/s]                                                                                                      [12/03/26 14:10:59] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_3652313007_2136552                         
-                             226.mp4'                                           
-                    INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_41947507_214683390                         
-                             .mp4'                                              
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 88.54it/s]                                                                                   [12/03/26 14:11:00] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_1858351854_1636350                         
-                             995.mp4'                                           
-[12/03/26 14:11:01] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_2336445374_1249247                         
-                             715.mp4'                                           
-Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 105.18it/s]                                                                                                                          INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_3652313007_3433407                         
-                             410.mp4'                                           
-[12/03/26 14:11:03] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_2483053162_3792402                         
-                             313.mp4'                                           
-Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 73.34it/s]                                                                                                                        INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_1487194806_3108520                         
-                             54.mp4'                                            
-[12/03/26 14:11:05] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_2644022846_1047885                         
-                             758.mp4'                                           
-Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 42.18it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 42.59it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.: 100%|██████████| 15/15 [00:00<00:00, 42.01it/s]                                                                                               [12/03/26 14:11:06] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_2453730030_5333991                         
-                             17.mp4'                                            
-                    INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch5RU/17                         
-                             1096253_497260072_27027584                         
-                             3.mp4'                                             
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/Oineq1Ch                         
-                             5RU.mp4'                                           
-                                                                                
-                    INFO     Rendered Oineq1Ch5RU                   scene.py:255
-                             Played 23 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  33%|███▎      | 8/24 [00:00<00:00, 74.88it/s]Animation 0: Write(Text('Домашнее задание')):  67%|██████▋   | 16/24 [00:00<00:00, 76.04it/s]Animation 0: Write(Text('Домашнее задание')): 100%|██████████| 24/24 [00:00<00:00, 74.44it/s]                                                                                             [12/03/26 14:11:08] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             39308149_2337827336_413367                         
-                             2602.mp4'                                          
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_3426416041_5517227                         
-                             93.mp4'                                            
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_1545338636_3345498                         
-                             369.mp4'                                           
-Animation 3: FadeIn(Text('1. Найди наименьшее значение x + 9/x при\nx > 0.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. Найди наименьшее значение x + 9/x при\nx > 0.')):  29%|██▉       | 7/24 [00:00<00:00, 62.28it/s]Animation 3: FadeIn(Text('1. Найди наименьшее значение x + 9/x при\nx > 0.')):  58%|█████▊    | 14/24 [00:00<00:00, 61.53it/s]Animation 3: FadeIn(Text('1. Найди наименьшее значение x + 9/x при\nx > 0.')):  88%|████████▊ | 21/24 [00:00<00:00, 58.70it/s]                                                                                                                              [12/03/26 14:11:09] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_3054103375_1773101                         
-                             799.mp4'                                           
-[12/03/26 14:11:10] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_2130033123_2857919                         
-                             92.mp4'                                            
-Animation 5: FadeIn(Text('2. Найди наибольшую площадь\nпрямоугольника с периметром 36.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. Найди наибольшую площадь\nпрямоугольника с периметром 36.')):  21%|██        | 5/24 [00:00<00:00, 47.98it/s]Animation 5: FadeIn(Text('2. Найди наибольшую площадь\nпрямоугольника с периметром 36.')):  46%|████▌     | 11/24 [00:00<00:00, 50.29it/s]Animation 5: FadeIn(Text('2. Найди наибольшую площадь\nпрямоугольника с периметром 36.')):  71%|███████   | 17/24 [00:00<00:00, 50.64it/s]Animation 5: FadeIn(Text('2. Найди наибольшую площадь\nпрямоугольника с периметром 36.')):  96%|█████████▌| 23/24 [00:00<00:00, 50.82it/s]                                                                                                                                          [12/03/26 14:11:11] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_3112950805_4271772                         
-                             884.mp4'                                           
-[12/03/26 14:11:12] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_1134446070_1182121                         
-                             096.mp4'                                           
-Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  33%|███▎      | 8/24 [00:00<00:00, 75.50it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  67%|██████▋   | 16/24 [00:00<00:00, 67.97it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  96%|█████████▌| 23/24 [00:00<00:00, 63.99it/s]                                                                                                        [12/03/26 14:11:13] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_1642816795_2862821                         
-                             485.mp4'                                           
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 86.60it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.26it/s]                                                                                      [12/03/26 14:11:14] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_1130552642_1515893                         
-                             028.mp4'                                           
-Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 88.84it/s]                                                                                  [12/03/26 14:11:15] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_2107394781_2039782                         
-                             786.mp4'                                           
-                    INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_167939412_27814841                         
-                             99.mp4'                                            
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  24%|██▍       | 5/21 [00:00<00:00, 47.52it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  48%|████▊     | 10/21 [00:00<00:00, 47.53it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  71%|███████▏  | 15/21 [00:00<00:00, 46.79it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  95%|█████████▌| 20/21 [00:00<00:00, 46.31it/s]                                                                                              [12/03/26 14:11:16] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_3203877486_1068995                         
-                             847.mp4'                                           
-[12/03/26 14:11:18] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_2011788243_7170800                         
-                             1.mp4'                                             
-Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 79.41it/s]                                                                                  [12/03/26 14:11:19] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_2620450562_1565621                         
-                             018.mp4'                                           
-Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  17%|█▋        | 7/42 [00:00<00:00, 66.47it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  33%|███▎      | 14/42 [00:00<00:00, 65.96it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  50%|█████     | 21/42 [00:00<00:00, 65.30it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  67%|██████▋   | 28/42 [00:00<00:00, 65.02it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  83%|████████▎ | 35/42 [00:00<00:00, 65.01it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.: 100%|██████████| 42/42 [00:00<00:00, 65.00it/s]                                                                                                              [12/03/26 14:11:20] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_1933585988_2203928                         
-                             877.mp4'                                           
-[12/03/26 14:11:21] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_1581538065_1905843                         
-                             293.mp4'                                           
-Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 25.53it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 24.95it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 25.01it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 24.97it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 24.99it/s]                                                                                     [12/03/26 14:11:22] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_1803819436_5857591                         
-                             36.mp4'                                            
-[12/03/26 14:11:23] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/partial_                         
-                             movie_files/Oineq1Ch6RU/17                         
-                             1096253_1437581473_3310072                         
-                             576.mp4'                                           
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_ineq_1_sredn                         
-                             ie/media/videos/ol_ineq_1_                         
-                             srednie_ru/720p30/Oineq1Ch                         
-                             6RU.mp4'                                           
-                                                                                
-                    INFO     Rendered Oineq1Ch6RU                   scene.py:255
-                             Played 18 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
-  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      58. 29.100 / 58. 29.100
-  libavcodec     60. 31.102 / 60. 31.102
-  libavformat    60. 16.100 / 60. 16.100
-  libavdevice    60.  3.100 / 60.  3.100
-  libavfilter     9. 12.100 /  9. 12.100
-  libswscale      7.  5.100 /  7.  5.100
-  libswresample   4. 12.100 /  4. 12.100
-  libpostproc    57.  3.100 / 57.  3.100
-[mov,mp4,m4a,3gp,3g2,mj2 @ 0x557e9c824740] Auto-inserting h264_mp4toannexb bitstream filter
-Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ol_ineq_1_srednie/final/ol_ineq_1_srednie_ru_list.txt':
-  Duration: N/A, start: 0.000000, bitrate: 160 kb/s
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 160 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ol_ineq_1_srednie/final/ol_ineq_1_srednie_ru.mp4':
-  Metadata:
-    encoder         : Lavf60.16.100
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 160 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Stream mapping:
-  Stream #0:0 -> #0:0 (copy)
-Press [q] to stop, [?] for help
-size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x557e9c824740] Auto-inserting h264_mp4toannexb bitstream filter
-    Last message repeated 4 times
-[out#0/mp4 @ 0x557e9c8aa9c0] video:4857kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.431008%
-size=    4975kB time=00:04:28.80 bitrate= 151.6kbits/s speed=4.82e+03x    
-=== Oineq1Ch1RU
-=== Oineq1Ch2RU
-=== Oineq1Ch3RU
-=== Oineq1Ch4RU
-=== Oineq1Ch5RU
-=== Oineq1Ch6RU
-Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ol_ineq_1_srednie/final/ol_ineq_1_srednie_ru.mp4  (4:29)
-0:00 Участок с периметром 20
-0:37 Среднее арифметическое и геометрическое
-1:39 Картинка: полуокружность
-2:29 Применения
-3:32 Мини-итог: неравенство о средних
-4:07 Домашнее задание

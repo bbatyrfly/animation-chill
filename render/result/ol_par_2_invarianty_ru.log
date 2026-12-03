@@ -1,1548 +1,0 @@
-Manim Community v0.19.0
-
-Animation 0: FadeIn(Text('Олимпиада: Чётность и инварианты · 2/3')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Олимпиада: Чётность и инварианты · 2/3')), etc.:  33%|███▎      | 8/24 [00:00<00:00, 72.01it/s]Animation 0: FadeIn(Text('Олимпиада: Чётность и инварианты · 2/3')), etc.:  71%|███████   | 17/24 [00:00<00:00, 80.30it/s]                                                                                                                          [12/03/26 14:16:32] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /1739308149_1998938060_223                         
-                             132457.mp4'                                        
-[12/03/26 14:16:33] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_647121949_27623                         
-                             17888.mp4'                                         
-Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  67%|██████▋   | 10/15 [00:00<00:00, 95.59it/s]                                                                                                                  INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_3205468803_1101                         
-                             682277.mp4'                                        
-Animation 3: FadeIn(Text('Олимпиада: Чётность и инварианты · 2/3 · Инварианты')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Олимпиада: Чётность и инварианты · 2/3 · Инварианты')), etc.:  17%|█▋        | 4/24 [00:00<00:00, 39.52it/s]Animation 3: FadeIn(Text('Олимпиада: Чётность и инварианты · 2/3 · Инварианты')), etc.:  33%|███▎      | 8/24 [00:00<00:00, 38.73it/s]Animation 3: FadeIn(Text('Олимпиада: Чётность и инварианты · 2/3 · Инварианты')), etc.:  50%|█████     | 12/24 [00:00<00:00, 37.33it/s]Animation 3: FadeIn(Text('Олимпиада: Чётность и инварианты · 2/3 · Инварианты')), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 36.95it/s]Animation 3: FadeIn(Text('Олимпиада: Чётность и инварианты · 2/3 · Инварианты')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 36.54it/s]Animation 3: FadeIn(Text('Олимпиада: Чётность и инварианты · 2/3 · Инварианты')), etc.: 100%|██████████| 24/24 [00:00<00:00, 36.19it/s]                                                                                                                                       [12/03/26 14:16:34] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_523827509_16662                         
-                             80314.mp4'                                         
-Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 77.84it/s]                                                                                                           [12/03/26 14:16:35] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_3426416041_4000                         
-                             46475.mp4'                                         
-                    INFO     Writing 1\ \ 2\ \ 3\ \ 4\ \ tex_file_writing.py:111
-                             5\ \ 6\ \ 7\ \ 8\ \ 9\ \ 10                        
-                             to                                                 
-                             media/Tex/c2624d8db8d2c2eb.                        
-                             tex                                                
-Animation 5: Write(MathTex('1\\ \\ 2\\ \\ 3\\ \\ 4\\ \\ 5\\ \\ 6\\ \\ 7\\ \\ 8\\ \\ 9\\ \\ 10')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('1\\ \\ 2\\ \\ 3\\ \\ 4\\ \\ 5\\ \\ 6\\ \\ 7\\ \\ 8\\ \\ 9\\ \\ 10')):  39%|███▉      | 7/18 [00:00<00:00, 69.63it/s]Animation 5: Write(MathTex('1\\ \\ 2\\ \\ 3\\ \\ 4\\ \\ 5\\ \\ 6\\ \\ 7\\ \\ 8\\ \\ 9\\ \\ 10')):  78%|███████▊  | 14/18 [00:00<00:00, 66.39it/s]                                                                                                                                                 [12/03/26 14:16:36] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_248168823_29849                         
-                             92182.mp4'                                         
-[12/03/26 14:16:38] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_4204512876_2321                         
-                             741233.mp4'                                        
-                    INFO     Writing a,\ b\ \to\ |a-b|   tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/a1ae9803f9c82681.                        
-                             tex                                                
-Animation 7: Write(MathTex('a,\\ b\\ \\to\\ |a-b|')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('a,\\ b\\ \\to\\ |a-b|')):  44%|████▍     | 8/18 [00:00<00:00, 67.80it/s]Animation 7: Write(MathTex('a,\\ b\\ \\to\\ |a-b|')):  83%|████████▎ | 15/18 [00:00<00:00, 66.38it/s]                                                                                                     [12/03/26 14:16:39] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_2005454020_1514                         
-                             051573.mp4'                                        
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 73.11it/s]Animation 8: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 66.61it/s]Animation 8: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 62.88it/s]                                                                                                          INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_56320676_109007                         
-                             742.mp4'                                           
-[12/03/26 14:16:41] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_1193803334_2316                         
-                             800118.mp4'                                        
-Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 62.36it/s]                                                                                  [12/03/26 14:16:42] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_1006166704_2906                         
-                             002423.mp4'                                        
-Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 70.52it/s]Animation 11: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 65.18it/s]Animation 11: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 62.32it/s]                                                                                       [12/03/26 14:16:43] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_1160397651_5903                         
-                             12475.mp4'                                         
-[12/03/26 14:16:44] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_605506836_99090                         
-                             3532.mp4'                                          
-Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 63.39it/s]                                                                                                      INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_2504202726_3379                         
-                             355874.mp4'                                        
-Animation 14: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 14: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 64.70it/s]Animation 14: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 60.88it/s]Animation 14: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 56.76it/s]Animation 14: Create(SurroundingRectangle), etc.: 100%|██████████| 27/27 [00:00<00:00, 54.44it/s]                                                                                                 [12/03/26 14:16:46] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_3014355481_3551                         
-                             337044.mp4'                                        
-[12/03/26 14:16:48] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_606321651_30097                         
-                             71445.mp4'                                         
-Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 31.35it/s]Animation 16: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 30.87it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 30.78it/s]                                                                                     [12/03/26 14:16:49] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_2658755056_2193                         
-                             459513.mp4'                                        
-[12/03/26 14:16:50] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch1RU                         
-                             /171096253_1415411562_7329                         
-                             0299.mp4'                                          
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/Opar                         
-                             2Ch1RU.mp4'                                        
-                                                                                
-                    INFO     Rendered Opar2Ch1RU                    scene.py:255
-                             Played 18 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Инвариант: чётность суммы')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Инвариант: чётность суммы')):  25%|██▌       | 6/24 [00:00<00:00, 58.31it/s]Animation 0: Write(Text('Инвариант: чётность суммы')):  50%|█████     | 12/24 [00:00<00:00, 58.08it/s]Animation 0: Write(Text('Инвариант: чётность суммы')):  75%|███████▌  | 18/24 [00:00<00:00, 57.22it/s]Animation 0: Write(Text('Инвариант: чётность суммы')): 100%|██████████| 24/24 [00:00<00:00, 56.49it/s]                                                                                                      [12/03/26 14:16:52] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /1739308149_3170778680_362                         
-                             4247583.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 78.08it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_3426416041_9819                         
-                             20278.mp4'                                         
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_3748717750_3117                         
-                             237570.mp4'                                        
-                    INFO     Writing a+b\ \to\ |a-b| to  tex_file_writing.py:111
-                             media/Tex/a1e4b12882e4e833.                        
-                             tex                                                
-Animation 3: Write(MathTex('a+b\\ \\to\\ |a-b|')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('a+b\\ \\to\\ |a-b|')):  44%|████▍     | 8/18 [00:00<00:00, 70.44it/s]Animation 3: Write(MathTex('a+b\\ \\to\\ |a-b|')):  89%|████████▉ | 16/18 [00:00<00:00, 69.10it/s]                                                                                                  [12/03/26 14:16:53] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_351392440_21603                         
-                             56906.mp4'                                         
-[12/03/26 14:16:55] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_1129425230_1518                         
-                             747782.mp4'                                        
-                    INFO     Writing (a+b)-(a-b)=2b to   tex_file_writing.py:111
-                             media/Tex/9df4358e4f742f71.                        
-                             tex                                                
-Animation 5: Write(MathTex('(a+b)-(a-b)=2b')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('(a+b)-(a-b)=2b')):  44%|████▍     | 8/18 [00:00<00:00, 69.87it/s]Animation 5: Write(MathTex('(a+b)-(a-b)=2b')):  83%|████████▎ | 15/18 [00:00<00:00, 67.00it/s]                                                                                              [12/03/26 14:16:56] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_991888004_30739                         
-                             0705.mp4'                                          
-[12/03/26 14:16:58] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_3815483639_3209                         
-                             079209.mp4'                                        
-Animation 7: FadeIn(Text('сумма — нечётна')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: FadeIn(Text('сумма — нечётна')):  39%|███▉      | 7/18 [00:00<00:00, 66.44it/s]Animation 7: FadeIn(Text('сумма — нечётна')):  78%|███████▊  | 14/18 [00:00<00:00, 65.79it/s]                                                                                             [12/03/26 14:16:59] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_320233942_19516                         
-                             93168.mp4'                                         
-Animation 8: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 8: CharacterMotion(MrsY of 8 submobjects):  75%|███████▌  | 9/12 [00:00<00:00, 89.15it/s]                                                                                                                       INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_3652313007_1906                         
-                             919493.mp4'                                        
-[12/03/26 14:17:01] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_2701224084_2905                         
-                             380189.mp4'                                        
-                    INFO     Writing 1+2+\dots+10=55 to  tex_file_writing.py:111
-                             media/Tex/e73148a9614e326a.                        
-                             tex                                                
-Animation 10: Write(MathTex('1+2+\\dots+10=55')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 10: Write(MathTex('1+2+\\dots+10=55')):  39%|███▉      | 7/18 [00:00<00:00, 69.89it/s]Animation 10: Write(MathTex('1+2+\\dots+10=55')):  78%|███████▊  | 14/18 [00:00<00:00, 68.58it/s]                                                                                                 [12/03/26 14:17:02] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_4045247983_2273                         
-                             298609.mp4'                                        
-[12/03/26 14:17:04] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_2726176297_2447                         
-                             519280.mp4'                                        
-                    INFO     Writing 55,\ \dots,\ x:\ \  tex_file_writing.py:111
-                             x\ne0 to                                           
-                             media/Tex/a1198ed26066535f.                        
-                             tex                                                
-Animation 12: Write(MathTex('55,\\ \\dots,\\ x:\\ \\ x\\ne0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('55,\\ \\dots,\\ x:\\ \\ x\\ne0')):  39%|███▉      | 7/18 [00:00<00:00, 68.98it/s]Animation 12: Write(MathTex('55,\\ \\dots,\\ x:\\ \\ x\\ne0')):  78%|███████▊  | 14/18 [00:00<00:00, 67.61it/s]                                                                                                               [12/03/26 14:17:05] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_2343330999_2934                         
-                             676549.mp4'                                        
-[12/03/26 14:17:07] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_3814516541_6840                         
-                             81031.mp4'                                         
-Animation 14: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 76.42it/s]                                                                                   [12/03/26 14:17:08] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_2148717065_2490                         
-                             695342.mp4'                                        
-[12/03/26 14:17:09] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_3374562037_2882                         
-                             330280.mp4'                                        
-Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 46.31it/s]Animation 16: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 46.10it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 45.66it/s]                                                                                     [12/03/26 14:17:10] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_3730756673_3387                         
-                             322044.mp4'                                        
-                    INFO     Writing 1,\ 2,\ 3:\quad a,\ tex_file_writing.py:111
-                             b\ \to\ a+b to                                     
-                             media/Tex/d902a75bb312f274.                        
-                             tex                                                
-Animation 17: Write(MathTex('1,\\ 2,\\ 3:\\quad a,\\ b\\ \\to\\ a+b')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 17: Write(MathTex('1,\\ 2,\\ 3:\\quad a,\\ b\\ \\to\\ a+b')):  39%|███▉      | 7/18 [00:00<00:00, 69.99it/s]Animation 17: Write(MathTex('1,\\ 2,\\ 3:\\quad a,\\ b\\ \\to\\ a+b')):  78%|███████▊  | 14/18 [00:00<00:00, 68.31it/s]                                                                                                                       [12/03/26 14:17:11] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_678191926_10476                         
-                             95146.mp4'                                         
-Animation 18: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 18: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 76.73it/s]                                                                                                       INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_3163133901_2239                         
-                             218578.mp4'                                        
-[12/03/26 14:17:13] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_4128722843_2568                         
-                             701061.mp4'                                        
-Animation 20: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 20: FadeIn(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 61.86it/s]                                                                                            [12/03/26 14:17:14] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_3814355016_7182                         
-                             08467.mp4'                                         
-[12/03/26 14:17:15] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_3877907558_2616                         
-                             676770.mp4'                                        
-Animation 22: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 22: FadeOut(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 62.02it/s]                                                                                                                 INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_2552217848_1823                         
-                             169585.mp4'                                        
-[12/03/26 14:17:16] INFO     Animation 23 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_1908402270_3312                         
-                             054398.mp4'                                        
-                    INFO     Writing 1+2+3=6 to          tex_file_writing.py:111
-                             media/Tex/f9547fb31d88857f.                        
-                             tex                                                
-Animation 24: Write(MathTex('1+2+3=6')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 24: Write(MathTex('1+2+3=6')):  44%|████▍     | 8/18 [00:00<00:00, 73.42it/s]Animation 24: Write(MathTex('1+2+3=6')):  89%|████████▉ | 16/18 [00:00<00:00, 70.59it/s]                                                                                        [12/03/26 14:17:17] INFO     Animation 24 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_2028166458_3956                         
-                             890855.mp4'                                        
-Animation 25: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 25: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 76.95it/s]                                                                                                       INFO     Animation 25 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_1890926968_7567                         
-                             93476.mp4'                                         
-[12/03/26 14:17:19] INFO     Animation 26 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_3047605988_2788                         
-                             255577.mp4'                                        
-Animation 27: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 27: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 67.26it/s]Animation 27: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 65.21it/s]Animation 27: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 62.18it/s]                                                                                                                     INFO     Animation 27 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_1102596921_1071                         
-                             971324.mp4'                                        
-[12/03/26 14:17:23] INFO     Animation 28 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_631434303_20263                         
-                             28486.mp4'                                         
-Animation 29: FadeOut(MathTex('1,\\ 2,\\ 3:\\quad a,\\ b\\ \\to\\ a+b')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 29: FadeOut(MathTex('1,\\ 2,\\ 3:\\quad a,\\ b\\ \\to\\ a+b')), etc.:  40%|████      | 6/15 [00:00<00:00, 52.34it/s]Animation 29: FadeOut(MathTex('1,\\ 2,\\ 3:\\quad a,\\ b\\ \\to\\ a+b')), etc.:  80%|████████  | 12/15 [00:00<00:00, 52.40it/s]                                                                                                                               [12/03/26 14:17:24] INFO     Animation 29 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_159606601_88600                         
-                             1618.mp4'                                          
-                    INFO     Animation 30 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch2RU                         
-                             /171096253_4056240568_1358                         
-                             782069.mp4'                                        
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/Opar                         
-                             2Ch2RU.mp4'                                        
-                                                                                
-                    INFO     Rendered Opar2Ch2RU                    scene.py:255
-                             Played 31 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Монеты')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Монеты')):  29%|██▉       | 7/24 [00:00<00:00, 66.89it/s]Animation 0: Write(Text('Монеты')):  58%|█████▊    | 14/24 [00:00<00:00, 67.40it/s]Animation 0: Write(Text('Монеты')):  88%|████████▊ | 21/24 [00:00<00:00, 66.48it/s]                                                                                   [12/03/26 14:17:26] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /1739308149_4030361120_362                         
-                             4247583.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 79.23it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_3426416041_4216                         
-                             983291.mp4'                                        
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_1545338636_2777                         
-                             849931.mp4'                                        
-                    INFO     Writing \bullet\ \bullet\   tex_file_writing.py:111
-                             \bullet\ \bullet\ \bullet\                         
-                             \ \to\ \ \circ\ \circ\                             
-                             \circ\ \circ\ \circ\,? to                          
-                             media/Tex/60d8b800e2fd7537.                        
-                             tex                                                
-Animation 3: Write(MathTex('\\bullet\\ \\bullet\\ \\bullet\\ \\bullet\\ \\bullet\\ \\ \\to\\ \\ \\circ\\ \\circ\\ \\circ\\ \\circ\\ \\circ\\,?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('\\bullet\\ \\bullet\\ \\bullet\\ \\bullet\\ \\bullet\\ \\ \\to\\ \\ \\circ\\ \\circ\\ \\circ\\ \\circ\\ \\circ\\,?')):  44%|████▍     | 8/18 [00:00<00:00, 72.92it/s]Animation 3: Write(MathTex('\\bullet\\ \\bullet\\ \\bullet\\ \\bullet\\ \\bullet\\ \\ \\to\\ \\ \\circ\\ \\circ\\ \\circ\\ \\circ\\ \\circ\\,?')):  89%|████████▉ | 16/18 [00:00<00:00, 62.24it/s]                                                                                                                                                                                                  [12/03/26 14:17:27] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_4239117801_1945                         
-                             038305.mp4'                                        
-[12/03/26 14:17:29] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_1978012418_3739                         
-                             592766.mp4'                                        
-Animation 5: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 72.32it/s]Animation 5: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 66.39it/s]Animation 5: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 63.46it/s]                                                                                                          INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_3792469434_1218                         
-                             754027.mp4'                                        
-[12/03/26 14:17:31] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_3591836499_3872                         
-                             686319.mp4'                                        
-Animation 7: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 7: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 63.36it/s]                                                                                                     INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_1799472504_6497                         
-                             05548.mp4'                                         
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 71.65it/s]Animation 8: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 65.79it/s]Animation 8: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 62.37it/s]                                                                                      [12/03/26 14:17:32] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_4251110152_1831                         
-                             435916.mp4'                                        
-[12/03/26 14:17:33] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_721404990_49610                         
-                             2277.mp4'                                          
-Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  67%|██████▋   | 6/9 [00:00<00:00, 42.16it/s]                                                                                  [12/03/26 14:17:34] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_793503491_22824                         
-                             78859.mp4'                                         
-Animation 11: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 11: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 79.51it/s]                                                                                                       INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_992055284_27844                         
-                             69940.mp4'                                         
-[12/03/26 14:17:35] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_1567652106_3523                         
-                             404.mp4'                                           
-                    INFO     Writing \Delta=-2,\quad     tex_file_writing.py:111
-                             +2,\quad 0 to                                      
-                             media/Tex/a389098f1e9fa237.                        
-                             tex                                                
-Animation 13: Write(MathTex('\\Delta=-2,\\quad +2,\\quad 0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('\\Delta=-2,\\quad +2,\\quad 0')):  44%|████▍     | 8/18 [00:00<00:00, 73.33it/s]Animation 13: Write(MathTex('\\Delta=-2,\\quad +2,\\quad 0')):  89%|████████▉ | 16/18 [00:00<00:00, 70.92it/s]                                                                                                              [12/03/26 14:17:36] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_998367862_26362                         
-                             24476.mp4'                                         
-[12/03/26 14:17:37] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_2413484476_3692                         
-                             207403.mp4'                                        
-                    INFO     Writing 5\ \to\ 3,\ 5,\ 1,\ tex_file_writing.py:111
-                             \dots to                                           
-                             media/Tex/0e2ed2c42c2fc751.                        
-                             tex                                                
-Animation 15: Write(MathTex('5\\ \\to\\ 3,\\ 5,\\ 1,\\ \\dots')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 15: Write(MathTex('5\\ \\to\\ 3,\\ 5,\\ 1,\\ \\dots')):  44%|████▍     | 8/18 [00:00<00:00, 70.23it/s]Animation 15: Write(MathTex('5\\ \\to\\ 3,\\ 5,\\ 1,\\ \\dots')):  89%|████████▉ | 16/18 [00:00<00:00, 58.04it/s]                                                                                                                 [12/03/26 14:17:38] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_954256796_30834                         
-                             62757.mp4'                                         
-[12/03/26 14:17:40] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_3122867920_4142                         
-                             789787.mp4'                                        
-                    INFO     Writing 0\ \notin\          tex_file_writing.py:111
-                             \{1,3,5\} to                                       
-                             media/Tex/5e59005cff01b17c.                        
-                             tex                                                
-Animation 17: Write(MathTex('0\\ \\notin\\ \\{1,3,5\\}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 17: Write(MathTex('0\\ \\notin\\ \\{1,3,5\\}')):  44%|████▍     | 8/18 [00:00<00:00, 71.36it/s]Animation 17: Write(MathTex('0\\ \\notin\\ \\{1,3,5\\}')):  89%|████████▉ | 16/18 [00:00<00:00, 68.74it/s]                                                                                                          [12/03/26 14:17:41] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_2971443133_2703                         
-                             253097.mp4'                                        
-[12/03/26 14:17:42] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_1551323376_1878                         
-                             931344.mp4'                                        
-                    INFO     Writing 6:\quad 3\cdot2=6   tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/3f19179e67833590.                        
-                             tex                                                
-Animation 19: Write(MathTex('6:\\quad 3\\cdot2=6')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 19: Write(MathTex('6:\\quad 3\\cdot2=6')):  44%|████▍     | 8/18 [00:00<00:00, 74.00it/s]Animation 19: Write(MathTex('6:\\quad 3\\cdot2=6')):  89%|████████▉ | 16/18 [00:00<00:00, 71.51it/s]                                                                                                    [12/03/26 14:17:43] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_3275198452_2739                         
-                             368187.mp4'                                        
-Animation 20: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 20: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 75.97it/s]                                                                                                       INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_1705713094_3459                         
-                             935576.mp4'                                        
-[12/03/26 14:17:44] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_3923214995_2152                         
-                             685410.mp4'                                        
-Animation 22: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 22: Create(SurroundingRectangle), etc.:  22%|██▏       | 6/27 [00:00<00:00, 53.82it/s]Animation 22: Create(SurroundingRectangle), etc.:  48%|████▊     | 13/27 [00:00<00:00, 57.27it/s]Animation 22: Create(SurroundingRectangle), etc.:  70%|███████   | 19/27 [00:00<00:00, 56.26it/s]Animation 22: Create(SurroundingRectangle), etc.:  93%|█████████▎| 25/27 [00:00<00:00, 55.04it/s]                                                                                                 [12/03/26 14:17:45] INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_3832246999_1473                         
-                             006339.mp4'                                        
-[12/03/26 14:17:48] INFO     Animation 23 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_151866696_27469                         
-                             34449.mp4'                                         
-Animation 24: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 24: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 40.99it/s]Animation 24: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 41.24it/s]Animation 24: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 40.66it/s]                                                                                     [12/03/26 14:17:49] INFO     Animation 24 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_1655757535_1577                         
-                             236538.mp4'                                        
-                    INFO     Animation 25 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch3RU                         
-                             /171096253_2596738522_3862                         
-                             135048.mp4'                                        
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/Opar                         
-                             2Ch3RU.mp4'                                        
-                                                                                
-                    INFO     Rendered Opar2Ch3RU                    scene.py:255
-                             Played 26 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Монотонная величина')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Монотонная величина')):  25%|██▌       | 6/24 [00:00<00:00, 59.78it/s]Animation 0: Write(Text('Монотонная величина')):  50%|█████     | 12/24 [00:00<00:00, 59.53it/s]Animation 0: Write(Text('Монотонная величина')):  75%|███████▌  | 18/24 [00:00<00:00, 58.17it/s]Animation 0: Write(Text('Монотонная величина')): 100%|██████████| 24/24 [00:00<00:00, 56.20it/s]                                                                                                [12/03/26 14:17:51] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /1739308149_1265972713_362                         
-                             4247583.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 78.19it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_3426416041_3653                         
-                             723351.mp4'                                        
-[12/03/26 14:17:52] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_1545338636_2413                         
-                             015425.mp4'                                        
-Animation 3: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 3: CharacterMotion(MrsY of 8 submobjects):  75%|███████▌  | 9/12 [00:00<00:00, 89.25it/s]                                                                                                                       INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_3652313007_2246                         
-                             227421.mp4'                                        
-[12/03/26 14:17:53] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_2792210486_2323                         
-                             248436.mp4'                                        
-                    INFO     Writing 3,\ 1,\ 2 to        tex_file_writing.py:111
-                             media/Tex/49409821c03953ac.                        
-                             tex                                                
-Animation 5: Write(MathTex('3,\\ 1,\\ 2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('3,\\ 1,\\ 2')):  44%|████▍     | 8/18 [00:00<00:00, 71.45it/s]Animation 5: Write(MathTex('3,\\ 1,\\ 2')):  89%|████████▉ | 16/18 [00:00<00:00, 70.91it/s]                                                                                           [12/03/26 14:17:54] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_3832127917_2847                         
-                             262677.mp4'                                        
-[12/03/26 14:17:56] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_197435497_21320                         
-                             03068.mp4'                                         
-                    INFO     Writing (3,1),\ (3,2):\ \ 2 tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/d77e978bc1569f6e.                        
-                             tex                                                
-Animation 7: Write(MathTex('(3,1),\\ (3,2):\\ \\ 2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('(3,1),\\ (3,2):\\ \\ 2')):  39%|███▉      | 7/18 [00:00<00:00, 69.66it/s]Animation 7: Write(MathTex('(3,1),\\ (3,2):\\ \\ 2')):  78%|███████▊  | 14/18 [00:00<00:00, 68.23it/s]                                                                                                      [12/03/26 14:17:57] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_2137007587_1303                         
-                             767985.mp4'                                        
-[12/03/26 14:17:59] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_2697524119_2138                         
-                             956859.mp4'                                        
-                    INFO     Writing                     tex_file_writing.py:111
-                             3,1,2\to1,3,2\to1,2,3:\ \                          
-                             2\to1\to0 to                                       
-                             media/Tex/954d46c2fa99576f.                        
-                             tex                                                
-Animation 9: Write(MathTex('3,1,2\\to1,3,2\\to1,2,3:\\ \\ 2\\to1\\to0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('3,1,2\\to1,3,2\\to1,2,3:\\ \\ 2\\to1\\to0')):  39%|███▉      | 7/18 [00:00<00:00, 66.59it/s]Animation 9: Write(MathTex('3,1,2\\to1,3,2\\to1,2,3:\\ \\ 2\\to1\\to0')):  78%|███████▊  | 14/18 [00:00<00:00, 53.18it/s]                                                                                                                         [12/03/26 14:18:00] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_3403726754_3559                         
-                             845947.mp4'                                        
-[12/03/26 14:18:02] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_1603526815_2592                         
-                             887799.mp4'                                        
-                    INFO     Writing N\ge0,\quad         tex_file_writing.py:111
-                             N\downarrow to                                     
-                             media/Tex/78324fb85684cc15.                        
-                             tex                                                
-Animation 11: Write(MathTex('N\\ge0,\\quad N\\downarrow')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('N\\ge0,\\quad N\\downarrow')):  44%|████▍     | 8/18 [00:00<00:00, 73.14it/s]Animation 11: Write(MathTex('N\\ge0,\\quad N\\downarrow')):  89%|████████▉ | 16/18 [00:00<00:00, 70.49it/s]                                                                                                           [12/03/26 14:18:03] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_2047432503_6899                         
-                             5729.mp4'                                          
-Animation 12: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 12: AnimationGroup(Group):  58%|█████▊    | 7/12 [00:00<00:00, 68.48it/s]                                                                                                       INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_1858351854_3770                         
-                             71213.mp4'                                         
-[12/03/26 14:18:05] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_1449390183_3395                         
-                             726627.mp4'                                        
-Animation 14: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 14: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 64.31it/s]Animation 14: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 61.03it/s]Animation 14: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 57.90it/s]Animation 14: Create(SurroundingRectangle), etc.: 100%|██████████| 27/27 [00:00<00:00, 56.16it/s]                                                                                                 [12/03/26 14:18:06] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_2315013060_3747                         
-                             247179.mp4'                                        
-[12/03/26 14:18:08] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_560775297_40153                         
-                             24638.mp4'                                         
-Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 41.92it/s]Animation 16: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 42.14it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 41.51it/s]                                                                                     [12/03/26 14:18:09] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_2677727243_9719                         
-                             2546.mp4'                                          
-[12/03/26 14:18:10] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch4RU                         
-                             /171096253_3781235197_2155                         
-                             573801.mp4'                                        
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/Opar                         
-                             2Ch4RU.mp4'                                        
-                                                                                
-                    INFO     Rendered Opar2Ch4RU                    scene.py:255
-                             Played 18 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Мини-итог: инварианты')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: инварианты')):  25%|██▌       | 6/24 [00:00<00:00, 59.76it/s]Animation 0: Write(Text('Мини-итог: инварианты')):  50%|█████     | 12/24 [00:00<00:00, 59.33it/s]Animation 0: Write(Text('Мини-итог: инварианты')):  75%|███████▌  | 18/24 [00:00<00:00, 58.23it/s]Animation 0: Write(Text('Мини-итог: инварианты')): 100%|██████████| 24/24 [00:00<00:00, 57.17it/s]                                                                                                  [12/03/26 14:18:11] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /1739308149_3795114614_362                         
-                             4247583.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 77.99it/s]                                                                                                           [12/03/26 14:18:12] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_3426416041_2065                         
-                             384869.mp4'                                        
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_1545338636_2354                         
-                             884469.mp4'                                        
-Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  60%|██████    | 9/15 [00:00<00:00, 80.87it/s]                                                                             [12/03/26 14:18:13] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_2505968722_2306                         
-                             588119.mp4'                                        
-Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  39%|███▉      | 7/18 [00:00<00:00, 69.76it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  78%|███████▊  | 14/18 [00:00<00:00, 64.46it/s]                                                                                                                 INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_2282647801_4226                         
-                             801471.mp4'                                        
-Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 57.08it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 57.36it/s]                                                                                             [12/03/26 14:18:14] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_2342024822_3840                         
-                             406206.mp4'                                        
-[12/03/26 14:18:15] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_3857059192_1611                         
-                             683892.mp4'                                        
-Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 53.90it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 54.12it/s]                                                                                             [12/03/26 14:18:16] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_395684522_32149                         
-                             97773.mp4'                                         
-[12/03/26 14:18:17] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_3430200576_2717                         
-                             179913.mp4'                                        
-Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 58.29it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  87%|████████▋ | 13/15 [00:00<00:00, 59.86it/s]                                                                                             [12/03/26 14:18:18] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_3340526188_4156                         
-                             237378.mp4'                                        
-[12/03/26 14:18:19] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_2388115759_3872                         
-                             369616.mp4'                                        
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 53.51it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 53.56it/s]                                                                                              [12/03/26 14:18:20] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_1154726137_2882                         
-                             093423.mp4'                                        
-[12/03/26 14:18:22] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_2145266908_2259                         
-                             900240.mp4'                                        
-Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  75%|███████▌  | 9/12 [00:00<00:00, 89.64it/s]                                                                                                    [12/03/26 14:18:23] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_3652313007_1795                         
-                             156291.mp4'                                        
-                    INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_1139136873_3450                         
-                             443032.mp4'                                        
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 77.61it/s]                                                                                   [12/03/26 14:18:24] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_1858351854_1996                         
-                             39157.mp4'                                         
-[12/03/26 14:18:25] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_2848386365_2249                         
-                             488501.mp4'                                        
-Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  75%|███████▌  | 9/12 [00:00<00:00, 87.61it/s]                                                                                                    [12/03/26 14:18:26] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_3652313007_1801                         
-                             523691.mp4'                                        
-[12/03/26 14:18:27] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_2301633372_1164                         
-                             461628.mp4'                                        
-Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  47%|████▋     | 7/15 [00:00<00:00, 60.66it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 60.71it/s]                                                                                                     [12/03/26 14:18:28] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_3745302725_3204                         
-                             054980.mp4'                                        
-[12/03/26 14:18:30] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_3346047005_3815                         
-                             700168.mp4'                                        
-Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  20%|██        | 3/15 [00:00<00:00, 25.92it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  40%|████      | 6/15 [00:00<00:00, 26.07it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  60%|██████    | 9/15 [00:00<00:00, 26.10it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 26.20it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.: 100%|██████████| 15/15 [00:00<00:00, 26.23it/s]                                                                                               [12/03/26 14:18:32] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_2242183630_1847                         
-                             41137.mp4'                                         
-                    INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch5RU                         
-                             /171096253_3048854723_3047                         
-                             833937.mp4'                                        
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/Opar                         
-                             2Ch5RU.mp4'                                        
-                                                                                
-                    INFO     Rendered Opar2Ch5RU                    scene.py:255
-                             Played 23 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  29%|██▉       | 7/24 [00:00<00:00, 61.87it/s]Animation 0: Write(Text('Домашнее задание')):  58%|█████▊    | 14/24 [00:00<00:00, 63.04it/s]Animation 0: Write(Text('Домашнее задание')):  88%|████████▊ | 21/24 [00:00<00:00, 61.02it/s]                                                                                             [12/03/26 14:18:34] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /1739308149_2337827336_362                         
-                             4247583.mp4'                                       
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 77.20it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_3426416041_6110                         
-                             50236.mp4'                                         
-[12/03/26 14:18:35] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_1545338636_3174                         
-                             082.mp4'                                           
-Animation 3: FadeIn(Text('1. На доске числа 1, 2, …, 20. За ход\nстираем a и b и пишем a + b − 1. Какое\nчисло останется в конце?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. На доске числа 1, 2, …, 20. За ход\nстираем a и b и пишем a + b − 1. Какое\nчисло останется в конце?')):  17%|█▋        | 4/24 [00:00<00:00, 38.67it/s]Animation 3: FadeIn(Text('1. На доске числа 1, 2, …, 20. За ход\nстираем a и b и пишем a + b − 1. Какое\nчисло останется в конце?')):  33%|███▎      | 8/24 [00:00<00:00, 38.21it/s]Animation 3: FadeIn(Text('1. На доске числа 1, 2, …, 20. За ход\nстираем a и b и пишем a + b − 1. Какое\nчисло останется в конце?')):  50%|█████     | 12/24 [00:00<00:00, 37.96it/s]Animation 3: FadeIn(Text('1. На доске числа 1, 2, …, 20. За ход\nстираем a и b и пишем a + b − 1. Какое\nчисло останется в конце?')):  67%|██████▋   | 16/24 [00:00<00:00, 37.47it/s]Animation 3: FadeIn(Text('1. На доске числа 1, 2, …, 20. За ход\nстираем a и b и пишем a + b − 1. Какое\nчисло останется в конце?')):  83%|████████▎ | 20/24 [00:00<00:00, 37.30it/s]Animation 3: FadeIn(Text('1. На доске числа 1, 2, …, 20. За ход\nстираем a и b и пишем a + b − 1. Какое\nчисло останется в конце?')): 100%|██████████| 24/24 [00:00<00:00, 37.16it/s]                                                                                                                                                                                     [12/03/26 14:18:36] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_4141239134_4396                         
-                             35969.mp4'                                         
-[12/03/26 14:18:39] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_2344351281_7676                         
-                             43323.mp4'                                         
-Animation 5: FadeIn(Text('2. 7 стаканов стоят вверх дном. За ход\nможно перевернуть любые 4. Можно ли\nпоставить все правильно?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. 7 стаканов стоят вверх дном. За ход\nможно перевернуть любые 4. Можно ли\nпоставить все правильно?')):  17%|█▋        | 4/24 [00:00<00:00, 34.76it/s]Animation 5: FadeIn(Text('2. 7 стаканов стоят вверх дном. За ход\nможно перевернуть любые 4. Можно ли\nпоставить все правильно?')):  33%|███▎      | 8/24 [00:00<00:00, 34.74it/s]Animation 5: FadeIn(Text('2. 7 стаканов стоят вверх дном. За ход\nможно перевернуть любые 4. Можно ли\nпоставить все правильно?')):  50%|█████     | 12/24 [00:00<00:00, 34.79it/s]Animation 5: FadeIn(Text('2. 7 стаканов стоят вверх дном. За ход\nможно перевернуть любые 4. Можно ли\nпоставить все правильно?')):  67%|██████▋   | 16/24 [00:00<00:00, 34.37it/s]Animation 5: FadeIn(Text('2. 7 стаканов стоят вверх дном. За ход\nможно перевернуть любые 4. Можно ли\nпоставить все правильно?')):  83%|████████▎ | 20/24 [00:00<00:00, 33.67it/s]Animation 5: FadeIn(Text('2. 7 стаканов стоят вверх дном. За ход\nможно перевернуть любые 4. Можно ли\nпоставить все правильно?')): 100%|██████████| 24/24 [00:00<00:00, 33.56it/s]                                                                                                                                                                                   [12/03/26 14:18:41] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_29157960_312240                         
-                             3251.mp4'                                          
-[12/03/26 14:18:43] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_1793185158_9519                         
-                             87568.mp4'                                         
-Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  29%|██▉       | 7/24 [00:00<00:00, 64.83it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  58%|█████▊    | 14/24 [00:00<00:00, 60.97it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  88%|████████▊ | 21/24 [00:00<00:00, 57.74it/s]                                                                                                        [12/03/26 14:18:44] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_1642816795_4019                         
-                             6438.mp4'                                          
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 74.80it/s]Animation 8: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 70.23it/s]Animation 8: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 64.92it/s]                                                                                      [12/03/26 14:18:45] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_1130552642_3295                         
-                             966582.mp4'                                        
-Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 77.36it/s]                                                                                  [12/03/26 14:18:46] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_2107394781_3074                         
-                             648394.mp4'                                        
-[12/03/26 14:18:47] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_3500848985_1612                         
-                             86345.mp4'                                         
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  24%|██▍       | 5/21 [00:00<00:00, 49.90it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  48%|████▊     | 10/21 [00:00<00:00, 48.13it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  71%|███████▏  | 15/21 [00:00<00:00, 46.22it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  95%|█████████▌| 20/21 [00:00<00:00, 45.46it/s]                                                                                              [12/03/26 14:18:49] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_92873291_233666                         
-                             6232.mp4'                                          
-[12/03/26 14:18:50] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_3544461973_3397                         
-                             238966.mp4'                                        
-Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  67%|██████▋   | 6/9 [00:00<00:00, 56.27it/s]                                                                                  [12/03/26 14:18:51] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_2620450562_2369                         
-                             24992.mp4'                                         
-Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  14%|█▍        | 6/42 [00:00<00:00, 58.51it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  29%|██▊       | 12/42 [00:00<00:00, 58.85it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  43%|████▎     | 18/42 [00:00<00:00, 58.67it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  57%|█████▋    | 24/42 [00:00<00:00, 59.00it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  71%|███████▏  | 30/42 [00:00<00:00, 59.31it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  86%|████████▌ | 36/42 [00:00<00:00, 59.13it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.: 100%|██████████| 42/42 [00:00<00:00, 58.75it/s]                                                                                                              [12/03/26 14:18:53] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_87252926_371032                         
-                             1359.mp4'                                          
-[12/03/26 14:18:54] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_3168187759_1697                         
-                             684356.mp4'                                        
-Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  13%|█▎        | 2/15 [00:00<00:00, 18.15it/s]Animation 16: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 17.99it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 17.99it/s]Animation 16: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 17.88it/s]Animation 16: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 17.85it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 17.81it/s]Animation 16: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 17.71it/s]                                                                                     [12/03/26 14:18:57] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_859069287_30593                         
-                             19069.mp4'                                         
-                    INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/part                         
-                             ial_movie_files/Opar2Ch6RU                         
-                             /171096253_331974381_35243                         
-                             05022.mp4'                                         
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_par_2_invari                         
-                             anty/media/videos/ol_par_2                         
-                             _invarianty_ru/720p30/Opar                         
-                             2Ch6RU.mp4'                                        
-                                                                                
-                    INFO     Rendered Opar2Ch6RU                    scene.py:255
-                             Played 18 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
-  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      58. 29.100 / 58. 29.100
-  libavcodec     60. 31.102 / 60. 31.102
-  libavformat    60. 16.100 / 60. 16.100
-  libavdevice    60.  3.100 / 60.  3.100
-  libavfilter     9. 12.100 /  9. 12.100
-  libswscale      7.  5.100 /  7.  5.100
-  libswresample   4. 12.100 /  4. 12.100
-  libpostproc    57.  3.100 / 57.  3.100
-[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55fca0bd8740] Auto-inserting h264_mp4toannexb bitstream filter
-Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ol_par_2_invarianty/final/ol_par_2_invarianty_ru_list.txt':
-  Duration: N/A, start: 0.000000, bitrate: 122 kb/s
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 122 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ol_par_2_invarianty/final/ol_par_2_invarianty_ru.mp4':
-  Metadata:
-    encoder         : Lavf60.16.100
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 122 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Stream mapping:
-  Stream #0:0 -> #0:0 (copy)
-Press [q] to stop, [?] for help
-size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x55fca0bd8740] Auto-inserting h264_mp4toannexb bitstream filter
-    Last message repeated 4 times
-[out#0/mp4 @ 0x55fca0c5e940] video:5314kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.879944%
-size=    5467kB time=00:05:48.80 bitrate= 128.4kbits/s speed=3.19e+03x    
-=== Opar2Ch1RU
-=== Opar2Ch2RU
-=== Opar2Ch3RU
-=== Opar2Ch4RU
-=== Opar2Ch5RU
-=== Opar2Ch6RU
-Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ol_par_2_invarianty/final/ol_par_2_invarianty_ru.mp4  (5:49)
-0:00 Модуль разности на доске
-0:47 Инвариант: чётность суммы
-2:25 Монеты
-3:32 Монотонная величина
-4:32 Мини-итог: инварианты
-5:14 Домашнее задание

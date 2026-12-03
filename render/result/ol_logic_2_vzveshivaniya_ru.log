@@ -1,1491 +1,0 @@
-Manim Community v0.19.0
-
-Animation 0: FadeIn(Text('Олимпиада: Логические задачи · 2/3')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Олимпиада: Логические задачи · 2/3')), etc.:  50%|█████     | 12/24 [00:00<00:00, 113.37it/s]Animation 0: FadeIn(Text('Олимпиада: Логические задачи · 2/3')), etc.: 100%|██████████| 24/24 [00:00<00:00, 106.61it/s]                                                                                                                       [12/03/26 14:15:52] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/1739308149_42                         
-                             48652845_223132457.mp4'                            
-[12/03/26 14:15:53] INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_174                         
-                             3292595_201693678.mp4'                             
-Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 117.93it/s]                                                                                                                   INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_548                         
-                             367462_1101682277.mp4'                             
-Animation 3: FadeIn(Text('Олимпиада: Логические задачи · 2/3 · Взвешивания')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Олимпиада: Логические задачи · 2/3 · Взвешивания')), etc.:  21%|██        | 5/24 [00:00<00:00, 48.50it/s]Animation 3: FadeIn(Text('Олимпиада: Логические задачи · 2/3 · Взвешивания')), etc.:  42%|████▏     | 10/24 [00:00<00:00, 48.46it/s]Animation 3: FadeIn(Text('Олимпиада: Логические задачи · 2/3 · Взвешивания')), etc.:  62%|██████▎   | 15/24 [00:00<00:00, 47.27it/s]Animation 3: FadeIn(Text('Олимпиада: Логические задачи · 2/3 · Взвешивания')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 45.74it/s]                                                                                                                                    [12/03/26 14:15:54] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_411                         
-                             8921583_1666280314.mp4'                            
-Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:15:55] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_342                         
-                             6416041_2252028654.mp4'                            
-Animation 5: FadeIn(VGroup of 9 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 9 submobjects):  56%|█████▌    | 10/18 [00:00<00:00, 90.74it/s]                                                                                                                 INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_358                         
-                             7903525_2798373085.mp4'                            
-                    INFO     Writing 100:\ \ 1\          tex_file_writing.py:111
-                             \downarrow to                                      
-                             media/Tex/4afd5723c4430469.                        
-                             tex                                                
-Animation 6: Write(MathTex('100:\\ \\ 1\\ \\downarrow')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 6: Write(MathTex('100:\\ \\ 1\\ \\downarrow')):  50%|█████     | 9/18 [00:00<00:00, 86.81it/s]Animation 6: Write(MathTex('100:\\ \\ 1\\ \\downarrow')): 100%|██████████| 18/18 [00:00<00:00, 85.28it/s]                                                                                                         [12/03/26 14:15:56] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_740                         
-                             800738_3719664981.mp4'                             
-[12/03/26 14:15:57] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_153                         
-                             5159675_2801033713.mp4'                            
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 86.23it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 79.70it/s]                                                                                      [12/03/26 14:15:58] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_956                         
-                             478645_2391808378.mp4'                             
-                    INFO     Writing                     tex_file_writing.py:111
-                             100\to50\to25\to\dots\ \                           
-                             (7) to                                             
-                             media/Tex/c377ac8507678fd8.                        
-                             tex                                                
-Animation 9: Write(MathTex('100\\to50\\to25\\to\\dots\\ \\ (7)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('100\\to50\\to25\\to\\dots\\ \\ (7)')):  44%|████▍     | 8/18 [00:00<00:00, 78.93it/s]Animation 9: Write(MathTex('100\\to50\\to25\\to\\dots\\ \\ (7)')):  89%|████████▉ | 16/18 [00:00<00:00, 76.94it/s]                                                                                                                  [12/03/26 14:15:59] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_621                         
-                             619474_980267283.mp4'                              
-[12/03/26 14:16:00] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_162                         
-                             5523715_190646811.mp4'                             
-Animation 11: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 74.68it/s]                                                                                                      INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_427                         
-                             9071505_1238471946.mp4'                            
-Animation 12: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 12: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 86.80it/s]Animation 12: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 79.04it/s]                                                                                       [12/03/26 14:16:01] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_958                         
-                             619562_1038583272.mp4'                             
-Animation 13: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 13: Create(Cross of 2 submobjects), etc.:  47%|████▋     | 7/15 [00:00<00:00, 67.68it/s]Animation 13: Create(Cross of 2 submobjects), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 68.17it/s]                                                                                                   [12/03/26 14:16:02] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_157                         
-                             5382470_18442433.mp4'                              
-[12/03/26 14:16:03] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_426                         
-                             3512329_2895902242.mp4'                            
-Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 75.85it/s]                                                                                                      INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_219                         
-                             5498769_3579018679.mp4'                            
-                    INFO     Writing <,\quad >,\quad =   tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/19c822808e619862.                        
-                             tex                                                
-Animation 16: Write(MathTex('<,\\quad >,\\quad =')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 16: Write(MathTex('<,\\quad >,\\quad =')):  50%|█████     | 9/18 [00:00<00:00, 87.83it/s]Animation 16: Write(MathTex('<,\\quad >,\\quad =')): 100%|██████████| 18/18 [00:00<00:00, 86.41it/s]                                                                                                    [12/03/26 14:16:04] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_788                         
-                             693700_2974174140.mp4'                             
-Animation 17: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 17: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 79.93it/s]Animation 17: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 76.23it/s]Animation 17: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 70.98it/s]                                                                                                 [12/03/26 14:16:05] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_281                         
-                             0864423_2959772753.mp4'                            
-[12/03/26 14:16:06] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_413                         
-                             9855237_3069480444.mp4'                            
-Animation 19: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 39.58it/s]Animation 19: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 40.29it/s]Animation 19: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 40.17it/s]                                                                                     [12/03/26 14:16:07] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_919                         
-                             906158_1529458230.mp4'                             
-                    INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch1RU/171096253_261                         
-                             4538479_589968491.mp4'                             
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-[12/03/26 14:16:08] INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/Ologic2Ch1RU.mp4'                            
-                                                                                
-                    INFO     Rendered Ologic2Ch1RU                  scene.py:255
-                             Played 21 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Три исхода весов')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Три исхода весов')):  33%|███▎      | 8/24 [00:00<00:00, 75.99it/s]Animation 0: Write(Text('Три исхода весов')):  67%|██████▋   | 16/24 [00:00<00:00, 74.78it/s]Animation 0: Write(Text('Три исхода весов')): 100%|██████████| 24/24 [00:00<00:00, 72.97it/s]                                                                                             [12/03/26 14:16:09] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/1739308149_14                         
-                             11248809_2938133736.mp4'                           
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_342                         
-                             6416041_1448559582.mp4'                            
-[12/03/26 14:16:10] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_154                         
-                             5338636_610991288.mp4'                             
-                    INFO     Writing 3 to                tex_file_writing.py:111
-                             media/Tex/8de07035cb22c903.                        
-                             tex                                                
-Animation 3: FadeIn(VGroup of 12 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: FadeIn(VGroup of 12 submobjects):  50%|█████     | 9/18 [00:00<00:00, 85.32it/s]Animation 3: FadeIn(VGroup of 12 submobjects): 100%|██████████| 18/18 [00:00<00:00, 84.07it/s]                                                                                                                  INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_219                         
-                             5102598_658979602.mp4'                             
-[12/03/26 14:16:11] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_182                         
-                             4346794_1537693883.mp4'                            
-                    INFO     Writing <,\ >,\ =\ \to\ 3   tex_file_writing.py:111
-                             to                                                 
-                             media/Tex/29e1f99651d5ecb8.                        
-                             tex                                                
-Animation 5: Write(MathTex('<,\\ >,\\ =\\ \\to\\ 3')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('<,\\ >,\\ =\\ \\to\\ 3')):  50%|█████     | 9/18 [00:00<00:00, 86.84it/s]Animation 5: Write(MathTex('<,\\ >,\\ =\\ \\to\\ 3')): 100%|██████████| 18/18 [00:00<00:00, 84.39it/s]                                                                                                      [12/03/26 14:16:12] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_956                         
-                             469024_4258895996.mp4'                             
-[12/03/26 14:16:13] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_944                         
-                             822671_3655792402.mp4'                             
-                    INFO     Writing 9\to3\to1 to        tex_file_writing.py:111
-                             media/Tex/5f04c9586773722a.                        
-                             tex                                                
-Animation 7: Write(MathTex('9\\to3\\to1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('9\\to3\\to1')):  50%|█████     | 9/18 [00:00<00:00, 86.53it/s]Animation 7: Write(MathTex('9\\to3\\to1')): 100%|██████████| 18/18 [00:00<00:00, 79.50it/s]                                                                                           [12/03/26 14:16:14] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_123                         
-                             4812614_4050347825.mp4'                            
-[12/03/26 14:16:16] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_405                         
-                             0391063_446534609.mp4'                             
-                    INFO     Writing 3^k\ \to\ k to      tex_file_writing.py:111
-                             media/Tex/617919e4c84eb656.                        
-                             tex                                                
-Animation 9: Write(MathTex('3^k\\ \\to\\ k')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('3^k\\ \\to\\ k')):  50%|█████     | 9/18 [00:00<00:00, 83.53it/s]Animation 9: Write(MathTex('3^k\\ \\to\\ k')): 100%|██████████| 18/18 [00:00<00:00, 82.79it/s]                                                                                                                  INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_623                         
-                             847117_1192586528.mp4'                             
-[12/03/26 14:16:18] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_348                         
-                             6710522_2069577710.mp4'                            
-Animation 11: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 72.26it/s]                                                                                                        INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_826                         
-                             739863_3803031511.mp4'                             
-                    INFO     Writing 81\ \to\ ? to       tex_file_writing.py:111
-                             media/Tex/48ff79126a08c106.                        
-                             tex                                                
-Animation 12: Write(MathTex('81\\ \\to\\ ?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('81\\ \\to\\ ?')):  50%|█████     | 9/18 [00:00<00:00, 88.71it/s]Animation 12: Write(MathTex('81\\ \\to\\ ?')): 100%|██████████| 18/18 [00:00<00:00, 85.94it/s]                                                                                              [12/03/26 14:16:19] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_129                         
-                             0289409_3956873178.mp4'                            
-Animation 13: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.91it/s]                                                                                                        INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_554                         
-                             549594_2534113607.mp4'                             
-[12/03/26 14:16:20] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_377                         
-                             9410206_790352843.mp4'                             
-Animation 15: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: FadeIn(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 73.34it/s]                                                                                                                INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_381                         
-                             4355016_133030892.mp4'                             
-[12/03/26 14:16:21] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_387                         
-                             7907558_1114154339.mp4'                            
-Animation 17: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 17: FadeOut(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 73.71it/s]                                                                                                                 INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_255                         
-                             2217848_1177637699.mp4'                            
-[12/03/26 14:16:22] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_283                         
-                             7756908_4075889419.mp4'                            
-                    INFO     Writing                     tex_file_writing.py:111
-                             81\to27\to9\to3\to1:\ \ 4                          
-                             to                                                 
-                             media/Tex/1a9120457560b1f4.                        
-                             tex                                                
-Animation 19: Write(MathTex('81\\to27\\to9\\to3\\to1:\\ \\ 4')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 19: Write(MathTex('81\\to27\\to9\\to3\\to1:\\ \\ 4')):  44%|████▍     | 8/18 [00:00<00:00, 79.04it/s]Animation 19: Write(MathTex('81\\to27\\to9\\to3\\to1:\\ \\ 4')):  89%|████████▉ | 16/18 [00:00<00:00, 77.69it/s]                                                                                                                                    INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_234                         
-                             1652217_2443618756.mp4'                            
-Animation 20: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 20: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.98it/s]                                                                                    [12/03/26 14:16:23] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_268                         
-                             8822780_3492911619.mp4'                            
-[12/03/26 14:16:24] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_390                         
-                             6107507_1961661167.mp4'                            
-Animation 22: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 22: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 77.21it/s]Animation 22: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 70.96it/s]Animation 22: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 67.89it/s]                                                                                                 [12/03/26 14:16:25] INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_174                         
-                             9706224_3588617648.mp4'                            
-[12/03/26 14:16:27] INFO     Animation 23 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_193                         
-                             7660972_2643119715.mp4'                            
-Animation 24: FadeOut(MathTex('81\\ \\to\\ ?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 24: FadeOut(MathTex('81\\ \\to\\ ?')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 43.60it/s]Animation 24: FadeOut(MathTex('81\\ \\to\\ ?')), etc.:  73%|███████▎  | 11/15 [00:00<00:00, 51.96it/s]                                                                                                                          INFO     Animation 24 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_513                         
-                             564649_225640592.mp4'                              
-[12/03/26 14:16:28] INFO     Animation 25 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch2RU/171096253_108                         
-                             5484672_2514994007.mp4'                            
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/Ologic2Ch2RU.mp4'                            
-                                                                                
-                    INFO     Rendered Ologic2Ch2RU                  scene.py:255
-                             Played 26 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Почему быстрее нельзя')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Почему быстрее нельзя')):  33%|███▎      | 8/24 [00:00<00:00, 73.43it/s]Animation 0: Write(Text('Почему быстрее нельзя')):  67%|██████▋   | 16/24 [00:00<00:00, 74.21it/s]Animation 0: Write(Text('Почему быстрее нельзя')): 100%|██████████| 24/24 [00:00<00:00, 73.13it/s]                                                                                                  [12/03/26 14:16:29] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/1739308149_24                         
-                             16874638_2938133736.mp4'                           
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 86.60it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_342                         
-                             6416041_2879501978.mp4'                            
-[12/03/26 14:16:30] INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_154                         
-                             5338636_3384241064.mp4'                            
-                    INFO     Writing N\le\ ? to          tex_file_writing.py:111
-                             media/Tex/161b1722f9d012c3.                        
-                             tex                                                
-Animation 3: Write(MathTex('N\\le\\ ?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('N\\le\\ ?')):  50%|█████     | 9/18 [00:00<00:00, 89.65it/s]Animation 3: Write(MathTex('N\\le\\ ?')): 100%|██████████| 18/18 [00:00<00:00, 87.98it/s]                                                                                                             INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_378                         
-                             6715333_775826340.mp4'                             
-[12/03/26 14:16:31] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_209                         
-                             489567_970610271.mp4'                              
-                    INFO     Writing k to                tex_file_writing.py:111
-                             media/Tex/0ec167d908ac84ec.                        
-                             tex                                                
-                    INFO     Writing 1 to                tex_file_writing.py:111
-                             media/Tex/6ecf9f51170c1a70.                        
-                             tex                                                
-[12/03/26 14:16:32] INFO     Writing 2 to                tex_file_writing.py:111
-                             media/Tex/2b7ffb3c38a5a6e0.                        
-                             tex                                                
-                    INFO     Writing 4 to                tex_file_writing.py:111
-                             media/Tex/31d3165490bf3404.                        
-                             tex                                                
-                    INFO     Writing 5 to                tex_file_writing.py:111
-                             media/Tex/5683d89f396abe50.                        
-                             tex                                                
-                    INFO     Writing 3^k to              tex_file_writing.py:111
-                             media/Tex/bcc4e294863948a2.                        
-                             tex                                                
-                    INFO     Writing 9 to                tex_file_writing.py:111
-                             media/Tex/d994363fa45e89a1.                        
-                             tex                                                
-[12/03/26 14:16:33] INFO     Writing 27 to               tex_file_writing.py:111
-                             media/Tex/add268530a87b549.                        
-                             tex                                                
-                    INFO     Writing 81 to               tex_file_writing.py:111
-                             media/Tex/93b3d76361b85de5.                        
-                             tex                                                
-                    INFO     Writing 243 to              tex_file_writing.py:111
-                             media/Tex/e1900deb3c32b461.                        
-                             tex                                                
-Animation 5: FadeIn(VGroup of 24 submobjects):   0%|          | 0/27 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 24 submobjects):  30%|██▉       | 8/27 [00:00<00:00, 72.44it/s]Animation 5: FadeIn(VGroup of 24 submobjects):  59%|█████▉    | 16/27 [00:00<00:00, 71.61it/s]Animation 5: FadeIn(VGroup of 24 submobjects):  89%|████████▉ | 24/27 [00:00<00:00, 70.75it/s]                                                                                              [12/03/26 14:16:34] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_181                         
-                             9780106_3395990768.mp4'                            
-[12/03/26 14:16:35] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_108                         
-                             3096236_685367080.mp4'                             
-                    INFO     Writing N\le3^k to          tex_file_writing.py:111
-                             media/Tex/f6bf52647483f4e4.                        
-                             tex                                                
-Animation 7: Write(MathTex('N\\le3^k')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('N\\le3^k')):  50%|█████     | 9/18 [00:00<00:00, 86.91it/s]Animation 7: Write(MathTex('N\\le3^k')): 100%|██████████| 18/18 [00:00<00:00, 79.96it/s]                                                                                        [12/03/26 14:16:36] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_302                         
-                             1391339_4014070317.mp4'                            
-[12/03/26 14:16:38] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_345                         
-                             4552901_47771164.mp4'                              
-                    INFO     Writing 81<100\le243\       tex_file_writing.py:111
-                             \Rightarrow\ k=5 to                                
-                             media/Tex/fff15eee2e220971.                        
-                             tex                                                
-Animation 9: Write(MathTex('81<100\\le243\\ \\Rightarrow\\ k=5')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('81<100\\le243\\ \\Rightarrow\\ k=5')):  50%|█████     | 9/18 [00:00<00:00, 82.22it/s]Animation 9: Write(MathTex('81<100\\le243\\ \\Rightarrow\\ k=5')): 100%|██████████| 18/18 [00:00<00:00, 78.92it/s]                                                                                                                                      INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_445                         
-                             098249_2780899343.mp4'                             
-[12/03/26 14:16:40] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_210                         
-                             0270369_3163536450.mp4'                            
-Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 83.41it/s]Animation 11: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 77.96it/s]                                                                                       [12/03/26 14:16:41] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_373                         
-                             2561985_286853361.mp4'                             
-[12/03/26 14:16:42] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_344                         
-                             0508582_1928148265.mp4'                            
-Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 75.63it/s]                                                                                  [12/03/26 14:16:43] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_162                         
-                             3309755_124839612.mp4'                             
-Animation 14: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 14: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 83.26it/s]Animation 14: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 76.36it/s]                                                                                                           INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_306                         
-                             293942_2210146729.mp4'                             
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.79it/s]                                                                                    [12/03/26 14:16:44] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_700                         
-                             20011_2021011794.mp4'                              
-[12/03/26 14:16:45] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_237                         
-                             3983020_64598877.mp4'                              
-Animation 17: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 17: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 72.13it/s]                                                                                  [12/03/26 14:16:46] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_400                         
-                             2127604_2240859730.mp4'                            
-Animation 18: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 18: Create(SurroundingRectangle), etc.:  33%|███▎      | 9/27 [00:00<00:00, 87.04it/s]Animation 18: Create(SurroundingRectangle), etc.:  67%|██████▋   | 18/27 [00:00<00:00, 84.38it/s]Animation 18: Create(SurroundingRectangle), etc.: 100%|██████████| 27/27 [00:00<00:00, 83.40it/s]                                                                                                 [12/03/26 14:16:47] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_169                         
-                             1641340_4120218953.mp4'                            
-[12/03/26 14:16:48] INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_109                         
-                             9125393_108844490.mp4'                             
-Animation 20: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 20: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 56.69it/s]Animation 20: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 57.33it/s]                                                                                     [12/03/26 14:16:49] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_307                         
-                             467003_1692909854.mp4'                             
-                    INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch3RU/171096253_300                         
-                             3979340_3201175612.mp4'                            
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/Ologic2Ch3RU.mp4'                            
-                                                                                
-                    INFO     Rendered Ologic2Ch3RU                  scene.py:255
-                             Played 22 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('100 = 34 + 33 + 33')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('100 = 34 + 33 + 33')):  33%|███▎      | 8/24 [00:00<00:00, 75.49it/s]Animation 0: Write(Text('100 = 34 + 33 + 33')):  67%|██████▋   | 16/24 [00:00<00:00, 76.23it/s]Animation 0: Write(Text('100 = 34 + 33 + 33')): 100%|██████████| 24/24 [00:00<00:00, 74.83it/s]                                                                                               [12/03/26 14:16:51] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/1739308149_40                         
-                             89683467_2938133736.mp4'                           
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_342                         
-                             6416041_885018234.mp4'                             
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_154                         
-                             5338636_2707900632.mp4'                            
-                    INFO     Writing 100=3\cdot33+1 to   tex_file_writing.py:111
-                             media/Tex/288555c864fb1c24.                        
-                             tex                                                
-Animation 3: Write(MathTex('100=3\\cdot33+1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('100=3\\cdot33+1')):  50%|█████     | 9/18 [00:00<00:00, 68.96it/s]Animation 3: Write(MathTex('100=3\\cdot33+1')): 100%|██████████| 18/18 [00:00<00:00, 75.23it/s]                                                                                               [12/03/26 14:16:52] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_192                         
-                             1559676_1582215524.mp4'                            
-[12/03/26 14:16:53] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_622                         
-                             765995_3755856193.mp4'                             
-                    INFO     Writing 33\ \ |\ \ 33\qquad tex_file_writing.py:111
-                             34 to                                              
-                             media/Tex/9d189989e8cb5775.                        
-                             tex                                                
-Animation 5: Write(MathTex('33\\ \\ |\\ \\ 33\\qquad 34')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('33\\ \\ |\\ \\ 33\\qquad 34')):  50%|█████     | 9/18 [00:00<00:00, 86.60it/s]Animation 5: Write(MathTex('33\\ \\ |\\ \\ 33\\qquad 34')): 100%|██████████| 18/18 [00:00<00:00, 84.07it/s]                                                                                                           [12/03/26 14:16:54] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_110                         
-                             7350450_1117546286.mp4'                            
-[12/03/26 14:16:56] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_185                         
-                             3944685_1510017833.mp4'                            
-                    INFO     Writing 34\le81,\quad       tex_file_writing.py:111
-                             33\le81 to                                         
-                             media/Tex/22af5416c1c31dfd.                        
-                             tex                                                
-Animation 7: Write(MathTex('34\\le81,\\quad 33\\le81')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('34\\le81,\\quad 33\\le81')):  50%|█████     | 9/18 [00:00<00:00, 83.53it/s]Animation 7: Write(MathTex('34\\le81,\\quad 33\\le81')): 100%|██████████| 18/18 [00:00<00:00, 80.79it/s]                                                                                                                            INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_123                         
-                             2000048_3516657475.mp4'                            
-[12/03/26 14:16:58] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_253                         
-                             8050837_2190247314.mp4'                            
-                    INFO     Writing                     tex_file_writing.py:111
-                             100\to34\to12\to4\to2\to1                          
-                             to                                                 
-                             media/Tex/2887e3ec7d1fa4e1.                        
-                             tex                                                
-Animation 9: Write(MathTex('100\\to34\\to12\\to4\\to2\\to1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('100\\to34\\to12\\to4\\to2\\to1')):  50%|█████     | 9/18 [00:00<00:00, 82.34it/s]Animation 9: Write(MathTex('100\\to34\\to12\\to4\\to2\\to1')): 100%|██████████| 18/18 [00:00<00:00, 79.17it/s]                                                                                                              [12/03/26 14:16:59] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_396                         
-                             0963802_3919534131.mp4'                            
-Animation 10: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.54it/s]                                                                                                        INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_185                         
-                             8351854_1383220303.mp4'                            
-[12/03/26 14:17:01] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_375                         
-                             7561689_440824349.mp4'                             
-Animation 12: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 12: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 79.30it/s]Animation 12: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 74.79it/s]Animation 12: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 72.15it/s]                                                                                                 [12/03/26 14:17:02] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_130                         
-                             3192814_945100634.mp4'                             
-[12/03/26 14:17:04] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_168                         
-                             6981094_1899452357.mp4'                            
-Animation 14: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 14: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 51.17it/s]Animation 14: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 51.27it/s]                                                                                     [12/03/26 14:17:05] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_394                         
-                             8196853_2229189764.mp4'                            
-                    INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch4RU/171096253_210                         
-                             3370250_2512581084.mp4'                            
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/Ologic2Ch4RU.mp4'                            
-                                                                                
-                    INFO     Rendered Ologic2Ch4RU                  scene.py:255
-                             Played 16 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Мини-итог: взвешивания')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: взвешивания')):  33%|███▎      | 8/24 [00:00<00:00, 72.13it/s]Animation 0: Write(Text('Мини-итог: взвешивания')):  67%|██████▋   | 16/24 [00:00<00:00, 71.60it/s]Animation 0: Write(Text('Мини-итог: взвешивания')): 100%|██████████| 24/24 [00:00<00:00, 69.90it/s]                                                                                                   [12/03/26 14:17:07] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/1739308149_40                         
-                             64216953_2938133736.mp4'                           
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_342                         
-                             6416041_2012749963.mp4'                            
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_154                         
-                             5338636_959177900.mp4'                             
-Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  67%|██████▋   | 10/15 [00:00<00:00, 95.63it/s]                                                                              [12/03/26 14:17:08] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_250                         
-                             5968722_289826946.mp4'                             
-Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  50%|█████     | 9/18 [00:00<00:00, 83.55it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.: 100%|██████████| 18/18 [00:00<00:00, 81.76it/s]                                                                                                                 INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_269                         
-                             4464515_1523961677.mp4'                            
-Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 76.09it/s]                                                                                            [12/03/26 14:17:09] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_232                         
-                             9123454_3848216507.mp4'                            
-                    INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_351                         
-                             792034_3292557683.mp4'                             
-Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 71.41it/s]                                                                                            [12/03/26 14:17:10] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_257                         
-                             9415225_1039809580.mp4'                            
-[12/03/26 14:17:11] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_409                         
-                             8102800_1050250596.mp4'                            
-Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  60%|██████    | 9/15 [00:00<00:00, 83.41it/s]                                                                                            [12/03/26 14:17:12] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_865                         
-                             146370_367118362.mp4'                              
-[12/03/26 14:17:13] INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_177                         
-                             700967_2694557222.mp4'                             
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 71.28it/s]                                                                                                                 INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_176                         
-                             1880029_1497071491.mp4'                            
-[12/03/26 14:17:15] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_100                         
-                             3428701_3708753668.mp4'                            
-Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 106.56it/s]                                                                                                                          INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_939                         
-                             10481_2175523325.mp4'                              
-[12/03/26 14:17:16] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_790                         
-                             988244_2645465636.mp4'                             
-Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 92.69it/s]                                                                                                        INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_185                         
-                             8351854_214436061.mp4'                             
-[12/03/26 14:17:17] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_297                         
-                             9836789_860419336.mp4'                             
-Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 107.08it/s]                                                                                                      [12/03/26 14:17:18] INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_939                         
-                             10481_4084102822.mp4'                              
-[12/03/26 14:17:19] INFO     Animation 18 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_272                         
-                             9439428_898228320.mp4'                             
-Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 74.61it/s]                                                                                                                        INFO     Animation 19 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_161                         
-                             6709318_1079866367.mp4'                            
-[12/03/26 14:17:21] INFO     Animation 20 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_252                         
-                             1262866_4252287236.mp4'                            
-Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 38.72it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 39.17it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 39.36it/s]                                                                                               [12/03/26 14:17:22] INFO     Animation 21 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_159                         
-                             8746018_1795534456.mp4'                            
-                    INFO     Animation 22 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch5RU/171096253_216                         
-                             2000620_874983228.mp4'                             
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/Ologic2Ch5RU.mp4'                            
-                                                                                
-                    INFO     Rendered Ologic2Ch5RU                  scene.py:255
-                             Played 23 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-Manim Community v0.19.0
-
-Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  33%|███▎      | 8/24 [00:00<00:00, 74.76it/s]Animation 0: Write(Text('Домашнее задание')):  67%|██████▋   | 16/24 [00:00<00:00, 74.13it/s]Animation 0: Write(Text('Домашнее задание')): 100%|██████████| 24/24 [00:00<00:00, 73.01it/s]                                                                                             [12/03/26 14:17:24] INFO     Animation 0 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/1739308149_40                         
-                             43305295_2938133736.mp4'                           
-Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_342                         
-                             6416041_1696517623.mp4'                            
-                    INFO     Animation 2 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_154                         
-                             5338636_1749898795.mp4'                            
-Animation 3: FadeIn(Text('1. Среди 80 монет одна легче. Какое\nнаименьшее число взвешиваний гарантирует\nеё найти?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. Среди 80 монет одна легче. Какое\nнаименьшее число взвешиваний гарантирует\nеё найти?')):  21%|██        | 5/24 [00:00<00:00, 45.57it/s]Animation 3: FadeIn(Text('1. Среди 80 монет одна легче. Какое\nнаименьшее число взвешиваний гарантирует\nеё найти?')):  42%|████▏     | 10/24 [00:00<00:00, 45.51it/s]Animation 3: FadeIn(Text('1. Среди 80 монет одна легче. Какое\nнаименьшее число взвешиваний гарантирует\nеё найти?')):  62%|██████▎   | 15/24 [00:00<00:00, 45.11it/s]Animation 3: FadeIn(Text('1. Среди 80 монет одна легче. Какое\nнаименьшее число взвешиваний гарантирует\nеё найти?')):  83%|████████▎ | 20/24 [00:00<00:00, 44.77it/s]                                                                                                                                                                      [12/03/26 14:17:25] INFO     Animation 3 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_154                         
-                             9718169_1536961631.mp4'                            
-[12/03/26 14:17:26] INFO     Animation 4 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_338                         
-                             9070969_1588711108.mp4'                            
-Animation 5: FadeIn(Text('2. А среди 2000 монет?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. А среди 2000 монет?')):  33%|███▎      | 8/24 [00:00<00:00, 73.39it/s]Animation 5: FadeIn(Text('2. А среди 2000 монет?')):  67%|██████▋   | 16/24 [00:00<00:00, 69.26it/s]Animation 5: FadeIn(Text('2. А среди 2000 монет?')):  96%|█████████▌| 23/24 [00:00<00:00, 67.98it/s]                                                                                                    [12/03/26 14:17:27] INFO     Animation 5 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_672                         
-                             850983_4012117335.mp4'                             
-[12/03/26 14:17:28] INFO     Animation 6 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_295                         
-                             0383029_162125588.mp4'                             
-Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  33%|███▎      | 8/24 [00:00<00:00, 76.68it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  67%|██████▋   | 16/24 [00:00<00:00, 72.77it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')): 100%|██████████| 24/24 [00:00<00:00, 69.60it/s]                                                                                                        [12/03/26 14:17:29] INFO     Animation 7 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_164                         
-                             2816795_3127991023.mp4'                            
-Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 89.29it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 83.00it/s]                                                                                      [12/03/26 14:17:30] INFO     Animation 8 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_113                         
-                             0552642_1934922245.mp4'                            
-Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.34it/s]                                                                                   [12/03/26 14:17:31] INFO     Animation 9 : Partial      scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_210                         
-                             7394781_3463537079.mp4'                            
-                    INFO     Animation 10 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_109                         
-                             0440390_3199682548.mp4'                            
-Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  29%|██▊       | 6/21 [00:00<00:00, 52.90it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  57%|█████▋    | 12/21 [00:00<00:00, 53.78it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  86%|████████▌ | 18/21 [00:00<00:00, 54.49it/s]                                                                                              [12/03/26 14:17:32] INFO     Animation 11 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_288                         
-                             7792284_976164936.mp4'                             
-[12/03/26 14:17:33] INFO     Animation 12 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_437                         
-                             339581_4139662883.mp4'                             
-Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group): 100%|██████████| 9/9 [00:00<00:00, 81.84it/s]                                                                                  [12/03/26 14:17:34] INFO     Animation 13 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_262                         
-                             0450562_4007877906.mp4'                            
-Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  19%|█▉        | 8/42 [00:00<00:00, 71.41it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  38%|███▊      | 16/42 [00:00<00:00, 72.46it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  57%|█████▋    | 24/42 [00:00<00:00, 72.83it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  76%|███████▌  | 32/42 [00:00<00:00, 72.86it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  95%|█████████▌| 40/42 [00:00<00:00, 73.07it/s]                                                                                                              [12/03/26 14:17:35] INFO     Animation 14 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_121                         
-                             0292307_471015513.mp4'                             
-[12/03/26 14:17:36] INFO     Animation 15 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_163                         
-                             3360525_1250891511.mp4'                            
-Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 27.70it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 27.87it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 27.94it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 27.97it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 27.70it/s]                                                                                     [12/03/26 14:17:38] INFO     Animation 16 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_286                         
-                             5628600_4073645557.mp4'                            
-                    INFO     Animation 17 : Partial     scene_file_writer.py:588
-                             movie file written in                              
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/partial_movie_files/                         
-                             Ologic2Ch6RU/171096253_143                         
-                             7581473_1055431640.mp4'                            
-                    INFO     Combining to Movie file.   scene_file_writer.py:739
-                    INFO                                scene_file_writer.py:886
-                             File ready at                                      
-                             '/home/runner/work/animati                         
-                             on-chill/animation-chill/r                         
-                             ender/nish/ol_logic_2_vzve                         
-                             shivaniya/media/videos/ol_                         
-                             logic_2_vzveshivaniya_ru/7                         
-                             20p30/Ologic2Ch6RU.mp4'                            
-                                                                                
-                    INFO     Rendered Ologic2Ch6RU                  scene.py:255
-                             Played 18 animations                               
-You are using manim version v0.19.0, but version v0.22.1 is available.
-You should consider upgrading via pip install -U manim
-ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
-  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      58. 29.100 / 58. 29.100
-  libavcodec     60. 31.102 / 60. 31.102
-  libavformat    60. 16.100 / 60. 16.100
-  libavdevice    60.  3.100 / 60.  3.100
-  libavfilter     9. 12.100 /  9. 12.100
-  libswscale      7.  5.100 /  7.  5.100
-  libswresample   4. 12.100 /  4. 12.100
-  libpostproc    57.  3.100 / 57.  3.100
-[mov,mp4,m4a,3gp,3g2,mj2 @ 0x563848552840] Auto-inserting h264_mp4toannexb bitstream filter
-Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ol_logic_2_vzveshivaniya/final/ol_logic_2_vzveshivaniya_ru_list.txt':
-  Duration: N/A, start: 0.000000, bitrate: 135 kb/s
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 135 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ol_logic_2_vzveshivaniya/final/ol_logic_2_vzveshivaniya_ru.mp4':
-  Metadata:
-    encoder         : Lavf60.16.100
-  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 135 kb/s, 30 fps, 30 tbr, 90k tbn
-    Metadata:
-      handler_name    : VideoHandler
-      vendor_id       : [0][0][0][0]
-Stream mapping:
-  Stream #0:0 -> #0:0 (copy)
-Press [q] to stop, [?] for help
-size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x563848552840] Auto-inserting h264_mp4toannexb bitstream filter
-    Last message repeated 4 times
-[out#0/mp4 @ 0x563848554740] video:4510kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.769417%
-size=    4635kB time=00:04:44.80 bitrate= 133.3kbits/s speed=4.91e+03x    
-=== Ologic2Ch1RU
-=== Ologic2Ch2RU
-=== Ologic2Ch3RU
-=== Ologic2Ch4RU
-=== Ologic2Ch5RU
-=== Ologic2Ch6RU
-Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ol_logic_2_vzveshivaniya/final/ol_logic_2_vzveshivaniya_ru.mp4  (4:45)
-0:00 100 монет, одна легче
-0:43 Три исхода весов
-1:45 Почему быстрее нельзя
-2:46 100 = 34 + 33 + 33
-3:44 Мини-итог: взвешивания
-4:23 Домашнее задание
