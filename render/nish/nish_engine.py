@@ -1,0 +1,623 @@
+"""
+Движок роликов курса НИШ (серии 02–10): глава = список действий по меткам озвучки.
+
+Модуль текстов ролика (sources/<key>_texts.py) задаёт:
+  NARR   {lang: {ch: текст с метками {b}}}
+  TX     {lang: {ключ: строка | список частей}}   части: "$tex" — формула, иначе текст
+  META   n, prefix, series {lang: {name, videos}}, scenario, answers
+  SCRIPT {ch: [(метка, [действие, ...]), ...]}      ch1…ch5 (ch1 — с заставкой)
+  HW     ([4 варианта ДЗ 1], [4 варианта ДЗ 2])     ch6 — типовая глава ДЗ
+
+Действия (кортежи), id — имя объекта на доске:
+  ("t", id, key[, opt])        текст из TX           ("raw", id, "строка"[, opt])   текст как есть
+  ("m", id, tex|[части][, opt])  формула             ("tm", id, key[, opt])          строка «текст+формула»
+  ("row", id, [элементы][, opt]) ряд: ("m",tex,c) ("t",key,c) ("raw",s,c) ("ok",) ("no",) ("gap",)
+  ("digits", id, "2 346"[, opt])  число по цифрам    ("dsum", id_src, total)         сумма цифр «стекает»
+  ("opts", id, [4 варианта], верная_буква[, opt])  варианты: "@key" — текст из TX, иначе формула/текст
+  ("lab", opts, i, tex[, c])  подпись под карточкой  ("elim", opts, i)  ("good", opts, i)
+  ("x", id)  ловушка: «Стоп!» + крест              ("cross", id)  крест без реплики
+  ("col", id, c[, части])  перекрасить              ("to", id, действие-без-id)  заменить объект
+  ("fade", id, ...)   ("clear",)   ("gap", h)   ("at", y)  курсор доски
+  ("say", "x"|"y", key)   ("unsay",)   ("emo", "x"|"y", эмоция|nod|shake|hop|wave)
+  ("pause",)   ("rule", key[, y])   ("sum", [ключи])  ("sumline", i)  ("shot",)   ("wait", сек)
+  Картинки: ("nl", id, a, b, шаг, [(x, tex, c)], opt)  числовая прямая
+            ("bars", id, [(числитель, знаменатель, c)], opt)  полоски долей
+            ("pies", id, [(числитель, знаменатель, c)], opt)  «пиццы»
+            ("plane", id, (x0,x1), (y0,y1), [(x, y, tex, c)], opt)  координатная плоскость
+            ("poly", id, [[x,y]...], {вершина: подпись}, [(i, j, tex)], opt)  фигура с подписями сторон
+            ("table", id, [шапка], [[ячейки]], opt)  ячейка "@key" — текст из TX
+            ("chart", id, [подписи], [значения], opt)  столбчатая диаграмма
+            ("grid", id, строки, столбцы, закрашено, c)  сетка клеток (проценты)
+  opt — словарь: size, c (цвет), y, x, w (ширина), gap, lead (подпись слева, ключ TX)
+Цвета: y жёлтый, g зелёный (верно), r красный (ошибка), o оранжевый, b голубой, p розовый, w белый, s серый.
+"""
+import math
+from fractions import Fraction
+
+import numpy as np
+from nish_div_common import *  # noqa: F401,F403
+from nish_div_common import make_scenes as _make_scenes
+
+PAL = {"y": YELLOW, "g": C_OK, "r": C_ERR, "o": C_COMP, "b": C_COMMON, "p": C_OUT, "w": WHITE,
+       "s": GREY_B, "t": C_TITLE, "pr": C_PRIME}
+TOP = 2.3          # верх доски
+BOTTOM = -3.75
+LOW = -2.75        # ниже — место рамки правила и «Нажми паузу» (y = -3.25)
+RULE_Y = -3.25
+
+
+def col(c):
+    if c is None:
+        return WHITE
+    return PAL.get(c, c)
+
+
+def _has_cyr(s):
+    return any("а" <= ch.lower() <= "я" or ch in "ёәғқңөұүһі" for ch in s)
+
+
+class EScene(NishScene):
+    SCRIPT = None
+    HW = None
+
+    # ---------------------------------------------------------------- запуск
+    def construct(self):
+        self.items, self.cur, self.stack = {}, TOP, []
+        self._sum = None
+        if self.CH == "ch6":
+            self.homework(*self.TXT.HW)
+            return
+        steps = self.TXT.SCRIPT[self.CH]
+        if self.CH == "ch1":
+            card = self.title_card()
+        else:
+            self.intro()
+        for k, (beat, actions) in enumerate(steps):
+            self.at(beat)
+            if k == 0 and self.CH == "ch1":
+                self.play(FadeOut(card), run_time=0.5)
+                self.intro(appear=True)
+            for a in actions:
+                self.do(a)
+        self.finish()
+
+    # ---------------------------------------------------------------- построение объектов
+    def text_of(self, key):
+        v = self.tx(key)
+        return v
+
+    def mk(self, kind, arg, opt=None):
+        opt = opt or {}
+        c = col(opt.get("c"))
+        if kind == "t":
+            m = self.T(self.text_of(arg), opt.get("size", 34), c, **({"weight": BOLD} if opt.get("bold") else {}))
+        elif kind == "raw":
+            m = self.T(arg, opt.get("size", 34), c)
+        elif kind == "tm":
+            parts = self.text_of(arg)
+            m = self.TM(*parts, size=opt.get("size", 34), color=c)
+        elif kind == "m":
+            parts = arg if isinstance(arg, (list, tuple)) else [arg]
+            parts = [p.replace(r"\tfrac", r"\frac") for p in parts]          # полноразмерные дроби
+            m = MathTex(*parts, font_size=opt.get("size", 46) * 0.85 if any(r"\frac" in p for p in parts)
+                        else opt.get("size", 52), color=c)
+            for i, cc in (opt.get("cols") or {}).items():
+                m[i].set_color(col(cc))
+        elif kind == "digits":
+            m = digits_mob(arg, opt.get("size", 96), c)
+        elif kind == "row":
+            subs = []
+            for e in arg:
+                if e[0] == "ok":
+                    subs.append(check_mark())
+                elif e[0] == "no":
+                    subs.append(x_mark())
+                elif e[0] == "gap":
+                    subs.append(Rectangle(width=e[1] if len(e) > 1 else 0.6, height=0.1, stroke_width=0,
+                                          fill_opacity=0))
+                else:
+                    o = {"c": e[2]} if len(e) > 2 else {}
+                    if "size" in opt:
+                        o["size"] = opt["size"] if e[0] != "m" else opt["size"] * 1.5
+                    subs.append(self.mk(e[0], e[1], o))
+            m = VGroup(*subs).arrange(RIGHT, buff=opt.get("buff", 0.3))
+        elif kind == "opts":
+            contents, correct = arg
+            cards = []
+            for s in contents:
+                if s.startswith("@"):
+                    cards.append(self.T(self.text_of(s[1:]), opt.get("size", 34)))
+                elif _has_cyr(s):
+                    cards.append(self.T(s, opt.get("size", 34)))
+                elif "frac" in s:
+                    cards.append(MathTex(s.replace(r"\tfrac", r"\dfrac").replace(r"\frac", r"\dfrac")
+                                         .replace(r"\ddfrac", r"\dfrac"), font_size=opt.get("msize", 40)))
+                else:
+                    cards.append(MathTex(s, font_size=opt.get("msize", 50)))
+            hfr = 0.95 if len(contents) == 5 and any("frac" in s for s in contents) else 0.85
+            txt5 = len(contents) == 5 and any(s.startswith("@") or _has_cyr(s) for s in contents)
+            m = self.options(cards, correct, width=opt.get("w", 4.2 if txt5 else 2.0), height=opt.get("h", 0.55 if txt5 else hfr),
+                             size=opt.get("size", 34), cols=opt.get("cols", 2 if txt5 else 4),
+                             buff=opt.get("buff", 0.15 if txt5 else 0.3))
+        elif kind == "nl":
+            m = self.numline(*arg, **opt)
+        elif kind == "bars":
+            m = self.bars(arg, **opt)
+        elif kind == "pies":
+            m = self.pies(arg, **opt)
+        elif kind == "clock":
+            m = self.clock(*arg, **opt)
+        elif kind == "circ":
+            m = self.circ(*arg, **opt)
+        elif kind == "cube":
+            m = self.cube(*arg, **opt)
+        elif kind == "net":
+            m = self.net(*arg, **opt)
+        elif kind == "lines":
+            m = self.lines(*arg, **opt)
+        elif kind == "venn":
+            m = self.venn(*arg, **opt)
+        elif kind == "plane":
+            m = self.plane(*arg, **opt)
+        elif kind == "poly":
+            m = self.poly(*arg, **opt)
+        elif kind == "table":
+            m = self.table(*arg, **opt)
+        elif kind == "chart":
+            m = self.chart(*arg, **opt)
+        elif kind == "grid":
+            m = self.grid(*arg, **({"side": opt["side"]} if "side" in opt else {}))
+        else:
+            raise ValueError(kind)
+        if opt.get("lead"):
+            lead = self.T(self.text_of(opt["lead"]), opt.get("lsize", 28), GREY_B)
+            m = VGroup(lead, m).arrange(RIGHT, buff=0.35)
+        return m
+
+    def place(self, m, opt=None):
+        opt = opt or {}
+        fit(m, opt.get("maxw", BOARD_W - 0.2))
+        x = opt.get("x", BOARD_CX)
+        if "y" in opt:
+            m.move_to([x, opt["y"], 0])
+            if opt.get("left"):
+                m.move_to([BOARD_L + 0.2, m.get_y(), 0], aligned_edge=LEFT)
+            self.cur = min(self.cur, m.get_bottom()[1] - opt.get("gap", 0.28))
+            return m
+        m.move_to([x, self.cur - m.height / 2, 0])
+        if opt.get("left"):
+            m.move_to([BOARD_L + 0.2, m.get_y(), 0], aligned_edge=LEFT)
+        if m.get_bottom()[1] < LOW and self.stack:
+            self._compress(m, opt.get("gap", 0.28))
+        else:
+            self.cur = m.get_bottom()[1] - opt.get("gap", 0.28)
+        self.stack.append(m)
+        if m.get_bottom()[1] < LOW - 0.05:
+            print(f"[!] доска переполнена {type(self).__name__}: низ {m.get_bottom()[1]:.2f}")
+        return m
+
+    def _compress(self, new, gap):
+        """Доска не помещает новую строку: уменьшить всё и подтянуть вверх (анимация 0,4 с)."""
+        items = self.stack
+        hs = [it.height for it in items] + [new.height]
+        total = sum(hs) + gap * (len(hs) - 1)
+        f = max(0.55, min(1.0, (TOP - LOW) / total))
+        y = TOP
+        anims = []
+        for it, h in zip(items, hs[:-1]):
+            hh = h * f
+            anims.append(it.animate.scale(f).move_to([it.get_x(), y - hh / 2, 0]))
+            y -= hh + gap * f
+        new.scale(f).move_to([new.get_x(), y - new.height / 2, 0])
+        self.cur = new.get_bottom()[1] - gap * f
+        if anims:
+            self.play(*anims, run_time=0.4)
+
+    def _attach(self, _id, extra):
+        """Прикрепить крест/подпись к объекту доски, чтобы ужатие двигало их вместе."""
+        m = self.items[_id]
+        g = VGroup(m, extra)
+        for i, it in enumerate(self.stack):
+            if it is m:
+                self.stack[i] = g
+        return g
+
+    # ---------------------------------------------------------------- действия
+    def do(self, a):
+        k = a[0]
+        if k in ("t", "raw", "tm", "m", "digits", "row", "nl", "bars", "pies", "plane", "poly", "table",
+                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn"):
+            _id = a[1]
+            opt = a[3] if len(a) > 3 and isinstance(a[3], dict) else (a[-1] if isinstance(a[-1], dict) else {})
+            if k == "plane":
+                arg, opt = (a[2], a[3], a[4]), (a[5] if len(a) > 5 else {})
+            elif k == "nl":
+                arg, opt = (a[2], a[3], a[4], a[5]), (a[6] if len(a) > 6 else {})
+            elif k == "poly":
+                arg, opt = (a[2], a[3], a[4]), (a[5] if len(a) > 5 else {})
+            elif k == "table":
+                arg, opt = (a[2], a[3]), (a[4] if len(a) > 4 else {})
+            elif k == "chart":
+                arg, opt = (a[2], a[3]), (a[4] if len(a) > 4 else {})
+            elif k == "grid":
+                arg, opt = (a[2], a[3], a[4], a[5]), (a[6] if len(a) > 6 else {})
+            elif k in ("clock", "circ", "cube", "net", "lines", "venn"):
+                arg = tuple(x for x in a[2:] if not isinstance(x, dict))
+                opt = a[-1] if isinstance(a[-1], dict) else {}
+            else:
+                arg = a[2]
+            m = self.place(self.mk(k, arg, opt), opt)
+            self.items[_id] = m
+            if k in ("m", "digits"):
+                anim = Write(m)
+            elif k in ("nl", "bars", "pies", "plane", "poly", "table", "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn"):
+                anim = Create(m) if k in ("nl", "plane", "poly") else FadeIn(m, shift=UP * 0.15)
+            else:
+                anim = FadeIn(m, shift=UP * 0.2)
+            self.play(anim, run_time=opt.get("rt", 0.9 if k in ("nl", "plane", "poly", "table", "chart",
+                                                                  "bars", "pies", "grid") else 0.6))
+        elif k == "opts":
+            _id, contents, correct = a[1], a[2], a[3]
+            opt = a[4] if len(a) > 4 else {}
+            m = self.place(self.mk("opts", (contents, correct), opt), opt)
+            self.items[_id] = m
+            self.play(LaggedStart(*[FadeIn(c, shift=UP * 0.2) for c in m], lag_ratio=0.15), run_time=1.0)
+        elif k == "lab":
+            cards, i, tex = self.items[a[1]], a[2], a[3]
+            m = MathTex(tex, font_size=38, color=col(a[4] if len(a) > 4 else "s")).next_to(cards[i], DOWN, buff=0.12)
+            self.items[f"{a[1]}_lab{i}"] = m
+            self.play(FadeIn(m, shift=DOWN * 0.1), run_time=0.3)
+            self._attach(a[1], m)
+        elif k == "elim":
+            card = self.items[a[1]][a[2]]
+            lab = self.items.pop(f"{a[1]}_lab{a[2]}", None)
+            if lab is not None:
+                self.play(lab.animate.set_color(C_OUT), run_time=0.2)
+            self.eliminate(card, rt=0.8)
+            if lab is not None:
+                self.play(FadeOut(lab), run_time=0.2)
+        elif k == "good":
+            card = self.items[a[1]][a[2]]
+            lab = self.items.get(f"{a[1]}_lab{a[2]}")
+            if lab is not None:
+                self.play(lab.animate.set_color(C_OK), run_time=0.2)
+            self.mark_correct(card)
+            self.play(self.x.change("happy"), run_time=0.3)
+        elif k == "x":
+            m = self.items[a[1]]
+            cr = self.stop(m)
+            self.items[a[1] + "_cross"] = cr
+            self._attach(a[1], cr)
+        elif k == "cross":
+            m = self.items[a[1]]
+            cr = Cross(m, stroke_color=C_ERR, stroke_width=6)
+            self.items[a[1] + "_cross"] = cr
+            self.play(Create(cr), m.animate.set_color(C_ERR), run_time=0.5)
+            self._attach(a[1], cr)
+        elif k == "col":
+            m = self.items[a[1]]
+            tgt = m[a[3]] if len(a) > 3 else m
+            self.play(tgt.animate.set_color(col(a[2])), run_time=0.4)
+        elif k == "to":
+            old = self.items[a[1]]
+            spec = a[2]
+            opt = spec[2] if len(spec) > 2 else {}
+            new = self.mk(spec[0], spec[1], opt)
+            fit(new)
+            sc = min(1.0, old.height / new.height) if any(it is old for it in self.stack) and old.height < new.height \
+                and old.width < BOARD_W - 0.3 and new.height > 0 else 1.0
+            new.scale(max(sc, 0.8)).move_to(old)
+            for i, it in enumerate(self.stack):
+                if it is old:
+                    self.stack[i] = new
+            self.items[a[1]] = new
+            self.play(ReplacementTransform(old, new), run_time=0.7)
+        elif k == "fade":
+            ms = [self.items.pop(i) for i in a[1:] if i in self.items]
+            self.stack = [it for it in self.stack if not any(it is m or m in it.submobjects for m in ms)]
+            for i in list(self.items):
+                if any(i.startswith(x + "_") for x in a[1:]):
+                    ms.append(self.items.pop(i))
+            if ms:
+                self.play(*[FadeOut(m) for m in ms], run_time=0.4)
+        elif k == "clear":
+            self.clear_board()
+            self.items, self.cur, self.stack = {}, TOP, []
+        elif k == "gap":
+            self.cur -= a[1]
+        elif k == "at":
+            self.cur = a[1]
+        elif k == "say":
+            self.say(self.x if a[1] == "x" else self.y, self.tx(a[2]))
+        elif k == "unsay":
+            self.unsay()
+        elif k == "emo":
+            self.emo(self.x if a[1] == "x" else self.y, a[2])
+        elif k == "pause":
+            self.unsay()
+            self.pause_card()
+        elif k == "rule":
+            y = a[2] if len(a) > 2 else RULE_Y
+            if len(a) <= 2 and self.cur + 0.28 < LOW - 0.05:
+                print(f"[!] рамка правила наезжает на доску {type(self).__name__}: низ доски {self.cur:.2f}")
+            self.items["rule"] = self.rule_box(self.tx(a[1]), y, size=30)
+        elif k == "sum":
+            self.unsay()
+            self.clear_board()
+            self.items, self.cur, self.stack = {}, TOP, []
+            head, frame, items, cap = self.summary_box([self.tx(x) for x in a[1]], y=-0.35)
+            self._sum = (items, cap)
+            self.play(FadeIn(head), Create(frame), run_time=0.6)
+        elif k == "sumline":
+            self.play(FadeIn(self._sum[0][a[1]], shift=RIGHT * 0.2), run_time=0.5)
+        elif k == "shot":
+            self.play(FadeIn(self._sum[1]), self.x.change("wink"), run_time=0.5)
+        elif k == "dsum":
+            src = self.items[a[1]]
+            y = self.cur - 0.35
+            line = self.digit_sum(src, a[2], [BOARD_CX, y, 0])
+            self.items[a[1] + "_sum"] = line
+            self.cur = line.get_bottom()[1] - 0.28
+        elif k == "wait":
+            self.wait(a[1])
+        else:
+            raise ValueError(f"неизвестное действие {k}")
+
+    # ---------------------------------------------------------------- картинки
+    def numline(self, a, b, step, marks, w=8.0, size=30, labels=True, arcs=(), **_):
+        L = w
+        x0 = -L / 2
+        f = lambda v: x0 + (v - a) / (b - a) * L  # noqa: E731
+        g = VGroup(Arrow([x0 - 0.2, 0, 0], [x0 + L + 0.4, 0, 0], buff=0, stroke_width=3, color=GREY_B,
+                         max_tip_length_to_length_ratio=0.03))
+        if step:
+            v = a
+            k = 0
+            while v <= b + 1e-9 and k < 60:
+                g.add(Line([f(v), -0.1, 0], [f(v), 0.1, 0], color=GREY_B, stroke_width=2))
+                if labels:
+                    s = str(Fraction(v).limit_denominator(100))
+                    s = s if "/" not in s else r"\tfrac{%s}{%s}" % tuple(s.split("/"))
+                    g.add(MathTex(s.replace("-", "-"), font_size=size, color=GREY_B).move_to([f(v), -0.4, 0]))
+                v += step
+                k += 1
+        for i, (v, tex, c) in enumerate(marks):
+            d = Dot([f(float(v)), 0, 0], radius=0.09, color=col(c))
+            t = MathTex(tex, font_size=size + 4, color=col(c)).move_to([f(float(v)), 0.45 + 0.4 * (i % 2), 0])
+            g.add(d, t)
+        for (u, v, tex, c) in arcs:  # дуги-расстояния под прямой (рулетка)
+            p, q = [f(float(u)), -0.15, 0], [f(float(v)), -0.15, 0]
+            arc = ArcBetweenPoints(p, q, angle=PI / 2.2, color=col(c), stroke_width=4)
+            lab = MathTex(tex, font_size=size + 2, color=col(c)).next_to(arc, DOWN, buff=0.08)
+            g.add(arc, lab)
+        return g
+
+    def bars(self, fr, w=6.0, h=0.5, size=40, **_):
+        rows = VGroup()
+        for n, d, c in fr:
+            cells = VGroup(*[Rectangle(width=w / d, height=h, stroke_color=WHITE, stroke_width=2,
+                                       fill_color=col(c), fill_opacity=0.85 if i < n else 0.0)
+                             for i in range(d)]).arrange(RIGHT, buff=0)
+            lab = MathTex(r"\frac{%d}{%d}" % (n, d), font_size=size * 0.8, color=col(c))
+            rows.add(VGroup(lab, cells).arrange(RIGHT, buff=0.35))
+        rows.arrange(DOWN, buff=0.2, aligned_edge=RIGHT)
+        return rows
+
+    def pies(self, fr, r=0.75, size=40, **_):
+        g = VGroup()
+        for n, d, c in fr:
+            sect = VGroup()
+            for i in range(d):
+                s = Sector(radius=r, start_angle=PI / 2 - i * TAU / d, angle=-TAU / d,
+                           fill_color=col(c), fill_opacity=0.85 if i < n else 0.08,
+                           stroke_color=WHITE, stroke_width=2)
+                sect.add(s)
+            lab = MathTex(r"\frac{%d}{%d}" % (n, d), font_size=size * 0.8, color=col(c)).next_to(sect, DOWN, buff=0.15)
+            g.add(VGroup(sect, lab))
+        return g.arrange(RIGHT, buff=0.8)
+
+    def clock(self, h, mi, r=1.35, arc=True, **_):
+        """Циферблат h:mi; дуга-угол между стрелками (жёлтая) с подписью в градусах."""
+        g = VGroup(Circle(radius=r, color=GREY_B, stroke_width=4))
+        for k in range(12):
+            a = PI / 2 - k * TAU / 12
+            p = np.array([np.cos(a), np.sin(a), 0])
+            g.add(Line(p * r * 0.88, p * r, color=GREY_B, stroke_width=3))
+            g.add(MathTex(str(12 if k == 0 else k), font_size=24, color=GREY_A).move_to(p * r * 0.72))
+        am = PI / 2 - mi * TAU / 60                      # минутная
+        ah = PI / 2 - (h % 12 + mi / 60) * TAU / 12      # часовая
+        g.add(Line(ORIGIN, r * 0.85 * np.array([np.cos(am), np.sin(am), 0]), color=BLUE_C, stroke_width=6))
+        g.add(Line(ORIGIN, r * 0.55 * np.array([np.cos(ah), np.sin(ah), 0]), color=ORANGE, stroke_width=8))
+        g.add(Dot(ORIGIN, radius=0.06, color=WHITE))
+        if arc:
+            d = (ah - am) % TAU
+            a0, ang = (am, d) if d <= PI else (ah, TAU - d)
+            g.add(Arc(radius=r * 0.32, start_angle=a0, angle=ang, color=YELLOW, stroke_width=5))
+        return g
+
+    def circ(self, R, r=0, lab=None, c="b", **_):
+        """Круг радиуса R (опц. внутренний r — кольцо) с радиусом-отрезком и подписью."""
+        k = 1.25 / R
+        g = VGroup(Circle(radius=R * k, color=col(c), fill_color=col(c), fill_opacity=0.25, stroke_width=4))
+        if r:
+            g.add(Circle(radius=r * k, color=col(c), fill_color="#0f1420", fill_opacity=1, stroke_width=4))
+        g.add(Line(ORIGIN, RIGHT * R * k, color=YELLOW, stroke_width=4), Dot(ORIGIN, radius=0.05))
+        if lab:
+            g.add(MathTex(lab, font_size=30, color=YELLOW).next_to(g[-2], UP, buff=0.08))
+        return g
+
+    def cube(self, n=3, a=0.42, paint=None, **_):
+        """Куб n×n×n из кубиков в изометрии; paint=True — раскраска по числу окрашенных граней."""
+        cols = {3: RED_C, 2: ORANGE, 1: YELLOW, 0: GREY_D}
+        g = VGroup()
+        dx, dy = np.array([a * 0.5, a * 0.3, 0]), np.array([0, a, 0])
+        for z in range(n):
+            for y in range(n - 1, -1, -1):
+                for x in range(n):
+                    base = np.array([x * a, 0, 0]) + y * dx + z * dy
+                    nf = sum(v in (0, n - 1) for v in (x, y, z))
+                    c = cols[nf] if paint else BLUE_D
+                    front = Polygon(base, base + [a, 0, 0], base + [a, a, 0], base + [0, a, 0],
+                                    fill_color=c, fill_opacity=0.9, stroke_color=WHITE, stroke_width=1.5)
+                    top = Polygon(base + dy, base + dy + [a, 0, 0], base + dy + [a, 0, 0] + dx, base + dy + dx,
+                                  fill_color=c, fill_opacity=0.7, stroke_color=WHITE, stroke_width=1.5)
+                    side = Polygon(base + [a, 0, 0], base + [a, 0, 0] + dx, base + [a, 0, 0] + dx + dy, base + [a, a, 0],
+                                   fill_color=c, fill_opacity=0.55, stroke_color=WHITE, stroke_width=1.5)
+                    g.add(VGroup(front, top, side))
+        return g
+
+    def lines(self, segs, scale=1.0, c="b", pts=None, labs=None, size=30, **_):
+        """Отрезки [(x1, y1, x2, y2, цвет?)] в общей системе координат; pts — точки, labs — {(x, y): tex}."""
+        g = VGroup()
+        P = lambda x, y: np.array([x * scale, y * scale, 0.0])
+        for sg in segs:
+            g.add(Line(P(sg[0], sg[1]), P(sg[2], sg[3]), color=col(sg[4] if len(sg) > 4 else c), stroke_width=4))
+        for x, y in (pts or []):
+            g.add(Dot(P(x, y), radius=0.07, color=YELLOW))
+        for (x, y), tex in (labs or {}).items():
+            g.add(MathTex(tex, font_size=size, color=YELLOW).move_to(P(x, y)))
+        return g
+
+    def venn(self, vals=("", "", ""), names=("", ""), out=None, mode="cross", r=1.1, **_):
+        """Круги Эйлера. mode: cross — пересекаются, nest — вложенные, apart — раздельные.
+        vals — (только A, общее, только B) в разметке; names — подписи кругов (ключ TX через @ или формула)."""
+        d = {"cross": 1.25, "apart": 2.6, "nest": 0.0}[mode]
+        cA = Circle(radius=r, color=col("b"), fill_color=col("b"), fill_opacity=0.2, stroke_width=4).move_to(LEFT * d / 2)
+        cB = Circle(radius=r * (0.55 if mode == "nest" else 1), color=col("o"), fill_color=col("o"), fill_opacity=0.2,
+                    stroke_width=4).move_to(RIGHT * d / 2 + (DOWN * 0.35 if mode == "nest" else ORIGIN))
+        g = VGroup(Rectangle(width=d + 2 * r + 0.8, height=2 * r + 0.9, stroke_color=GREY_B, stroke_width=2), cA, cB)
+        pos = [cA.get_center() + LEFT * 0.45, (cA.get_center() + cB.get_center()) / 2, cB.get_center() + RIGHT * 0.45]
+        if mode == "nest":
+            pos = [cA.get_center() + UP * 0.6, None, cB.get_center()]
+        for v, pnt in zip(vals, pos):
+            if v and pnt is not None:
+                g.add(MathTex(v, font_size=40, color=YELLOW).move_to(pnt))
+        for nm, c, sgn in zip(names, (cA, cB), (-1, 1)):
+            if nm:
+                lab = self.T(self.text_of(nm[1:]), 24) if nm.startswith("@") else MathTex(nm, font_size=32)
+                if mode == "nest" and sgn == 1:
+                    lab.next_to(c, DOWN, buff=0.05).scale(0.9)
+                else:
+                    lab.next_to(c, UP, buff=0.08).shift(RIGHT * sgn * 0.4)
+                g.add(lab)
+        if out:
+            g.add(MathTex(out, font_size=34, color=GREY_B).move_to(g[0].get_corner(DR) + UL * 0.3 + LEFT * 0.1))
+        return g
+
+    def net(self, cells, side=0.6, c="b", **_):
+        """Клетки (строка, столбец, подпись, цвет?) — развёртка куба, виды из кубиков."""
+        g = VGroup()
+        for cell in cells:
+            r, q = cell[0], cell[1]
+            lab = cell[2] if len(cell) > 2 else ""
+            cc = cell[3] if len(cell) > 3 else c
+            sq = Square(side_length=side, stroke_color=WHITE, stroke_width=2.5, fill_color=col(cc),
+                        fill_opacity=0.55).move_to([q * side, -r * side, 0])
+            g.add(sq)
+            if lab:
+                g.add(MathTex(lab, font_size=side * 60).move_to(sq))
+        return g
+
+    def plane(self, xr, yr, pts, unit=0.45, size=28, poly=None, grid=False, **_):
+        ax = Axes(x_range=[xr[0], xr[1], 1], y_range=[yr[0], yr[1], 1],
+                  x_length=(xr[1] - xr[0]) * unit, y_length=(yr[1] - yr[0]) * unit,
+                  axis_config={"color": GREY_B, "stroke_width": 2, "include_ticks": True, "tick_size": 0.05},
+                  tips=True)
+        g = VGroup(ax)
+        g.add(MathTex("x", font_size=size, color=GREY_B).next_to(ax.x_axis.get_end(), DOWN, buff=0.1))
+        g.add(MathTex("y", font_size=size, color=GREY_B).next_to(ax.y_axis.get_end(), LEFT, buff=0.1))
+        g.add(MathTex("0", font_size=size - 4, color=GREY_B).next_to(ax.c2p(0, 0), DL, buff=0.06))
+        if grid:                                     # клетки
+            for gx in range(xr[0], xr[1] + 1):
+                g.add(Line(ax.c2p(gx, yr[0]), ax.c2p(gx, yr[1]), color=GREY_D, stroke_width=1))
+            for gy in range(yr[0], yr[1] + 1):
+                g.add(Line(ax.c2p(xr[0], gy), ax.c2p(xr[1], gy), color=GREY_D, stroke_width=1))
+        if poly:
+            g.add(Polygon(*[ax.c2p(x, y) for x, y, *_ in pts], stroke_color=col(poly), stroke_width=4,
+                          fill_color=col(poly), fill_opacity=0.18))
+        for x, y, tex, c in pts:
+            p = ax.c2p(x, y)
+            g.add(Dot(p, radius=0.08, color=col(c)))
+            if tex:
+                g.add(MathTex(tex, font_size=size, color=col(c)).next_to(p, UR, buff=0.06))
+        return g
+
+    def poly(self, pts, names, sides, size=32, scale=1.0, c="b", fill=0.15, angs=None, **_):
+        P = [np.array([x * scale, y * scale, 0.0]) for x, y in pts]
+        shape = Polygon(*P, stroke_color=col(c), stroke_width=4, fill_color=col(c), fill_opacity=fill)
+        g = VGroup(shape)
+        cen = sum(P) / len(P)
+        for i, nm in (names or {}).items():
+            d = P[i] - cen
+            d = d / (np.linalg.norm(d) + 1e-9)
+            g.add(MathTex(nm, font_size=size).move_to(P[i] + d * 0.32))
+        for i, j, tex in (sides or []):
+            mid = (P[i] + P[j]) / 2
+            d = mid - cen
+            d = d / (np.linalg.norm(d) + 1e-9)
+            g.add(MathTex(tex, font_size=size - 2, color=YELLOW).move_to(mid + d * 0.35))
+        for i, (tex, cc) in (angs or {}).items():  # подписи углов внутри фигуры
+            d = cen - P[i]
+            d = d / (np.linalg.norm(d) + 1e-9)
+            g.add(MathTex(tex, font_size=size - 4, color=col(cc)).move_to(P[i] + d * 0.75))
+        return g
+
+    def cell(self, s, size):
+        if isinstance(s, str) and s.startswith("@"):
+            return self.T(self.text_of(s[1:]), size)
+        if isinstance(s, str) and _has_cyr(s):
+            return self.T(s, size)
+        return MathTex(str(s), font_size=size * 1.3)
+
+    def table(self, head, rows, size=26, **_):
+        data = [list(head)] + [list(r) for r in rows]
+        mobs = [[self.cell(s, size) for s in r] for r in data]
+        ncol = len(head)
+        cw = [max(mobs[i][j].width for i in range(len(mobs))) + 0.5 for j in range(ncol)]
+        rh = max(m.height for r in mobs for m in r) + 0.35
+        g = VGroup()
+        x0 = -sum(cw) / 2
+        for i, r in enumerate(mobs):
+            x = x0
+            for j, m in enumerate(r):
+                box = Rectangle(width=cw[j], height=rh, stroke_color=GREY_B, stroke_width=2,
+                                fill_color=C_CARD if i else "#22304a", fill_opacity=1)
+                box.move_to([x + cw[j] / 2, -i * rh, 0])
+                m.move_to(box)
+                if i == 0:
+                    m.set_color(C_TITLE)
+                g.add(box, m)
+                x += cw[j]
+        return g
+
+    def chart(self, labels, values, c="b", h=2.4, bw=0.7, size=26, base=0, **_):
+        b0 = base
+        vmax = max(values)
+        g = VGroup()
+        base = Line([0, 0, 0], [len(values) * (bw + 0.35) + 0.2, 0, 0], color=GREY_B, stroke_width=2)
+        g.add(base)
+        for i, (lb, v) in enumerate(zip(labels, values)):
+            x = 0.35 + i * (bw + 0.35) + bw / 2
+            hh = h * (v - b0) / (vmax - b0)
+            r = Rectangle(width=bw, height=hh, stroke_width=0, fill_color=col(c), fill_opacity=0.85)
+            r.move_to([x, hh / 2, 0])
+            g.add(r, MathTex(str(v), font_size=size + 4).next_to(r, UP, buff=0.08), self.cell(lb, size).move_to([x, -0.3, 0]))
+        if b0:
+            g.add(MathTex(str(b0), font_size=size, color=GREY_B).next_to(g[0], LEFT, buff=0.12))
+        return g
+
+    def grid(self, rows, cols, filled, c, side=0.26):
+        g = VGroup()
+        for i in range(rows):
+            for j in range(cols):
+                k = i * cols + j
+                g.add(Square(side_length=side, stroke_color=GREY_D, stroke_width=1.5, fill_color=col(c),
+                             fill_opacity=0.85 if k < filled else 0.05).move_to([j * side, -i * side, 0]))
+        return g
+
+
+def make_scenes_engine(txt, lang, modname, project):
+    chapters = []
+    for ch in txt.NARR["ru"]:
+        chapters.append(type(f"E{ch}", (EScene,), {"CH": ch, "TXT": txt, "PROJECT": project}))
+    return _make_scenes(chapters, txt, lang, modname)

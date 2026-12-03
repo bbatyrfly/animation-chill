@@ -1,0 +1,85 @@
+# Рендер черновиков серии олимпиада «Делимость» (Manim CE 0.19). Только для ветки render/nish-div-01.
+name: render-nish
+on:
+  push:
+    branches: [render-olymp]
+    paths: ['render/nish/**', '.github/workflows/render-nish.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: render-nish
+  cancel-in-progress: true
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    outputs:
+      videos: ${{ steps.v.outputs.videos }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: v
+        run: echo "videos=$(grep -v '^#' render/nish/videos.txt | grep . | jq -R . | jq -cs .)" >> $GITHUB_OUTPUT
+  render:
+    needs: list
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        video: ${{ fromJson(needs.list.outputs.videos) }}
+        lang: [ru, kz]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: System packages
+        timeout-minutes: 40
+        run: |
+          # зеркало apt иногда «зависает» — до 3 попыток по 12 минут
+          for i in 1 2 3; do
+            sudo timeout 300 apt-get update -qq && \
+            sudo timeout 720 apt-get install -y -qq -o Acquire::http::Timeout=30 -o Acquire::Retries=3 \
+              ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-comfortaa \
+              texlive-latex-base texlive-latex-extra texlive-fonts-recommended texlive-science dvisvgm cm-super >/dev/null \
+            && break
+            echo "apt: попытка $i не удалась"; sleep 10
+          done
+          fc-match Comfortaa
+      - name: Manim
+        run: pip install -q manim==0.19.0
+      - name: Render
+        working-directory: render/nish/${{ matrix.video }}
+        run: |
+          mkdir -p ../../out
+          set -o pipefail
+          python ../nish_build.py . ${{ matrix.video }} ${{ matrix.lang }} -qm 2>&1 | tee ../../out/${{ matrix.video }}_${{ matrix.lang }}.log
+      - name: Collect
+        if: always()
+        run: |
+          mkdir -p render/out
+          cp render/nish/${{ matrix.video }}/final/*.mp4 render/out/ 2>/dev/null || true
+          cp render/nish/${{ matrix.video }}/texts/*_chapters.txt render/out/ 2>/dev/null || true
+          grep -h "отставание" render/out/*.log > render/out/${{ matrix.video }}_${{ matrix.lang }}_lag.txt || true
+          ls -la render/out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.video }}_${{ matrix.lang }}
+          path: render/out/
+  commit:
+    needs: render
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: rm -rf render/result
+      - uses: actions/download-artifact@v4
+        with: { path: render/result, merge-multiple: true }
+      - name: Commit results
+        run: |
+          git config user.name "render-bot"
+          git config user.email "render-bot@users.noreply.github.com"
+          echo "run ${{ github.run_id }} $(date -u)" > render/result/RUN.txt
+          git add render/result
+          git commit -m "render: результаты серии олимпиада [skip ci]" || exit 0
+          git push
