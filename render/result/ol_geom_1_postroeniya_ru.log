@@ -1,0 +1,1537 @@
+Manim Community v0.19.0
+
+Animation 0: FadeIn(Text('Олимпиада: Олимпиадная геометрия · 1/3')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Олимпиада: Олимпиадная геометрия · 1/3')), etc.:  42%|████▏     | 10/24 [00:00<00:00, 96.21it/s]Animation 0: FadeIn(Text('Олимпиада: Олимпиадная геометрия · 1/3')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 91.80it/s]                                                                                                                          [12/03/26 14:00:59] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/1739308149_417591683                         
+                             6_223132457.mp4'                                   
+                    INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_4118170433                         
+                             _765231056.mp4'                                    
+Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  67%|██████▋   | 10/15 [00:00<00:00, 90.30it/s]                                                                                              [12/03/26 14:01:00] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_1457470154                         
+                             _1101682277.mp4'                                   
+Animation 3: FadeIn(Text('Олимпиада: Олимпиадная геометрия · 1/3 · Вспомогательные построения')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Олимпиада: Олимпиадная геометрия · 1/3 · Вспомогательные построения')), etc.:  21%|██        | 5/24 [00:00<00:00, 44.80it/s]Animation 3: FadeIn(Text('Олимпиада: Олимпиадная геометрия · 1/3 · Вспомогательные построения')), etc.:  42%|████▏     | 10/24 [00:00<00:00, 43.83it/s]Animation 3: FadeIn(Text('Олимпиада: Олимпиадная геометрия · 1/3 · Вспомогательные построения')), etc.:  62%|██████▎   | 15/24 [00:00<00:00, 42.42it/s]Animation 3: FadeIn(Text('Олимпиада: Олимпиадная геометрия · 1/3 · Вспомогательные построения')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 41.43it/s]                                                                                                                                                       [12/03/26 14:01:01] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_1906236704                         
+                             _1666280314.mp4'                                   
+Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:01:02] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_3426416041                         
+                             _3535329114.mp4'                                   
+                    INFO     Writing C to                tex_file_writing.py:111
+                             media/Tex/86474863bfdee3e7.                        
+                             tex                                                
+                    INFO     Writing B to                tex_file_writing.py:111
+                             media/Tex/d82288bb87e99d59.                        
+                             tex                                                
+                    INFO     Writing A to                tex_file_writing.py:111
+                             media/Tex/90f07b07e57adf79.                        
+                             tex                                                
+                    INFO     Writing M to                tex_file_writing.py:111
+                             media/Tex/93b8c8b32fcb39f7.                        
+                             tex                                                
+                    INFO     Writing 6 to                tex_file_writing.py:111
+                             media/Tex/b330e3953bf029d7.                        
+                             tex                                                
+[12/03/26 14:01:03] INFO     Writing 8 to                tex_file_writing.py:111
+                             media/Tex/b47c9feb1c667bc8.                        
+                             tex                                                
+                    INFO     Writing 5 to                tex_file_writing.py:111
+                             media/Tex/5683d89f396abe50.                        
+                             tex                                                
+Animation 5: FadeIn(VGroup of 11 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 11 submobjects):  50%|█████     | 9/18 [00:00<00:00, 82.63it/s]Animation 5: FadeIn(VGroup of 11 submobjects): 100%|██████████| 18/18 [00:00<00:00, 81.11it/s]                                                                                              [12/03/26 14:01:04] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_193404880_                         
+                             1640962311.mp4'                                    
+[12/03/26 14:01:05] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_1063173931                         
+                             _3473565027.mp4'                                   
+Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.97it/s]Animation 7: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.17it/s]                                                                                      [12/03/26 14:01:06] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_2362965402                         
+                             _1909541172.mp4'                                   
+Animation 8: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 8: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 84.42it/s]                                                                                                      INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_2221712568                         
+                             _865467288.mp4'                                    
+[12/03/26 14:01:07] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_2360355932                         
+                             _540083936.mp4'                                    
+Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 79.03it/s]                                                                                                      INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_1292715129                         
+                             _16711526.mp4'                                     
+Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 86.78it/s]Animation 11: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 78.16it/s]                                                                                       [12/03/26 14:01:08] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_2300000757                         
+                             _2635128664.mp4'                                   
+Animation 12: FadeOut(VGroup of 11 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 12: FadeOut(VGroup of 11 submobjects):  58%|█████▊    | 7/12 [00:00<00:00, 68.71it/s]                                                                                               [12/03/26 14:01:09] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_2109895854                         
+                             _3602595599.mp4'                                   
+                    INFO     Writing D to                tex_file_writing.py:111
+                             media/Tex/265843fdb06dea70.                        
+                             tex                                                
+Animation 13: FadeIn(VGroup of 17 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: FadeIn(VGroup of 17 submobjects):  44%|████▍     | 8/18 [00:00<00:00, 77.54it/s]Animation 13: FadeIn(VGroup of 17 submobjects):  89%|████████▉ | 16/18 [00:00<00:00, 76.51it/s]                                                                                                                   INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_1355605306                         
+                             _2702657535.mp4'                                   
+[12/03/26 14:01:10] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_556576715_                         
+                             2796536231.mp4'                                    
+Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 75.12it/s]                                                                                  [12/03/26 14:01:11] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_1851098961                         
+                             _1833122237.mp4'                                   
+Animation 16: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 16: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 77.28it/s]Animation 16: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 73.29it/s]Animation 16: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 70.09it/s]                                                                                                 [12/03/26 14:01:12] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_187147785_                         
+                             467903123.mp4'                                     
+[12/03/26 14:01:13] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_2813037544                         
+                             _3587693488.mp4'                                   
+Animation 18: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 26.86it/s]Animation 18: FadeOut(Mobject), etc.:  47%|████▋     | 7/15 [00:00<00:00, 32.56it/s]Animation 18: FadeOut(Mobject), etc.:  73%|███████▎  | 11/15 [00:00<00:00, 34.71it/s]Animation 18: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 35.29it/s]                                                                                     [12/03/26 14:01:14] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_3868911308                         
+                             _3436174429.mp4'                                   
+                    INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch1RU/171096253_1619386755                         
+                             _277134357.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+[12/03/26 14:01:15] INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             Ogeom1Ch1RU.mp4'                                   
+                                                                                
+                    INFO     Rendered Ogeom1Ch1RU                   scene.py:255
+                             Played 20 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Удвоение медианы')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Удвоение медианы')):  33%|███▎      | 8/24 [00:00<00:00, 75.85it/s]Animation 0: Write(Text('Удвоение медианы')):  67%|██████▋   | 16/24 [00:00<00:00, 77.09it/s]Animation 0: Write(Text('Удвоение медианы')): 100%|██████████| 24/24 [00:00<00:00, 74.16it/s]                                                                                             [12/03/26 14:01:16] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/1739308149_131488356                         
+                             0_3877236215.mp4'                                  
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_3426416041                         
+                             _2766561759.mp4'                                   
+[12/03/26 14:01:17] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_1545338636                         
+                             _3783516355.mp4'                                   
+Animation 3: FadeIn(VGroup of 17 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: FadeIn(VGroup of 17 submobjects):  44%|████▍     | 8/18 [00:00<00:00, 79.94it/s]Animation 3: FadeIn(VGroup of 17 submobjects):  89%|████████▉ | 16/18 [00:00<00:00, 78.73it/s]                                                                                                                  INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_1174491931                         
+                             _874550054.mp4'                                    
+[12/03/26 14:01:19] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_898257998_                         
+                             430243027.mp4'                                     
+                    INFO     Writing AM=MB,\ CM=MD to    tex_file_writing.py:111
+                             media/Tex/1f885714aa16d530.                        
+                             tex                                                
+Animation 5: Write(MathTex('AM=MB,\\ CM=MD')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('AM=MB,\\ CM=MD')):  50%|█████     | 9/18 [00:00<00:00, 82.01it/s]Animation 5: Write(MathTex('AM=MB,\\ CM=MD')): 100%|██████████| 18/18 [00:00<00:00, 68.49it/s]                                                                                                                  INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_2227271449                         
+                             _2368637898.mp4'                                   
+[12/03/26 14:01:21] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_3158539972                         
+                             _630859856.mp4'                                    
+                    INFO     Writing CD=10 to            tex_file_writing.py:111
+                             media/Tex/7e2d24e2cdbe2b20.                        
+                             tex                                                
+Animation 7: Write(MathTex('CD=10')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('CD=10')):  50%|█████     | 9/18 [00:00<00:00, 86.59it/s]Animation 7: Write(MathTex('CD=10')): 100%|██████████| 18/18 [00:00<00:00, 85.06it/s]                                                                                                         INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_1332171736                         
+                             _527441811.mp4'                                    
+[12/03/26 14:01:23] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_654767497_                         
+                             3787408123.mp4'                                    
+                    INFO     Writing 6^2+8^2=10^2 to     tex_file_writing.py:111
+                             media/Tex/d3ae9bd2777cf8a9.                        
+                             tex                                                
+Animation 9: Write(MathTex('6^2+8^2=10^2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('6^2+8^2=10^2')):  50%|█████     | 9/18 [00:00<00:00, 83.09it/s]Animation 9: Write(MathTex('6^2+8^2=10^2')): 100%|██████████| 18/18 [00:00<00:00, 81.78it/s]                                                                                                                INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_1154493332                         
+                             _2613026562.mp4'                                   
+[12/03/26 14:01:26] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_340437556_                         
+                             953439427.mp4'                                     
+                    INFO     Writing \angle C=90^\circ,\ tex_file_writing.py:111
+                             AB=10 to                                           
+                             media/Tex/2feed228fb1dd006.                        
+                             tex                                                
+Animation 11: Write(MathTex('\\angle C=90^\\circ,\\ AB=10')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('\\angle C=90^\\circ,\\ AB=10')):  50%|█████     | 9/18 [00:00<00:00, 83.89it/s]Animation 11: Write(MathTex('\\angle C=90^\\circ,\\ AB=10')): 100%|██████████| 18/18 [00:00<00:00, 81.37it/s]                                                                                                             [12/03/26 14:01:27] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_902979199_                         
+                             2570066744.mp4'                                    
+Animation 12: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 12: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.23it/s]                                                                                                        INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_1858351854                         
+                             _3788765414.mp4'                                   
+[12/03/26 14:01:29] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_785471080_                         
+                             472660259.mp4'                                     
+Animation 14: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 14: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 57.13it/s]Animation 14: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 57.41it/s]                                                                                     [12/03/26 14:01:30] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_2329364309                         
+                             _3913954471.mp4'                                   
+                    INFO     Writing c=10:\ \ m_c=\,? to tex_file_writing.py:111
+                             media/Tex/a0b839e18e3b103b.                        
+                             tex                                                
+Animation 15: Write(MathTex('c=10:\\ \\ m_c=\\,?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 15: Write(MathTex('c=10:\\ \\ m_c=\\,?')):  50%|█████     | 9/18 [00:00<00:00, 86.00it/s]Animation 15: Write(MathTex('c=10:\\ \\ m_c=\\,?')): 100%|██████████| 18/18 [00:00<00:00, 83.14it/s]                                                                                                    [12/03/26 14:01:31] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_4015479932                         
+                             _4101009047.mp4'                                   
+Animation 16: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 16: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 86.24it/s]                                                                                                       INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_1423163983                         
+                             _3478092649.mp4'                                   
+[12/03/26 14:01:32] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_1027450409                         
+                             _2989069034.mp4'                                   
+Animation 18: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 18: FadeIn(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 74.42it/s]                                                                                                                INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_3814355016                         
+                             _4196891162.mp4'                                   
+[12/03/26 14:01:33] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_3877907558                         
+                             _841349037.mp4'                                    
+Animation 20: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 20: FadeOut(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 74.38it/s]                                                                                             [12/03/26 14:01:34] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_2552217848                         
+                             _3956421262.mp4'                                   
+                    INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_479427170_                         
+                             4280953951.mp4'                                    
+                    INFO     Writing m_c=\dfrac c2=5 to  tex_file_writing.py:111
+                             media/Tex/60bc2971510bd55c.                        
+                             tex                                                
+Animation 22: Write(MathTex('m_c=\\dfrac c2=5')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 22: Write(MathTex('m_c=\\dfrac c2=5')):  50%|█████     | 9/18 [00:00<00:00, 85.02it/s]Animation 22: Write(MathTex('m_c=\\dfrac c2=5')): 100%|██████████| 18/18 [00:00<00:00, 82.96it/s]                                                                                                 [12/03/26 14:01:35] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_2177045911                         
+                             _2200353579.mp4'                                   
+[12/03/26 14:01:36] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_2420868829                         
+                             _1926724654.mp4'                                   
+Animation 24: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 24: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 77.04it/s]Animation 24: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 73.44it/s]Animation 24: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 70.07it/s]                                                                                                 [12/03/26 14:01:37] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_4063805688                         
+                             _4232988223.mp4'                                   
+[12/03/26 14:01:39] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_49087142_2                         
+                             261095524.mp4'                                     
+Animation 26: FadeOut(MathTex('c=10:\\ \\ m_c=\\,?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 26: FadeOut(MathTex('c=10:\\ \\ m_c=\\,?')), etc.:  40%|████      | 6/15 [00:00<00:00, 59.95it/s]Animation 26: FadeOut(MathTex('c=10:\\ \\ m_c=\\,?')), etc.:  87%|████████▋ | 13/15 [00:00<00:00, 60.22it/s]                                                                                                                                INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_2830566509                         
+                             _635909441.mp4'                                    
+[12/03/26 14:01:40] INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch2RU/171096253_364298075_                         
+                             3623880095.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             Ogeom1Ch2RU.mp4'                                   
+                                                                                
+                    INFO     Rendered Ogeom1Ch2RU                   scene.py:255
+                             Played 28 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Путь через реку')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Путь через реку')):  33%|███▎      | 8/24 [00:00<00:00, 76.56it/s]Animation 0: Write(Text('Путь через реку')):  67%|██████▋   | 16/24 [00:00<00:00, 76.29it/s]Animation 0: Write(Text('Путь через реку')): 100%|██████████| 24/24 [00:00<00:00, 76.31it/s]                                                                                            [12/03/26 14:01:41] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/1739308149_270765666                         
+                             1_3877236215.mp4'                                  
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:01:42] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_3426416041                         
+                             _1756100253.mp4'                                   
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_1545338636                         
+                             _1481507122.mp4'                                   
+Animation 3: FadeIn(VGroup of 5 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: FadeIn(VGroup of 5 submobjects):  50%|█████     | 9/18 [00:00<00:00, 81.67it/s]Animation 3: FadeIn(VGroup of 5 submobjects): 100%|██████████| 18/18 [00:00<00:00, 78.89it/s]                                                                                                                 INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_2570169402                         
+                             _1751573830.mp4'                                   
+[12/03/26 14:01:44] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_413232122_                         
+                             1734647904.mp4'                                    
+Animation 5: FadeOut(VGroup of 5 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 5: FadeOut(VGroup of 5 submobjects):  75%|███████▌  | 9/12 [00:00<00:00, 88.07it/s]                                                                                             [12/03/26 14:01:45] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_899335030_                         
+                             4029579636.mp4'                                    
+Animation 6: FadeIn(VGroup of 7 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 6: FadeIn(VGroup of 7 submobjects):  50%|█████     | 9/18 [00:00<00:00, 86.96it/s]Animation 6: FadeIn(VGroup of 7 submobjects): 100%|██████████| 18/18 [00:00<00:00, 85.97it/s]                                                                                                                 INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_2069389044                         
+                             _2674515594.mp4'                                   
+Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 81.85it/s]Animation 7: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 75.91it/s]                                                                                      [12/03/26 14:01:46] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_3516788637                         
+                             _1323277932.mp4'                                   
+[12/03/26 14:01:47] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_3423210669                         
+                             _2416490777.mp4'                                   
+Animation 9: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 72.85it/s]                                                                                 [12/03/26 14:01:48] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_2646042204                         
+                             _3367712576.mp4'                                   
+Animation 10: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 10: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 88.51it/s]Animation 10: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 82.60it/s]                                                                                                           INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_692726484_                         
+                             4042493204.mp4'                                    
+[12/03/26 14:01:49] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_3506783049                         
+                             _1243040936.mp4'                                   
+Animation 12: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 12: AnimationGroup(Group): 100%|██████████| 9/9 [00:00<00:00, 80.64it/s]                                                                                  [12/03/26 14:01:50] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_2098411620                         
+                             _2904212435.mp4'                                   
+Animation 13: FadeOut(VGroup of 7 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: FadeOut(VGroup of 7 submobjects):  75%|███████▌  | 9/12 [00:00<00:00, 86.06it/s]                                                                                                                  INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_2520889918                         
+                             _2413735581.mp4'                                   
+                    INFO     Writing B' to               tex_file_writing.py:111
+                             media/Tex/ecf4df648cddff73.                        
+                             tex                                                
+[12/03/26 14:01:51] INFO     Writing P to                tex_file_writing.py:111
+                             media/Tex/5f4e4499e33519cd.                        
+                             tex                                                
+Animation 14: FadeIn(VGroup of 13 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: FadeIn(VGroup of 13 submobjects):  50%|█████     | 9/18 [00:00<00:00, 81.23it/s]Animation 14: FadeIn(VGroup of 13 submobjects): 100%|██████████| 18/18 [00:00<00:00, 81.05it/s]                                                                                                                   INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_1364662954                         
+                             _1861623207.mp4'                                   
+                    INFO     Writing PB=PB' to           tex_file_writing.py:111
+                             media/Tex/c0f0c395dd30e332.                        
+                             tex                                                
+Animation 15: Write(MathTex("PB=PB'")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 15: Write(MathTex("PB=PB'")):  50%|█████     | 9/18 [00:00<00:00, 84.63it/s]Animation 15: Write(MathTex("PB=PB'")): 100%|██████████| 18/18 [00:00<00:00, 83.08it/s]                                                                                       [12/03/26 14:01:52] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_135033352_                         
+                             2084538064.mp4'                                    
+[12/03/26 14:01:53] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_1936564679                         
+                             _2628408419.mp4'                                   
+                    INFO     Writing AP+PB=AP+PB'\ge AB' tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/ce9806eaf5db7476.                        
+                             tex                                                
+Animation 17: Write(MathTex("AP+PB=AP+PB'\\ge AB'")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 17: Write(MathTex("AP+PB=AP+PB'\\ge AB'")):  44%|████▍     | 8/18 [00:00<00:00, 79.41it/s]Animation 17: Write(MathTex("AP+PB=AP+PB'\\ge AB'")):  89%|████████▉ | 16/18 [00:00<00:00, 76.98it/s]                                                                                                     [12/03/26 14:01:54] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_2250957171                         
+                             _3978610133.mp4'                                   
+[12/03/26 14:01:56] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_3029530017                         
+                             _4157542213.mp4'                                   
+                    INFO     Writing P\in AB' to         tex_file_writing.py:111
+                             media/Tex/48323cea037ffce4.                        
+                             tex                                                
+Animation 19: Write(MathTex("P\\in AB'")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 19: Write(MathTex("P\\in AB'")):  50%|█████     | 9/18 [00:00<00:00, 86.34it/s]Animation 19: Write(MathTex("P\\in AB'")): 100%|██████████| 18/18 [00:00<00:00, 84.21it/s]                                                                                          [12/03/26 14:01:57] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_2689685367                         
+                             _4145523768.mp4'                                   
+Animation 20: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 20: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 87.18it/s]                                                                                                       INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_2033694852                         
+                             _115920269.mp4'                                    
+[12/03/26 14:01:59] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_2550102530                         
+                             _3811694644.mp4'                                   
+Animation 22: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 22: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 75.86it/s]Animation 22: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 72.91it/s]Animation 22: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 69.53it/s]                                                                                                 [12/03/26 14:02:00] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_2410901526                         
+                             _1260459648.mp4'                                   
+[12/03/26 14:02:02] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_1607093829                         
+                             _2284399720.mp4'                                   
+Animation 24: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 24: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 51.24it/s]Animation 24: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 51.50it/s]                                                                                     [12/03/26 14:02:03] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_2643450636                         
+                             _2881981863.mp4'                                   
+                    INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch3RU/171096253_786906735_                         
+                             2329749826.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             Ogeom1Ch3RU.mp4'                                   
+                                                                                
+                    INFO     Rendered Ogeom1Ch3RU                   scene.py:255
+                             Played 26 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Средняя линия')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Средняя линия')):  33%|███▎      | 8/24 [00:00<00:00, 75.23it/s]Animation 0: Write(Text('Средняя линия')):  67%|██████▋   | 16/24 [00:00<00:00, 75.54it/s]Animation 0: Write(Text('Средняя линия')): 100%|██████████| 24/24 [00:00<00:00, 74.72it/s]                                                                                          [12/03/26 14:02:04] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/1739308149_349199769                         
+                             _3877236215.mp4'                                   
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:02:05] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_3426416041                         
+                             _4211241766.mp4'                                   
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_1545338636                         
+                             _2348196913.mp4'                                   
+Animation 3: FadeIn(VGroup of 6 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: FadeIn(VGroup of 6 submobjects):  56%|█████▌    | 10/18 [00:00<00:00, 90.86it/s]                                                                                                                 INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_3100464125                         
+                             _107901532.mp4'                                    
+[12/03/26 14:02:06] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_707161921_                         
+                             4156463634.mp4'                                    
+Animation 5: FadeOut(VGroup of 6 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 5: FadeOut(VGroup of 6 submobjects):  83%|████████▎ | 10/12 [00:00<00:00, 90.61it/s]                                                                                              [12/03/26 14:02:07] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_4190310546                         
+                             _1904037490.mp4'                                   
+                    INFO     Writing K to                tex_file_writing.py:111
+                             media/Tex/dfcd9da5731e2cbb.                        
+                             tex                                                
+                    INFO     Writing L to                tex_file_writing.py:111
+                             media/Tex/b5c88c0171e96dcb.                        
+                             tex                                                
+Animation 6: FadeIn(VGroup of 14 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 6: FadeIn(VGroup of 14 submobjects):  44%|████▍     | 8/18 [00:00<00:00, 79.41it/s]Animation 6: FadeIn(VGroup of 14 submobjects):  89%|████████▉ | 16/18 [00:00<00:00, 75.61it/s]                                                                                              [12/03/26 14:02:08] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_1610569612                         
+                             _3918637441.mp4'                                   
+                    INFO     Writing KL\parallel AC,\ \  tex_file_writing.py:111
+                             KL=\frac12AC to                                    
+                             media/Tex/babb40b2a0117180.                        
+                             tex                                                
+Animation 7: Write(MathTex('KL\\parallel AC,\\ \\ KL=\\frac12AC')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('KL\\parallel AC,\\ \\ KL=\\frac12AC')):  44%|████▍     | 8/18 [00:00<00:00, 78.45it/s]Animation 7: Write(MathTex('KL\\parallel AC,\\ \\ KL=\\frac12AC')):  89%|████████▉ | 16/18 [00:00<00:00, 76.94it/s]                                                                                                                                       INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_2347939136                         
+                             _3834984965.mp4'                                   
+[12/03/26 14:02:10] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_2899557453                         
+                             _3544604254.mp4'                                   
+                    INFO     Writing AC=6\ \Rightarrow\  tex_file_writing.py:111
+                             KL=3 to                                            
+                             media/Tex/66eb118c0c21d63c.                        
+                             tex                                                
+Animation 9: Write(MathTex('AC=6\\ \\Rightarrow\\ KL=3')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('AC=6\\ \\Rightarrow\\ KL=3')):  44%|████▍     | 8/18 [00:00<00:00, 77.96it/s]Animation 9: Write(MathTex('AC=6\\ \\Rightarrow\\ KL=3')):  89%|████████▉ | 16/18 [00:00<00:00, 74.48it/s]                                                                                                                              INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_3345445145                         
+                             _3985672970.mp4'                                   
+[12/03/26 14:02:12] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_2653571021                         
+                             _89184746.mp4'                                     
+                    INFO     Writing m_c=\frac12c to     tex_file_writing.py:111
+                             media/Tex/47574c46a3d6cda6.                        
+                             tex                                                
+Animation 11: Write(MathTex('m_c=\\frac12c')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('m_c=\\frac12c')):  44%|████▍     | 8/18 [00:00<00:00, 76.03it/s]Animation 11: Write(MathTex('m_c=\\frac12c')):  89%|████████▉ | 16/18 [00:00<00:00, 75.82it/s]                                                                                              [12/03/26 14:02:13] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_1675471090                         
+                             _293498734.mp4'                                    
+[12/03/26 14:02:14] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_3066628020                         
+                             _545995581.mp4'                                    
+Animation 13: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 13: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 78.54it/s]Animation 13: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 74.51it/s]Animation 13: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 71.47it/s]                                                                                                 [12/03/26 14:02:15] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_4110340476                         
+                             _2767244803.mp4'                                   
+[12/03/26 14:02:17] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_3444489184                         
+                             _2049768312.mp4'                                   
+Animation 15: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 15: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 51.03it/s]Animation 15: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 51.35it/s]                                                                                                         INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_1797043767                         
+                             _3561363870.mp4'                                   
+[12/03/26 14:02:18] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch4RU/171096253_194963904_                         
+                             2348196913.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             Ogeom1Ch4RU.mp4'                                   
+                                                                                
+                    INFO     Rendered Ogeom1Ch4RU                   scene.py:255
+                             Played 17 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Мини-итог: построения')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: построения')):  33%|███▎      | 8/24 [00:00<00:00, 71.94it/s]Animation 0: Write(Text('Мини-итог: построения')):  67%|██████▋   | 16/24 [00:00<00:00, 71.58it/s]Animation 0: Write(Text('Мини-итог: построения')): 100%|██████████| 24/24 [00:00<00:00, 69.73it/s]                                                                                                  [12/03/26 14:02:19] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/1739308149_272873698                         
+                             5_3877236215.mp4'                                  
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:02:20] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_3426416041                         
+                             _1898125099.mp4'                                   
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_1545338636                         
+                             _1903692607.mp4'                                   
+Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  67%|██████▋   | 10/15 [00:00<00:00, 92.63it/s]                                                                                                  INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_2505968722                         
+                             _3042748049.mp4'                                   
+Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  50%|█████     | 9/18 [00:00<00:00, 82.16it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.: 100%|██████████| 18/18 [00:00<00:00, 80.71it/s]                                                                                             [12/03/26 14:02:21] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_3475517309                         
+                             _2754563470.mp4'                                   
+Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 75.53it/s]                                                                                            [12/03/26 14:02:22] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_3878829967                         
+                             _387055427.mp4'                                    
+                    INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_4030940580                         
+                             _4136725210.mp4'                                   
+Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 66.80it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 66.93it/s]                                                                                             [12/03/26 14:02:23] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_4109429089                         
+                             _2695225799.mp4'                                   
+[12/03/26 14:02:24] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_3565748052                         
+                             _2123720224.mp4'                                   
+Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 70.39it/s]                                                                                                                INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_745498239_                         
+                             82503557.mp4'                                      
+[12/03/26 14:02:25] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_3862949557                         
+                             _2415890233.mp4'                                   
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 70.66it/s]                                                                                             [12/03/26 14:02:26] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_1681424480                         
+                             _3036719543.mp4'                                   
+[12/03/26 14:02:27] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_3359298179                         
+                             _955196563.mp4'                                    
+Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 106.26it/s]                                                                                                                          INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_3652313007                         
+                             _2243891652.mp4'                                   
+[12/03/26 14:02:28] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_3136581753                         
+                             _2571515443.mp4'                                   
+Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.71it/s]                                                                                    [12/03/26 14:02:29] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_1858351854                         
+                             _731727486.mp4'                                    
+[12/03/26 14:02:30] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_343250883_                         
+                             3807824432.mp4'                                    
+Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 106.41it/s]                                                                                                                          INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_3652313007                         
+                             _16245926.mp4'                                     
+[12/03/26 14:02:31] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_2188787520                         
+                             _3536024404.mp4'                                   
+Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 73.55it/s]                                                                                                    [12/03/26 14:02:32] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_3920083697                         
+                             _3407958641.mp4'                                   
+[12/03/26 14:02:33] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_1400986794                         
+                             _875566196.mp4'                                    
+Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 34.40it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 33.65it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 34.17it/s]                                                                                               [12/03/26 14:02:35] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_3721299452                         
+                             _3904090611.mp4'                                   
+                    INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch5RU/171096253_3689448447                         
+                             _3552136822.mp4'                                   
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             Ogeom1Ch5RU.mp4'                                   
+                                                                                
+                    INFO     Rendered Ogeom1Ch5RU                   scene.py:255
+                             Played 23 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  33%|███▎      | 8/24 [00:00<00:00, 74.54it/s]Animation 0: Write(Text('Домашнее задание')):  67%|██████▋   | 16/24 [00:00<00:00, 75.70it/s]Animation 0: Write(Text('Домашнее задание')): 100%|██████████| 24/24 [00:00<00:00, 73.13it/s]                                                                                             [12/03/26 14:02:36] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/1739308149_233782733                         
+                             6_3877236215.mp4'                                  
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/03/26 14:02:37] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_3426416041                         
+                             _2577361593.mp4'                                   
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_1545338636                         
+                             _3914377022.mp4'                                   
+Animation 3: FadeIn(Text('1. В треугольнике стороны 5 и 7, а\nмедиана к третьей стороне равна √21.\nНайди третью сторону.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. В треугольнике стороны 5 и 7, а\nмедиана к третьей стороне равна √21.\nНайди третью сторону.')):  21%|██        | 5/24 [00:00<00:00, 44.98it/s]Animation 3: FadeIn(Text('1. В треугольнике стороны 5 и 7, а\nмедиана к третьей стороне равна √21.\nНайди третью сторону.')):  42%|████▏     | 10/24 [00:00<00:00, 44.17it/s]Animation 3: FadeIn(Text('1. В треугольнике стороны 5 и 7, а\nмедиана к третьей стороне равна √21.\nНайди третью сторону.')):  62%|██████▎   | 15/24 [00:00<00:00, 43.77it/s]Animation 3: FadeIn(Text('1. В треугольнике стороны 5 и 7, а\nмедиана к третьей стороне равна √21.\nНайди третью сторону.')):  83%|████████▎ | 20/24 [00:00<00:00, 42.46it/s]                                                                                                                                                                             [12/03/26 14:02:39] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_1803497373                         
+                             _1333435740.mp4'                                   
+[12/03/26 14:02:40] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_3649946163                         
+                             _710631126.mp4'                                    
+Animation 5: FadeIn(Text('2. Медиана прямоугольного треугольника,\nпроведённая к гипотенузе, равна 6,5.\nНайди гипотенузу.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. Медиана прямоугольного треугольника,\nпроведённая к гипотенузе, равна 6,5.\nНайди гипотенузу.')):  21%|██        | 5/24 [00:00<00:00, 40.86it/s]Animation 5: FadeIn(Text('2. Медиана прямоугольного треугольника,\nпроведённая к гипотенузе, равна 6,5.\nНайди гипотенузу.')):  42%|████▏     | 10/24 [00:00<00:00, 41.54it/s]Animation 5: FadeIn(Text('2. Медиана прямоугольного треугольника,\nпроведённая к гипотенузе, равна 6,5.\nНайди гипотенузу.')):  62%|██████▎   | 15/24 [00:00<00:00, 41.79it/s]Animation 5: FadeIn(Text('2. Медиана прямоугольного треугольника,\nпроведённая к гипотенузе, равна 6,5.\nНайди гипотенузу.')):  83%|████████▎ | 20/24 [00:00<00:00, 41.89it/s]                                                                                                                                                                              [12/03/26 14:02:41] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_2167641748                         
+                             _3749007434.mp4'                                   
+[12/03/26 14:02:43] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_1672350906                         
+                             _3099782944.mp4'                                   
+Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  33%|███▎      | 8/24 [00:00<00:00, 76.59it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  67%|██████▋   | 16/24 [00:00<00:00, 72.51it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')): 100%|██████████| 24/24 [00:00<00:00, 68.95it/s]                                                                                                        [12/03/26 14:02:44] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_1642816795                         
+                             _2995284022.mp4'                                   
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.92it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.39it/s]                                                                                      [12/03/26 14:02:45] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_1130552642                         
+                             _978594835.mp4'                                    
+Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.45it/s]                                                                                   [12/03/26 14:02:46] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_2107394781                         
+                             _1384122104.mp4'                                   
+[12/03/26 14:02:47] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_2332349064                         
+                             _2979066021.mp4'                                   
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  24%|██▍       | 5/21 [00:00<00:00, 48.35it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  48%|████▊     | 10/21 [00:00<00:00, 48.54it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  71%|███████▏  | 15/21 [00:00<00:00, 47.90it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  95%|█████████▌| 20/21 [00:00<00:00, 47.56it/s]                                                                                              [12/03/26 14:02:48] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_1008138029                         
+                             _3273548827.mp4'                                   
+[12/03/26 14:02:50] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_1078321522                         
+                             _2078861993.mp4'                                   
+Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group): 100%|██████████| 9/9 [00:00<00:00, 80.56it/s]                                                                                  [12/03/26 14:02:51] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_2620450562                         
+                             _1624721378.mp4'                                   
+Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  17%|█▋        | 7/42 [00:00<00:00, 69.57it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  36%|███▌      | 15/42 [00:00<00:00, 70.81it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  55%|█████▍    | 23/42 [00:00<00:00, 69.13it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  71%|███████▏  | 30/42 [00:00<00:00, 67.36it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  88%|████████▊ | 37/42 [00:00<00:00, 66.21it/s]                                                                                                              [12/03/26 14:02:52] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_2142695302                         
+                             _3268597762.mp4'                                   
+[12/03/26 14:02:53] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_3447307379                         
+                             _3020768410.mp4'                                   
+Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  13%|█▎        | 2/15 [00:00<00:00, 19.18it/s]Animation 16: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 19.32it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 19.39it/s]Animation 16: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 19.50it/s]Animation 16: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 19.59it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 19.48it/s]Animation 16: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 19.38it/s]                                                                                     [12/03/26 14:02:56] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_2542130961                         
+                             _506329033.mp4'                                    
+                    INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             partial_movie_files/Ogeom1                         
+                             Ch6RU/171096253_2637355242                         
+                             _167228344.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ol_geom_1_postr                         
+                             oeniya/media/videos/ol_geo                         
+                             m_1_postroeniya_ru/720p30/                         
+                             Ogeom1Ch6RU.mp4'                                   
+                                                                                
+                    INFO     Rendered Ogeom1Ch6RU                   scene.py:255
+                             Played 18 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55ed3db2e800] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ol_geom_1_postroeniya/final/ol_geom_1_postroeniya_ru_list.txt':
+  Duration: N/A, start: 0.000000, bitrate: 180 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 180 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ol_geom_1_postroeniya/final/ol_geom_1_postroeniya_ru.mp4':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 180 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x55ed3db2e800] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 4 times
+[out#0/mp4 @ 0x55ed3dbb4d40] video:5213kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.350925%
+size=    5335kB time=00:04:39.76 bitrate= 156.2kbits/s speed=4.44e+03x    
+=== Ogeom1Ch1RU
+=== Ogeom1Ch2RU
+=== Ogeom1Ch3RU
+=== Ogeom1Ch4RU
+=== Ogeom1Ch5RU
+=== Ogeom1Ch6RU
+Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ol_geom_1_postroeniya/final/ol_geom_1_postroeniya_ru.mp4  (4:40)
+0:00 Стороны 6 и 8, медиана 5
+0:34 Удвоение медианы
+1:52 Путь через реку
+3:03 Средняя линия
+3:42 Мини-итог: построения
+4:12 Домашнее задание
