@@ -4,6 +4,8 @@ on:
   push:
     branches: [voice]
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   synth:
     runs-on: ubuntu-latest
@@ -35,9 +37,11 @@ jobs:
           mkdir -p enc
           tar czf - out/${{ matrix.lang }} | openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:K -out enc/voice-${{ matrix.lang }}.tgz.enc
           rm -rf out samples/*.m4a
-      - uses: actions/upload-artifact@v4
+      - name: commit encrypted result
         if: always()
-        with:
-          name: voice-${{ matrix.lang }}
-          path: enc
-          retention-days: 3
+        run: |
+          mkdir -p results/${{ github.run_id }}
+          mv enc/* results/${{ github.run_id }}/
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add results && git commit -qm "voice: результат ${{ matrix.lang }} [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 5; done
