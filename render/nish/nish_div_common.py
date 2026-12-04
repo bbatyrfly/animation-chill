@@ -488,8 +488,12 @@ class NishScene(Scene):
                     else:
                         line = (line + " " + w).strip()
                 return "\n".join(out + [line])
-            q1 = fit(self.T(wrap(self.tx("hw1")), 36, line_spacing=0.9))
-            q2 = fit(self.T(wrap(self.tx("hw2")), 36, line_spacing=0.9))
+            def hw(k):
+                v = self.tx(k)
+                if isinstance(v, (list, tuple)):          # «текст + формула»
+                    return fit(self.TM(*v, size=36, mscale=1.35))
+                return fit(self.T(wrap(v), 36, line_spacing=0.9))
+            q1, q2 = hw("hw1"), hw("hw2")
             tot = q1.height + q2.height + 0.5
             if tot > 1.9 + 2.15:                         # длинные условия: ужать обе задачи над «Пиши ответы»
                 k = (1.9 + 2.15) / tot
