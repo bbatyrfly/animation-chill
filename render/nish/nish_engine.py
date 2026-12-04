@@ -165,6 +165,8 @@ class EScene(NishScene):
             m = self.table(*arg, **opt)
         elif kind == "chart":
             m = self.chart(*arg, **opt)
+        elif kind == "fn":
+            m = self.fn(*arg, **opt)
         elif kind == "grid":
             m = self.grid(*arg, **({"side": opt["side"]} if "side" in opt else {}))
         else:
@@ -226,14 +228,14 @@ class EScene(NishScene):
     def do(self, a):
         k = a[0]
         if k in ("t", "raw", "tm", "m", "digits", "row", "nl", "bars", "pies", "plane", "poly", "table",
-                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn"):
+                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn"):
             _id = a[1]
             opt = a[3] if len(a) > 3 and isinstance(a[3], dict) else (a[-1] if isinstance(a[-1], dict) else {})
             if k == "plane":
                 arg, opt = (a[2], a[3], a[4]), (a[5] if len(a) > 5 else {})
             elif k == "nl":
                 arg, opt = (a[2], a[3], a[4], a[5]), (a[6] if len(a) > 6 else {})
-            elif k == "poly":
+            elif k in ("poly", "fn"):
                 arg, opt = (a[2], a[3], a[4]), (a[5] if len(a) > 5 else {})
             elif k == "table":
                 arg, opt = (a[2], a[3]), (a[4] if len(a) > 4 else {})
@@ -250,11 +252,13 @@ class EScene(NishScene):
             self.items[_id] = m
             if k in ("m", "digits"):
                 anim = Write(m)
+            elif k == "fn":
+                anim = Create(m)
             elif k in ("nl", "bars", "pies", "plane", "poly", "table", "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn"):
                 anim = Create(m) if k in ("nl", "plane", "poly") else FadeIn(m, shift=UP * 0.15)
             else:
                 anim = FadeIn(m, shift=UP * 0.2)
-            self.play(anim, run_time=opt.get("rt", 0.9 if k in ("nl", "plane", "poly", "table", "chart",
+            self.play(anim, run_time=opt.get("rt", 1.4 if k == "fn" else 0.9 if k in ("nl", "plane", "poly", "table", "chart",
                                                                   "bars", "pies", "grid") else 0.6))
         elif k == "opts":
             _id, contents, correct = a[1], a[2], a[3]
@@ -390,6 +394,91 @@ class EScene(NishScene):
             arc = ArcBetweenPoints(p, q, angle=PI / 2.2, color=col(c), stroke_width=4)
             lab = MathTex(tex, font_size=size + 2, color=col(c)).next_to(arc, DOWN, buff=0.08)
             g.add(arc, lab)
+        return g
+
+    def fn(self, xr, yr, curves, w=7.0, h=4.2, size=26, xt=(), yt=(), band=None, vband=None, area=None,
+           rects=None, field=None, pts=(), vl=(), hl=(), names=("x", "y"), **_):
+        """График: оси xr×yr, кривые [{f: "выражение от x" | t/fx/fy: параметрическая, c, x: (a, b), lab, at}],
+        band/vband — полоса (a, b, цвет), area {f, a, b, c[, g]} — заливка между f и g (или осью),
+        rects {f, a, b, n, c, side} — прямоугольники Римана, field {f: "y' от x, y", n} — поле направлений,
+        pts [(x, y, tex, c)], vl/hl [(v, c)] — пунктир, xt/yt [(v, tex)] — подписи делений."""
+        ux, uy = w / (xr[1] - xr[0]), h / (yr[1] - yr[0])
+        ax = Axes(x_range=[xr[0], xr[1], 1], y_range=[yr[0], yr[1], 1], x_length=w, y_length=h,
+                  axis_config={"color": GREY_B, "stroke_width": 2, "include_ticks": False}, tips=True)
+        g = VGroup()
+        ev = lambda e, **v: np.asarray(eval(e, {"np": np, "pi": np.pi, "e": np.e, **v}), dtype=float)  # noqa: E731
+        P = lambda x, y: ax.c2p(x, y)  # noqa: E731
+        if band:
+            g.add(Polygon(P(xr[0], band[0]), P(xr[1], band[0]), P(xr[1], band[1]), P(xr[0], band[1]),
+                          stroke_width=0, fill_color=col(band[2] if len(band) > 2 else "y"), fill_opacity=0.22))
+        if vband:
+            g.add(Polygon(P(vband[0], yr[0]), P(vband[1], yr[0]), P(vband[1], yr[1]), P(vband[0], yr[1]),
+                          stroke_width=0, fill_color=col(vband[2] if len(vband) > 2 else "y"), fill_opacity=0.22))
+        if area:
+            xs = np.linspace(area["a"], area["b"], 160)
+            ys = np.clip(ev(area["f"], x=xs) * np.ones_like(xs), yr[0], yr[1])
+            ys0 = np.clip(ev(area["g"], x=xs) * np.ones_like(xs), yr[0], yr[1]) if area.get("g") else 0 * xs
+            pp = [P(x, y) for x, y in zip(xs, ys)] + [P(x, y) for x, y in zip(xs[::-1], ys0[::-1])]
+            g.add(Polygon(*pp, stroke_width=0, fill_color=col(area.get("c", "g")), fill_opacity=0.35))
+        if rects:
+            a, b, n = rects["a"], rects["b"], rects["n"]
+            dx = (b - a) / n
+            for i in range(n):
+                xi = a + (i + {"l": 0, "r": 1, "m": 0.5}[rects.get("side", "l")]) * dx
+                yi = float(np.clip(ev(rects["f"], x=np.array(xi)), yr[0], yr[1]))
+                g.add(Polygon(P(a + i * dx, 0), P(a + (i + 1) * dx, 0), P(a + (i + 1) * dx, yi), P(a + i * dx, yi),
+                              stroke_color=col(rects.get("c", "o")), stroke_width=2,
+                              fill_color=col(rects.get("c", "o")), fill_opacity=0.3))
+        if field:
+            n = field.get("n", 13)
+            L = 0.32 * min(w / n, h / n) / max(ux, uy) * max(ux, uy)
+            for xi in np.linspace(xr[0] + 0.3, xr[1] - 0.3, n):
+                for yi in np.linspace(yr[0] + 0.3, yr[1] - 0.3, max(5, int(n * h / w))):
+                    k = float(ev(field["f"], x=np.array(xi), y=np.array(yi)))
+                    d = np.array([ux, k * uy, 0.0])
+                    d = d / (np.linalg.norm(d) + 1e-9) * L
+                    c0 = P(xi, yi)
+                    g.add(Line(c0 - d, c0 + d, color=GREY_C, stroke_width=2))
+        g.add(ax)
+        for v, c in vl:
+            g.add(DashedLine(P(v, yr[0]), P(v, yr[1]), color=col(c), stroke_width=2.5))
+        for v, c in hl:
+            g.add(DashedLine(P(xr[0], v), P(xr[1], v), color=col(c), stroke_width=2.5))
+        for cv in curves:
+            if "t" in cv:
+                ts = np.linspace(cv["t"][0], cv["t"][1], 400)
+                xs, ys = ev(cv["fx"], t=ts) * np.ones_like(ts), ev(cv["fy"], t=ts) * np.ones_like(ts)
+            else:
+                a, b = cv.get("x", xr)
+                xs = np.linspace(a, b, 500)
+                with np.errstate(all="ignore"):
+                    ys = ev(cv["f"], x=xs) * np.ones_like(xs)
+            ok = np.isfinite(ys) & (ys >= yr[0] - 1e-9) & (ys <= yr[1] + 1e-9) & (xs >= xr[0] - 1e-9) & (xs <= xr[1] + 1e-9)
+            seg = []
+            for x, y, o in list(zip(xs, ys, ok)) + [(0, 0, False)]:
+                if o:
+                    seg.append(P(x, y))
+                elif len(seg) > 1:
+                    g.add(VMobject(color=col(cv.get("c", "b")), stroke_width=cv.get("sw", 4)).set_points_as_corners(seg))
+                    seg = []
+                else:
+                    seg = []
+            if cv.get("lab"):
+                at = cv.get("at", (xs[ok][-1], ys[ok][-1]) if ok.any() else (xr[1], yr[1]))
+                g.add(MathTex(cv["lab"], font_size=size + 4, color=col(cv.get("c", "b"))).next_to(P(*at), UR, buff=0.08))
+        for x, y, tex, c in pts:
+            p = P(x, y)
+            g.add(Dot(p, radius=0.08, color=col(c)))
+            if tex:
+                g.add(MathTex(tex, font_size=size, color=col(c)).next_to(p, UR, buff=0.06))
+        for v, tex in xt:
+            g.add(Line(P(v, 0) + DOWN * 0.07, P(v, 0) + UP * 0.07, color=GREY_B, stroke_width=2))
+            g.add(MathTex(tex, font_size=size, color=GREY_B).next_to(P(v, 0), DOWN, buff=0.12))
+        for v, tex in yt:
+            g.add(Line(P(0, v) + LEFT * 0.07, P(0, v) + RIGHT * 0.07, color=GREY_B, stroke_width=2))
+            g.add(MathTex(tex, font_size=size, color=GREY_B).next_to(P(0, v), LEFT, buff=0.12))
+        g.add(MathTex(names[0], font_size=size, color=GREY_B).next_to(ax.x_axis.get_end(), DOWN, buff=0.1))
+        g.add(MathTex(names[1], font_size=size, color=GREY_B).next_to(ax.y_axis.get_end(), LEFT, buff=0.1))
         return g
 
     def bars(self, fr, w=6.0, h=0.5, size=40, **_):
