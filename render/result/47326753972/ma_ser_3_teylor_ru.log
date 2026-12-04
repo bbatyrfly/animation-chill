@@ -1,0 +1,1713 @@
+Manim Community v0.19.0
+
+Animation 0: FadeIn(Text('Матанализ: Ряды · 3/5')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Матанализ: Ряды · 3/5')), etc.:  62%|██████▎   | 15/24 [00:00<00:00, 145.32it/s]                                                                                                          [12/04/26 11:44:12] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/173930                         
+                             8149_3000141892_223132457.                         
+                             mp4'                                               
+                    INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_4118170433_2192759256.                         
+                             mp4'                                               
+Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects): 100%|██████████| 15/15 [00:00<00:00, 141.03it/s]                                                                                                                   INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_3348638151_1101682277.                         
+                             mp4'                                               
+Animation 3: FadeIn(Text('Матанализ: Ряды · 3/5 · Ряды Тейлора')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Матанализ: Ряды · 3/5 · Ряды Тейлора')), etc.:  25%|██▌       | 6/24 [00:00<00:00, 52.54it/s]Animation 3: FadeIn(Text('Матанализ: Ряды · 3/5 · Ряды Тейлора')), etc.:  50%|█████     | 12/24 [00:00<00:00, 49.58it/s]Animation 3: FadeIn(Text('Матанализ: Ряды · 3/5 · Ряды Тейлора')), etc.:  71%|███████   | 17/24 [00:00<00:00, 48.22it/s]Animation 3: FadeIn(Text('Матанализ: Ряды · 3/5 · Ряды Тейлора')), etc.:  92%|█████████▏| 22/24 [00:00<00:00, 47.15it/s]                                                                                                                        [12/04/26 11:44:13] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_2559660158_1666280314.                         
+                             mp4'                                               
+Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/04/26 11:44:14] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_3426416041_2924240803.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             1-\frac13+\frac15-\frac17+\                        
+                             dots to                                            
+                             media/Tex/b09cb92d8cddb59d.                        
+                             tex                                                
+Animation 5: Write(MathTex('1-\\frac13+\\frac15-\\frac17+\\dots')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('1-\\frac13+\\frac15-\\frac17+\\dots')):  44%|████▍     | 8/18 [00:00<00:00, 73.57it/s]Animation 5: Write(MathTex('1-\\frac13+\\frac15-\\frac17+\\dots')):  89%|████████▉ | 16/18 [00:00<00:00, 71.71it/s]                                                                                                                   [12/04/26 11:44:15] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_3028996972_106889458.m                         
+                             p4'                                                
+[12/04/26 11:44:16] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_1748218783_1991870483.                         
+                             mp4'                                               
+                    INFO     Writing \approx0{,}8\ ? to  tex_file_writing.py:111
+                             media/Tex/6dd106b01c0560f9.                        
+                             tex                                                
+Animation 7: Write(MathTex('\\approx0{,}8\\ ?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('\\approx0{,}8\\ ?')):  50%|█████     | 9/18 [00:00<00:00, 85.70it/s]Animation 7: Write(MathTex('\\approx0{,}8\\ ?')): 100%|██████████| 18/18 [00:00<00:00, 83.55it/s]                                                                                                 [12/04/26 11:44:17] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_331252127_619458053.mp                         
+                             4'                                                 
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 85.10it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 78.41it/s]                                                                                                          INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_192806830_3492999648.m                         
+                             p4'                                                
+[12/04/26 11:44:18] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_353545268_3733806693.m                         
+                             p4'                                                
+Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 76.62it/s]                                                                                  [12/04/26 11:44:19] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_1592139322_446303760.m                         
+                             p4'                                                
+Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 79.04it/s]Animation 11: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 79.12it/s]Animation 11: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 78.21it/s]                                                                                                           INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_3863658870_333863559.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             =\operatorname{arctg}1=\fra                        
+                             c\pi4 to                                           
+                             media/Tex/8a9aefb67dd2da66.                        
+                             tex                                                
+Animation 12: Write(MathTex('=\\operatorname{arctg}1=\\frac\\pi4')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('=\\operatorname{arctg}1=\\frac\\pi4')):  50%|█████     | 9/18 [00:00<00:00, 81.38it/s]Animation 12: Write(MathTex('=\\operatorname{arctg}1=\\frac\\pi4')): 100%|██████████| 18/18 [00:00<00:00, 78.03it/s]                                                                                                                    [12/04/26 11:44:20] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_2002156210_3071886380.                         
+                             mp4'                                               
+[12/04/26 11:44:21] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_1785892506_760792547.m                         
+                             p4'                                                
+Animation 14: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group): 100%|██████████| 9/9 [00:00<00:00, 81.21it/s]                                                                                                      INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_2126728308_3726316498.                         
+                             mp4'                                               
+Animation 15: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 15: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 68.29it/s]Animation 15: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 67.74it/s]Animation 15: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 65.49it/s]                                                                                                 [12/04/26 11:44:22] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_390642508_3820359024.m                         
+                             p4'                                                
+[12/04/26 11:44:25] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_1287988293_2131158778.                         
+                             mp4'                                               
+Animation 17: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 17: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 38.39it/s]Animation 17: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 39.25it/s]Animation 17: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 39.31it/s]                                                                                     [12/04/26 11:44:26] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_2219487285_2526691144.                         
+                             mp4'                                               
+                    INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch1RU/171096                         
+                             253_1437581473_2080110036.                         
+                             mp4'                                               
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/Maser3Ch1RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Maser3Ch1RU                   scene.py:255
+                             Played 19 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Когда ряд Тейлора равен функции')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Когда ряд Тейлора равен функции')):  29%|██▉       | 7/24 [00:00<00:00, 63.77it/s]Animation 0: Write(Text('Когда ряд Тейлора равен функции')):  58%|█████▊    | 14/24 [00:00<00:00, 63.54it/s]Animation 0: Write(Text('Когда ряд Тейлора равен функции')):  88%|████████▊ | 21/24 [00:00<00:00, 62.34it/s]                                                                                                            [12/04/26 11:44:28] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/173930                         
+                             8149_952657314_3061282737.                         
+                             mp4'                                               
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 89.76it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_3426416041_1541514642.                         
+                             mp4'                                               
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_278768543_983928905.mp                         
+                             4'                                                 
+                    INFO     Writing                     tex_file_writing.py:111
+                             \sum_{n\ge0}\frac{f^{(n)}(0                        
+                             )}{n!}\,x^n to                                     
+                             media/Tex/3fae7cd5a39eee11.                        
+                             tex                                                
+Animation 3: Write(MathTex('\\sum_{n\\ge0}\\frac{f^{(n)}(0)}{n!}\\,x^n')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('\\sum_{n\\ge0}\\frac{f^{(n)}(0)}{n!}\\,x^n')):  44%|████▍     | 8/18 [00:00<00:00, 76.99it/s]Animation 3: Write(MathTex('\\sum_{n\\ge0}\\frac{f^{(n)}(0)}{n!}\\,x^n')):  89%|████████▉ | 16/18 [00:00<00:00, 76.42it/s]                                                                                                                          [12/04/26 11:44:29] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_152645676_405298712.mp                         
+                             4'                                                 
+[12/04/26 11:44:31] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_2251479349_3280243214.                         
+                             mp4'                                               
+                    INFO     Writing f(x)=T_n(x)+R_n(x)  tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/ba1ead765aff1072.                        
+                             tex                                                
+Animation 5: Write(MathTex('f(x)=T_n(x)+R_n(x)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('f(x)=T_n(x)+R_n(x)')):  44%|████▍     | 8/18 [00:00<00:00, 79.33it/s]Animation 5: Write(MathTex('f(x)=T_n(x)+R_n(x)')):  89%|████████▉ | 16/18 [00:00<00:00, 76.13it/s]                                                                                                  [12/04/26 11:44:32] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_1153570048_4014834103.                         
+                             mp4'                                               
+[12/04/26 11:44:34] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_2523901981_3311040145.                         
+                             mp4'                                               
+                    INFO     Writing T_n\to f\           tex_file_writing.py:111
+                             \Leftrightarrow\ R_n\to0 to                        
+                             media/Tex/9b1f7386b932426c.                        
+                             tex                                                
+Animation 7: Write(MathTex('T_n\\to f\\ \\Leftrightarrow\\ R_n\\to0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('T_n\\to f\\ \\Leftrightarrow\\ R_n\\to0')):  39%|███▉      | 7/18 [00:00<00:00, 69.70it/s]Animation 7: Write(MathTex('T_n\\to f\\ \\Leftrightarrow\\ R_n\\to0')):  83%|████████▎ | 15/18 [00:00<00:00, 70.42it/s]                                                                                                                       [12/04/26 11:44:35] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_2439585666_1831963316.                         
+                             mp4'                                               
+[12/04/26 11:44:36] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_1707669207_2834819253.                         
+                             mp4'                                               
+Animation 9: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 58.91it/s]Animation 9: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 58.60it/s]                                                                                    [12/04/26 11:44:37] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_1679700238_431839046.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \sum\frac{f^{(n)}(0)}{n!}x^                        
+                             n=f(x)\ \ \forall f to                             
+                             media/Tex/9dc229b30d26dca2.                        
+                             tex                                                
+Animation 10: Write(MathTex('\\sum\\frac{f^{(n)}(0)}{n!}x^n=f(x)\\ \\ \\forall f')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 10: Write(MathTex('\\sum\\frac{f^{(n)}(0)}{n!}x^n=f(x)\\ \\ \\forall f')):  44%|████▍     | 8/18 [00:00<00:00, 73.07it/s]Animation 10: Write(MathTex('\\sum\\frac{f^{(n)}(0)}{n!}x^n=f(x)\\ \\ \\forall f')):  89%|████████▉ | 16/18 [00:00<00:00, 73.99it/s]                                                                                                                                    [12/04/26 11:44:38] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_4148567289_2586166570.                         
+                             mp4'                                               
+Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 79.70it/s]Animation 11: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 74.16it/s]Animation 11: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 68.38it/s]                                                                                                           INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_2881158043_1191305035.                         
+                             mp4'                                               
+[12/04/26 11:44:39] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_3710706214_3311620585.                         
+                             mp4'                                               
+Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 71.03it/s]                                                                                  [12/04/26 11:44:40] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_2170440937_3590123139.                         
+                             mp4'                                               
+Animation 14: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 14: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.50it/s]Animation 14: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.83it/s]                                                                                                           INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_1907515100_931743033.m                         
+                             p4'                                                
+Animation 15: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 15: Create(Cross of 2 submobjects), etc.:  47%|████▋     | 7/15 [00:00<00:00, 66.53it/s]Animation 15: Create(Cross of 2 submobjects), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 67.05it/s]                                                                                                   [12/04/26 11:44:41] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_3102761501_3001130509.                         
+                             mp4'                                               
+[12/04/26 11:44:42] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_1610613017_2155704733.                         
+                             mp4'                                               
+Animation 17: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 17: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 79.53it/s]                                                                                  [12/04/26 11:44:43] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_593482718_3497524486.m                         
+                             p4'                                                
+Animation 18: FadeOut(MathTex('\\sum\\frac{f^{(n)}(0)}{n!}x^n=f(x)\\ \\ \\forall f')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(MathTex('\\sum\\frac{f^{(n)}(0)}{n!}x^n=f(x)\\ \\ \\forall f')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 74.57it/s]                                                                                                                                                               INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_2202156985_300924885.m                         
+                             p4'                                                
+                    INFO     Writing e^{-1/x^2} to       tex_file_writing.py:111
+                             media/Tex/8ef6ab1c35fb84c9.                        
+                             tex                                                
+[12/04/26 11:44:44] INFO     Writing 1 to                tex_file_writing.py:111
+                             media/Tex/6ecf9f51170c1a70.                        
+                             tex                                                
+                    INFO     Writing x to                tex_file_writing.py:111
+                             media/Tex/d3c1af651a272204.                        
+                             tex                                                
+                    INFO     Writing y to                tex_file_writing.py:111
+                             media/Tex/3ecdda5b14fcaacb.                        
+                             tex                                                
+Animation 19: Create(VGroup of 10 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 19: Create(VGroup of 10 submobjects):  17%|█▋        | 7/42 [00:00<00:00, 69.64it/s]Animation 19: Create(VGroup of 10 submobjects):  36%|███▌      | 15/42 [00:00<00:00, 73.44it/s]Animation 19: Create(VGroup of 10 submobjects):  55%|█████▍    | 23/42 [00:00<00:00, 73.54it/s]Animation 19: Create(VGroup of 10 submobjects):  74%|███████▍  | 31/42 [00:00<00:00, 73.42it/s]Animation 19: Create(VGroup of 10 submobjects):  93%|█████████▎| 39/42 [00:00<00:00, 72.01it/s]                                                                                               [12/04/26 11:44:45] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_4063444565_1464546649.                         
+                             mp4'                                               
+[12/04/26 11:44:47] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_1024426558_1974219397.                         
+                             mp4'                                               
+                    INFO     Writing f^{(n)}(0)=0\       tex_file_writing.py:111
+                             \Rightarrow\ T(x)\equiv0\ne                        
+                             f(x) to                                            
+                             media/Tex/852dc5d9f2d0d31e.                        
+                             tex                                                
+Animation 21: Write(MathTex('f^{(n)}(0)=0\\ \\Rightarrow\\ T(x)\\equiv0\\ne f(x)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 21: Write(MathTex('f^{(n)}(0)=0\\ \\Rightarrow\\ T(x)\\equiv0\\ne f(x)')):  44%|████▍     | 8/18 [00:00<00:00, 75.69it/s]Animation 21: Write(MathTex('f^{(n)}(0)=0\\ \\Rightarrow\\ T(x)\\equiv0\\ne f(x)')):  89%|████████▉ | 16/18 [00:00<00:00, 72.77it/s]                                                                                                                                                        INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_3316568091_1093324006.                         
+                             mp4'                                               
+[12/04/26 11:44:49] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_1406066594_2705272824.                         
+                             mp4'                                               
+Animation 23: FadeOut(VGroup of 10 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 23: FadeOut(VGroup of 10 submobjects), etc.:  33%|███▎      | 5/15 [00:00<00:00, 44.50it/s]Animation 23: FadeOut(VGroup of 10 submobjects), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 43.59it/s]Animation 23: FadeOut(VGroup of 10 submobjects), etc.: 100%|██████████| 15/15 [00:00<00:00, 43.01it/s]                                                                                                      [12/04/26 11:44:50] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_3269339395_1895964006.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             R_n=\frac{e^{c}}{(n+1)!}\,x                        
+                             ^{n+1}\to0 to                                      
+                             media/Tex/4423fd85f11ce6a4.                        
+                             tex                                                
+Animation 24: Write(MathTex('R_n=\\frac{e^{c}}{(n+1)!}\\,x^{n+1}\\to0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 24: Write(MathTex('R_n=\\frac{e^{c}}{(n+1)!}\\,x^{n+1}\\to0')):  44%|████▍     | 8/18 [00:00<00:00, 78.10it/s]Animation 24: Write(MathTex('R_n=\\frac{e^{c}}{(n+1)!}\\,x^{n+1}\\to0')):  89%|████████▉ | 16/18 [00:00<00:00, 74.31it/s]                                                                                                                         [12/04/26 11:44:51] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_2163435752_4096768798.                         
+                             mp4'                                               
+[12/04/26 11:44:54] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_2412382232_2605372245.                         
+                             mp4'                                               
+Animation 26: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 26: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 72.41it/s]Animation 26: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 68.01it/s]Animation 26: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 64.58it/s]                                                                                                 [12/04/26 11:44:55] INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_1254227173_2670248302.                         
+                             mp4'                                               
+[12/04/26 11:44:57] INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_2080746283_2170319679.                         
+                             mp4'                                               
+Animation 28: FadeOut(MathTex('R_n=\\frac{e^{c}}{(n+1)!}\\,x^{n+1}\\to0')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 28: FadeOut(MathTex('R_n=\\frac{e^{c}}{(n+1)!}\\,x^{n+1}\\to0')), etc.:  40%|████      | 6/15 [00:00<00:00, 54.26it/s]Animation 28: FadeOut(MathTex('R_n=\\frac{e^{c}}{(n+1)!}\\,x^{n+1}\\to0')), etc.:  80%|████████  | 12/15 [00:00<00:00, 54.63it/s]                                                                                                                                 [12/04/26 11:44:58] INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_3700657615_4030315245.                         
+                             mp4'                                               
+                    INFO     Animation 29 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch2RU/171096                         
+                             253_3083984148_2367688765.                         
+                             mp4'                                               
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/Maser3Ch2RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Maser3Ch2RU                   scene.py:255
+                             Played 30 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Стандартные ряды')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Стандартные ряды')):  33%|███▎      | 8/24 [00:00<00:00, 73.21it/s]Animation 0: Write(Text('Стандартные ряды')):  67%|██████▋   | 16/24 [00:00<00:00, 72.56it/s]Animation 0: Write(Text('Стандартные ряды')): 100%|██████████| 24/24 [00:00<00:00, 71.50it/s]                                                                                             [12/04/26 11:45:00] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/173930                         
+                             8149_3687009926_3061282737                         
+                             .mp4'                                              
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_3426416041_2950956114.                         
+                             mp4'                                               
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_1545338636_4234473316.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             e^x=\sum\frac{x^n}{n!},\ \                         
+                             x\in\mathbb R to                                   
+                             media/Tex/bf18d2df777074a7.                        
+                             tex                                                
+Animation 3: Write(MathTex('e^x=\\sum\\frac{x^n}{n!},\\ \\ x\\in\\mathbb R')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('e^x=\\sum\\frac{x^n}{n!},\\ \\ x\\in\\mathbb R')):  44%|████▍     | 8/18 [00:00<00:00, 79.85it/s]Animation 3: Write(MathTex('e^x=\\sum\\frac{x^n}{n!},\\ \\ x\\in\\mathbb R')):  89%|████████▉ | 16/18 [00:00<00:00, 77.98it/s]                                                                                                                              [12/04/26 11:45:01] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_3600017816_4068876583.                         
+                             mp4'                                               
+[12/04/26 11:45:03] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_2498914482_2368833085.                         
+                             mp4'                                               
+                    INFO     Writing \sin                tex_file_writing.py:111
+                             x=x-\frac{x^3}{3!}+\frac{x^                        
+                             5}{5!}-\dots to                                    
+                             media/Tex/eaee74408199cab2.                        
+                             tex                                                
+Animation 5: Write(MathTex('\\sin x=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\dots')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\sin x=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\dots')):  44%|████▍     | 8/18 [00:00<00:00, 76.27it/s]Animation 5: Write(MathTex('\\sin x=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\dots')):  89%|████████▉ | 16/18 [00:00<00:00, 74.25it/s]                                                                                                                                                    INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_334264679_1467322513.m                         
+                             p4'                                                
+                    INFO     Writing \cos                tex_file_writing.py:111
+                             x=1-\frac{x^2}{2}+\frac{x^4                        
+                             }{24}-\dots to                                     
+                             media/Tex/2d0fe023b267a85d.                        
+                             tex                                                
+Animation 6: Write(MathTex('\\cos x=1-\\frac{x^2}{2}+\\frac{x^4}{24}-\\dots')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 6: Write(MathTex('\\cos x=1-\\frac{x^2}{2}+\\frac{x^4}{24}-\\dots')):  39%|███▉      | 7/18 [00:00<00:00, 59.68it/s]Animation 6: Write(MathTex('\\cos x=1-\\frac{x^2}{2}+\\frac{x^4}{24}-\\dots')):  83%|████████▎ | 15/18 [00:00<00:00, 68.87it/s]                                                                                                                               [12/04/26 11:45:04] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_96050709_4015953582.mp                         
+                             4'                                                 
+[12/04/26 11:45:07] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_4144914861_2640553163.                         
+                             mp4'                                               
+Animation 8: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 8: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 54.61it/s]Animation 8: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 55.55it/s]                                                                                    [12/04/26 11:45:08] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_742031124_13695962.mp4                         
+                             '                                                  
+                    INFO     Writing \sin x to           tex_file_writing.py:111
+                             media/Tex/328079e9f0c662d4.                        
+                             tex                                                
+Animation 9: Create(VGroup of 7 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 9: Create(VGroup of 7 submobjects):  21%|██▏       | 9/42 [00:00<00:00, 89.42it/s]Animation 9: Create(VGroup of 7 submobjects):  43%|████▎     | 18/42 [00:00<00:00, 86.67it/s]Animation 9: Create(VGroup of 7 submobjects):  64%|██████▍   | 27/42 [00:00<00:00, 79.33it/s]Animation 9: Create(VGroup of 7 submobjects):  86%|████████▌ | 36/42 [00:00<00:00, 73.87it/s]                                                                                             [12/04/26 11:45:09] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_2071452603_2942484699.                         
+                             mp4'                                               
+[12/04/26 11:45:10] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_1953531095_1120857292.                         
+                             mp4'                                               
+Animation 11: FadeOut(VGroup of 7 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeOut(VGroup of 7 submobjects), etc.:  40%|████      | 6/15 [00:00<00:00, 55.86it/s]Animation 11: FadeOut(VGroup of 7 submobjects), etc.:  80%|████████  | 12/15 [00:00<00:00, 56.21it/s]                                                                                                                         INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_3667161239_524350380.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \ln(1+x)=x-\frac{x^2}2+\fra                        
+                             c{x^3}3-\dots,\ \ (-1;\,1]                         
+                             to                                                 
+                             media/Tex/cc7689b6907b3ad8.                        
+                             tex                                                
+Animation 12: Write(MathTex('\\ln(1+x)=x-\\frac{x^2}2+\\frac{x^3}3-\\dots,\\ \\ (-1;\\,1]')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('\\ln(1+x)=x-\\frac{x^2}2+\\frac{x^3}3-\\dots,\\ \\ (-1;\\,1]')):  44%|████▍     | 8/18 [00:00<00:00, 73.76it/s]Animation 12: Write(MathTex('\\ln(1+x)=x-\\frac{x^2}2+\\frac{x^3}3-\\dots,\\ \\ (-1;\\,1]')):  89%|████████▉ | 16/18 [00:00<00:00, 72.49it/s]                                                                                                                                             [12/04/26 11:45:11] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_4102923827_1844333111.                         
+                             mp4'                                               
+[12/04/26 11:45:13] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_3195420945_187727170.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \operatorname{arctg}x=x-\fr                        
+                             ac{x^3}3+\frac{x^5}5-\dots,                        
+                             \ \ [-1;\,1] to                                    
+                             media/Tex/6cab4d2e23dc6ced.                        
+                             tex                                                
+Animation 14: Write(MathTex('\\operatorname{arctg}x=x-\\frac{x^3}3+\\frac{x^5}5-\\dots,\\ \\ [-1;\\,1]')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: Write(MathTex('\\operatorname{arctg}x=x-\\frac{x^3}3+\\frac{x^5}5-\\dots,\\ \\ [-1;\\,1]')):  44%|████▍     | 8/18 [00:00<00:00, 72.55it/s]Animation 14: Write(MathTex('\\operatorname{arctg}x=x-\\frac{x^3}3+\\frac{x^5}5-\\dots,\\ \\ [-1;\\,1]')):  89%|████████▉ | 16/18 [00:00<00:00, 70.94it/s]                                                                                                                                                          [12/04/26 11:45:14] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_4045017918_2162528717.                         
+                             mp4'                                               
+Animation 15: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 15: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 85.82it/s]Animation 15: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.06it/s]                                                                                       [12/04/26 11:45:15] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_1581592234_4269075129.                         
+                             mp4'                                               
+[12/04/26 11:45:17] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_389339597_4024240651.m                         
+                             p4'                                                
+Animation 17: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 17: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 76.46it/s]                                                                                                      INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_98601296_3950476970.mp                         
+                             4'                                                 
+Animation 18: FadeOut(MathTex('\\ln(1+x)=x-\\frac{x^2}2+\\frac{x^3}3-\\dots,\\ \\ (-1;\\,1]')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(MathTex('\\ln(1+x)=x-\\frac{x^2}2+\\frac{x^3}3-\\dots,\\ \\ (-1;\\,1]')), etc.:  40%|████      | 6/15 [00:00<00:00, 58.71it/s]Animation 18: FadeOut(MathTex('\\ln(1+x)=x-\\frac{x^2}2+\\frac{x^3}3-\\dots,\\ \\ (-1;\\,1]')), etc.:  80%|████████  | 12/15 [00:00<00:00, 59.20it/s]                                                                                                                                                     [12/04/26 11:45:18] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_655333404_2095659740.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac1{1+x^2}=\sum(-x^2)^n\                        
+                             \xrightarrow{\ \int_0^x\ }\                        
+                             \operatorname{arctg}x to                           
+                             media/Tex/ac084ec6e443adb9.                        
+                             tex                                                
+Animation 19: Write(MathTex('\\frac1{1+x^2}=\\sum(-x^2)^n\\ \\xrightarrow{\\ \\int_0^x\\ }\\ \\operatorname{arctg}x')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 19: Write(MathTex('\\frac1{1+x^2}=\\sum(-x^2)^n\\ \\xrightarrow{\\ \\int_0^x\\ }\\ \\operatorname{arctg}x')):  44%|████▍     | 8/18 [00:00<00:00, 74.36it/s]Animation 19: Write(MathTex('\\frac1{1+x^2}=\\sum(-x^2)^n\\ \\xrightarrow{\\ \\int_0^x\\ }\\ \\operatorname{arctg}x')):  89%|████████▉ | 16/18 [00:00<00:00, 71.34it/s]                                                                                                                                                                       [12/04/26 11:45:19] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_568013031_464298807.mp                         
+                             4'                                                 
+[12/04/26 11:45:21] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_914862316_75557517.mp4                         
+                             '                                                  
+                    INFO     Writing                     tex_file_writing.py:111
+                             (1+x)^\alpha=\sum\binom{\al                        
+                             pha}{n}x^n,\ \ |x|<1 to                            
+                             media/Tex/670ff795df682d90.                        
+                             tex                                                
+Animation 21: Write(MathTex('(1+x)^\\alpha=\\sum\\binom{\\alpha}{n}x^n,\\ \\ |x|<1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 21: Write(MathTex('(1+x)^\\alpha=\\sum\\binom{\\alpha}{n}x^n,\\ \\ |x|<1')):  44%|████▍     | 8/18 [00:00<00:00, 77.24it/s]Animation 21: Write(MathTex('(1+x)^\\alpha=\\sum\\binom{\\alpha}{n}x^n,\\ \\ |x|<1')):  89%|████████▉ | 16/18 [00:00<00:00, 74.24it/s]                                                                                                                                      [12/04/26 11:45:22] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_1036317065_1826086215.                         
+                             mp4'                                               
+[12/04/26 11:45:24] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_895266081_4277771177.m                         
+                             p4'                                                
+Animation 23: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 23: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 73.37it/s]Animation 23: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 69.33it/s]Animation 23: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 66.30it/s]                                                                                                 [12/04/26 11:45:25] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_1703631886_3519305831.                         
+                             mp4'                                               
+[12/04/26 11:45:28] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_3073844239_3260626753.                         
+                             mp4'                                               
+Animation 25: FadeOut(MathTex('\\frac1{1+x^2}=\\sum(-x^2)^n\\ \\xrightarrow{\\ \\int_0^x\\ }\\ \\operatorname{arctg}x')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 25: FadeOut(MathTex('\\frac1{1+x^2}=\\sum(-x^2)^n\\ \\xrightarrow{\\ \\int_0^x\\ }\\ \\operatorname{arctg}x')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 47.91it/s]Animation 25: FadeOut(MathTex('\\frac1{1+x^2}=\\sum(-x^2)^n\\ \\xrightarrow{\\ \\int_0^x\\ }\\ \\operatorname{arctg}x')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 48.36it/s]Animation 25: FadeOut(MathTex('\\frac1{1+x^2}=\\sum(-x^2)^n\\ \\xrightarrow{\\ \\int_0^x\\ }\\ \\operatorname{arctg}x')), etc.: 100%|██████████| 15/15 [00:00<00:00, 47.83it/s]                                                                                                                                                                               [12/04/26 11:45:29] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_1887635984_3470958298.                         
+                             mp4'                                               
+                    INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch3RU/171096                         
+                             253_614431840_2143513647.m                         
+                             p4'                                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/Maser3Ch3RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Maser3Ch3RU                   scene.py:255
+                             Played 27 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Суммы через ряды')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Суммы через ряды')):  33%|███▎      | 8/24 [00:00<00:00, 73.57it/s]Animation 0: Write(Text('Суммы через ряды')):  67%|██████▋   | 16/24 [00:00<00:00, 74.49it/s]Animation 0: Write(Text('Суммы через ряды')): 100%|██████████| 24/24 [00:00<00:00, 74.17it/s]                                                                                             [12/04/26 11:45:31] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/173930                         
+                             8149_2000382281_3061282737                         
+                             .mp4'                                              
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_3426416041_3867217065.                         
+                             mp4'                                               
+[12/04/26 11:45:32] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_2734703840_472829142.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \sum\frac{(-1)^n}{2n+1}=\op                        
+                             eratorname{arctg}1=\frac\pi                        
+                             4 to                                               
+                             media/Tex/83ab0929784042df.                        
+                             tex                                                
+Animation 3: Write(MathTex('\\sum\\frac{(-1)^n}{2n+1}=\\operatorname{arctg}1=\\frac\\pi4')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('\\sum\\frac{(-1)^n}{2n+1}=\\operatorname{arctg}1=\\frac\\pi4')):  44%|████▍     | 8/18 [00:00<00:00, 77.58it/s]Animation 3: Write(MathTex('\\sum\\frac{(-1)^n}{2n+1}=\\operatorname{arctg}1=\\frac\\pi4')):  89%|████████▉ | 16/18 [00:00<00:00, 75.38it/s]                                                                                                                                            [12/04/26 11:45:33] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_2918404265_2263616642.                         
+                             mp4'                                               
+Animation 4: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 4: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.15it/s]Animation 4: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 80.86it/s]                                                                                      [12/04/26 11:45:34] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_840240581_2611758661.m                         
+                             p4'                                                
+[12/04/26 11:45:37] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_2678374098_2712590366.                         
+                             mp4'                                               
+Animation 6: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 6: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 78.32it/s]                                                                                 [12/04/26 11:45:38] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_3133417507_316063848.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \sum\frac{(-1)^{n+1}}{n}=\l                        
+                             n2 to                                              
+                             media/Tex/4ebee96e757f56d3.                        
+                             tex                                                
+Animation 7: Write(MathTex('\\sum\\frac{(-1)^{n+1}}{n}=\\ln2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('\\sum\\frac{(-1)^{n+1}}{n}=\\ln2')):  50%|█████     | 9/18 [00:00<00:00, 81.53it/s]Animation 7: Write(MathTex('\\sum\\frac{(-1)^{n+1}}{n}=\\ln2')): 100%|██████████| 18/18 [00:00<00:00, 78.87it/s]                                                                                                                                    INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_1440195995_301938370.m                         
+                             p4'                                                
+[12/04/26 11:45:40] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_1417044882_2452784145.                         
+                             mp4'                                               
+                    INFO     Writing \sum\frac1{n!}=e to tex_file_writing.py:111
+                             media/Tex/daf4d0c37d7cb292.                        
+                             tex                                                
+Animation 9: Write(MathTex('\\sum\\frac1{n!}=e')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('\\sum\\frac1{n!}=e')):  50%|█████     | 9/18 [00:00<00:00, 84.66it/s]Animation 9: Write(MathTex('\\sum\\frac1{n!}=e')): 100%|██████████| 18/18 [00:00<00:00, 83.22it/s]                                                                                                  [12/04/26 11:45:41] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_3391239857_4099674015.                         
+                             mp4'                                               
+[12/04/26 11:45:42] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_2235658562_4256934040.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \sum\frac{(-1)^n\pi^{2n+1}}                        
+                             {(2n+1)!}=\sin\pi=0 to                             
+                             media/Tex/e4766b163cb96938.                        
+                             tex                                                
+Animation 11: Write(MathTex('\\sum\\frac{(-1)^n\\pi^{2n+1}}{(2n+1)!}=\\sin\\pi=0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('\\sum\\frac{(-1)^n\\pi^{2n+1}}{(2n+1)!}=\\sin\\pi=0')):  44%|████▍     | 8/18 [00:00<00:00, 74.89it/s]Animation 11: Write(MathTex('\\sum\\frac{(-1)^n\\pi^{2n+1}}{(2n+1)!}=\\sin\\pi=0')):  89%|████████▉ | 16/18 [00:00<00:00, 72.27it/s]                                                                                                                                    [12/04/26 11:45:43] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_1031285010_1147658671.                         
+                             mp4'                                               
+[12/04/26 11:45:45] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_1004659286_1381668928.                         
+                             mp4'                                               
+Animation 13: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 13: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 52.41it/s]Animation 13: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 52.33it/s]                                                                                     [12/04/26 11:45:46] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_1745231377_769671067.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             1-\frac12+\frac1{24}-\frac1                        
+                             {720}+\dots\ ? to                                  
+                             media/Tex/9fbec41790fd0b00.                        
+                             tex                                                
+Animation 14: Write(MathTex('1-\\frac12+\\frac1{24}-\\frac1{720}+\\dots\\ ?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: Write(MathTex('1-\\frac12+\\frac1{24}-\\frac1{720}+\\dots\\ ?')):  44%|████▍     | 8/18 [00:00<00:00, 76.82it/s]Animation 14: Write(MathTex('1-\\frac12+\\frac1{24}-\\frac1{720}+\\dots\\ ?')):  89%|████████▉ | 16/18 [00:00<00:00, 76.19it/s]                                                                                                                               [12/04/26 11:45:47] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_761557594_2533292014.m                         
+                             p4'                                                
+Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 88.56it/s]                                                                                                       INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_554549594_1112675984.m                         
+                             p4'                                                
+[12/04/26 11:45:49] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_316630402_825552613.mp                         
+                             4'                                                 
+Animation 17: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 17: FadeIn(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 72.33it/s]                                                                                                                INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_3814355016_2381358638.                         
+                             mp4'                                               
+[12/04/26 11:45:50] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_3877907558_769037842.m                         
+                             p4'                                                
+Animation 19: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 19: FadeOut(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 71.59it/s]                                                                                                                 INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_2552217848_3598943572.                         
+                             mp4'                                               
+                    INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_1726879839_2718107009.                         
+                             mp4'                                               
+                    INFO     Writing =\cos1\approx0{,}54 tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/a263193601e7565b.                        
+                             tex                                                
+Animation 21: Write(MathTex('=\\cos1\\approx0{,}54')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 21: Write(MathTex('=\\cos1\\approx0{,}54')):  50%|█████     | 9/18 [00:00<00:00, 81.65it/s]Animation 21: Write(MathTex('=\\cos1\\approx0{,}54')): 100%|██████████| 18/18 [00:00<00:00, 79.93it/s]                                                                                                      [12/04/26 11:45:51] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_4226398528_1119471462.                         
+                             mp4'                                               
+Animation 22: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 22: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 86.89it/s]                                                                                                       INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_2688822780_1387566789.                         
+                             mp4'                                               
+[12/04/26 11:45:53] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_3752718874_3736996309.                         
+                             mp4'                                               
+Animation 24: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 24: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 74.00it/s]Animation 24: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 70.06it/s]Animation 24: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 65.81it/s]                                                                                                 [12/04/26 11:45:54] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_1278104411_1770490557.                         
+                             mp4'                                               
+[12/04/26 11:45:56] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_243098192_4266814262.m                         
+                             p4'                                                
+Animation 26: FadeOut(MathTex('1-\\frac12+\\frac1{24}-\\frac1{720}+\\dots\\ ?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 26: FadeOut(MathTex('1-\\frac12+\\frac1{24}-\\frac1{720}+\\dots\\ ?')), etc.:  40%|████      | 6/15 [00:00<00:00, 53.13it/s]Animation 26: FadeOut(MathTex('1-\\frac12+\\frac1{24}-\\frac1{720}+\\dots\\ ?')), etc.:  80%|████████  | 12/15 [00:00<00:00, 53.52it/s]                                                                                                                                       [12/04/26 11:45:57] INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_1501424871_3701626916.                         
+                             mp4'                                               
+                    INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch4RU/171096                         
+                             253_3486876579_99952803.mp                         
+                             4'                                                 
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/Maser3Ch4RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Maser3Ch4RU                   scene.py:255
+                             Played 28 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Мини-итог: ряды Тейлора')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: ряды Тейлора')):  33%|███▎      | 8/24 [00:00<00:00, 71.66it/s]Animation 0: Write(Text('Мини-итог: ряды Тейлора')):  67%|██████▋   | 16/24 [00:00<00:00, 70.94it/s]Animation 0: Write(Text('Мини-итог: ряды Тейлора')): 100%|██████████| 24/24 [00:00<00:00, 69.00it/s]                                                                                                    [12/04/26 11:45:59] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/173930                         
+                             8149_3691330959_3061282737                         
+                             .mp4'                                              
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_3426416041_649728955.m                         
+                             p4'                                                
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_1545338636_1197505936.                         
+                             mp4'                                               
+Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  67%|██████▋   | 10/15 [00:00<00:00, 94.32it/s]                                                                              [12/04/26 11:46:00] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_2505968722_1783826201.                         
+                             mp4'                                               
+Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  50%|█████     | 9/18 [00:00<00:00, 82.77it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.: 100%|██████████| 18/18 [00:00<00:00, 80.45it/s]                                                                                             [12/04/26 11:46:01] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_121684193_3545202060.m                         
+                             p4'                                                
+Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 75.32it/s]                                                                                                                INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_1063308031_283971041.m                         
+                             p4'                                                
+[12/04/26 11:46:02] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_603342620_2798724141.m                         
+                             p4'                                                
+Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 69.76it/s]Animation 7: FadeIn(VGroup of 2 submobjects): 100%|██████████| 15/15 [00:00<00:00, 69.86it/s]                                                                                             [12/04/26 11:46:03] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_571795394_2888777269.m                         
+                             p4'                                                
+[12/04/26 11:46:04] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_1293901280_657348371.m                         
+                             p4'                                                
+Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 71.24it/s]                                                                                            [12/04/26 11:46:05] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_1226457911_2120226232.                         
+                             mp4'                                               
+[12/04/26 11:46:06] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_1531151594_3577157770.                         
+                             mp4'                                               
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 67.48it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 67.07it/s]                                                                                              [12/04/26 11:46:07] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_2156782722_3778998020.                         
+                             mp4'                                               
+[12/04/26 11:46:08] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_1600552073_1702964610.                         
+                             mp4'                                               
+Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 104.14it/s]                                                                                                                          INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_93910481_2775945858.mp                         
+                             4'                                                 
+[12/04/26 11:46:09] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_1971782559_1857757626.                         
+                             mp4'                                               
+Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.45it/s]                                                                                                        INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_1858351854_2075038536.                         
+                             mp4'                                               
+[12/04/26 11:46:10] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_1405724980_2254209344.                         
+                             mp4'                                               
+Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  67%|██████▋   | 8/12 [00:00<00:00, 73.92it/s]                                                                                                    [12/04/26 11:46:11] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_93910481_902745847.mp4                         
+                             '                                                  
+[12/04/26 11:46:12] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_1865341628_610050686.m                         
+                             p4'                                                
+Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 72.80it/s]                                                                                                    [12/04/26 11:46:13] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_4015035602_2517109965.                         
+                             mp4'                                               
+[12/04/26 11:46:15] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_2164670037_2714348114.                         
+                             mp4'                                               
+Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 34.23it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 35.00it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 35.36it/s]                                                                                               [12/04/26 11:46:16] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_1911189331_1186565472.                         
+                             mp4'                                               
+                    INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch5RU/171096                         
+                             253_786906735_179040610.mp                         
+                             4'                                                 
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/Maser3Ch5RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Maser3Ch5RU                   scene.py:255
+                             Played 23 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  33%|███▎      | 8/24 [00:00<00:00, 73.31it/s]Animation 0: Write(Text('Домашнее задание')):  67%|██████▋   | 16/24 [00:00<00:00, 71.60it/s]Animation 0: Write(Text('Домашнее задание')): 100%|██████████| 24/24 [00:00<00:00, 69.37it/s]                                                                                             [12/04/26 11:46:18] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/173930                         
+                             8149_2940482385_3061282737                         
+                             .mp4'                                              
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_3426416041_405800914.m                         
+                             p4'                                                
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_1545338636_1252731081.                         
+                             mp4'                                               
+Animation 3: FadeIn(Text('1. Найди сумму ряда Σₙ₌₀^∞ 2ⁿ/n!.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. Найди сумму ряда Σₙ₌₀^∞ 2ⁿ/n!.')):  29%|██▉       | 7/24 [00:00<00:00, 68.65it/s]Animation 3: FadeIn(Text('1. Найди сумму ряда Σₙ₌₀^∞ 2ⁿ/n!.')):  58%|█████▊    | 14/24 [00:00<00:00, 68.25it/s]Animation 3: FadeIn(Text('1. Найди сумму ряда Σₙ₌₀^∞ 2ⁿ/n!.')):  88%|████████▊ | 21/24 [00:00<00:00, 67.41it/s]                                                                                                               [12/04/26 11:46:19] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_2492093266_1125663554.                         
+                             mp4'                                               
+[12/04/26 11:46:20] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_2517083044_3051052403.                         
+                             mp4'                                               
+Animation 5: FadeIn(Text('2. Найди сумму ряда Σₙ₌₁^∞ 1/(n·2ⁿ).')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. Найди сумму ряда Σₙ₌₁^∞ 1/(n·2ⁿ).')):  29%|██▉       | 7/24 [00:00<00:00, 64.22it/s]Animation 5: FadeIn(Text('2. Найди сумму ряда Σₙ₌₁^∞ 1/(n·2ⁿ).')):  58%|█████▊    | 14/24 [00:00<00:00, 65.70it/s]Animation 5: FadeIn(Text('2. Найди сумму ряда Σₙ₌₁^∞ 1/(n·2ⁿ).')):  88%|████████▊ | 21/24 [00:00<00:00, 65.34it/s]                                                                                                                  [12/04/26 11:46:21] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_3415204664_3842504908.                         
+                             mp4'                                               
+[12/04/26 11:46:22] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_2552946110_888743550.m                         
+                             p4'                                                
+Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  33%|███▎      | 8/24 [00:00<00:00, 76.10it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  67%|██████▋   | 16/24 [00:00<00:00, 69.81it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')): 100%|██████████| 24/24 [00:00<00:00, 64.42it/s]                                                                                                        [12/04/26 11:46:23] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_1642816795_3319247354.                         
+                             mp4'                                               
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 88.45it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.43it/s]                                                                                      [12/04/26 11:46:24] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_1130552642_2437681618.                         
+                             mp4'                                               
+Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.37it/s]                                                                                   [12/04/26 11:46:25] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_2107394781_3586973695.                         
+                             mp4'                                               
+                    INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_62939569_240236338.mp4                         
+                             '                                                  
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  24%|██▍       | 5/21 [00:00<00:00, 40.53it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  48%|████▊     | 10/21 [00:00<00:00, 40.46it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  71%|███████▏  | 15/21 [00:00<00:00, 40.22it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  95%|█████████▌| 20/21 [00:00<00:00, 40.32it/s]                                                                                              [12/04/26 11:46:26] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_2930726087_2664319771.                         
+                             mp4'                                               
+[12/04/26 11:46:28] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_1588198218_2264320538.                         
+                             mp4'                                               
+Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group): 100%|██████████| 9/9 [00:00<00:00, 82.58it/s]                                                                                  [12/04/26 11:46:29] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_2620450562_1165874198.                         
+                             mp4'                                               
+Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  19%|█▉        | 8/42 [00:00<00:00, 71.36it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  38%|███▊      | 16/42 [00:00<00:00, 72.38it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  57%|█████▋    | 24/42 [00:00<00:00, 72.85it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  76%|███████▌  | 32/42 [00:00<00:00, 72.77it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  95%|█████████▌| 40/42 [00:00<00:00, 72.50it/s]                                                                                                              [12/04/26 11:46:30] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_1429538574_683734079.m                         
+                             p4'                                                
+[12/04/26 11:46:31] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_2704161533_1460516079.                         
+                             mp4'                                               
+Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 26.07it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 26.18it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 26.25it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 26.18it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 26.12it/s]                                                                                     [12/04/26 11:46:33] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_2285768152_2602679768.                         
+                             mp4'                                               
+                    INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/partial_movi                         
+                             e_files/Maser3Ch6RU/171096                         
+                             253_2826825460_3424094105.                         
+                             mp4'                                               
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ser_3_teylor                         
+                             /media/videos/ma_ser_3_tey                         
+                             lor_ru/720p30/Maser3Ch6RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Maser3Ch6RU                   scene.py:255
+                             Played 18 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x564cfeea2640] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ma_ser_3_teylor/final/ma_ser_3_teylor_ru_list.txt':
+  Duration: N/A, start: 0.000000, bitrate: 120 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 120 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ma_ser_3_teylor/final/ma_ser_3_teylor_ru.mp4':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 120 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x564cfeea2640] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 4 times
+[out#0/mp4 @ 0x564cfeec0640] video:6003kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.325427%
+size=    6203kB time=00:07:34.83 bitrate= 111.7kbits/s speed=5.46e+03x    
+=== Maser3Ch1RU
+=== Maser3Ch2RU
+=== Maser3Ch3RU
+=== Maser3Ch4RU
+=== Maser3Ch5RU
+=== Maser3Ch6RU
+Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ma_ser_3_teylor/final/ma_ser_3_teylor_ru.mp4  (7:35)
+0:00 Чему равен 1 − 1/3 + 1/5 − …?
+0:45 Когда ряд Тейлора равен функции
+2:31 Стандартные ряды
+4:25 Суммы через ряды
+6:12 Мини-итог: ряды Тейлора
+7:03 Домашнее задание
