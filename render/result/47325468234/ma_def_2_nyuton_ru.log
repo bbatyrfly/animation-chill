@@ -1,0 +1,1714 @@
+Manim Community v0.19.0
+
+Animation 0: FadeIn(Text('Матанализ: Определённый интеграл · 2/5')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Матанализ: Определённый интеграл · 2/5')), etc.:  33%|███▎      | 8/24 [00:00<00:00, 79.23it/s]Animation 0: FadeIn(Text('Матанализ: Определённый интеграл · 2/5')), etc.:  71%|███████   | 17/24 [00:00<00:00, 82.31it/s]                                                                                                                          [12/04/26 11:31:07] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/173930                         
+                             8149_1935253189_223132457.                         
+                             mp4'                                               
+[12/04/26 11:31:08] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_1625046072_4198662475.                         
+                             mp4'                                               
+Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  60%|██████    | 9/15 [00:00<00:00, 81.23it/s]                                                                                                                 INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_2143493_1101682277.mp4                         
+                             '                                                  
+Animation 3: FadeIn(Text('Матанализ: Определённый интеграл · 2/5 · Формула Ньютона — Лейбница')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Матанализ: Определённый интеграл · 2/5 · Формула Ньютона — Лейбница')), etc.:  17%|█▋        | 4/24 [00:00<00:00, 37.52it/s]Animation 3: FadeIn(Text('Матанализ: Определённый интеграл · 2/5 · Формула Ньютона — Лейбница')), etc.:  33%|███▎      | 8/24 [00:00<00:00, 36.53it/s]Animation 3: FadeIn(Text('Матанализ: Определённый интеграл · 2/5 · Формула Ньютона — Лейбница')), etc.:  50%|█████     | 12/24 [00:00<00:00, 35.79it/s]Animation 3: FadeIn(Text('Матанализ: Определённый интеграл · 2/5 · Формула Ньютона — Лейбница')), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 35.05it/s]Animation 3: FadeIn(Text('Матанализ: Определённый интеграл · 2/5 · Формула Ньютона — Лейбница')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 35.37it/s]Animation 3: FadeIn(Text('Матанализ: Определённый интеграл · 2/5 · Формула Ньютона — Лейбница')), etc.: 100%|██████████| 24/24 [00:00<00:00, 35.54it/s]                                                                                                                                                       [12/04/26 11:31:10] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_313995836_1666280314.m                         
+                             p4'                                                
+Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 82.69it/s]                                                                                                                               INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_3426416041_566348693.m                         
+                             p4'                                                
+                    INFO     Writing \frac1{n^3}\sum     tex_file_writing.py:111
+                             k^2=\frac{n(n+1)(2n+1)}{6n^                        
+                             3}\to\frac13 to                                    
+                             media/Tex/160e1d8babaa0c94.                        
+                             tex                                                
+Animation 5: Write(MathTex('\\frac1{n^3}\\sum k^2=\\frac{n(n+1)(2n+1)}{6n^3}\\to\\frac13')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\frac1{n^3}\\sum k^2=\\frac{n(n+1)(2n+1)}{6n^3}\\to\\frac13')):  39%|███▉      | 7/18 [00:00<00:00, 65.92it/s]Animation 5: Write(MathTex('\\frac1{n^3}\\sum k^2=\\frac{n(n+1)(2n+1)}{6n^3}\\to\\frac13')):  78%|███████▊  | 14/18 [00:00<00:00, 61.55it/s]                                                                                                                                            [12/04/26 11:31:11] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_409409918_541812542.mp                         
+                             4'                                                 
+[12/04/26 11:31:13] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_1601182630_1688002266.                         
+                             mp4'                                               
+Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 77.70it/s]Animation 7: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 72.12it/s]Animation 7: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 68.11it/s]                                                                                      [12/04/26 11:31:14] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_2179150515_475729360.m                         
+                             p4'                                                
+Animation 8: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 8: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 79.64it/s]                                                                                                      INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_380261465_3732263261.m                         
+                             p4'                                                
+[12/04/26 11:31:15] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_1379333072_4018770206.                         
+                             mp4'                                               
+Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 65.23it/s]                                                                                  [12/04/26 11:31:16] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_3060496112_2674867258.                         
+                             mp4'                                               
+Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  29%|██▉       | 7/24 [00:00<00:00, 69.42it/s]Animation 11: LaggedStart(Group), etc.:  58%|█████▊    | 14/24 [00:00<00:00, 68.78it/s]Animation 11: LaggedStart(Group), etc.:  88%|████████▊ | 21/24 [00:00<00:00, 67.43it/s]                                                                                       [12/04/26 11:31:17] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_496178574_3931437456.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int_0^1x^2dx=\left.\frac{x                        
+                             ^3}3\right|_0^1=\frac13 to                         
+                             media/Tex/7aa037dfa96030ff.                        
+                             tex                                                
+Animation 12: Write(MathTex('\\int_0^1x^2dx=\\left.\\frac{x^3}3\\right|_0^1=\\frac13')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('\\int_0^1x^2dx=\\left.\\frac{x^3}3\\right|_0^1=\\frac13')):  39%|███▉      | 7/18 [00:00<00:00, 69.55it/s]Animation 12: Write(MathTex('\\int_0^1x^2dx=\\left.\\frac{x^3}3\\right|_0^1=\\frac13')):  78%|███████▊  | 14/18 [00:00<00:00, 62.75it/s]                                                                                                                                        [12/04/26 11:31:18] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_3298962448_1917619732.                         
+                             mp4'                                               
+[12/04/26 11:31:19] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_4096969772_3697055010.                         
+                             mp4'                                               
+Animation 14: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 72.36it/s]                                                                                  [12/04/26 11:31:20] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_2753983560_736229014.m                         
+                             p4'                                                
+Animation 15: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 15: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 67.41it/s]Animation 15: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 63.83it/s]Animation 15: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 60.27it/s]                                                                                                 [12/04/26 11:31:21] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_3833499712_1804406839.                         
+                             mp4'                                               
+[12/04/26 11:31:24] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_2434625437_1609560910.                         
+                             mp4'                                               
+Animation 17: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 17: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 27.97it/s]Animation 17: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 28.10it/s]Animation 17: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 28.23it/s]Animation 17: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 28.24it/s]Animation 17: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 27.92it/s]                                                                                     [12/04/26 11:31:25] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_432946335_4141984910.m                         
+                             p4'                                                
+[12/04/26 11:31:26] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch1RU/171096                         
+                             253_1437581473_1091047918.                         
+                             mp4'                                               
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/Madef2Ch1RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Madef2Ch1RU                   scene.py:255
+                             Played 19 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Интеграл с переменным пределом')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Интеграл с переменным пределом')):  29%|██▉       | 7/24 [00:00<00:00, 62.03it/s]Animation 0: Write(Text('Интеграл с переменным пределом')):  58%|█████▊    | 14/24 [00:00<00:00, 62.47it/s]Animation 0: Write(Text('Интеграл с переменным пределом')):  88%|████████▊ | 21/24 [00:00<00:00, 55.99it/s]                                                                                                           [12/04/26 11:31:28] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/173930                         
+                             8149_69811866_3087485777.m                         
+                             p4'                                                
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 77.43it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_3426416041_2654099936.                         
+                             mp4'                                               
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_278768543_3700925794.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             F(x)=\int_a^xf(t)\,dt to                           
+                             media/Tex/f0521982398e0ec1.                        
+                             tex                                                
+Animation 3: Write(MathTex('F(x)=\\int_a^xf(t)\\,dt')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('F(x)=\\int_a^xf(t)\\,dt')):  44%|████▍     | 8/18 [00:00<00:00, 73.29it/s]Animation 3: Write(MathTex('F(x)=\\int_a^xf(t)\\,dt')):  89%|████████▉ | 16/18 [00:00<00:00, 68.97it/s]                                                                                                       [12/04/26 11:31:29] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_3733835317_3492760755.                         
+                             mp4'                                               
+[12/04/26 11:31:32] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_592981650_2382389266.m                         
+                             p4'                                                
+                    INFO     Writing a to                tex_file_writing.py:111
+                             media/Tex/8bb2a9c5ac9d5a80.                        
+                             tex                                                
+[12/04/26 11:31:33] INFO     Writing x to                tex_file_writing.py:111
+                             media/Tex/d3c1af651a272204.                        
+                             tex                                                
+                    INFO     Writing y to                tex_file_writing.py:111
+                             media/Tex/3ecdda5b14fcaacb.                        
+                             tex                                                
+Animation 5: Create(VGroup of 10 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 5: Create(VGroup of 10 submobjects):  19%|█▉        | 8/42 [00:00<00:00, 72.99it/s]Animation 5: Create(VGroup of 10 submobjects):  38%|███▊      | 16/42 [00:00<00:00, 69.98it/s]Animation 5: Create(VGroup of 10 submobjects):  57%|█████▋    | 24/42 [00:00<00:00, 66.30it/s]Animation 5: Create(VGroup of 10 submobjects):  74%|███████▍  | 31/42 [00:00<00:00, 62.67it/s]Animation 5: Create(VGroup of 10 submobjects):  90%|█████████ | 38/42 [00:00<00:00, 60.31it/s]                                                                                              [12/04/26 11:31:34] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_1492975240_3954810647.                         
+                             mp4'                                               
+Animation 6: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 6: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 78.48it/s]Animation 6: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 72.29it/s]Animation 6: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 68.53it/s]                                                                                      [12/04/26 11:31:35] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_3898724457_3194662503.                         
+                             mp4'                                               
+[12/04/26 11:31:38] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_285340888_1142575076.m                         
+                             p4'                                                
+Animation 8: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 8: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 67.95it/s]                                                                                                     INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_16980540_652347628.mp4                         
+                             '                                                  
+Animation 9: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 50.64it/s]Animation 9: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 50.90it/s]                                                                                    [12/04/26 11:31:39] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_455592983_334034997.mp                         
+                             4'                                                 
+                    INFO     Writing \frac{\Delta        tex_file_writing.py:111
+                             F}{\Delta x}=\frac1{\Delta                         
+                             x}\int_x^{x+\Delta                                 
+                             x}f=f(c)\to f(x) to                                
+                             media/Tex/b00379ffa37aa805.                        
+                             tex                                                
+Animation 10: Write(MathTex('\\frac{\\Delta F}{\\Delta x}=\\frac1{\\Delta x}\\int_x^{x+\\Delta x}f=f(c)\\to f(x)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 10: Write(MathTex('\\frac{\\Delta F}{\\Delta x}=\\frac1{\\Delta x}\\int_x^{x+\\Delta x}f=f(c)\\to f(x)')):  39%|███▉      | 7/18 [00:00<00:00, 67.62it/s]Animation 10: Write(MathTex('\\frac{\\Delta F}{\\Delta x}=\\frac1{\\Delta x}\\int_x^{x+\\Delta x}f=f(c)\\to f(x)')):  78%|███████▊  | 14/18 [00:00<00:00, 64.70it/s]                                                                                                                                                                    [12/04/26 11:31:40] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_1751332783_2540334738.                         
+                             mp4'                                               
+[12/04/26 11:31:43] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_1814774740_3906510182.                         
+                             mp4'                                               
+                    INFO     Writing F'(x)=f(x) to       tex_file_writing.py:111
+                             media/Tex/134c04e0056e0c2d.                        
+                             tex                                                
+Animation 12: Write(MathTex("F'(x)=f(x)")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex("F'(x)=f(x)")):  44%|████▍     | 8/18 [00:00<00:00, 74.76it/s]Animation 12: Write(MathTex("F'(x)=f(x)")):  89%|████████▉ | 16/18 [00:00<00:00, 74.03it/s]                                                                                           [12/04/26 11:31:44] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_2096704055_3247441514.                         
+                             mp4'                                               
+[12/04/26 11:31:46] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_2564731906_1024461550.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \left(\int_0^xe^{-t^2}dt\ri                        
+                             ght)'=e^{-x^2} to                                  
+                             media/Tex/f9279a7348091d61.                        
+                             tex                                                
+Animation 14: Write(MathTex("\\left(\\int_0^xe^{-t^2}dt\\right)'=e^{-x^2}")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: Write(MathTex("\\left(\\int_0^xe^{-t^2}dt\\right)'=e^{-x^2}")):  44%|████▍     | 8/18 [00:00<00:00, 56.95it/s]Animation 14: Write(MathTex("\\left(\\int_0^xe^{-t^2}dt\\right)'=e^{-x^2}")):  83%|████████▎ | 15/18 [00:00<00:00, 63.47it/s]                                                                                                                             [12/04/26 11:31:47] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_777841832_2069850425.m                         
+                             p4'                                                
+[12/04/26 11:31:50] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_592062302_3565890190.m                         
+                             p4'                                                
+Animation 16: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 16: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 65.91it/s]Animation 16: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 63.16it/s]Animation 16: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 60.29it/s]                                                                                                 [12/04/26 11:31:51] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_2657720016_2227753841.                         
+                             mp4'                                               
+[12/04/26 11:31:54] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_2996612538_3161695262.                         
+                             mp4'                                               
+Animation 18: FadeOut(MathTex('\\frac{\\Delta F}{\\Delta x}=\\frac1{\\Delta x}\\int_x^{x+\\Delta x}f=f(c)\\to f(x)')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(MathTex('\\frac{\\Delta F}{\\Delta x}=\\frac1{\\Delta x}\\int_x^{x+\\Delta x}f=f(c)\\to f(x)')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 39.65it/s]Animation 18: FadeOut(MathTex('\\frac{\\Delta F}{\\Delta x}=\\frac1{\\Delta x}\\int_x^{x+\\Delta x}f=f(c)\\to f(x)')), etc.:  60%|██████    | 9/15 [00:00<00:00, 39.99it/s]Animation 18: FadeOut(MathTex('\\frac{\\Delta F}{\\Delta x}=\\frac1{\\Delta x}\\int_x^{x+\\Delta x}f=f(c)\\to f(x)')), etc.:  87%|████████▋ | 13/15 [00:00<00:00, 39.97it/s]                                                                                                                                                                            [12/04/26 11:31:55] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_2333702962_1833962800.                         
+                             mp4'                                               
+[12/04/26 11:31:56] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch2RU/171096                         
+                             253_3977562114_1080997515.                         
+                             mp4'                                               
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/Madef2Ch2RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Madef2Ch2RU                   scene.py:255
+                             Played 20 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Формула Ньютона — Лейбница')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Формула Ньютона — Лейбница')):  25%|██▌       | 6/24 [00:00<00:00, 56.23it/s]Animation 0: Write(Text('Формула Ньютона — Лейбница')):  54%|█████▍    | 13/24 [00:00<00:00, 59.01it/s]Animation 0: Write(Text('Формула Ньютона — Лейбница')):  79%|███████▉  | 19/24 [00:00<00:00, 58.89it/s]                                                                                                       [12/04/26 11:31:58] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/173930                         
+                             8149_2311496155_3087485777                         
+                             .mp4'                                              
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 81.44it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_3426416041_373114196.m                         
+                             p4'                                                
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_1545338636_175388188.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             F(x)=\Phi(x)+C,\quad                               
+                             F(a)=0\ \Rightarrow\                               
+                             C=-\Phi(a) to                                      
+                             media/Tex/cb0fccd22e17bf45.                        
+                             tex                                                
+Animation 3: Write(MathTex('F(x)=\\Phi(x)+C,\\quad F(a)=0\\ \\Rightarrow\\ C=-\\Phi(a)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('F(x)=\\Phi(x)+C,\\quad F(a)=0\\ \\Rightarrow\\ C=-\\Phi(a)')):  39%|███▉      | 7/18 [00:00<00:00, 68.18it/s]Animation 3: Write(MathTex('F(x)=\\Phi(x)+C,\\quad F(a)=0\\ \\Rightarrow\\ C=-\\Phi(a)')):  78%|███████▊  | 14/18 [00:00<00:00, 65.78it/s]                                                                                                                                          [12/04/26 11:31:59] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_1054249528_1831639947.                         
+                             mp4'                                               
+[12/04/26 11:32:03] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_3795501149_4103526610.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int_a^bf(x)\,dx=\Phi(b)-\P                        
+                             hi(a) to                                           
+                             media/Tex/9bfa680bdd6e5ee6.                        
+                             tex                                                
+Animation 5: Write(MathTex('\\int_a^bf(x)\\,dx=\\Phi(b)-\\Phi(a)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\int_a^bf(x)\\,dx=\\Phi(b)-\\Phi(a)')):  44%|████▍     | 8/18 [00:00<00:00, 70.86it/s]Animation 5: Write(MathTex('\\int_a^bf(x)\\,dx=\\Phi(b)-\\Phi(a)')):  89%|████████▉ | 16/18 [00:00<00:00, 67.68it/s]                                                                                                                    [12/04/26 11:32:04] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_1193540941_2686776414.                         
+                             mp4'                                               
+[12/04/26 11:32:06] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_3773011889_2489703751.                         
+                             mp4'                                               
+Animation 7: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 54.26it/s]Animation 7: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 54.73it/s]                                                                                    [12/04/26 11:32:07] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_2069087928_716527711.m                         
+                             p4'                                                
+                    INFO     Writing \pi to              tex_file_writing.py:111
+                             media/Tex/19b6551b9477ad6b.                        
+                             tex                                                
+Animation 8: Create(VGroup of 7 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 8: Create(VGroup of 7 submobjects):  19%|█▉        | 8/42 [00:00<00:00, 75.23it/s]Animation 8: Create(VGroup of 7 submobjects):  38%|███▊      | 16/42 [00:00<00:00, 72.75it/s]Animation 8: Create(VGroup of 7 submobjects):  57%|█████▋    | 24/42 [00:00<00:00, 70.54it/s]Animation 8: Create(VGroup of 7 submobjects):  76%|███████▌  | 32/42 [00:00<00:00, 65.29it/s]Animation 8: Create(VGroup of 7 submobjects):  93%|█████████▎| 39/42 [00:00<00:00, 62.70it/s]                                                                                             [12/04/26 11:32:08] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_2900508229_2970483265.                         
+                             mp4'                                               
+                    INFO     Writing \int_0^\pi\sin      tex_file_writing.py:111
+                             x\,dx=-\cos\pi+\cos0=2 to                          
+                             media/Tex/f66b0eee7b4a6aa4.                        
+                             tex                                                
+Animation 9: Write(MathTex('\\int_0^\\pi\\sin x\\,dx=-\\cos\\pi+\\cos0=2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('\\int_0^\\pi\\sin x\\,dx=-\\cos\\pi+\\cos0=2')):  39%|███▉      | 7/18 [00:00<00:00, 68.97it/s]Animation 9: Write(MathTex('\\int_0^\\pi\\sin x\\,dx=-\\cos\\pi+\\cos0=2')):  78%|███████▊  | 14/18 [00:00<00:00, 66.57it/s]                                                                                                                            [12/04/26 11:32:09] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_3764141648_3990851052.                         
+                             mp4'                                               
+[12/04/26 11:32:11] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_883071574_3559715529.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int_1^e\frac{dx}x=\ln                             
+                             e-\ln1=1 to                                        
+                             media/Tex/b1d8781f801fdcfa.                        
+                             tex                                                
+Animation 11: _MethodAnimation(VGroup of 7 submobjects), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 11: _MethodAnimation(VGroup of 7 submobjects), etc.:  42%|████▏     | 5/12 [00:00<00:00, 48.52it/s]Animation 11: _MethodAnimation(VGroup of 7 submobjects), etc.:  83%|████████▎ | 10/12 [00:00<00:00, 48.79it/s]                                                                                                              [12/04/26 11:32:12] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_2033661428_892518643.m                         
+                             p4'                                                
+Animation 12: Write(MathTex('\\int_1^e\\frac{dx}x=\\ln e-\\ln1=1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('\\int_1^e\\frac{dx}x=\\ln e-\\ln1=1')):  39%|███▉      | 7/18 [00:00<00:00, 69.56it/s]Animation 12: Write(MathTex('\\int_1^e\\frac{dx}x=\\ln e-\\ln1=1')):  78%|███████▊  | 14/18 [00:00<00:00, 64.33it/s]                                                                                                                                        INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_4008403267_687677826.m                         
+                             p4'                                                
+[12/04/26 11:32:15] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_2201220042_2845084588.                         
+                             mp4'                                               
+Animation 14: FadeOut(VGroup of 7 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 14: FadeOut(VGroup of 7 submobjects), etc.:  33%|███▎      | 5/15 [00:00<00:00, 44.03it/s]Animation 14: FadeOut(VGroup of 7 submobjects), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 43.99it/s]Animation 14: FadeOut(VGroup of 7 submobjects), etc.: 100%|██████████| 15/15 [00:00<00:00, 44.18it/s]                                                                                                     [12/04/26 11:32:16] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_1214456002_999117563.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int_a^bu\,dv=\left.uv\righ                        
+                             t|_a^b-\int_a^bv\,du to                            
+                             media/Tex/9eaa8ca004082928.                        
+                             tex                                                
+Animation 15: Write(MathTex('\\int_a^bu\\,dv=\\left.uv\\right|_a^b-\\int_a^bv\\,du')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 15: Write(MathTex('\\int_a^bu\\,dv=\\left.uv\\right|_a^b-\\int_a^bv\\,du')):  39%|███▉      | 7/18 [00:00<00:00, 69.66it/s]Animation 15: Write(MathTex('\\int_a^bu\\,dv=\\left.uv\\right|_a^b-\\int_a^bv\\,du')):  78%|███████▊  | 14/18 [00:00<00:00, 68.28it/s]                                                                                                                                      [12/04/26 11:32:17] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_3686802752_1775030327.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int_0^1xe^x\,dx=\left.(xe^                        
+                             x-e^x)\right|_0^1=1 to                             
+                             media/Tex/cd458b4a7b811d61.                        
+                             tex                                                
+Animation 16: Write(MathTex('\\int_0^1xe^x\\,dx=\\left.(xe^x-e^x)\\right|_0^1=1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 16: Write(MathTex('\\int_0^1xe^x\\,dx=\\left.(xe^x-e^x)\\right|_0^1=1')):  39%|███▉      | 7/18 [00:00<00:00, 69.76it/s]Animation 16: Write(MathTex('\\int_0^1xe^x\\,dx=\\left.(xe^x-e^x)\\right|_0^1=1')):  78%|███████▊  | 14/18 [00:00<00:00, 67.21it/s]                                                                                                                                   [12/04/26 11:32:18] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_3433369002_2023182294.                         
+                             mp4'                                               
+[12/04/26 11:32:21] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_1399982805_1549727563.                         
+                             mp4'                                               
+Animation 18: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 18: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 63.44it/s]Animation 18: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 60.29it/s]Animation 18: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 56.33it/s]Animation 18: Create(SurroundingRectangle), etc.: 100%|██████████| 27/27 [00:00<00:00, 53.89it/s]                                                                                                 [12/04/26 11:32:23] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_834040729_272818952.mp                         
+                             4'                                                 
+[12/04/26 11:32:26] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_1507887664_2104751250.                         
+                             mp4'                                               
+Animation 20: FadeOut(MathTex('\\int_a^bu\\,dv=\\left.uv\\right|_a^b-\\int_a^bv\\,du')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 20: FadeOut(MathTex('\\int_a^bu\\,dv=\\left.uv\\right|_a^b-\\int_a^bv\\,du')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 40.20it/s]Animation 20: FadeOut(MathTex('\\int_a^bu\\,dv=\\left.uv\\right|_a^b-\\int_a^bv\\,du')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 40.46it/s]Animation 20: FadeOut(MathTex('\\int_a^bu\\,dv=\\left.uv\\right|_a^b-\\int_a^bv\\,du')), etc.: 100%|██████████| 15/15 [00:00<00:00, 39.99it/s]                                                                                                                                              [12/04/26 11:32:27] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_128159309_2103710394.m                         
+                             p4'                                                
+                    INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch3RU/171096                         
+                             253_4109193909_175388188.m                         
+                             p4'                                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/Madef2Ch3RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Madef2Ch3RU                   scene.py:255
+                             Played 22 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Производная интеграла')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Производная интеграла')):  29%|██▉       | 7/24 [00:00<00:00, 62.03it/s]Animation 0: Write(Text('Производная интеграла')):  58%|█████▊    | 14/24 [00:00<00:00, 62.16it/s]Animation 0: Write(Text('Производная интеграла')):  88%|████████▊ | 21/24 [00:00<00:00, 61.25it/s]                                                                                                  [12/04/26 11:32:29] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/173930                         
+                             8149_3186453608_3087485777                         
+                             .mp4'                                              
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 82.18it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_3426416041_283011553.m                         
+                             p4'                                                
+[12/04/26 11:32:30] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_1545338636_3251623436.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \left(\int_0^{x^2}\sin                             
+                             t\,dt\right)'=\ ? to                               
+                             media/Tex/fcf5b33b0e80bb14.                        
+                             tex                                                
+Animation 3: Write(MathTex("\\left(\\int_0^{x^2}\\sin t\\,dt\\right)'=\\ ?")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex("\\left(\\int_0^{x^2}\\sin t\\,dt\\right)'=\\ ?")):  44%|████▍     | 8/18 [00:00<00:00, 72.87it/s]Animation 3: Write(MathTex("\\left(\\int_0^{x^2}\\sin t\\,dt\\right)'=\\ ?")):  89%|████████▉ | 16/18 [00:00<00:00, 69.70it/s]                                                                                                                                                  INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_971231733_4070093311.m                         
+                             p4'                                                
+[12/04/26 11:32:32] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_3228542261_3862406387.                         
+                             mp4'                                               
+                    INFO     Writing =\sin x^2 to        tex_file_writing.py:111
+                             media/Tex/37456fc312890ccd.                        
+                             tex                                                
+Animation 5: Write(MathTex('=\\sin x^2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('=\\sin x^2')):  44%|████▍     | 8/18 [00:00<00:00, 78.16it/s]Animation 5: Write(MathTex('=\\sin x^2')):  89%|████████▉ | 16/18 [00:00<00:00, 75.10it/s]                                                                                          [12/04/26 11:32:33] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_1249532947_2310110063.                         
+                             mp4'                                               
+Animation 6: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 6: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 79.57it/s]Animation 6: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 73.13it/s]Animation 6: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 69.19it/s]                                                                                                          INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_2892187411_190501646.m                         
+                             p4'                                                
+[12/04/26 11:32:35] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_351864744_1934068332.m                         
+                             p4'                                                
+Animation 8: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 8: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 68.76it/s]                                                                                                     INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_2435263479_4161747065.                         
+                             mp4'                                               
+Animation 9: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 9: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 79.37it/s]Animation 9: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 74.97it/s]Animation 9: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 72.60it/s]                                                                                      [12/04/26 11:32:36] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_3372867994_1419416526.                         
+                             mp4'                                               
+Animation 10: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 10: Create(Cross of 2 submobjects), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 71.68it/s]                                                                                                                      INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_2147105557_534019115.m                         
+                             p4'                                                
+[12/04/26 11:32:38] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_908701779_96756091.mp4                         
+                             '                                                  
+Animation 12: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 12: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 75.03it/s]                                                                                                      INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_1547342069_811086801.m                         
+                             p4'                                                
+                    INFO     Writing G(u)=\int_0^u\sin   tex_file_writing.py:111
+                             t\,dt:\ \                                          
+                             \left(G(x^2)\right)'=G'(x^2                        
+                             )\cdot2x to                                        
+                             media/Tex/80dac2c3b8d412d7.                        
+                             tex                                                
+Animation 13: Write(MathTex("G(u)=\\int_0^u\\sin t\\,dt:\\ \\ \\left(G(x^2)\\right)'=G'(x^2)\\cdot2x")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex("G(u)=\\int_0^u\\sin t\\,dt:\\ \\ \\left(G(x^2)\\right)'=G'(x^2)\\cdot2x")):  39%|███▉      | 7/18 [00:00<00:00, 64.97it/s]Animation 13: Write(MathTex("G(u)=\\int_0^u\\sin t\\,dt:\\ \\ \\left(G(x^2)\\right)'=G'(x^2)\\cdot2x")):  78%|███████▊  | 14/18 [00:00<00:00, 62.22it/s]                                                                                                                                                        [12/04/26 11:32:39] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_3207249511_284190780.m                         
+                             p4'                                                
+[12/04/26 11:32:42] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_4035908525_3131055001.                         
+                             mp4'                                               
+                    INFO     Writing =2x\sin x^2 to      tex_file_writing.py:111
+                             media/Tex/0b975ccee12d2ba9.                        
+                             tex                                                
+Animation 15: Write(MathTex('=2x\\sin x^2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 15: Write(MathTex('=2x\\sin x^2')):  44%|████▍     | 8/18 [00:00<00:00, 74.60it/s]Animation 15: Write(MathTex('=2x\\sin x^2')):  89%|████████▉ | 16/18 [00:00<00:00, 72.68it/s]                                                                                             [12/04/26 11:32:43] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_3608242276_538489815.m                         
+                             p4'                                                
+[12/04/26 11:32:44] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_264710645_1852851467.m                         
+                             p4'                                                
+Animation 17: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 17: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 46.78it/s]Animation 17: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 47.45it/s]Animation 17: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 46.28it/s]                                                                                     [12/04/26 11:32:45] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_3080212810_3212444592.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \left(\int_{\alpha(x)}^{\be                        
+                             ta(x)}f\right)'=f(\beta)\be                        
+                             ta'-f(\alpha)\alpha' to                            
+                             media/Tex/c15e261e75b13e3b.                        
+                             tex                                                
+Animation 18: Write(MathTex("\\left(\\int_{\\alpha(x)}^{\\beta(x)}f\\right)'=f(\\beta)\\beta'-f(\\alpha)\\alpha'")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 18: Write(MathTex("\\left(\\int_{\\alpha(x)}^{\\beta(x)}f\\right)'=f(\\beta)\\beta'-f(\\alpha)\\alpha'")):  39%|███▉      | 7/18 [00:00<00:00, 67.91it/s]Animation 18: Write(MathTex("\\left(\\int_{\\alpha(x)}^{\\beta(x)}f\\right)'=f(\\beta)\\beta'-f(\\alpha)\\alpha'")):  78%|███████▊  | 14/18 [00:00<00:00, 64.77it/s]                                                                                                                                                                    [12/04/26 11:32:46] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_60255586_3650257475.mp                         
+                             4'                                                 
+[12/04/26 11:32:48] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_1831298164_1036928989.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \left(\int_x^{2x}e^{t^2}dt\                        
+                             right)'=2e^{4x^2}-e^{x^2}                          
+                             to                                                 
+                             media/Tex/1bfcc531dcf51cdb.                        
+                             tex                                                
+Animation 20: Write(MathTex("\\left(\\int_x^{2x}e^{t^2}dt\\right)'=2e^{4x^2}-e^{x^2}")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 20: Write(MathTex("\\left(\\int_x^{2x}e^{t^2}dt\\right)'=2e^{4x^2}-e^{x^2}")):  39%|███▉      | 7/18 [00:00<00:00, 68.75it/s]Animation 20: Write(MathTex("\\left(\\int_x^{2x}e^{t^2}dt\\right)'=2e^{4x^2}-e^{x^2}")):  78%|███████▊  | 14/18 [00:00<00:00, 66.70it/s]                                                                                                                                        [12/04/26 11:32:49] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_1703489767_2391017838.                         
+                             mp4'                                               
+[12/04/26 11:32:51] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_2851487078_2614747779.                         
+                             mp4'                                               
+Animation 22: FadeOut(MathTex("\\left(\\int_{\\alpha(x)}^{\\beta(x)}f\\right)'=f(\\beta)\\beta'-f(\\alpha)\\alpha'")), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 22: FadeOut(MathTex("\\left(\\int_{\\alpha(x)}^{\\beta(x)}f\\right)'=f(\\beta)\\beta'-f(\\alpha)\\alpha'")), etc.:  40%|████      | 6/15 [00:00<00:00, 52.95it/s]Animation 22: FadeOut(MathTex("\\left(\\int_{\\alpha(x)}^{\\beta(x)}f\\right)'=f(\\beta)\\beta'-f(\\alpha)\\alpha'")), etc.:  80%|████████  | 12/15 [00:00<00:00, 53.35it/s]                                                                                                                                                                            [12/04/26 11:32:52] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_441326645_4140214450.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \lim_{x\to0}\frac{\int_0^x\                        
+                             sin                                                
+                             t^2\,dt}{x^3}=\lim\frac{\si                        
+                             n x^2}{3x^2} to                                    
+                             media/Tex/e72c59f3c8d35281.                        
+                             tex                                                
+Animation 23: Write(MathTex('\\lim_{x\\to0}\\frac{\\int_0^x\\sin t^2\\,dt}{x^3}=\\lim\\frac{\\sin x^2}{3x^2}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 23: Write(MathTex('\\lim_{x\\to0}\\frac{\\int_0^x\\sin t^2\\,dt}{x^3}=\\lim\\frac{\\sin x^2}{3x^2}')):  39%|███▉      | 7/18 [00:00<00:00, 65.32it/s]Animation 23: Write(MathTex('\\lim_{x\\to0}\\frac{\\int_0^x\\sin t^2\\,dt}{x^3}=\\lim\\frac{\\sin x^2}{3x^2}')):  78%|███████▊  | 14/18 [00:00<00:00, 62.77it/s]                                                                                                                                                                [12/04/26 11:32:53] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_1834270703_3650257475.                         
+                             mp4'                                               
+[12/04/26 11:32:56] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_2066644323_3571938624.                         
+                             mp4'                                               
+                    INFO     Writing =\frac13 to         tex_file_writing.py:111
+                             media/Tex/296a6ec35235a10c.                        
+                             tex                                                
+Animation 25: Write(MathTex('=\\frac13')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 25: Write(MathTex('=\\frac13')):  44%|████▍     | 8/18 [00:00<00:00, 78.26it/s]Animation 25: Write(MathTex('=\\frac13')):  89%|████████▉ | 16/18 [00:00<00:00, 76.66it/s]                                                                                                              INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_4008567659_2866499409.                         
+                             mp4'                                               
+[12/04/26 11:32:57] INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_2097377614_3686009436.                         
+                             mp4'                                               
+Animation 27: FadeOut(MathTex('\\lim_{x\\to0}\\frac{\\int_0^x\\sin t^2\\,dt}{x^3}=\\lim\\frac{\\sin x^2}{3x^2}')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 27: FadeOut(MathTex('\\lim_{x\\to0}\\frac{\\int_0^x\\sin t^2\\,dt}{x^3}=\\lim\\frac{\\sin x^2}{3x^2}')), etc.:  40%|████      | 6/15 [00:00<00:00, 57.73it/s]Animation 27: FadeOut(MathTex('\\lim_{x\\to0}\\frac{\\int_0^x\\sin t^2\\,dt}{x^3}=\\lim\\frac{\\sin x^2}{3x^2}')), etc.:  80%|████████  | 12/15 [00:00<00:00, 58.47it/s]                                                                                                                                                                        [12/04/26 11:32:58] INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_3950511554_2196931082.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \left(\int_1^{x^3}\ln                              
+                             t\,dt\right)'=\ ? to                               
+                             media/Tex/b5c20c1bffa827ac.                        
+                             tex                                                
+Animation 28: Write(MathTex("\\left(\\int_1^{x^3}\\ln t\\,dt\\right)'=\\ ?")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 28: Write(MathTex("\\left(\\int_1^{x^3}\\ln t\\,dt\\right)'=\\ ?")):  44%|████▍     | 8/18 [00:00<00:00, 72.59it/s]Animation 28: Write(MathTex("\\left(\\int_1^{x^3}\\ln t\\,dt\\right)'=\\ ?")):  89%|████████▉ | 16/18 [00:00<00:00, 70.13it/s]                                                                                                                              [12/04/26 11:32:59] INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_2865132869_3650257475.                         
+                             mp4'                                               
+Animation 29: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 29: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 82.06it/s]                                                                                                       INFO     Animation 29 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_992055284_515214534.mp                         
+                             4'                                                 
+[12/04/26 11:33:00] INFO     Animation 30 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_694459802_2060538528.m                         
+                             p4'                                                
+Animation 31: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 31: FadeIn(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 65.33it/s]                                                                                            [12/04/26 11:33:01] INFO     Animation 31 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_3814355016_3947897065.                         
+                             mp4'                                               
+[12/04/26 11:33:02] INFO     Animation 32 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_3877907558_3066570296.                         
+                             mp4'                                               
+Animation 33: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 33: FadeOut(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 65.09it/s]                                                                                                                 INFO     Animation 33 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_2552217848_3400074525.                         
+                             mp4'                                               
+[12/04/26 11:33:03] INFO     Animation 34 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_1579320732_3278478650.                         
+                             mp4'                                               
+                    INFO     Writing \ln                 tex_file_writing.py:111
+                             x^3\cdot3x^2=9x^2\ln x to                          
+                             media/Tex/fe4c2d28ae5744db.                        
+                             tex                                                
+Animation 35: Write(MathTex('\\ln x^3\\cdot3x^2=9x^2\\ln x')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 35: Write(MathTex('\\ln x^3\\cdot3x^2=9x^2\\ln x')):  44%|████▍     | 8/18 [00:00<00:00, 70.79it/s]Animation 35: Write(MathTex('\\ln x^3\\cdot3x^2=9x^2\\ln x')):  89%|████████▉ | 16/18 [00:00<00:00, 67.73it/s]                                                                                                              [12/04/26 11:33:04] INFO     Animation 35 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_440313430_491614174.mp                         
+                             4'                                                 
+Animation 36: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 36: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 82.03it/s]                                                                                                       INFO     Animation 36 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_1705713094_3306401281.                         
+                             mp4'                                               
+[12/04/26 11:33:06] INFO     Animation 37 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_1131410757_868497657.m                         
+                             p4'                                                
+Animation 38: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 38: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 66.51it/s]Animation 38: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 63.42it/s]Animation 38: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 60.08it/s]                                                                                                 [12/04/26 11:33:07] INFO     Animation 38 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_831128822_1710789249.m                         
+                             p4'                                                
+[12/04/26 11:33:10] INFO     Animation 39 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_2095370590_53039287.mp                         
+                             4'                                                 
+Animation 40: FadeOut(MathTex("\\left(\\int_1^{x^3}\\ln t\\,dt\\right)'=\\ ?")), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 40: FadeOut(MathTex("\\left(\\int_1^{x^3}\\ln t\\,dt\\right)'=\\ ?")), etc.:  33%|███▎      | 5/15 [00:00<00:00, 46.35it/s]Animation 40: FadeOut(MathTex("\\left(\\int_1^{x^3}\\ln t\\,dt\\right)'=\\ ?")), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 46.25it/s]Animation 40: FadeOut(MathTex("\\left(\\int_1^{x^3}\\ln t\\,dt\\right)'=\\ ?")), etc.: 100%|██████████| 15/15 [00:00<00:00, 45.96it/s]                                                                                                                                      [12/04/26 11:33:11] INFO     Animation 40 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_3157510632_2649875465.                         
+                             mp4'                                               
+                    INFO     Animation 41 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch4RU/171096                         
+                             253_3874852051_4239614100.                         
+                             mp4'                                               
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+[12/04/26 11:33:12] INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/Madef2Ch4RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Madef2Ch4RU                   scene.py:255
+                             Played 42 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Мини-итог: Ньютон — Лейбниц')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: Ньютон — Лейбниц')):  29%|██▉       | 7/24 [00:00<00:00, 63.03it/s]Animation 0: Write(Text('Мини-итог: Ньютон — Лейбниц')):  58%|█████▊    | 14/24 [00:00<00:00, 64.00it/s]Animation 0: Write(Text('Мини-итог: Ньютон — Лейбниц')):  88%|████████▊ | 21/24 [00:00<00:00, 61.66it/s]                                                                                                        [12/04/26 11:33:13] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/173930                         
+                             8149_2627653477_3087485777                         
+                             .mp4'                                              
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 81.47it/s]                                                                                                           [12/04/26 11:33:14] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_3426416041_1971833165.                         
+                             mp4'                                               
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_1545338636_3162214488.                         
+                             mp4'                                               
+Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  60%|██████    | 9/15 [00:00<00:00, 84.38it/s]                                                                             [12/04/26 11:33:15] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_2505968722_212967239.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \left(\int_a^xf(t)dt\right)                        
+                             '=f(x) to                                          
+                             media/Tex/9dd796348b029e6f.                        
+                             tex                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int_a^bf\,dx=F(b)-F(a) to                         
+                             media/Tex/aaa7a72e1499cc3c.                        
+                             tex                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \left(\int_a^{\varphi(x)}f\                        
+                             right)'=f(\varphi(x))\,\var                        
+                             phi'(x) to                                         
+                             media/Tex/6c4f34ef6d1025a4.                        
+                             tex                                                
+Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  44%|████▍     | 8/18 [00:00<00:00, 72.26it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  89%|████████▉ | 16/18 [00:00<00:00, 70.62it/s]                                                                                             [12/04/26 11:33:16] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_248756664_877541722.mp                         
+                             4'                                                 
+Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 69.89it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 68.80it/s]                                                                                             [12/04/26 11:33:17] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_4204915423_2664222239.                         
+                             mp4'                                               
+                    INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_4030940580_2359396550.                         
+                             mp4'                                               
+Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 69.88it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 69.65it/s]                                                                                             [12/04/26 11:33:18] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_1348765505_1802629594.                         
+                             mp4'                                               
+[12/04/26 11:33:20] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_2241347408_2523514215.                         
+                             mp4'                                               
+Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 66.33it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 66.33it/s]                                                                                                                 INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_1199943639_345341484.m                         
+                             p4'                                                
+[12/04/26 11:33:21] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_659634490_538745531.mp                         
+                             4'                                                 
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 55.78it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 56.25it/s]                                                                                              [12/04/26 11:33:22] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_1265889786_3745768086.                         
+                             mp4'                                               
+[12/04/26 11:33:23] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_3013260618_1433608234.                         
+                             mp4'                                               
+Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  83%|████████▎ | 10/12 [00:00<00:00, 97.18it/s]                                                                                                     [12/04/26 11:33:24] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_93910481_1189520363.mp                         
+                             4'                                                 
+                    INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_1139136873_193860629.m                         
+                             p4'                                                
+Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 81.89it/s]                                                                                   [12/04/26 11:33:25] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_1858351854_2405675666.                         
+                             mp4'                                               
+[12/04/26 11:33:26] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_4119503367_1680059948.                         
+                             mp4'                                               
+Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  83%|████████▎ | 10/12 [00:00<00:00, 96.08it/s]                                                                                                     [12/04/26 11:33:27] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_93910481_709808849.mp4                         
+                             '                                                  
+[12/04/26 11:33:28] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_159761982_3898288945.m                         
+                             p4'                                                
+Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  47%|████▋     | 7/15 [00:00<00:00, 65.81it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 65.22it/s]                                                                                                     [12/04/26 11:33:29] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_1440905671_3518252507.                         
+                             mp4'                                               
+[12/04/26 11:33:31] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_2148980088_2886512288.                         
+                             mp4'                                               
+Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 32.66it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 33.04it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 33.04it/s]                                                                                               [12/04/26 11:33:32] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_4009209081_3919183017.                         
+                             mp4'                                               
+                    INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch5RU/171096                         
+                             253_3689448447_98541480.mp                         
+                             4'                                                 
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/Madef2Ch5RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Madef2Ch5RU                   scene.py:255
+                             Played 23 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  29%|██▉       | 7/24 [00:00<00:00, 63.54it/s]Animation 0: Write(Text('Домашнее задание')):  58%|█████▊    | 14/24 [00:00<00:00, 64.80it/s]Animation 0: Write(Text('Домашнее задание')):  88%|████████▊ | 21/24 [00:00<00:00, 64.20it/s]                                                                                             [12/04/26 11:33:34] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/173930                         
+                             8149_267664873_3087485777.                         
+                             mp4'                                               
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 81.86it/s]                                                                                                           [12/04/26 11:33:35] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_3426416041_2060579906.                         
+                             mp4'                                               
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_1545338636_312928887.m                         
+                             p4'                                                
+Animation 3: FadeIn(Text('1. F(x) = ∫₀^(x²) eᵗ dt. Найди F′(1).')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. F(x) = ∫₀^(x²) eᵗ dt. Найди F′(1).')):  29%|██▉       | 7/24 [00:00<00:00, 61.99it/s]Animation 3: FadeIn(Text('1. F(x) = ∫₀^(x²) eᵗ dt. Найди F′(1).')):  58%|█████▊    | 14/24 [00:00<00:00, 61.42it/s]Animation 3: FadeIn(Text('1. F(x) = ∫₀^(x²) eᵗ dt. Найди F′(1).')):  88%|████████▊ | 21/24 [00:00<00:00, 60.40it/s]                                                                                                                   [12/04/26 11:33:36] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_1698894561_2208025846.                         
+                             mp4'                                               
+[12/04/26 11:33:37] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_3649946163_198954766.m                         
+                             p4'                                                
+Animation 5: FadeIn(Text('2. Найди lim (∫₀ˣ (e^(t²) − 1) dt)/x³\nпри x → 0.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. Найди lim (∫₀ˣ (e^(t²) − 1) dt)/x³\nпри x → 0.')):  25%|██▌       | 6/24 [00:00<00:00, 57.02it/s]Animation 5: FadeIn(Text('2. Найди lim (∫₀ˣ (e^(t²) − 1) dt)/x³\nпри x → 0.')):  50%|█████     | 12/24 [00:00<00:00, 56.55it/s]Animation 5: FadeIn(Text('2. Найди lim (∫₀ˣ (e^(t²) − 1) dt)/x³\nпри x → 0.')):  75%|███████▌  | 18/24 [00:00<00:00, 55.70it/s]Animation 5: FadeIn(Text('2. Найди lim (∫₀ˣ (e^(t²) − 1) dt)/x³\nпри x → 0.')): 100%|██████████| 24/24 [00:00<00:00, 55.27it/s]                                                                                                                               [12/04/26 11:33:38] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_1246987305_3889243712.                         
+                             mp4'                                               
+[12/04/26 11:33:40] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_1335430799_2162659231.                         
+                             mp4'                                               
+Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  33%|███▎      | 8/24 [00:00<00:00, 69.96it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  62%|██████▎   | 15/24 [00:00<00:00, 65.79it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  92%|█████████▏| 22/24 [00:00<00:00, 61.93it/s]                                                                                                        [12/04/26 11:33:41] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_1642816795_983264393.m                         
+                             p4'                                                
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 79.69it/s]Animation 8: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 75.05it/s]Animation 8: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 71.05it/s]                                                                                      [12/04/26 11:33:42] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_1130552642_4021318170.                         
+                             mp4'                                               
+Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 78.38it/s]                                                                                  [12/04/26 11:33:43] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_2107394781_3628463464.                         
+                             mp4'                                               
+                    INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_2254586462_2892570096.                         
+                             mp4'                                               
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  19%|█▉        | 4/21 [00:00<00:00, 31.25it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  38%|███▊      | 8/21 [00:00<00:00, 31.21it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  57%|█████▋    | 12/21 [00:00<00:00, 31.07it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  76%|███████▌  | 16/21 [00:00<00:00, 30.56it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  95%|█████████▌| 20/21 [00:00<00:00, 30.50it/s]                                                                                              [12/04/26 11:33:45] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_1786272815_712866700.m                         
+                             p4'                                                
+[12/04/26 11:33:47] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_3971658034_1786552077.                         
+                             mp4'                                               
+Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 71.46it/s]                                                                                  [12/04/26 11:33:48] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_2620450562_3334954655.                         
+                             mp4'                                               
+Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  17%|█▋        | 7/42 [00:00<00:00, 64.60it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  33%|███▎      | 14/42 [00:00<00:00, 62.64it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  50%|█████     | 21/42 [00:00<00:00, 62.31it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  67%|██████▋   | 28/42 [00:00<00:00, 62.19it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  83%|████████▎ | 35/42 [00:00<00:00, 62.06it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.: 100%|██████████| 42/42 [00:00<00:00, 62.01it/s]                                                                                                              [12/04/26 11:33:50] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_3286144809_1923486791.                         
+                             mp4'                                               
+[12/04/26 11:33:51] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_1832446381_3721701586.                         
+                             mp4'                                               
+Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 21.19it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 21.35it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 21.43it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 19.74it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 20.15it/s]                                                                                     [12/04/26 11:33:53] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_2904126794_436243479.m                         
+                             p4'                                                
+[12/04/26 11:33:54] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/partial_movi                         
+                             e_files/Madef2Ch6RU/171096                         
+                             253_3359066417_2082910195.                         
+                             mp4'                                               
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_def_2_nyuton                         
+                             /media/videos/ma_def_2_nyu                         
+                             ton_ru/720p30/Madef2Ch6RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Madef2Ch6RU                   scene.py:255
+                             Played 18 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55dd0e03c640] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ma_def_2_nyuton/final/ma_def_2_nyuton_ru_list.txt':
+  Duration: N/A, start: 0.000000, bitrate: 136 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 136 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ma_def_2_nyuton/final/ma_def_2_nyuton_ru.mp4':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 136 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x55dd0e03c640] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 4 times
+[out#0/mp4 @ 0x55dd0e0cbbc0] video:6825kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.864930%
+size=    7021kB time=00:07:25.80 bitrate= 129.0kbits/s speed=1.49e+03x    
+=== Madef2Ch1RU
+=== Madef2Ch2RU
+=== Madef2Ch3RU
+=== Madef2Ch4RU
+=== Madef2Ch5RU
+=== Madef2Ch6RU
+Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ma_def_2_nyuton/final/ma_def_2_nyuton_ru.mp4  (7:26)
+0:00 5 минут против 5 секунд
+0:51 Интеграл с переменным пределом
+2:32 Формула Ньютона — Лейбница
+4:10 Производная интеграла
+6:12 Мини-итог: Ньютон — Лейбниц
+6:50 Домашнее задание
