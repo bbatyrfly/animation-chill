@@ -1,0 +1,43 @@
+name: voice
+# Образцы голоса и результат лежат и выгружаются только в зашифрованном виде (ключ — секрет VOICE_KEY).
+on:
+  push:
+    branches: [voice]
+  workflow_dispatch:
+jobs:
+  synth:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [ru, kz]
+    steps:
+      - uses: actions/checkout@v4
+      - name: check key
+        env: { K: "${{ secrets.VOICE_KEY }}" }
+        run: test -n "$K" || (echo "нет секрета VOICE_KEY" && exit 1)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "coqui-tts[codec]" faster-whisper transformers librosa soundfile
+      - name: decrypt samples
+        env: { K: "${{ secrets.VOICE_KEY }}" }
+        run: for f in samples/*.enc; do openssl enc -d -aes-256-cbc -pbkdf2 -pass env:K -in "$f" -out "${f%.enc}"; rm "$f"; done
+      - run: python synth.py ${{ matrix.lang }}
+      - name: encrypt result
+        if: always()
+        env: { K: "${{ secrets.VOICE_KEY }}" }
+        run: |
+          mkdir -p enc
+          tar czf - out/${{ matrix.lang }} | openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:K -out enc/voice-${{ matrix.lang }}.tgz.enc
+          rm -rf out samples/*.m4a
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-${{ matrix.lang }}
+          path: enc
+          retention-days: 3
