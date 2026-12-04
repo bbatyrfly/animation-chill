@@ -1,0 +1,1753 @@
+Manim Community v0.19.0
+
+Animation 0: FadeIn(Text('Математикалық талдау: Тізбектер · 2/5')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Математикалық талдау: Тізбектер · 2/5')), etc.:  29%|██▉       | 7/24 [00:00<00:00, 56.93it/s]Animation 0: FadeIn(Text('Математикалық талдау: Тізбектер · 2/5')), etc.:  62%|██████▎   | 15/24 [00:00<00:00, 69.16it/s]Animation 0: FadeIn(Text('Математикалық талдау: Тізбектер · 2/5')), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 72.30it/s]                                                                                                                         [12/04/26 10:56:12] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/1739308149_286025120                         
+                             3_223132457.mp4'                                   
+[12/04/26 10:56:13] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_3861476852                         
+                             _2059064138.mp4'                                   
+Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  60%|██████    | 9/15 [00:00<00:00, 85.59it/s]                                                                                             [12/04/26 10:56:14] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_1401573391                         
+                             _1101682277.mp4'                                   
+Animation 3: FadeIn(Text('Математикалық талдау: Тізбектер · 2/5 · Вейерштрасс теоремасы')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Математикалық талдау: Тізбектер · 2/5 · Вейерштрасс теоремасы')), etc.:  21%|██        | 5/24 [00:00<00:00, 41.48it/s]Animation 3: FadeIn(Text('Математикалық талдау: Тізбектер · 2/5 · Вейерштрасс теоремасы')), etc.:  42%|████▏     | 10/24 [00:00<00:00, 39.51it/s]Animation 3: FadeIn(Text('Математикалық талдау: Тізбектер · 2/5 · Вейерштрасс теоремасы')), etc.:  58%|█████▊    | 14/24 [00:00<00:00, 38.95it/s]Animation 3: FadeIn(Text('Математикалық талдау: Тізбектер · 2/5 · Вейерштрасс теоремасы')), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 38.99it/s]Animation 3: FadeIn(Text('Математикалық талдау: Тізбектер · 2/5 · Вейерштрасс теоремасы')), etc.:  92%|█████████▏| 22/24 [00:00<00:00, 39.02it/s]                                                                                                                                                 [12/04/26 10:56:15] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_1917275806                         
+                             _1666280314.mp4'                                   
+Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_3426416041                         
+                             _2855041809.mp4'                                   
+                    INFO     Writing a_1=\sqrt2,\quad    tex_file_writing.py:111
+                             a_{n+1}=\sqrt{2+a_n} to                            
+                             media/Tex/4ae040147f4305ce.                        
+                             tex                                                
+Animation 5: Write(MathTex('a_1=\\sqrt2,\\quad a_{n+1}=\\sqrt{2+a_n}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('a_1=\\sqrt2,\\quad a_{n+1}=\\sqrt{2+a_n}')):  44%|████▍     | 8/18 [00:00<00:00, 70.85it/s]Animation 5: Write(MathTex('a_1=\\sqrt2,\\quad a_{n+1}=\\sqrt{2+a_n}')):  89%|████████▉ | 16/18 [00:00<00:00, 68.26it/s]                                                                                                                        [12/04/26 10:56:16] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_3015364599                         
+                             _3941783009.mp4'                                   
+                    INFO     Writing                     tex_file_writing.py:111
+                             \sqrt{2+\sqrt{2+\sqrt{2+\do                        
+                             ts}}} to                                           
+                             media/Tex/10b821146736ac53.                        
+                             tex                                                
+Animation 6: Write(MathTex('\\sqrt{2+\\sqrt{2+\\sqrt{2+\\dots}}}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 6: Write(MathTex('\\sqrt{2+\\sqrt{2+\\sqrt{2+\\dots}}}')):  44%|████▍     | 8/18 [00:00<00:00, 79.96it/s]Animation 6: Write(MathTex('\\sqrt{2+\\sqrt{2+\\sqrt{2+\\dots}}}')):  89%|████████▉ | 16/18 [00:00<00:00, 74.92it/s]                                                                                                                    [12/04/26 10:56:17] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_3164076031                         
+                             _2878435709.mp4'                                   
+[12/04/26 10:56:19] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_2102185534                         
+                             _1768282431.mp4'                                   
+                    INFO     Writing L=\sqrt{2+L}\       tex_file_writing.py:111
+                             \Rightarrow\ L=2 to                                
+                             media/Tex/1246c0d27f169958.                        
+                             tex                                                
+Animation 8: Write(MathTex('L=\\sqrt{2+L}\\ \\Rightarrow\\ L=2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 8: Write(MathTex('L=\\sqrt{2+L}\\ \\Rightarrow\\ L=2')):  44%|████▍     | 8/18 [00:00<00:00, 77.78it/s]Animation 8: Write(MathTex('L=\\sqrt{2+L}\\ \\Rightarrow\\ L=2')):  89%|████████▉ | 16/18 [00:00<00:00, 78.69it/s]                                                                                                                  [12/04/26 10:56:20] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_989857687_                         
+                             1510583166.mp4'                                    
+Animation 9: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 9: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 86.97it/s]Animation 9: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 78.15it/s]                                                                                      [12/04/26 10:56:21] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_1059924507                         
+                             _613668489.mp4'                                    
+[12/04/26 10:56:23] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_1258674636                         
+                             _1903320877.mp4'                                   
+Animation 11: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 69.95it/s]                                                                                  [12/04/26 10:56:24] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_1621421487                         
+                             _3613995283.mp4'                                   
+Animation 12: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 12: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 71.52it/s]Animation 12: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 65.63it/s]Animation 12: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 64.86it/s]                                                                                       [12/04/26 10:56:25] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_873788219_                         
+                             3525892301.mp4'                                    
+Animation 13: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.89it/s]                                                                                                        INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_2221712568                         
+                             _1144296001.mp4'                                   
+[12/04/26 10:56:26] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_1576937044                         
+                             _3095186869.mp4'                                   
+Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 75.80it/s]                                                                                  [12/04/26 10:56:27] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_4251399444                         
+                             _3642387099.mp4'                                   
+Animation 16: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 16: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 73.19it/s]Animation 16: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 69.50it/s]Animation 16: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 65.20it/s]                                                                                                 [12/04/26 10:56:28] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_1926686824                         
+                             _3022593510.mp4'                                   
+[12/04/26 10:56:32] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_3884694839                         
+                             _3546973004.mp4'                                   
+Animation 18: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 32.38it/s]Animation 18: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 31.78it/s]Animation 18: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 31.64it/s]                                                                                     [12/04/26 10:56:33] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_126032019_                         
+                             902764696.mp4'                                     
+                    INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch1KZ/171096253_1323046737                         
+                             _2533215624.mp4'                                   
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             Maseq2Ch1KZ.mp4'                                   
+                                                                                
+                    INFO     Rendered Maseq2Ch1KZ                   scene.py:255
+                             Played 20 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Вейерштрасс теоремасы')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Вейерштрасс теоремасы')):  29%|██▉       | 7/24 [00:00<00:00, 65.87it/s]Animation 0: Write(Text('Вейерштрасс теоремасы')):  58%|█████▊    | 14/24 [00:00<00:00, 65.48it/s]Animation 0: Write(Text('Вейерштрасс теоремасы')):  88%|████████▊ | 21/24 [00:00<00:00, 64.14it/s]                                                                                                  [12/04/26 10:56:35] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/1739308149_352548065                         
+                             1_4040788972.mp4'                                  
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_3426416041                         
+                             _177945520.mp4'                                    
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_1545338636                         
+                             _3174744047.mp4'                                   
+                    INFO     Writing a_n\nearrow,\ \     tex_file_writing.py:111
+                             a_n\le M\ \ \Rightarrow\ \                         
+                             \exists\lim a_n=\sup a_n to                        
+                             media/Tex/e766880bfd68ac09.                        
+                             tex                                                
+Animation 3: Write(MathTex('a_n\\nearrow,\\ \\ a_n\\le M\\ \\ \\Rightarrow\\ \\ \\exists\\lim a_n=\\sup a_n')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('a_n\\nearrow,\\ \\ a_n\\le M\\ \\ \\Rightarrow\\ \\ \\exists\\lim a_n=\\sup a_n')):  44%|████▍     | 8/18 [00:00<00:00, 78.29it/s]Animation 3: Write(MathTex('a_n\\nearrow,\\ \\ a_n\\le M\\ \\ \\Rightarrow\\ \\ \\exists\\lim a_n=\\sup a_n')):  89%|████████▉ | 16/18 [00:00<00:00, 73.74it/s]                                                                                                                                                               [12/04/26 10:56:36] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_1336263277                         
+                             _3153584647.mp4'                                   
+[12/04/26 10:56:38] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_3336073534                         
+                             _1087527305.mp4'                                   
+                    INFO     Writing s=\sup\{a_n\} to    tex_file_writing.py:111
+                             media/Tex/d15fdbc15e9e090e.                        
+                             tex                                                
+Animation 5: Write(MathTex('s=\\sup\\{a_n\\}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('s=\\sup\\{a_n\\}')):  50%|█████     | 9/18 [00:00<00:00, 84.62it/s]Animation 5: Write(MathTex('s=\\sup\\{a_n\\}')): 100%|██████████| 18/18 [00:00<00:00, 76.78it/s]                                                                                                [12/04/26 10:56:39] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_3601134218                         
+                             _2599445129.mp4'                                   
+[12/04/26 10:56:41] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_3717352397                         
+                             _1920915376.mp4'                                   
+                    INFO     Writing \forall\varepsilon\ tex_file_writing.py:111
+                             \exists N:\                                        
+                             a_N>s-\varepsilon to                               
+                             media/Tex/9390e060983b79d9.                        
+                             tex                                                
+Animation 7: Write(MathTex('\\forall\\varepsilon\\ \\exists N:\\ a_N>s-\\varepsilon')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('\\forall\\varepsilon\\ \\exists N:\\ a_N>s-\\varepsilon')):  44%|████▍     | 8/18 [00:00<00:00, 78.48it/s]Animation 7: Write(MathTex('\\forall\\varepsilon\\ \\exists N:\\ a_N>s-\\varepsilon')):  89%|████████▉ | 16/18 [00:00<00:00, 75.92it/s]                                                                                                                                       [12/04/26 10:56:42] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_3712562798                         
+                             _2491534254.mp4'                                   
+[12/04/26 10:56:43] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_2691721564                         
+                             _1722763422.mp4'                                   
+                    INFO     Writing n>N:\ \ a_n\ge      tex_file_writing.py:111
+                             a_N>s-\varepsilon to                               
+                             media/Tex/d9e89b3d86733600.                        
+                             tex                                                
+Animation 9: Write(MathTex('n>N:\\ \\ a_n\\ge a_N>s-\\varepsilon')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('n>N:\\ \\ a_n\\ge a_N>s-\\varepsilon')):  50%|█████     | 9/18 [00:00<00:00, 80.92it/s]Animation 9: Write(MathTex('n>N:\\ \\ a_n\\ge a_N>s-\\varepsilon')): 100%|██████████| 18/18 [00:00<00:00, 77.60it/s]                                                                                                                    [12/04/26 10:56:44] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_2801962665                         
+                             _3237054129.mp4'                                   
+[12/04/26 10:56:47] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_482132536_                         
+                             2685064732.mp4'                                    
+                    INFO     Writing                     tex_file_writing.py:111
+                             s-\varepsilon<a_n\le s\                            
+                             \Rightarrow\                                       
+                             |a_n-s|<\varepsilon to                             
+                             media/Tex/39b662e92cb13caa.                        
+                             tex                                                
+Animation 11: Write(MathTex('s-\\varepsilon<a_n\\le s\\ \\Rightarrow\\ |a_n-s|<\\varepsilon')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('s-\\varepsilon<a_n\\le s\\ \\Rightarrow\\ |a_n-s|<\\varepsilon')):  44%|████▍     | 8/18 [00:00<00:00, 79.14it/s]Animation 11: Write(MathTex('s-\\varepsilon<a_n\\le s\\ \\Rightarrow\\ |a_n-s|<\\varepsilon')):  89%|████████▉ | 16/18 [00:00<00:00, 78.55it/s]                                                                                                                                               [12/04/26 10:56:48] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_2917367285                         
+                             _677262216.mp4'                                    
+[12/04/26 10:56:50] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_498559056_                         
+                             614689230.mp4'                                     
+Animation 13: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 13: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 50.53it/s]Animation 13: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 50.93it/s]                                                                                     [12/04/26 10:56:51] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_189494667_                         
+                             74258638.mp4'                                      
+                    INFO     Writing s=2 to              tex_file_writing.py:111
+                             media/Tex/bd1968744c06d73e.                        
+                             tex                                                
+                    INFO     Writing n to                tex_file_writing.py:111
+                             media/Tex/ad0deb6f3ec0cc3e.                        
+                             tex                                                
+                    INFO     Writing a_n to              tex_file_writing.py:111
+                             media/Tex/8a566581919ee05c.                        
+                             tex                                                
+Animation 14: Create(VGroup of 14 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: Create(VGroup of 14 submobjects):  19%|█▉        | 8/42 [00:00<00:00, 74.99it/s]Animation 14: Create(VGroup of 14 submobjects):  38%|███▊      | 16/42 [00:00<00:00, 74.42it/s]Animation 14: Create(VGroup of 14 submobjects):  57%|█████▋    | 24/42 [00:00<00:00, 73.78it/s]Animation 14: Create(VGroup of 14 submobjects):  76%|███████▌  | 32/42 [00:00<00:00, 73.54it/s]Animation 14: Create(VGroup of 14 submobjects):  95%|█████████▌| 40/42 [00:00<00:00, 73.36it/s]                                                                                               [12/04/26 10:56:52] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_814076597_                         
+                             3598967545.mp4'                                    
+Animation 15: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 15: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 84.82it/s]Animation 15: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 77.61it/s]                                                                                       [12/04/26 10:56:53] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_2039052329                         
+                             _2692545547.mp4'                                   
+[12/04/26 10:56:54] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_248865568_                         
+                             549365673.mp4'                                     
+Animation 17: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 17: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 61.70it/s]                                                                                  [12/04/26 10:56:55] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_1790122741                         
+                             _2710939588.mp4'                                   
+                    INFO     Writing a_n\searrow,\ \     tex_file_writing.py:111
+                             a_n\ge m\ \Rightarrow\ \lim                        
+                             a_n=\inf a_n to                                    
+                             media/Tex/e9f70a09a05014cc.                        
+                             tex                                                
+Animation 18: Write(MathTex('a_n\\searrow,\\ \\ a_n\\ge m\\ \\Rightarrow\\ \\lim a_n=\\inf a_n')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 18: Write(MathTex('a_n\\searrow,\\ \\ a_n\\ge m\\ \\Rightarrow\\ \\lim a_n=\\inf a_n')):  44%|████▍     | 8/18 [00:00<00:00, 75.09it/s]Animation 18: Write(MathTex('a_n\\searrow,\\ \\ a_n\\ge m\\ \\Rightarrow\\ \\lim a_n=\\inf a_n')):  89%|████████▉ | 16/18 [00:00<00:00, 72.59it/s]                                                                                                                                                  [12/04/26 10:56:56] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_2622956637                         
+                             _128933730.mp4'                                    
+[12/04/26 10:57:00] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_1654585219                         
+                             _2801590214.mp4'                                   
+Animation 20: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 20: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 76.98it/s]Animation 20: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 73.16it/s]Animation 20: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 69.38it/s]                                                                                                 [12/04/26 10:57:01] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_3655281241                         
+                             _2772160098.mp4'                                   
+[12/04/26 10:57:05] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_572760691_                         
+                             1967529980.mp4'                                    
+Animation 22: FadeOut(VGroup of 14 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 22: FadeOut(VGroup of 14 submobjects), etc.:  33%|███▎      | 5/15 [00:00<00:00, 43.92it/s]Animation 22: FadeOut(VGroup of 14 submobjects), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 44.31it/s]Animation 22: FadeOut(VGroup of 14 submobjects), etc.: 100%|██████████| 15/15 [00:00<00:00, 43.06it/s]                                                                                                      [12/04/26 10:57:06] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_2050307599                         
+                             _1012690162.mp4'                                   
+                    INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch2KZ/171096253_614431840_                         
+                             3996131460.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             Maseq2Ch2KZ.mp4'                                   
+                                                                                
+                    INFO     Rendered Maseq2Ch2KZ                   scene.py:255
+                             Played 24 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Өрмек: шегі 2')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Өрмек: шегі 2')):  33%|███▎      | 8/24 [00:00<00:00, 75.08it/s]Animation 0: Write(Text('Өрмек: шегі 2')):  67%|██████▋   | 16/24 [00:00<00:00, 76.20it/s]Animation 0: Write(Text('Өрмек: шегі 2')): 100%|██████████| 24/24 [00:00<00:00, 76.17it/s]                                                                                          [12/04/26 10:57:07] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/1739308149_413782180                         
+                             1_4040788972.mp4'                                  
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/04/26 10:57:08] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_3426416041                         
+                             _3296531646.mp4'                                   
+[12/04/26 10:57:09] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_3692112778                         
+                             _661045143.mp4'                                    
+                    INFO     Writing a_n<2\ \Rightarrow\ tex_file_writing.py:111
+                             a_{n+1}=\sqrt{2+a_n}<\sqrt4                        
+                             =2 to                                              
+                             media/Tex/0f08d0597ad271aa.                        
+                             tex                                                
+Animation 3: Write(MathTex('a_n<2\\ \\Rightarrow\\ a_{n+1}=\\sqrt{2+a_n}<\\sqrt4=2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('a_n<2\\ \\Rightarrow\\ a_{n+1}=\\sqrt{2+a_n}<\\sqrt4=2')):  39%|███▉      | 7/18 [00:00<00:00, 69.90it/s]Animation 3: Write(MathTex('a_n<2\\ \\Rightarrow\\ a_{n+1}=\\sqrt{2+a_n}<\\sqrt4=2')):  83%|████████▎ | 15/18 [00:00<00:00, 70.05it/s]                                                                                                                                      [12/04/26 10:57:10] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_3492367643                         
+                             _3198986862.mp4'                                   
+[12/04/26 10:57:12] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_342791274_                         
+                             3886987149.mp4'                                    
+                    INFO     Writing a_n>a_{n-1}\        tex_file_writing.py:111
+                             \Rightarrow\                                       
+                             \sqrt{2+a_n}>\sqrt{2+a_{n-1                        
+                             }} to                                              
+                             media/Tex/757cc6f62e4b26c1.                        
+                             tex                                                
+Animation 5: Write(MathTex('a_n>a_{n-1}\\ \\Rightarrow\\ \\sqrt{2+a_n}>\\sqrt{2+a_{n-1}}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('a_n>a_{n-1}\\ \\Rightarrow\\ \\sqrt{2+a_n}>\\sqrt{2+a_{n-1}}')):  44%|████▍     | 8/18 [00:00<00:00, 79.02it/s]Animation 5: Write(MathTex('a_n>a_{n-1}\\ \\Rightarrow\\ \\sqrt{2+a_n}>\\sqrt{2+a_{n-1}}')):  89%|████████▉ | 16/18 [00:00<00:00, 76.35it/s]                                                                                                                                            [12/04/26 10:57:13] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_3385896854                         
+                             _2920249818.mp4'                                   
+[12/04/26 10:57:17] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_1735973199                         
+                             _798669656.mp4'                                    
+                    INFO     Writing a_n\nearrow,\       tex_file_writing.py:111
+                             a_n<2\ \Rightarrow\                                
+                             \exists\lim=L to                                   
+                             media/Tex/aadbf54fabe10bb7.                        
+                             tex                                                
+Animation 7: Write(MathTex('a_n\\nearrow,\\ a_n<2\\ \\Rightarrow\\ \\exists\\lim=L')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('a_n\\nearrow,\\ a_n<2\\ \\Rightarrow\\ \\exists\\lim=L')):  50%|█████     | 9/18 [00:00<00:00, 82.75it/s]Animation 7: Write(MathTex('a_n\\nearrow,\\ a_n<2\\ \\Rightarrow\\ \\exists\\lim=L')): 100%|██████████| 18/18 [00:00<00:00, 78.83it/s]                                                                                                                                      [12/04/26 10:57:18] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_2709654827                         
+                             _3372722058.mp4'                                   
+[12/04/26 10:57:19] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_1903094696                         
+                             _737948407.mp4'                                    
+                    INFO     Writing L^2-L-2=0:\ \ L=2\  tex_file_writing.py:111
+                             \ (L=-1\ \times) to                                
+                             media/Tex/b158baa2d64e2def.                        
+                             tex                                                
+Animation 9: Write(MathTex('L^2-L-2=0:\\ \\ L=2\\ \\ (L=-1\\ \\times)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('L^2-L-2=0:\\ \\ L=2\\ \\ (L=-1\\ \\times)')):  50%|█████     | 9/18 [00:00<00:00, 79.95it/s]Animation 9: Write(MathTex('L^2-L-2=0:\\ \\ L=2\\ \\ (L=-1\\ \\times)')):  94%|█████████▍| 17/18 [00:00<00:00, 77.20it/s]                                                                                                                         [12/04/26 10:57:20] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_3886072020                         
+                             _2758403557.mp4'                                   
+[12/04/26 10:57:22] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_878028053_                         
+                             891214017.mp4'                                     
+Animation 11: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 46.47it/s]Animation 11: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 47.30it/s]Animation 11: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 46.54it/s]                                                                                     [12/04/26 10:57:23] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_4024521717                         
+                             _3423512043.mp4'                                   
+                    INFO     Writing y=\sqrt{2+x} to     tex_file_writing.py:111
+                             media/Tex/cc03e7bcd445776a.                        
+                             tex                                                
+[12/04/26 10:57:24] INFO     Writing L=2 to              tex_file_writing.py:111
+                             media/Tex/7f658d30f9d5a7b1.                        
+                             tex                                                
+                    INFO     Writing 1 to                tex_file_writing.py:111
+                             media/Tex/6ecf9f51170c1a70.                        
+                             tex                                                
+                    INFO     Writing 2 to                tex_file_writing.py:111
+                             media/Tex/2b7ffb3c38a5a6e0.                        
+                             tex                                                
+                    INFO     Writing x to                tex_file_writing.py:111
+                             media/Tex/d3c1af651a272204.                        
+                             tex                                                
+[12/04/26 10:57:25] INFO     Writing y to                tex_file_writing.py:111
+                             media/Tex/3ecdda5b14fcaacb.                        
+                             tex                                                
+Animation 12: Create(VGroup of 25 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 12: Create(VGroup of 25 submobjects):  19%|█▉        | 8/42 [00:00<00:00, 76.89it/s]Animation 12: Create(VGroup of 25 submobjects):  38%|███▊      | 16/42 [00:00<00:00, 68.43it/s]Animation 12: Create(VGroup of 25 submobjects):  55%|█████▍    | 23/42 [00:00<00:00, 61.80it/s]Animation 12: Create(VGroup of 25 submobjects):  71%|███████▏  | 30/42 [00:00<00:00, 58.38it/s]Animation 12: Create(VGroup of 25 submobjects):  86%|████████▌ | 36/42 [00:00<00:00, 56.26it/s]Animation 12: Create(VGroup of 25 submobjects): 100%|██████████| 42/42 [00:00<00:00, 56.15it/s]                                                                                               [12/04/26 10:57:26] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_912197282_                         
+                             2048668562.mp4'                                    
+[12/04/26 10:57:29] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_2722355596                         
+                             _1539237387.mp4'                                   
+Animation 14: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 14: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 75.39it/s]Animation 14: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 69.66it/s]Animation 14: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 70.26it/s]                                                                                                           INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_693022618_                         
+                             3641400034.mp4'                                    
+Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 93.35it/s]                                                                                    [12/04/26 10:57:30] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_1858351854                         
+                             _3409443948.mp4'                                   
+[12/04/26 10:57:31] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_1936655508                         
+                             _2784677414.mp4'                                   
+Animation 17: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 17: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 76.26it/s]                                                                                  [12/04/26 10:57:32] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_3894619589                         
+                             _4062542976.mp4'                                   
+                    INFO     Writing 1{,}414;\ \         tex_file_writing.py:111
+                             1{,}848;\ \ 1{,}962;\ \                            
+                             1{,}990;\ \dots\to2 to                             
+                             media/Tex/a444faed4b830dac.                        
+                             tex                                                
+Animation 18: _MethodAnimation(VGroup of 25 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 18: _MethodAnimation(VGroup of 25 submobjects):  50%|█████     | 6/12 [00:00<00:00, 55.97it/s]Animation 18: _MethodAnimation(VGroup of 25 submobjects): 100%|██████████| 12/12 [00:00<00:00, 56.93it/s]                                                                                                                             INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_2224337661                         
+                             _3222543443.mp4'                                   
+Animation 19: Write(MathTex('1{,}414;\\ \\ 1{,}848;\\ \\ 1{,}962;\\ \\ 1{,}990;\\ \\dots\\to2')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 19: Write(MathTex('1{,}414;\\ \\ 1{,}848;\\ \\ 1{,}962;\\ \\ 1{,}990;\\ \\dots\\to2')):  44%|████▍     | 8/18 [00:00<00:00, 76.92it/s]Animation 19: Write(MathTex('1{,}414;\\ \\ 1{,}848;\\ \\ 1{,}962;\\ \\ 1{,}990;\\ \\dots\\to2')):  89%|████████▉ | 16/18 [00:00<00:00, 73.55it/s]                                                                                                                                                 [12/04/26 10:57:33] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_2584047301                         
+                             _1284645554.mp4'                                   
+[12/04/26 10:57:35] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_2713711593                         
+                             _3593611940.mp4'                                   
+Animation 21: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 21: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 72.64it/s]Animation 21: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 69.39it/s]Animation 21: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 65.47it/s]                                                                                                 [12/04/26 10:57:36] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_3449145697                         
+                             _2539883331.mp4'                                   
+[12/04/26 10:57:40] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_3498911914                         
+                             _1725151805.mp4'                                   
+Animation 23: FadeOut(VGroup of 25 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 23: FadeOut(VGroup of 25 submobjects), etc.:  27%|██▋       | 4/15 [00:00<00:00, 38.23it/s]Animation 23: FadeOut(VGroup of 25 submobjects), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 38.61it/s]Animation 23: FadeOut(VGroup of 25 submobjects), etc.:  80%|████████  | 12/15 [00:00<00:00, 38.75it/s]                                                                                                      [12/04/26 10:57:41] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_2562836513                         
+                             _848925154.mp4'                                    
+                    INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch3KZ/171096253_3397489187                         
+                             _2543789846.mp4'                                   
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             Maseq2Ch3KZ.mp4'                                   
+                                                                                
+                    INFO     Rendered Maseq2Ch3KZ                   scene.py:255
+                             Played 25 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Герон формуласы және тұзақ')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Герон формуласы және тұзақ')):  33%|███▎      | 8/24 [00:00<00:00, 71.25it/s]Animation 0: Write(Text('Герон формуласы және тұзақ')):  67%|██████▋   | 16/24 [00:00<00:00, 70.47it/s]Animation 0: Write(Text('Герон формуласы және тұзақ')): 100%|██████████| 24/24 [00:00<00:00, 67.01it/s]                                                                                                       [12/04/26 10:57:43] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/1739308149_300283532                         
+                             1_4040788972.mp4'                                  
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_3426416041                         
+                             _3128022322.mp4'                                   
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_1545338636                         
+                             _3567596991.mp4'                                   
+                    INFO     Writing                     tex_file_writing.py:111
+                             a_{n+1}=\frac12\left(a_n+\f                        
+                             rac3{a_n}\right),\quad                             
+                             a_1=1 to                                           
+                             media/Tex/0169cf8e7b8f5b4b.                        
+                             tex                                                
+Animation 3: Write(MathTex('a_{n+1}=\\frac12\\left(a_n+\\frac3{a_n}\\right),\\quad a_1=1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('a_{n+1}=\\frac12\\left(a_n+\\frac3{a_n}\\right),\\quad a_1=1')):  44%|████▍     | 8/18 [00:00<00:00, 70.85it/s]Animation 3: Write(MathTex('a_{n+1}=\\frac12\\left(a_n+\\frac3{a_n}\\right),\\quad a_1=1')):  89%|████████▉ | 16/18 [00:00<00:00, 69.53it/s]                                                                                                                                            [12/04/26 10:57:44] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2149663403                         
+                             _4115406160.mp4'                                   
+[12/04/26 10:57:47] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_4255088346                         
+                             _1583270003.mp4'                                   
+                    INFO     Writing 3 to                tex_file_writing.py:111
+                             media/Tex/8de07035cb22c903.                        
+                             tex                                                
+                    INFO     Writing 4 to                tex_file_writing.py:111
+                             media/Tex/31d3165490bf3404.                        
+                             tex                                                
+                    INFO     Writing 5 to                tex_file_writing.py:111
+                             media/Tex/5683d89f396abe50.                        
+                             tex                                                
+                    INFO     Writing 1{,}75 to           tex_file_writing.py:111
+                             media/Tex/bed057a1b693dfec.                        
+                             tex                                                
+[12/04/26 10:57:48] INFO     Writing 1{,}7321 to         tex_file_writing.py:111
+                             media/Tex/0c23e2905b82a79f.                        
+                             tex                                                
+                    INFO     Writing 1{,}73205081 to     tex_file_writing.py:111
+                             media/Tex/02f1d218914d5605.                        
+                             tex                                                
+Animation 5: FadeIn(VGroup of 24 submobjects):   0%|          | 0/27 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 24 submobjects):  26%|██▌       | 7/27 [00:00<00:00, 66.60it/s]Animation 5: FadeIn(VGroup of 24 submobjects):  52%|█████▏    | 14/27 [00:00<00:00, 66.62it/s]Animation 5: FadeIn(VGroup of 24 submobjects):  78%|███████▊  | 21/27 [00:00<00:00, 64.81it/s]                                                                                              [12/04/26 10:57:49] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_1088128812                         
+                             _2216229947.mp4'                                   
+[12/04/26 10:57:51] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2943961350                         
+                             _2269149342.mp4'                                   
+Animation 7: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 7: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 92.47it/s]                                                                                   [12/04/26 10:57:52] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2148717065                         
+                             _3411367299.mp4'                                   
+[12/04/26 10:57:53] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2441858255                         
+                             _938573313.mp4'                                    
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac12\left(a+\frac3a\righ                        
+                             t)\ge\sqrt3\ \Rightarrow\                          
+                             L=\sqrt3 to                                        
+                             media/Tex/f9c006472a710de7.                        
+                             tex                                                
+Animation 9: Write(MathTex('\\frac12\\left(a+\\frac3a\\right)\\ge\\sqrt3\\ \\Rightarrow\\ L=\\sqrt3')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('\\frac12\\left(a+\\frac3a\\right)\\ge\\sqrt3\\ \\Rightarrow\\ L=\\sqrt3')):  44%|████▍     | 8/18 [00:00<00:00, 72.88it/s]Animation 9: Write(MathTex('\\frac12\\left(a+\\frac3a\\right)\\ge\\sqrt3\\ \\Rightarrow\\ L=\\sqrt3')):  89%|████████▉ | 16/18 [00:00<00:00, 67.39it/s]                                                                                                                                                       [12/04/26 10:57:54] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2666878571                         
+                             _2514429451.mp4'                                   
+[12/04/26 10:57:58] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2406127103                         
+                             _2175561870.mp4'                                   
+Animation 11: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 47.91it/s]Animation 11: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 48.70it/s]Animation 11: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 48.49it/s]                                                                                     [12/04/26 10:57:59] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_1543818688                         
+                             _656414247.mp4'                                    
+                    INFO     Writing a_{n+1}=2a_n:\ \    tex_file_writing.py:111
+                             L=2L\ \Rightarrow\ L=0 to                          
+                             media/Tex/a302c4f65dc4c781.                        
+                             tex                                                
+Animation 12: Write(MathTex('a_{n+1}=2a_n:\\ \\ L=2L\\ \\Rightarrow\\ L=0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('a_{n+1}=2a_n:\\ \\ L=2L\\ \\Rightarrow\\ L=0')):  44%|████▍     | 8/18 [00:00<00:00, 79.80it/s]Animation 12: Write(MathTex('a_{n+1}=2a_n:\\ \\ L=2L\\ \\Rightarrow\\ L=0')):  89%|████████▉ | 16/18 [00:00<00:00, 76.84it/s]                                                                                                                             [12/04/26 10:58:00] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2100475079                         
+                             _1227019729.mp4'                                   
+Animation 13: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 13: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 88.17it/s]Animation 13: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 80.93it/s]                                                                                       [12/04/26 10:58:01] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_723685178_                         
+                             2676941309.mp4'                                    
+[12/04/26 10:58:03] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_1413341045                         
+                             _966832565.mp4'                                    
+Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 77.27it/s]                                                                                                      INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_487922858_                         
+                             3403078654.mp4'                                    
+Animation 16: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 16: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 62.37it/s]Animation 16: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 69.24it/s]Animation 16: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 70.46it/s]                                                                                       [12/04/26 10:58:04] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_196789735_                         
+                             2320786041.mp4'                                    
+Animation 17: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 17: Create(Cross of 2 submobjects), etc.:  47%|████▋     | 7/15 [00:00<00:00, 63.65it/s]Animation 17: Create(Cross of 2 submobjects), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 63.44it/s]                                                                                                   [12/04/26 10:58:05] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_1855380510                         
+                             _2721292263.mp4'                                   
+                    INFO     Writing 1,\ 2,\ 4,\ 8,\     tex_file_writing.py:111
+                             16,\ \dots\to\infty to                             
+                             media/Tex/2244ed43bd41580b.                        
+                             tex                                                
+Animation 18: Write(MathTex('1,\\ 2,\\ 4,\\ 8,\\ 16,\\ \\dots\\to\\infty')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 18: Write(MathTex('1,\\ 2,\\ 4,\\ 8,\\ 16,\\ \\dots\\to\\infty')):  44%|████▍     | 8/18 [00:00<00:00, 74.35it/s]Animation 18: Write(MathTex('1,\\ 2,\\ 4,\\ 8,\\ 16,\\ \\dots\\to\\infty')):  89%|████████▉ | 16/18 [00:00<00:00, 69.17it/s]                                                                                                                            [12/04/26 10:58:06] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_4003171148                         
+                             _297831449.mp4'                                    
+[12/04/26 10:58:07] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2241348413                         
+                             _3756841089.mp4'                                   
+Animation 20: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 20: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 74.08it/s]                                                                                                      INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2070319557                         
+                             _868851047.mp4'                                    
+[12/04/26 10:58:12] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_4188993035                         
+                             _3872339864.mp4'                                   
+Animation 22: FadeOut(MathTex('a_{n+1}=2a_n:\\ \\ L=2L\\ \\Rightarrow\\ L=0')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 22: FadeOut(MathTex('a_{n+1}=2a_n:\\ \\ L=2L\\ \\Rightarrow\\ L=0')), etc.:  47%|████▋     | 7/15 [00:00<00:00, 68.75it/s]Animation 22: FadeOut(MathTex('a_{n+1}=2a_n:\\ \\ L=2L\\ \\Rightarrow\\ L=0')), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 69.40it/s]                                                                                                                                                         INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2905494433                         
+                             _705858773.mp4'                                    
+                    INFO     Writing                     tex_file_writing.py:111
+                             a_{n+1}=\frac12\left(a_n+\f                        
+                             rac7{a_n}\right),\ a_1=2:\                         
+                             \ L=? to                                           
+                             media/Tex/7ce5d642b1c4bb70.                        
+                             tex                                                
+Animation 23: Write(MathTex('a_{n+1}=\\frac12\\left(a_n+\\frac7{a_n}\\right),\\ a_1=2:\\ \\ L=?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 23: Write(MathTex('a_{n+1}=\\frac12\\left(a_n+\\frac7{a_n}\\right),\\ a_1=2:\\ \\ L=?')):  44%|████▍     | 8/18 [00:00<00:00, 76.03it/s]Animation 23: Write(MathTex('a_{n+1}=\\frac12\\left(a_n+\\frac7{a_n}\\right),\\ a_1=2:\\ \\ L=?')):  89%|████████▉ | 16/18 [00:00<00:00, 73.08it/s]                                                                                                                                                   [12/04/26 10:58:13] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2574265260                         
+                             _3006053999.mp4'                                   
+Animation 24: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 24: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 94.14it/s]                                                                                    [12/04/26 10:58:14] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_972352778_                         
+                             100503259.mp4'                                     
+[12/04/26 10:58:15] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_469191938_                         
+                             2182394127.mp4'                                    
+Animation 26: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 26: FadeIn(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 72.62it/s]                                                                                            [12/04/26 10:58:16] INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2187327724                         
+                             _997351160.mp4'                                    
+                    INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_3877907558                         
+                             _3581065147.mp4'                                   
+Animation 28: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 28: FadeOut(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 66.93it/s]                                                                                             [12/04/26 10:58:17] INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2050921402                         
+                             _3743338122.mp4'                                   
+                    INFO     Animation 29 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_3334083408                         
+                             _3734814047.mp4'                                   
+                    INFO     Writing a_2=2{,}75,\ \dots\ tex_file_writing.py:111
+                             \to\ \sqrt7\approx2{,}646                          
+                             to                                                 
+                             media/Tex/fa4bde7a9afae8e5.                        
+                             tex                                                
+Animation 30: Write(MathTex('a_2=2{,}75,\\ \\dots\\ \\to\\ \\sqrt7\\approx2{,}646')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 30: Write(MathTex('a_2=2{,}75,\\ \\dots\\ \\to\\ \\sqrt7\\approx2{,}646')):  44%|████▍     | 8/18 [00:00<00:00, 77.96it/s]Animation 30: Write(MathTex('a_2=2{,}75,\\ \\dots\\ \\to\\ \\sqrt7\\approx2{,}646')):  89%|████████▉ | 16/18 [00:00<00:00, 76.55it/s]                                                                                                                                     [12/04/26 10:58:18] INFO     Animation 30 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2314777490                         
+                             _2430036435.mp4'                                   
+Animation 31: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 31: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.64it/s]                                                                                    [12/04/26 10:58:19] INFO     Animation 31 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_1705713094                         
+                             _822007351.mp4'                                    
+[12/04/26 10:58:21] INFO     Animation 32 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2405822251                         
+                             _1044897403.mp4'                                   
+Animation 33: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 33: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 74.59it/s]Animation 33: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 71.01it/s]Animation 33: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 67.38it/s]                                                                                                 [12/04/26 10:58:22] INFO     Animation 33 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_3912636713                         
+                             _2341140445.mp4'                                   
+[12/04/26 10:58:27] INFO     Animation 34 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_2398978481                         
+                             _939485300.mp4'                                    
+Animation 35: FadeOut(MathTex('a_{n+1}=\\frac12\\left(a_n+\\frac7{a_n}\\right),\\ a_1=2:\\ \\ L=?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 35: FadeOut(MathTex('a_{n+1}=\\frac12\\left(a_n+\\frac7{a_n}\\right),\\ a_1=2:\\ \\ L=?')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 45.35it/s]Animation 35: FadeOut(MathTex('a_{n+1}=\\frac12\\left(a_n+\\frac7{a_n}\\right),\\ a_1=2:\\ \\ L=?')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 46.39it/s]Animation 35: FadeOut(MathTex('a_{n+1}=\\frac12\\left(a_n+\\frac7{a_n}\\right),\\ a_1=2:\\ \\ L=?')), etc.: 100%|██████████| 15/15 [00:00<00:00, 46.30it/s]                                                                                                                                                           [12/04/26 10:58:28] INFO     Animation 35 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_469491891_                         
+                             3354843459.mp4'                                    
+                    INFO     Animation 36 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch4KZ/171096253_3083984148                         
+                             _4106202395.mp4'                                   
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             Maseq2Ch4KZ.mp4'                                   
+                                                                                
+                    INFO     Rendered Maseq2Ch4KZ                   scene.py:255
+                             Played 37 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Қорытынды: рекурренттік')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Қорытынды: рекурренттік')):  29%|██▉       | 7/24 [00:00<00:00, 68.97it/s]Animation 0: Write(Text('Қорытынды: рекурренттік')):  58%|█████▊    | 14/24 [00:00<00:00, 65.68it/s]Animation 0: Write(Text('Қорытынды: рекурренттік')):  88%|████████▊ | 21/24 [00:00<00:00, 62.47it/s]                                                                                                    [12/04/26 10:58:30] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/1739308149_332090840                         
+                             8_4040788972.mp4'                                  
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_3426416041                         
+                             _177092581.mp4'                                    
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_1545338636                         
+                             _3346236417.mp4'                                   
+Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  67%|██████▋   | 10/15 [00:00<00:00, 90.30it/s]                                                                              [12/04/26 10:58:31] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_2505968722                         
+                             _281717413.mp4'                                    
+Animation 4: FadeIn(Text('Қысқаша қорытынды')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Қысқаша қорытынды')), etc.:  39%|███▉      | 7/18 [00:00<00:00, 63.16it/s]Animation 4: FadeIn(Text('Қысқаша қорытынды')), etc.:  78%|███████▊  | 14/18 [00:00<00:00, 62.94it/s]                                                                                                     [12/04/26 10:58:32] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_1092711682                         
+                             _1820836106.mp4'                                   
+Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 61.07it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 63.74it/s]                                                                                                                 INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_2264208195                         
+                             _2652912564.mp4'                                   
+[12/04/26 10:58:33] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_2255208561                         
+                             _3964598256.mp4'                                   
+Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  33%|███▎      | 5/15 [00:00<00:00, 44.60it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 55.71it/s]                                                                                             [12/04/26 10:58:34] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_3569630886                         
+                             _2759282031.mp4'                                   
+[12/04/26 10:58:35] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_1580561427                         
+                             _1601432145.mp4'                                   
+Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 66.59it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 62.20it/s]                                                                                             [12/04/26 10:58:36] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_1782651879                         
+                             _2874287099.mp4'                                   
+[12/04/26 10:58:37] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_2556008600                         
+                             _135898550.mp4'                                    
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 61.94it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 62.62it/s]                                                                                              [12/04/26 10:58:38] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_3003427946                         
+                             _2175502325.mp4'                                   
+[12/04/26 10:58:40] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_1380136422                         
+                             _3421621846.mp4'                                   
+Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 105.35it/s]                                                                                                                          INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_93910481_4                         
+                             124537735.mp4'                                     
+[12/04/26 10:58:41] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_4160664359                         
+                             _548365738.mp4'                                    
+Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 79.84it/s]                                                                                   [12/04/26 10:58:42] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_1858351854                         
+                             _2440543360.mp4'                                   
+[12/04/26 10:58:43] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_3273786318                         
+                             _181313942.mp4'                                    
+Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  83%|████████▎ | 10/12 [00:00<00:00, 92.98it/s]                                                                                                     [12/04/26 10:58:44] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_93910481_3                         
+                             94423558.mp4'                                      
+[12/04/26 10:58:45] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_2074728277                         
+                             _289226164.mp4'                                    
+Animation 19: FadeIn(Text('Скриншот жаса!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Скриншот жаса!')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 77.21it/s]                                                                                                  [12/04/26 10:58:46] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_3880580269                         
+                             _1959046571.mp4'                                   
+[12/04/26 10:58:48] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_1291540502                         
+                             _3305952314.mp4'                                   
+Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:  20%|██        | 3/15 [00:00<00:00, 29.96it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:  40%|████      | 6/15 [00:00<00:00, 29.75it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:  60%|██████    | 9/15 [00:00<00:00, 29.49it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.:  80%|████████  | 12/15 [00:00<00:00, 29.30it/s]Animation 21: FadeOut(Text('Қысқаша қорытынды')), etc.: 100%|██████████| 15/15 [00:00<00:00, 29.29it/s]                                                                                                       [12/04/26 10:58:49] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_3688149808                         
+                             _1514430894.mp4'                                   
+[12/04/26 10:58:50] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch5KZ/171096253_3048854723                         
+                             _4113155739.mp4'                                   
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             Maseq2Ch5KZ.mp4'                                   
+                                                                                
+                    INFO     Rendered Maseq2Ch5KZ                   scene.py:255
+                             Played 23 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Үй тапсырмасы')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Үй тапсырмасы')):  33%|███▎      | 8/24 [00:00<00:00, 75.22it/s]Animation 0: Write(Text('Үй тапсырмасы')):  67%|██████▋   | 16/24 [00:00<00:00, 77.82it/s]Animation 0: Write(Text('Үй тапсырмасы')): 100%|██████████| 24/24 [00:00<00:00, 78.01it/s]                                                                                          [12/04/26 10:58:51] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/1739308149_264597633                         
+                             4_4040788972.mp4'                                  
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 84.51it/s]                                                                                                           [12/04/26 10:58:52] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_3426416041                         
+                             _1867942929.mp4'                                   
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_1545338636                         
+                             _69980646.mp4'                                     
+Animation 3: FadeIn(Text('1. a₁ = 1, aₙ₊₁ = √(6 + aₙ). Шегін тап.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. a₁ = 1, aₙ₊₁ = √(6 + aₙ). Шегін тап.')):  29%|██▉       | 7/24 [00:00<00:00, 69.35it/s]Animation 3: FadeIn(Text('1. a₁ = 1, aₙ₊₁ = √(6 + aₙ). Шегін тап.')):  58%|█████▊    | 14/24 [00:00<00:00, 69.54it/s]Animation 3: FadeIn(Text('1. a₁ = 1, aₙ₊₁ = √(6 + aₙ). Шегін тап.')):  88%|████████▊ | 21/24 [00:00<00:00, 68.00it/s]                                                                                                                     [12/04/26 10:58:53] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_3681957986                         
+                             _1970878189.mp4'                                   
+[12/04/26 10:58:54] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_835511984_                         
+                             1741846748.mp4'                                    
+Animation 5: FadeIn(Text('2. a₁ = 1, aₙ₊₁ = (aₙ + 5/aₙ)/2. Шегін\nтап.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. a₁ = 1, aₙ₊₁ = (aₙ + 5/aₙ)/2. Шегін\nтап.')):  25%|██▌       | 6/24 [00:00<00:00, 58.82it/s]Animation 5: FadeIn(Text('2. a₁ = 1, aₙ₊₁ = (aₙ + 5/aₙ)/2. Шегін\nтап.')):  54%|█████▍    | 13/24 [00:00<00:00, 60.27it/s]Animation 5: FadeIn(Text('2. a₁ = 1, aₙ₊₁ = (aₙ + 5/aₙ)/2. Шегін\nтап.')):  83%|████████▎ | 20/24 [00:00<00:00, 60.15it/s]                                                                                                                          [12/04/26 10:58:55] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_3075299251                         
+                             _4191249209.mp4'                                   
+[12/04/26 10:58:57] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_2832072671                         
+                             _1881281405.mp4'                                   
+Animation 7: Write(Text('Жауабын пікірге жаз!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Жауабын пікірге жаз!')):  33%|███▎      | 8/24 [00:00<00:00, 73.61it/s]Animation 7: Write(Text('Жауабын пікірге жаз!')):  67%|██████▋   | 16/24 [00:00<00:00, 70.43it/s]Animation 7: Write(Text('Жауабын пікірге жаз!')): 100%|██████████| 24/24 [00:00<00:00, 67.29it/s]                                                                                                 [12/04/26 10:58:58] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_972721898_                         
+                             3017926241.mp4'                                    
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 82.71it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 76.98it/s]                                                                                      [12/04/26 10:58:59] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_4126898194                         
+                             _1131291400.mp4'                                   
+Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.11it/s]                                                                                                       INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_2107394781                         
+                             _2974535595.mp4'                                   
+[12/04/26 10:59:00] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_2226222938                         
+                             _2129481173.mp4'                                   
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  19%|█▉        | 4/21 [00:00<00:00, 34.34it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  38%|███▊      | 8/21 [00:00<00:00, 34.79it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  57%|█████▋    | 12/21 [00:00<00:00, 34.26it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  76%|███████▌  | 16/21 [00:00<00:00, 33.77it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  95%|█████████▌| 20/21 [00:00<00:00, 34.02it/s]                                                                                              [12/04/26 10:59:01] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_2471147830                         
+                             _2925394641.mp4'                                   
+[12/04/26 10:59:04] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_3103834079                         
+                             _3050389071.mp4'                                   
+Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 78.54it/s]                                                                                                      INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_1978124208                         
+                             _3792652742.mp4'                                   
+Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  19%|█▉        | 8/42 [00:00<00:00, 70.83it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  38%|███▊      | 16/42 [00:00<00:00, 70.78it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  57%|█████▋    | 24/42 [00:00<00:00, 71.11it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  76%|███████▌  | 32/42 [00:00<00:00, 70.78it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  95%|█████████▌| 40/42 [00:00<00:00, 70.97it/s]                                                                                                              [12/04/26 10:59:06] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_1429538574                         
+                             _476355792.mp4'                                    
+[12/04/26 10:59:07] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_870604608_                         
+                             403387664.mp4'                                     
+Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 25.58it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 25.78it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 25.69it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 25.81it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 25.79it/s]                                                                                     [12/04/26 10:59:09] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_1396413427                         
+                             _52946754.mp4'                                     
+                    INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             partial_movie_files/Maseq2                         
+                             Ch6KZ/171096253_497260072_                         
+                             3987696969.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_seq_2_veyers                         
+                             htrass/media/videos/ma_seq                         
+                             _2_veyershtrass_kz/720p30/                         
+                             Maseq2Ch6KZ.mp4'                                   
+                                                                                
+                    INFO     Rendered Maseq2Ch6KZ                   scene.py:255
+                             Played 18 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55d3db3e7800] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ma_seq_2_veyershtrass/final/ma_seq_2_veyershtrass_kz_list.txt':
+  Duration: N/A, start: 0.000000, bitrate: 133 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 133 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ma_seq_2_veyershtrass/final/ma_seq_2_veyershtrass_kz.mp4':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 133 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x55d3db3e7800] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 4 times
+[out#0/mp4 @ 0x55d3db47b680] video:7571kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.105807%
+size=    7806kB time=00:08:55.83 bitrate= 119.3kbits/s speed=2.77e+03x    
+=== Maseq2Ch1KZ
+=== Maseq2Ch2KZ
+=== Maseq2Ch3KZ
+=== Maseq2Ch4KZ
+=== Maseq2Ch5KZ
+=== Maseq2Ch6KZ
+Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ma_seq_2_veyershtrass/final/ma_seq_2_veyershtrass_kz.mp4  (8:56)
+0:00 Түбірлерден матрешка
+1:01 Вейерштрасс теоремасы
+2:52 Өрмек: шегі 2
+4:54 Герон формуласы және тұзақ
+7:31 Қорытынды: рекурренттік
+8:15 Үй тапсырмасы
