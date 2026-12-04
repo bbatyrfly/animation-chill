@@ -8,8 +8,8 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: render-analysis
-  cancel-in-progress: true
+  group: render-analysis-${{ github.run_id }}
+  cancel-in-progress: false
 jobs:
   list:
     runs-on: ubuntu-24.04
@@ -72,14 +72,13 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - run: rm -rf render/result
       - uses: actions/download-artifact@v4
-        with: { path: render/result, merge-multiple: true }
+        with: { path: 'render/result/${{ github.run_id }}', merge-multiple: true }
       - name: Commit results
         run: |
           git config user.name "render-bot"
           git config user.email "render-bot@users.noreply.github.com"
-          echo "run ${{ github.run_id }} $(date -u)" > render/result/RUN.txt
+          echo "run ${{ github.run_id }} $(date -u)" > render/result/${{ github.run_id }}/RUN.txt
           git add render/result
           git commit -m "render: результаты матанализ [skip ci]" || exit 0
-          git push
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 7; done

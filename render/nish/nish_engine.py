@@ -99,8 +99,8 @@ class EScene(NishScene):
         elif kind == "m":
             parts = arg if isinstance(arg, (list, tuple)) else [arg]
             parts = [p.replace(r"\tfrac", r"\frac") for p in parts]          # полноразмерные дроби
-            m = MathTex(*parts, font_size=opt.get("size", 46) * 0.85 if any(r"\frac" in p for p in parts)
-                        else opt.get("size", 52), color=c)
+            fs = max(opt.get("size", 52), 44)              # мельче 44 на 1080p не читается
+            m = MathTex(*parts, font_size=fs * 0.85 if any(r"\frac" in p for p in parts) else fs, color=c)
             for i, cc in (opt.get("cols") or {}).items():
                 m[i].set_color(col(cc))
         elif kind == "digits":
@@ -397,7 +397,7 @@ class EScene(NishScene):
         return g
 
     def fn(self, xr, yr, curves, w=7.0, h=4.2, size=26, xt=(), yt=(), band=None, vband=None, area=None,
-           rects=None, field=None, pts=(), vl=(), hl=(), names=("x", "y"), **_):
+           rects=None, field=None, pts=(), vl=(), hl=(), segs=(), names=("x", "y"), **_):
         """График: оси xr×yr, кривые [{f: "выражение от x" | t/fx/fy: параметрическая, c, x: (a, b), lab, at}],
         band/vband — полоса (a, b, цвет), area {f, a, b, c[, g]} — заливка между f и g (или осью),
         rects {f, a, b, n, c, side} — прямоугольники Римана, field {f: "y' от x, y", n} — поле направлений,
@@ -466,6 +466,8 @@ class EScene(NishScene):
             if cv.get("lab"):
                 at = cv.get("at", (xs[ok][-1], ys[ok][-1]) if ok.any() else (xr[1], yr[1]))
                 g.add(MathTex(cv["lab"], font_size=size + 4, color=col(cv.get("c", "b"))).next_to(P(*at), UR, buff=0.08))
+        for sg in segs:
+            g.add(Line(P(sg[0], sg[1]), P(sg[2], sg[3]), color=col(sg[4] if len(sg) > 4 else "y"), stroke_width=3))
         for x, y, tex, c in pts:
             p = P(x, y)
             g.add(Dot(p, radius=0.08, color=col(c)))
