@@ -1,0 +1,8 @@
+"""Ролик ma_tay_4_ekstremumy, язык ru. Весь ролик: python ..\\nish_build.py . ma_tay_4_ekstremumy ru -ql"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ma_tay_4_ekstremumy import make_scenes  # noqa: E402
+
+globals().update(make_scenes("ru", __name__))

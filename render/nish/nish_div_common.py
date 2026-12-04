@@ -239,14 +239,14 @@ class NishScene(Scene):
     def T(self, s, size=34, color=WHITE, **kw):
         return Text(s, font=self.font, font_size=size, color=color, **kw)
 
-    def TM(self, *parts, size=34, color=WHITE, buff=0.15):
+    def TM(self, *parts, size=34, color=WHITE, buff=0.15, mscale=1.2):
         """Строка «текст + формула»: строки с префиксом '$' — MathTex, остальные — Text."""
         mobs = []
         for p in parts:
             if isinstance(p, Mobject):
                 mobs.append(p)
             elif p.startswith("$"):
-                mobs.append(MathTex(p[1:], font_size=size * 1.2, color=color))
+                mobs.append(MathTex(p[1:], font_size=size * mscale, color=color))
             else:
                 mobs.append(self.T(p, size, color))
         return VGroup(*mobs).arrange(RIGHT, buff=buff)
@@ -425,7 +425,7 @@ class NishScene(Scene):
             if isinstance(l, Mobject):
                 return l
             if isinstance(l, (list, tuple)):
-                return self.TM(*l, size=size)
+                return self.TM(*l, size=size, mscale=1.55)
             return self.T(l, size)
         items = VGroup(*[VGroup(Dot(radius=0.07, color=YELLOW), mk(l))
                          .arrange(RIGHT, buff=0.25) for l in lines]).arrange(DOWN, aligned_edge=LEFT, buff=0.35)
