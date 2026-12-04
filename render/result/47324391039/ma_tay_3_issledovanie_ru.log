@@ -1,0 +1,1766 @@
+Manim Community v0.19.0
+
+Animation 0: FadeIn(Text('Матанализ: Формула Тейлора и исследование функций · 3/4')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Матанализ: Формула Тейлора и исследование функций · 3/4')), etc.:  38%|███▊      | 9/24 [00:00<00:00, 81.25it/s]Animation 0: FadeIn(Text('Матанализ: Формула Тейлора и исследование функций · 3/4')), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 77.99it/s]                                                                                                                                           [12/04/26 11:24:04] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/1739308149_279749                         
+                             8156_223132457.mp4'                                
+[12/04/26 11:24:05] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_1679727                         
+                             23_3865089974.mp4'                                 
+Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 67.50it/s]Animation 2: FadeOut(VGroup of 2 submobjects): 100%|██████████| 15/15 [00:00<00:00, 69.98it/s]                                                                                              [12/04/26 11:24:06] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_2859717                         
+                             125_1101682277.mp4'                                
+Animation 3: FadeIn(Text('Матанализ: Формула Тейлора и исследование функций · 3/4 · Полное исследование функции')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Матанализ: Формула Тейлора и исследование функций · 3/4 · Полное исследование функции')), etc.:  21%|██        | 5/24 [00:00<00:00, 39.76it/s]Animation 3: FadeIn(Text('Матанализ: Формула Тейлора и исследование функций · 3/4 · Полное исследование функции')), etc.:  38%|███▊      | 9/24 [00:00<00:00, 38.56it/s]Animation 3: FadeIn(Text('Матанализ: Формула Тейлора и исследование функций · 3/4 · Полное исследование функции')), etc.:  54%|█████▍    | 13/24 [00:00<00:00, 38.03it/s]Animation 3: FadeIn(Text('Матанализ: Формула Тейлора и исследование функций · 3/4 · Полное исследование функции')), etc.:  71%|███████   | 17/24 [00:00<00:00, 37.51it/s]Animation 3: FadeIn(Text('Матанализ: Формула Тейлора и исследование функций · 3/4 · Полное исследование функции')), etc.:  88%|████████▊ | 21/24 [00:00<00:00, 36.98it/s]                                                                                                                                                                         [12/04/26 11:24:07] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_3129950                         
+                             685_1666280314.mp4'                                
+Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 89.36it/s]                                                                                                           [12/04/26 11:24:08] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_3426416                         
+                             041_3024049336.mp4'                                
+                    INFO     Writing y=\frac{x^2}{x-1}   tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/9cd0c4fa8f397af6.                        
+                             tex                                                
+Animation 5: Write(MathTex('y=\\frac{x^2}{x-1}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('y=\\frac{x^2}{x-1}')):  50%|█████     | 9/18 [00:00<00:00, 84.21it/s]Animation 5: Write(MathTex('y=\\frac{x^2}{x-1}')): 100%|██████████| 18/18 [00:00<00:00, 82.33it/s]                                                                                                                      INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_8500992                         
+                             27_3607441292.mp4'                                 
+[12/04/26 11:24:09] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_2079624                         
+                             501_1824523990.mp4'                                
+                    INFO     Writing x to                tex_file_writing.py:111
+                             media/Tex/d3c1af651a272204.                        
+                             tex                                                
+                    INFO     Writing y to                tex_file_writing.py:111
+                             media/Tex/3ecdda5b14fcaacb.                        
+                             tex                                                
+Animation 7: Create(VGroup of 7 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 7: Create(VGroup of 7 submobjects):  21%|██▏       | 9/42 [00:00<00:00, 88.53it/s]Animation 7: Create(VGroup of 7 submobjects):  43%|████▎     | 18/42 [00:00<00:00, 87.43it/s]Animation 7: Create(VGroup of 7 submobjects):  64%|██████▍   | 27/42 [00:00<00:00, 80.44it/s]Animation 7: Create(VGroup of 7 submobjects):  86%|████████▌ | 36/42 [00:00<00:00, 76.72it/s]                                                                                             [12/04/26 11:24:10] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_9541723                         
+                             32_1743096305.mp4'                                 
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 81.75it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 74.54it/s]                                                                                      [12/04/26 11:24:11] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_3920245                         
+                             745_3635745730.mp4'                                
+[12/04/26 11:24:13] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_3578558                         
+                             93_517359900.mp4'                                  
+Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 72.49it/s]                                                                                                      INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_3239841                         
+                             469_1088425117.mp4'                                
+Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 88.06it/s]Animation 11: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 80.83it/s]                                                                                       [12/04/26 11:24:14] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_1971198                         
+                             478_3354912919.mp4'                                
+Animation 12: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 12: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 32.98it/s]Animation 12: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 32.82it/s]Animation 12: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 32.79it/s]                                                                                     [12/04/26 11:24:15] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_6159249                         
+                             25_2280122240.mp4'                                 
+                    INFO     Writing 1 to                tex_file_writing.py:111
+                             media/Tex/6ecf9f51170c1a70.                        
+                             tex                                                
+                    INFO     Writing 2 to                tex_file_writing.py:111
+                             media/Tex/2b7ffb3c38a5a6e0.                        
+                             tex                                                
+[12/04/26 11:24:16] INFO     Writing 4 to                tex_file_writing.py:111
+                             media/Tex/31d3165490bf3404.                        
+                             tex                                                
+Animation 13: Create(VGroup of 13 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 13: Create(VGroup of 13 submobjects):  21%|██▏       | 9/42 [00:00<00:00, 80.76it/s]Animation 13: Create(VGroup of 13 submobjects):  43%|████▎     | 18/42 [00:00<00:00, 79.36it/s]Animation 13: Create(VGroup of 13 submobjects):  62%|██████▏   | 26/42 [00:00<00:00, 78.87it/s]Animation 13: Create(VGroup of 13 submobjects):  81%|████████  | 34/42 [00:00<00:00, 78.06it/s]Animation 13: Create(VGroup of 13 submobjects): 100%|██████████| 42/42 [00:00<00:00, 68.10it/s]                                                                                               [12/04/26 11:24:17] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_2714413                         
+                             846_3516226288.mp4'                                
+[12/04/26 11:24:18] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_1996334                         
+                             074_529375152.mp4'                                 
+Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 75.03it/s]                                                                                  [12/04/26 11:24:19] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_1731251                         
+                             637_2707612005.mp4'                                
+Animation 16: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 16: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 72.08it/s]Animation 16: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 65.50it/s]Animation 16: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 62.43it/s]                                                                                                 [12/04/26 11:24:20] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_3886134                         
+                             39_3354351490.mp4'                                 
+[12/04/26 11:24:23] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_9024936                         
+                             51_3385915359.mp4'                                 
+Animation 18: FadeOut(VGroup of 13 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(VGroup of 13 submobjects), etc.:  33%|███▎      | 5/15 [00:00<00:00, 40.61it/s]Animation 18: FadeOut(VGroup of 13 submobjects), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 41.24it/s]Animation 18: FadeOut(VGroup of 13 submobjects), etc.: 100%|██████████| 15/15 [00:00<00:00, 41.36it/s]                                                                                                      [12/04/26 11:24:24] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_4040305                         
+                             450_3543528618.mp4'                                
+                    INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch1RU/171096253_2436344                         
+                             45_2852737936.mp4'                                 
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             Mataylor3Ch1RU.mp4'                                
+                                                                                
+                    INFO     Rendered Mataylor3Ch1RU                scene.py:255
+                             Played 20 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('План исследования')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('План исследования')):  33%|███▎      | 8/24 [00:00<00:00, 74.30it/s]Animation 0: Write(Text('План исследования')):  67%|██████▋   | 16/24 [00:00<00:00, 74.19it/s]Animation 0: Write(Text('План исследования')): 100%|██████████| 24/24 [00:00<00:00, 72.80it/s]                                                                                              [12/04/26 11:24:26] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/1739308149_323561                         
+                             1067_3791065358.mp4'                               
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_3426416                         
+                             041_187949491.mp4'                                 
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_1545338                         
+                             636_1505340953.mp4'                                
+                    INFO     Writing 1)\ \ D:\ x\ne1 to  tex_file_writing.py:111
+                             media/Tex/e861ab86603167d7.                        
+                             tex                                                
+Animation 3: Write(MathTex('1)\\ \\ D:\\ x\\ne1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('1)\\ \\ D:\\ x\\ne1')):  50%|█████     | 9/18 [00:00<00:00, 86.35it/s]Animation 3: Write(MathTex('1)\\ \\ D:\\ x\\ne1')): 100%|██████████| 18/18 [00:00<00:00, 84.27it/s]                                                                                                   [12/04/26 11:24:27] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_2561016                         
+                             894_414571753.mp4'                                 
+[12/04/26 11:24:28] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_3615723                         
+                             589_4110169399.mp4'                                
+                    INFO     Writing 2)\ \ f(-x)\ne\pm   tex_file_writing.py:111
+                             f(x) to                                            
+                             media/Tex/f748517eda9e2f05.                        
+                             tex                                                
+Animation 5: Write(MathTex('2)\\ \\ f(-x)\\ne\\pm f(x)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('2)\\ \\ f(-x)\\ne\\pm f(x)')):  50%|█████     | 9/18 [00:00<00:00, 81.97it/s]Animation 5: Write(MathTex('2)\\ \\ f(-x)\\ne\\pm f(x)')): 100%|██████████| 18/18 [00:00<00:00, 79.33it/s]                                                                                                          [12/04/26 11:24:29] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_1114805                         
+                             791_3719673134.mp4'                                
+[12/04/26 11:24:31] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_4551382                         
+                             11_2264555685.mp4'                                 
+                    INFO     Writing 3)\ \               tex_file_writing.py:111
+                             f=0\Leftrightarrow x=0;\ \                         
+                             x>1:\ f>0 to                                       
+                             media/Tex/cb716dd3a787533f.                        
+                             tex                                                
+Animation 7: Write(MathTex('3)\\ \\ f=0\\Leftrightarrow x=0;\\ \\ x>1:\\ f>0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('3)\\ \\ f=0\\Leftrightarrow x=0;\\ \\ x>1:\\ f>0')):  44%|████▍     | 8/18 [00:00<00:00, 79.65it/s]Animation 7: Write(MathTex('3)\\ \\ f=0\\Leftrightarrow x=0;\\ \\ x>1:\\ f>0')):  89%|████████▉ | 16/18 [00:00<00:00, 77.12it/s]                                                                                                                                [12/04/26 11:24:32] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_2229975                         
+                             345_1148604822.mp4'                                
+[12/04/26 11:24:34] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_1982727                         
+                             601_3871828487.mp4'                                
+Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  39%|███▉      | 7/18 [00:00<00:00, 60.51it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  78%|███████▊  | 14/18 [00:00<00:00, 61.26it/s]                                                                                                                 INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_9869189                         
+                             3_1180007724.mp4'                                  
+[12/04/26 11:24:35] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_3122094                         
+                             022_1038169691.mp4'                                
+                    INFO     Writing f' to               tex_file_writing.py:111
+                             media/Tex/10483e632a3b5584.                        
+                             tex                                                
+Animation 11: FadeIn(VGroup of 3 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 3 submobjects):  39%|███▉      | 7/18 [00:00<00:00, 67.49it/s]Animation 11: FadeIn(VGroup of 3 submobjects):  78%|███████▊  | 14/18 [00:00<00:00, 66.80it/s]                                                                                              [12/04/26 11:24:36] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_4143797                         
+                             838_3437150695.mp4'                                
+[12/04/26 11:24:37] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_1881902                         
+                             242_65589938.mp4'                                  
+                    INFO     Writing f'' to              tex_file_writing.py:111
+                             media/Tex/8bf168c7e9367729.                        
+                             tex                                                
+Animation 13: FadeIn(VGroup of 3 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: FadeIn(VGroup of 3 submobjects):  39%|███▉      | 7/18 [00:00<00:00, 68.66it/s]Animation 13: FadeIn(VGroup of 3 submobjects):  78%|███████▊  | 14/18 [00:00<00:00, 68.12it/s]                                                                                              [12/04/26 11:24:38] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_2078122                         
+                             545_4006513355.mp4'                                
+[12/04/26 11:24:39] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_1123948                         
+                             495_3572026237.mp4'                                
+Animation 15: _MethodAnimation(MathTex('1)\\ \\ D:\\ x\\ne1')), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: _MethodAnimation(MathTex('1)\\ \\ D:\\ x\\ne1')), etc.:  33%|███▎      | 4/12 [00:00<00:00, 34.73it/s]Animation 15: _MethodAnimation(MathTex('1)\\ \\ D:\\ x\\ne1')), etc.:  67%|██████▋   | 8/12 [00:00<00:00, 34.97it/s]Animation 15: _MethodAnimation(MathTex('1)\\ \\ D:\\ x\\ne1')), etc.: 100%|██████████| 12/12 [00:00<00:00, 35.01it/s]                                                                                                                     [12/04/26 11:24:41] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_1326811                         
+                             015_1259833224.mp4'                                
+Animation 16: FadeIn(VGroup of 2 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 16: FadeIn(VGroup of 2 submobjects):  39%|███▉      | 7/18 [00:00<00:00, 65.23it/s]Animation 16: FadeIn(VGroup of 2 submobjects):  78%|███████▊  | 14/18 [00:00<00:00, 67.42it/s]                                                                                              [12/04/26 11:24:42] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_3460393                         
+                             199_3290666483.mp4'                                
+[12/04/26 11:24:44] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_3594325                         
+                             780_3994990390.mp4'                                
+Animation 18: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 18: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 76.59it/s]Animation 18: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 69.57it/s]Animation 18: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 65.59it/s]                                                                                                 [12/04/26 11:24:45] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_1006567                         
+                             827_4179431879.mp4'                                
+[12/04/26 11:24:48] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_1735601                         
+                             258_1063649228.mp4'                                
+Animation 20: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 20: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 27.44it/s]Animation 20: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 27.73it/s]Animation 20: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 27.72it/s]Animation 20: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 27.77it/s]Animation 20: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 27.64it/s]                                                                                     [12/04/26 11:24:50] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_4542962                         
+                             58_172280522.mp4'                                  
+                    INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch2RU/171096253_1208836                         
+                             185_1505340953.mp4'                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             Mataylor3Ch2RU.mp4'                                
+                                                                                
+                    INFO     Rendered Mataylor3Ch2RU                scene.py:255
+                             Played 22 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Асимптоты')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Асимптоты')):  33%|███▎      | 8/24 [00:00<00:00, 77.68it/s]Animation 0: Write(Text('Асимптоты')):  71%|███████   | 17/24 [00:00<00:00, 79.77it/s]                                                                                      [12/04/26 11:24:52] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/1739308149_105438                         
+                             9090_3791065358.mp4'                               
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_3426416                         
+                             041_760050270.mp4'                                 
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_1545338                         
+                             636_1961238671.mp4'                                
+                    INFO     Writing x\to1^\pm:\ \       tex_file_writing.py:111
+                             f\to\pm\infty\ \Rightarrow\                        
+                             x=1 to                                             
+                             media/Tex/41fd4e1c6aae6a71.                        
+                             tex                                                
+Animation 3: Write(MathTex('x\\to1^\\pm:\\ \\ f\\to\\pm\\infty\\ \\Rightarrow\\ x=1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('x\\to1^\\pm:\\ \\ f\\to\\pm\\infty\\ \\Rightarrow\\ x=1')):  50%|█████     | 9/18 [00:00<00:00, 82.57it/s]Animation 3: Write(MathTex('x\\to1^\\pm:\\ \\ f\\to\\pm\\infty\\ \\Rightarrow\\ x=1')): 100%|██████████| 18/18 [00:00<00:00, 79.35it/s]                                                                                                                                       [12/04/26 11:24:53] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_8120161                         
+                             55_934806748.mp4'                                  
+[12/04/26 11:24:55] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_8593852                         
+                             54_2766198382.mp4'                                 
+                    INFO     Writing                     tex_file_writing.py:111
+                             \lim_{x\to\infty}f=\infty\                         
+                             \Rightarrow\ \nexists to                           
+                             media/Tex/d64b091054ffae19.                        
+                             tex                                                
+Animation 5: Write(MathTex('\\lim_{x\\to\\infty}f=\\infty\\ \\Rightarrow\\ \\nexists')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\lim_{x\\to\\infty}f=\\infty\\ \\Rightarrow\\ \\nexists')):  50%|█████     | 9/18 [00:00<00:00, 82.84it/s]Animation 5: Write(MathTex('\\lim_{x\\to\\infty}f=\\infty\\ \\Rightarrow\\ \\nexists')): 100%|██████████| 18/18 [00:00<00:00, 79.88it/s]                                                                                                                                        [12/04/26 11:24:56] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_2643007                         
+                             028_3312803499.mp4'                                
+Animation 6: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 6: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 83.12it/s]Animation 6: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 78.84it/s]                                                                                                          INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_2351782                         
+                             772_2416807012.mp4'                                
+[12/04/26 11:24:58] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_2743839                         
+                             840_3152278095.mp4'                                
+Animation 8: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 8: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 76.84it/s]                                                                                                     INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_3206319                         
+                             001_2425241348.mp4'                                
+Animation 9: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 9: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.00it/s]Animation 9: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 80.24it/s]                                                                                      [12/04/26 11:24:59] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_3443899                         
+                             456_1288315890.mp4'                                
+Animation 10: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 10: Create(Cross of 2 submobjects), etc.:  47%|████▋     | 7/15 [00:00<00:00, 69.34it/s]Animation 10: Create(Cross of 2 submobjects), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 68.48it/s]                                                                                                   [12/04/26 11:25:00] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_3460521                         
+                             352_96797062.mp4'                                  
+[12/04/26 11:25:01] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_4068800                         
+                             370_155954685.mp4'                                 
+Animation 12: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 12: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 70.24it/s]                                                                                                      INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_1683621                         
+                             02_1337700218.mp4'                                 
+                    INFO     Writing                     tex_file_writing.py:111
+                             k=\lim\frac{x^2}{x(x-1)}=1                         
+                             to                                                 
+                             media/Tex/11282a6708756b4d.                        
+                             tex                                                
+Animation 13: Write(MathTex('k=\\lim\\frac{x^2}{x(x-1)}=1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('k=\\lim\\frac{x^2}{x(x-1)}=1')):  44%|████▍     | 8/18 [00:00<00:00, 79.55it/s]Animation 13: Write(MathTex('k=\\lim\\frac{x^2}{x(x-1)}=1')):  89%|████████▉ | 16/18 [00:00<00:00, 76.24it/s]                                                                                                             [12/04/26 11:25:02] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_1029989                         
+                             5_1148813358.mp4'                                  
+[12/04/26 11:25:04] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_3826516                         
+                             682_3362341895.mp4'                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             b=\lim\left(\frac{x^2}{x-1}                        
+                             -x\right)=\lim\frac{x}{x-1}                        
+                             =1 to                                              
+                             media/Tex/c8fe08a4df7c71c7.                        
+                             tex                                                
+Animation 15: Write(MathTex('b=\\lim\\left(\\frac{x^2}{x-1}-x\\right)=\\lim\\frac{x}{x-1}=1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 15: Write(MathTex('b=\\lim\\left(\\frac{x^2}{x-1}-x\\right)=\\lim\\frac{x}{x-1}=1')):  44%|████▍     | 8/18 [00:00<00:00, 74.59it/s]Animation 15: Write(MathTex('b=\\lim\\left(\\frac{x^2}{x-1}-x\\right)=\\lim\\frac{x}{x-1}=1')):  89%|████████▉ | 16/18 [00:00<00:00, 72.01it/s]                                                                                                                                               [12/04/26 11:25:05] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_2474749                         
+                             389_648353343.mp4'                                 
+[12/04/26 11:25:07] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_4909938                         
+                             _2205855589.mp4'                                   
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac{x^2}{x-1}=x+1+\frac1{                        
+                             x-1}\ \Rightarrow\ y=x+1 to                        
+                             media/Tex/ed06be9139473d59.                        
+                             tex                                                
+Animation 17: _MethodAnimation(MathTex('x\\to1^\\pm:\\ \\ f\\to\\pm\\infty\\ \\Rightarrow\\ x=1')), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: _MethodAnimation(MathTex('x\\to1^\\pm:\\ \\ f\\to\\pm\\infty\\ \\Rightarrow\\ x=1')), etc.:  50%|█████     | 6/12 [00:00<00:00, 52.64it/s]Animation 17: _MethodAnimation(MathTex('x\\to1^\\pm:\\ \\ f\\to\\pm\\infty\\ \\Rightarrow\\ x=1')), etc.: 100%|██████████| 12/12 [00:00<00:00, 53.21it/s]                                                                                                                                                         [12/04/26 11:25:08] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_3803808                         
+                             729_1677785809.mp4'                                
+Animation 18: Write(MathTex('\\frac{x^2}{x-1}=x+1+\\frac1{x-1}\\ \\Rightarrow\\ y=x+1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 18: Write(MathTex('\\frac{x^2}{x-1}=x+1+\\frac1{x-1}\\ \\Rightarrow\\ y=x+1')):  44%|████▍     | 8/18 [00:00<00:00, 77.68it/s]Animation 18: Write(MathTex('\\frac{x^2}{x-1}=x+1+\\frac1{x-1}\\ \\Rightarrow\\ y=x+1')):  89%|████████▉ | 16/18 [00:00<00:00, 76.24it/s]                                                                                                                                         [12/04/26 11:25:09] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_1380789                         
+                             32_813017712.mp4'                                  
+[12/04/26 11:25:12] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_3710298                         
+                             55_1748663944.mp4'                                 
+Animation 20: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 20: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 89.48it/s]                                                                                                       INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_7002001                         
+                             1_1970053464.mp4'                                  
+[12/04/26 11:25:14] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_1140946                         
+                             082_4211294165.mp4'                                
+                    INFO     Writing k=0\ \Rightarrow\   tex_file_writing.py:111
+                             y=b;\qquad k=\infty\                               
+                             \Rightarrow\ \nexists to                           
+                             media/Tex/bd6f14cd8295a4cc.                        
+                             tex                                                
+Animation 22: _MethodAnimation(MathTex('x\\to1^\\pm:\\ \\ f\\to\\pm\\infty\\ \\Rightarrow\\ x=1')), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 22: _MethodAnimation(MathTex('x\\to1^\\pm:\\ \\ f\\to\\pm\\infty\\ \\Rightarrow\\ x=1')), etc.:  42%|████▏     | 5/12 [00:00<00:00, 47.37it/s]Animation 22: _MethodAnimation(MathTex('x\\to1^\\pm:\\ \\ f\\to\\pm\\infty\\ \\Rightarrow\\ x=1')), etc.:  83%|████████▎ | 10/12 [00:00<00:00, 46.54it/s]                                                                                                                                                         [12/04/26 11:25:15] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_1622239                         
+                             371_277134799.mp4'                                 
+Animation 23: Write(MathTex('k=0\\ \\Rightarrow\\ y=b;\\qquad k=\\infty\\ \\Rightarrow\\ \\nexists')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 23: Write(MathTex('k=0\\ \\Rightarrow\\ y=b;\\qquad k=\\infty\\ \\Rightarrow\\ \\nexists')):  50%|█████     | 9/18 [00:00<00:00, 81.27it/s]Animation 23: Write(MathTex('k=0\\ \\Rightarrow\\ y=b;\\qquad k=\\infty\\ \\Rightarrow\\ \\nexists')): 100%|██████████| 18/18 [00:00<00:00, 77.49it/s]                                                                                                                                                      [12/04/26 11:25:16] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_1085066                         
+                             166_3816792501.mp4'                                
+[12/04/26 11:25:20] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_1159730                         
+                             589_2760383414.mp4'                                
+Animation 25: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 25: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 72.11it/s]Animation 25: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 67.10it/s]Animation 25: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 64.18it/s]                                                                                                 [12/04/26 11:25:21] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_1303043                         
+                             373_3067877163.mp4'                                
+[12/04/26 11:25:24] INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_2102100                         
+                             94_1656273237.mp4'                                 
+Animation 27: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 27: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 34.98it/s]Animation 27: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 35.35it/s]Animation 27: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 35.45it/s]                                                                                     [12/04/26 11:25:26] INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_1122127                         
+                             091_2457185652.mp4'                                
+                    INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch3RU/171096253_1208836                         
+                             185_2973691633.mp4'                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             Mataylor3Ch3RU.mp4'                                
+                                                                                
+                    INFO     Rendered Mataylor3Ch3RU                scene.py:255
+                             Played 29 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Производные и эскиз')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Производные и эскиз')):  33%|███▎      | 8/24 [00:00<00:00, 71.82it/s]Animation 0: Write(Text('Производные и эскиз')):  67%|██████▋   | 16/24 [00:00<00:00, 70.97it/s]Animation 0: Write(Text('Производные и эскиз')): 100%|██████████| 24/24 [00:00<00:00, 69.29it/s]                                                                                                [12/04/26 11:25:28] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/1739308149_121551                         
+                             1920_3791065358.mp4'                               
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_3426416                         
+                             041_3246399468.mp4'                                
+[12/04/26 11:25:29] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_3748717                         
+                             750_2673412302.mp4'                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             f'=\frac{2x(x-1)-x^2}{(x-1)                        
+                             ^2}=\frac{x(x-2)}{(x-1)^2}                         
+                             to                                                 
+                             media/Tex/4d45fdbbad20b260.                        
+                             tex                                                
+Animation 3: Write(MathTex("f'=\\frac{2x(x-1)-x^2}{(x-1)^2}=\\frac{x(x-2)}{(x-1)^2}")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex("f'=\\frac{2x(x-1)-x^2}{(x-1)^2}=\\frac{x(x-2)}{(x-1)^2}")):  44%|████▍     | 8/18 [00:00<00:00, 71.45it/s]Animation 3: Write(MathTex("f'=\\frac{2x(x-1)-x^2}{(x-1)^2}=\\frac{x(x-2)}{(x-1)^2}")):  89%|████████▉ | 16/18 [00:00<00:00, 69.01it/s]                                                                                                                                       [12/04/26 11:25:30] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_5121927                         
+                             9_1994903575.mp4'                                  
+[12/04/26 11:25:32] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_8169092                         
+                             38_1415141405.mp4'                                 
+                    INFO     Writing (-\infty;0) to      tex_file_writing.py:111
+                             media/Tex/74e07e9d438e1472.                        
+                             tex                                                
+                    INFO     Writing 0 to                tex_file_writing.py:111
+                             media/Tex/66e1bc57a83e0f07.                        
+                             tex                                                
+[12/04/26 11:25:33] INFO     Writing (0;1) to            tex_file_writing.py:111
+                             media/Tex/8ee5fc062cab1e82.                        
+                             tex                                                
+                    INFO     Writing (1;2) to            tex_file_writing.py:111
+                             media/Tex/3bf8846d2843a170.                        
+                             tex                                                
+                    INFO     Writing (2;+\infty) to      tex_file_writing.py:111
+                             media/Tex/88244deb64a1f708.                        
+                             tex                                                
+                    INFO     Writing + to                tex_file_writing.py:111
+                             media/Tex/9f38976a758de16a.                        
+                             tex                                                
+                    INFO     Writing - to                tex_file_writing.py:111
+                             media/Tex/ba96de15f98acfc8.                        
+                             tex                                                
+[12/04/26 11:25:34] INFO     Writing f to                tex_file_writing.py:111
+                             media/Tex/4d4ab04218b2ff28.                        
+                             tex                                                
+                    INFO     Writing \nearrow to         tex_file_writing.py:111
+                             media/Tex/78a7a38c8d281e77.                        
+                             tex                                                
+                    INFO     Writing \searrow to         tex_file_writing.py:111
+                             media/Tex/2fcf9fece2673e9e.                        
+                             tex                                                
+Animation 5: FadeIn(VGroup of 42 submobjects):   0%|          | 0/27 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 42 submobjects):  26%|██▌       | 7/27 [00:00<00:00, 61.02it/s]Animation 5: FadeIn(VGroup of 42 submobjects):  52%|█████▏    | 14/27 [00:00<00:00, 60.08it/s]Animation 5: FadeIn(VGroup of 42 submobjects):  78%|███████▊  | 21/27 [00:00<00:00, 59.19it/s]Animation 5: FadeIn(VGroup of 42 submobjects): 100%|██████████| 27/27 [00:00<00:00, 59.03it/s]                                                                                              [12/04/26 11:25:35] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_2605007                         
+                             924_364413070.mp4'                                 
+Animation 6: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 6: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 86.45it/s]Animation 6: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 78.94it/s]                                                                                      [12/04/26 11:25:36] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_2584881                         
+                             045_1262093488.mp4'                                
+[12/04/26 11:25:39] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_3600214                         
+                             329_4223823995.mp4'                                
+Animation 8: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 8: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 74.37it/s]                                                                                                     INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_2026013                         
+                             20_620371027.mp4'                                  
+                    INFO     Writing \max f(0)=0,\qquad  tex_file_writing.py:111
+                             \min f(2)=4 to                                     
+                             media/Tex/f082be0c24e691f4.                        
+                             tex                                                
+Animation 9: Write(MathTex('\\max f(0)=0,\\qquad \\min f(2)=4')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('\\max f(0)=0,\\qquad \\min f(2)=4')):  44%|████▍     | 8/18 [00:00<00:00, 76.79it/s]Animation 9: Write(MathTex('\\max f(0)=0,\\qquad \\min f(2)=4')):  89%|████████▉ | 16/18 [00:00<00:00, 73.61it/s]                                                                                                                 [12/04/26 11:25:40] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_1103227                         
+                             338_281455449.mp4'                                 
+[12/04/26 11:25:42] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_1307544                         
+                             655_447930934.mp4'                                 
+Animation 11: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 11: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 89.82it/s]                                                                                   [12/04/26 11:25:43] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_2148717                         
+                             065_1692440100.mp4'                                
+[12/04/26 11:25:45] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_2297618                         
+                             732_3191873620.mp4'                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             f''=\frac2{(x-1)^3}\ne0 to                         
+                             media/Tex/59482edbd6bc892f.                        
+                             tex                                                
+Animation 13: _MethodAnimation(MathTex("f'=\\frac{2x(x-1)-x^2}{(x-1)^2}=\\frac{x(x-2)}{(x-1)^2}")), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: _MethodAnimation(MathTex("f'=\\frac{2x(x-1)-x^2}{(x-1)^2}=\\frac{x(x-2)}{(x-1)^2}")), etc.:  42%|████▏     | 5/12 [00:00<00:00, 43.22it/s]Animation 13: _MethodAnimation(MathTex("f'=\\frac{2x(x-1)-x^2}{(x-1)^2}=\\frac{x(x-2)}{(x-1)^2}")), etc.:  83%|████████▎ | 10/12 [00:00<00:00, 43.63it/s]                                                                                                                                                         [12/04/26 11:25:46] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_3655758                         
+                             773_654777466.mp4'                                 
+Animation 14: Write(MathTex("f''=\\frac2{(x-1)^3}\\ne0")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: Write(MathTex("f''=\\frac2{(x-1)^3}\\ne0")):  50%|█████     | 9/18 [00:00<00:00, 80.51it/s]Animation 14: Write(MathTex("f''=\\frac2{(x-1)^3}\\ne0")): 100%|██████████| 18/18 [00:00<00:00, 77.17it/s]                                                                                                          [12/04/26 11:25:47] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_1759843                         
+                             879_1207594746.mp4'                                
+[12/04/26 11:25:49] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_4235505                         
+                             609_445768177.mp4'                                 
+Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 39.24it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 39.95it/s]Animation 16: FadeOut(Mobject), etc.:  87%|████████▋ | 13/15 [00:00<00:00, 39.82it/s]                                                                                     [12/04/26 11:25:50] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_2711624                         
+                             68_172475379.mp4'                                  
+Animation 17: Create(VGroup of 15 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 17: Create(VGroup of 15 submobjects):  19%|█▉        | 8/42 [00:00<00:00, 78.95it/s]Animation 17: Create(VGroup of 15 submobjects):  38%|███▊      | 16/42 [00:00<00:00, 72.61it/s]Animation 17: Create(VGroup of 15 submobjects):  57%|█████▋    | 24/42 [00:00<00:00, 70.74it/s]Animation 17: Create(VGroup of 15 submobjects):  76%|███████▌  | 32/42 [00:00<00:00, 70.31it/s]Animation 17: Create(VGroup of 15 submobjects):  95%|█████████▌| 40/42 [00:00<00:00, 62.59it/s]                                                                                               [12/04/26 11:25:51] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_1579538                         
+                             154_1633414206.mp4'                                
+[12/04/26 11:25:54] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_2328838                         
+                             136_1331437625.mp4'                                
+Animation 19: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 19: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 87.45it/s]                                                                                                       INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_4245147                         
+                             409_2653193965.mp4'                                
+[12/04/26 11:25:56] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_4014082                         
+                             131_783881932.mp4'                                 
+Animation 21: ReplacementTransform(VGroup of 17 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  10%|▉         | 2/21 [00:00<00:01,  9.89it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  14%|█▍        | 3/21 [00:00<00:01,  9.62it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  19%|█▉        | 4/21 [00:00<00:01,  9.52it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  24%|██▍       | 5/21 [00:00<00:01,  9.45it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  29%|██▊       | 6/21 [00:00<00:01,  9.37it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  33%|███▎      | 7/21 [00:00<00:01,  9.34it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  38%|███▊      | 8/21 [00:00<00:01,  9.28it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  43%|████▎     | 9/21 [00:00<00:01,  9.12it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  48%|████▊     | 10/21 [00:01<00:01,  9.13it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  52%|█████▏    | 11/21 [00:01<00:01,  9.11it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  57%|█████▋    | 12/21 [00:01<00:00,  9.10it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  62%|██████▏   | 13/21 [00:01<00:00,  9.05it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  67%|██████▋   | 14/21 [00:01<00:00,  9.00it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  71%|███████▏  | 15/21 [00:01<00:00,  8.95it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  76%|███████▌  | 16/21 [00:01<00:00,  8.91it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  81%|████████  | 17/21 [00:01<00:00,  8.83it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  86%|████████▌ | 18/21 [00:01<00:00,  8.81it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  90%|█████████ | 19/21 [00:02<00:00,  8.83it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects):  95%|█████████▌| 20/21 [00:02<00:00,  8.83it/s]Animation 21: ReplacementTransform(VGroup of 17 submobjects): 100%|██████████| 21/21 [00:02<00:00,  8.83it/s]                                                                                                             [12/04/26 11:25:59] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_2917677                         
+                             637_1012439564.mp4'                                
+[12/04/26 11:26:01] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_1110730                         
+                             392_2336327116.mp4'                                
+Animation 23: FadeOut(VGroup of 17 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 23: FadeOut(VGroup of 17 submobjects), etc.:  33%|███▎      | 5/15 [00:00<00:00, 47.63it/s]Animation 23: FadeOut(VGroup of 17 submobjects), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 46.90it/s]Animation 23: FadeOut(VGroup of 17 submobjects), etc.: 100%|██████████| 15/15 [00:00<00:00, 47.09it/s]                                                                                                                          INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_2527010                         
+                             587_4044268446.mp4'                                
+                    INFO     Writing f'(3)=\ ? to        tex_file_writing.py:111
+                             media/Tex/9d3cf5ecd7769602.                        
+                             tex                                                
+Animation 24: Write(MathTex("f'(3)=\\ ?")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 24: Write(MathTex("f'(3)=\\ ?")):  50%|█████     | 9/18 [00:00<00:00, 82.24it/s]Animation 24: Write(MathTex("f'(3)=\\ ?")): 100%|██████████| 18/18 [00:00<00:00, 80.69it/s]                                                                                           [12/04/26 11:26:02] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_3504807                         
+                             144_2949211233.mp4'                                
+Animation 25: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 25: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 88.12it/s]                                                                                   [12/04/26 11:26:03] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_3400812                         
+                             287_3686227094.mp4'                                
+[12/04/26 11:26:04] INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_1678568                         
+                             103_3498815053.mp4'                                
+Animation 27: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 27: FadeIn(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 71.20it/s]                                                                                                                INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_3814355                         
+                             016_1462043827.mp4'                                
+[12/04/26 11:26:05] INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_3877907                         
+                             558_1394116863.mp4'                                
+Animation 29: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 29: FadeOut(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 68.65it/s]                                                                                                                 INFO     Animation 29 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_2552217                         
+                             848_1628280080.mp4'                                
+[12/04/26 11:26:06] INFO     Animation 30 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_3661118                         
+                             323_4174473767.mp4'                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac{3\cdot1}{4}=\frac34>0                        
+                             \ \Rightarrow\ \nearrow to                         
+                             media/Tex/db33751ce179e12c.                        
+                             tex                                                
+Animation 31: Write(MathTex('\\frac{3\\cdot1}{4}=\\frac34>0\\ \\Rightarrow\\ \\nearrow')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 31: Write(MathTex('\\frac{3\\cdot1}{4}=\\frac34>0\\ \\Rightarrow\\ \\nearrow')):  44%|████▍     | 8/18 [00:00<00:00, 75.61it/s]Animation 31: Write(MathTex('\\frac{3\\cdot1}{4}=\\frac34>0\\ \\Rightarrow\\ \\nearrow')):  89%|████████▉ | 16/18 [00:00<00:00, 72.08it/s]                                                                                                                                          [12/04/26 11:26:07] INFO     Animation 31 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_2884471                         
+                             969_943753366.mp4'                                 
+Animation 32: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 32: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 86.76it/s]                                                                                                       INFO     Animation 32 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_1890926                         
+                             968_1006654529.mp4'                                
+[12/04/26 11:26:08] INFO     Animation 33 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_4142484                         
+                             502_3073857288.mp4'                                
+Animation 34: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 34: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 72.09it/s]Animation 34: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 66.06it/s]Animation 34: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 62.15it/s]                                                                                                 [12/04/26 11:26:09] INFO     Animation 34 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_3323081                         
+                             519_1023653090.mp4'                                
+[12/04/26 11:26:13] INFO     Animation 35 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_3228370                         
+                             421_3628476262.mp4'                                
+Animation 36: FadeOut(MathTex("f'(3)=\\ ?")), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 36: FadeOut(MathTex("f'(3)=\\ ?")), etc.:  40%|████      | 6/15 [00:00<00:00, 55.04it/s]Animation 36: FadeOut(MathTex("f'(3)=\\ ?")), etc.:  80%|████████  | 12/15 [00:00<00:00, 55.20it/s]                                                                                                                       INFO     Animation 36 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_2559463                         
+                             768_1578586697.mp4'                                
+[12/04/26 11:26:14] INFO     Animation 37 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch4RU/171096253_3486876                         
+                             579_3330561725.mp4'                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             Mataylor3Ch4RU.mp4'                                
+                                                                                
+                    INFO     Rendered Mataylor3Ch4RU                scene.py:255
+                             Played 38 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Мини-итог: исследование')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: исследование')):  29%|██▉       | 7/24 [00:00<00:00, 69.52it/s]Animation 0: Write(Text('Мини-итог: исследование')):  58%|█████▊    | 14/24 [00:00<00:00, 68.92it/s]Animation 0: Write(Text('Мини-итог: исследование')):  88%|████████▊ | 21/24 [00:00<00:00, 67.07it/s]                                                                                                    [12/04/26 11:26:15] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/1739308149_268215                         
+                             3549_3791065358.mp4'                               
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 89.87it/s]                                                                                                           [12/04/26 11:26:16] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_3426416                         
+                             041_241117583.mp4'                                 
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_1545338                         
+                             636_2391281842.mp4'                                
+Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  67%|██████▋   | 10/15 [00:00<00:00, 92.20it/s]                                                                              [12/04/26 11:26:17] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_2505968                         
+                             722_611233184.mp4'                                 
+                    INFO     Writing                     tex_file_writing.py:111
+                             k=\lim\frac{f(x)}x,\quad                           
+                             b=\lim(f(x)-kx) to                                 
+                             media/Tex/d392020c11e313db.                        
+                             tex                                                
+Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  50%|█████     | 9/18 [00:00<00:00, 81.87it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.: 100%|██████████| 18/18 [00:00<00:00, 80.05it/s]                                                                                             [12/04/26 11:26:18] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_8406853                         
+                             99_1744338223.mp4'                                 
+Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 62.17it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 61.54it/s]                                                                                                                 INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_3989749                         
+                             366_2742139794.mp4'                                
+[12/04/26 11:26:19] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_4131293                         
+                             460_4112918218.mp4'                                
+Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 67.91it/s]Animation 7: FadeIn(VGroup of 2 submobjects): 100%|██████████| 15/15 [00:00<00:00, 70.67it/s]                                                                                             [12/04/26 11:26:20] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_2320617                         
+                             001_336234814.mp4'                                 
+[12/04/26 11:26:21] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_3548527                         
+                             139_4287770087.mp4'                                
+Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 70.73it/s]                                                                                            [12/04/26 11:26:22] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_2272328                         
+                             477_2590877627.mp4'                                
+[12/04/26 11:26:23] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_1934351                         
+                             753_3887344598.mp4'                                
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 66.93it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 67.01it/s]                                                                                              [12/04/26 11:26:24] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_3195559                         
+                             276_3310557459.mp4'                                
+[12/04/26 11:26:25] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_3858309                         
+                             802_562885813.mp4'                                 
+Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 104.28it/s]                                                                                                                          INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_9391048                         
+                             1_2769922446.mp4'                                  
+[12/04/26 11:26:26] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_3261835                         
+                             271_595564165.mp4'                                 
+Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.41it/s]                                                                                    [12/04/26 11:26:27] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_1858351                         
+                             854_3655666110.mp4'                                
+[12/04/26 11:26:28] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_2982340                         
+                             441_1325596790.mp4'                                
+Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 105.30it/s]                                                                                                      [12/04/26 11:26:29] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_9391048                         
+                             1_3565328745.mp4'                                  
+[12/04/26 11:26:30] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_1318822                         
+                             017_1142551444.mp4'                                
+Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 73.18it/s]                                                                                                    [12/04/26 11:26:31] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_4006000                         
+                             572_1709881051.mp4'                                
+[12/04/26 11:26:33] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_2503785                         
+                             478_3708497284.mp4'                                
+Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 31.50it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 32.18it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 32.36it/s]                                                                                               [12/04/26 11:26:34] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_3047001                         
+                             040_3158132475.mp4'                                
+                    INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch5RU/171096253_3419857                         
+                             901_3259099543.mp4'                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             Mataylor3Ch5RU.mp4'                                
+                                                                                
+                    INFO     Rendered Mataylor3Ch5RU                scene.py:255
+                             Played 23 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  33%|███▎      | 8/24 [00:00<00:00, 72.56it/s]Animation 0: Write(Text('Домашнее задание')):  67%|██████▋   | 16/24 [00:00<00:00, 71.91it/s]Animation 0: Write(Text('Домашнее задание')): 100%|██████████| 24/24 [00:00<00:00, 70.50it/s]                                                                                             [12/04/26 11:26:36] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/1739308149_233782                         
+                             7336_3791065358.mp4'                               
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 81.67it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_3426416                         
+                             041_753728318.mp4'                                 
+[12/04/26 11:26:37] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_1545338                         
+                             636_3067575662.mp4'                                
+Animation 3: FadeIn(Text('1. Найди минимум y = x²/(x − 2) при x >\n2.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. Найди минимум y = x²/(x − 2) при x >\n2.')):  29%|██▉       | 7/24 [00:00<00:00, 63.85it/s]Animation 3: FadeIn(Text('1. Найди минимум y = x²/(x − 2) при x >\n2.')):  58%|█████▊    | 14/24 [00:00<00:00, 63.82it/s]Animation 3: FadeIn(Text('1. Найди минимум y = x²/(x − 2) при x >\n2.')):  88%|████████▊ | 21/24 [00:00<00:00, 64.71it/s]                                                                                                                         [12/04/26 11:26:38] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_3834391                         
+                             755_2185835623.mp4'                                
+[12/04/26 11:26:39] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_3389070                         
+                             969_4248560532.mp4'                                
+Animation 5: FadeIn(Text('2. Найди наклонную асимптоту y = x²/(x −\n2) (уравнение).')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. Найди наклонную асимптоту y = x²/(x −\n2) (уравнение).')):  25%|██▌       | 6/24 [00:00<00:00, 57.90it/s]Animation 5: FadeIn(Text('2. Найди наклонную асимптоту y = x²/(x −\n2) (уравнение).')):  50%|█████     | 12/24 [00:00<00:00, 58.13it/s]Animation 5: FadeIn(Text('2. Найди наклонную асимптоту y = x²/(x −\n2) (уравнение).')):  75%|███████▌  | 18/24 [00:00<00:00, 57.16it/s]Animation 5: FadeIn(Text('2. Найди наклонную асимптоту y = x²/(x −\n2) (уравнение).')): 100%|██████████| 24/24 [00:00<00:00, 56.90it/s]                                                                                                                                       [12/04/26 11:26:40] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_9675024                         
+                             9_2588624999.mp4'                                  
+[12/04/26 11:26:41] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_1375063                         
+                             040_1312422958.mp4'                                
+Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  33%|███▎      | 8/24 [00:00<00:00, 77.47it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  67%|██████▋   | 16/24 [00:00<00:00, 73.39it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')): 100%|██████████| 24/24 [00:00<00:00, 69.70it/s]                                                                                                        [12/04/26 11:26:42] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_1642816                         
+                             795_3678072055.mp4'                                
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.53it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.54it/s]                                                                                      [12/04/26 11:26:43] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_1130552                         
+                             642_3026431445.mp4'                                
+Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 90.74it/s]                                                                                   [12/04/26 11:26:44] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_2107394                         
+                             781_801799387.mp4'                                 
+                    INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_1449435                         
+                             999_1155473568.mp4'                                
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  24%|██▍       | 5/21 [00:00<00:00, 40.11it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  48%|████▊     | 10/21 [00:00<00:00, 40.01it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  71%|███████▏  | 15/21 [00:00<00:00, 39.39it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  90%|█████████ | 19/21 [00:00<00:00, 38.86it/s]                                                                                              [12/04/26 11:26:46] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_3498353                         
+                             408_507191131.mp4'                                 
+[12/04/26 11:26:48] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_3702879                         
+                             498_1049209394.mp4'                                
+Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group): 100%|██████████| 9/9 [00:00<00:00, 80.54it/s]                                                                                                      INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_2620450                         
+                             562_1574752050.mp4'                                
+Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  17%|█▋        | 7/42 [00:00<00:00, 67.97it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  36%|███▌      | 15/42 [00:00<00:00, 70.89it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  55%|█████▍    | 23/42 [00:00<00:00, 68.01it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  74%|███████▍  | 31/42 [00:00<00:00, 69.22it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  93%|█████████▎| 39/42 [00:00<00:00, 69.97it/s]                                                                                                              [12/04/26 11:26:50] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_1933585                         
+                             988_1432221331.mp4'                                
+[12/04/26 11:26:51] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_1745543                         
+                             734_3271907860.mp4'                                
+Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 24.00it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 24.13it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 24.13it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 24.27it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 24.16it/s]                                                                                     [12/04/26 11:26:53] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_2750739                         
+                             210_787910534.mp4'                                 
+                    INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             partial_movie_files/Matayl                         
+                             or3Ch6RU/171096253_9215852                         
+                             06_3421502646.mp4'                                 
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_tay_3_issled                         
+                             ovanie/media/videos/ma_tay                         
+                             _3_issledovanie_ru/720p30/                         
+                             Mataylor3Ch6RU.mp4'                                
+                                                                                
+                    INFO     Rendered Mataylor3Ch6RU                scene.py:255
+                             Played 18 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55eee035b800] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ma_tay_3_issledovanie/final/ma_tay_3_issledovanie_ru_list.txt':
+  Duration: N/A, start: 0.000000, bitrate: 138 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 138 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ma_tay_3_issledovanie/final/ma_tay_3_issledovanie_ru.mp4':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 138 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x55eee035b800] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 4 times
+[out#0/mp4 @ 0x55eee03b9800] video:7371kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.572949%
+size=    7561kB time=00:07:12.80 bitrate= 143.1kbits/s speed=5.13e+03x    
+=== Mataylor3Ch1RU
+=== Mataylor3Ch2RU
+=== Mataylor3Ch3RU
+=== Mataylor3Ch4RU
+=== Mataylor3Ch5RU
+=== Mataylor3Ch6RU
+Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ma_tay_3_issledovanie/final/ma_tay_3_issledovanie_ru.mp4  (7:13)
+0:00 «Похоже на параболу»
+0:55 План исследования
+1:56 Асимптоты
+3:48 Производные и эскиз
+6:02 Мини-итог: исследование
+6:43 Домашнее задание

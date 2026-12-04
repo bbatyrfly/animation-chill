@@ -1,0 +1,1716 @@
+Manim Community v0.19.0
+
+Animation 0: FadeIn(Text('Матанализ: Неопределённый интеграл · 1/4')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Матанализ: Неопределённый интеграл · 1/4')), etc.:  25%|██▌       | 6/24 [00:00<00:00, 57.00it/s]Animation 0: FadeIn(Text('Матанализ: Неопределённый интеграл · 1/4')), etc.:  58%|█████▊    | 14/24 [00:00<00:00, 69.02it/s]Animation 0: FadeIn(Text('Матанализ: Неопределённый интеграл · 1/4')), etc.:  92%|█████████▏| 22/24 [00:00<00:00, 69.87it/s]                                                                                                                            [12/04/26 11:24:23] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1739                         
+                             308149_3081667731_22313245                         
+                             7.mp4'                                             
+[12/04/26 11:24:24] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_167972723_3575413725                         
+                             .mp4'                                              
+Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 76.92it/s]                                                                                             [12/04/26 11:24:25] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_3620184103_110168227                         
+                             7.mp4'                                             
+Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 1/4 · Замена переменной и по частям')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 1/4 · Замена переменной и по частям')), etc.:  17%|█▋        | 4/24 [00:00<00:00, 36.10it/s]Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 1/4 · Замена переменной и по частям')), etc.:  33%|███▎      | 8/24 [00:00<00:00, 36.20it/s]Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 1/4 · Замена переменной и по частям')), etc.:  50%|█████     | 12/24 [00:00<00:00, 35.47it/s]Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 1/4 · Замена переменной и по частям')), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 35.04it/s]Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 1/4 · Замена переменной и по частям')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 34.84it/s]Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 1/4 · Замена переменной и по частям')), etc.: 100%|██████████| 24/24 [00:00<00:00, 34.59it/s]                                                                                                                                                            [12/04/26 11:24:26] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_7113775_1666280314.m                         
+                             p4'                                                
+Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 81.04it/s]                                                                                                           [12/04/26 11:24:27] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_3426416041_396819562                         
+                             3.mp4'                                             
+                    INFO     Writing \int e^x\sin x\,dx  tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/bf6e37905382a6cd.                        
+                             tex                                                
+Animation 5: Write(MathTex('\\int e^x\\sin x\\,dx')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\int e^x\\sin x\\,dx')):  44%|████▍     | 8/18 [00:00<00:00, 73.66it/s]Animation 5: Write(MathTex('\\int e^x\\sin x\\,dx')):  89%|████████▉ | 16/18 [00:00<00:00, 70.41it/s]                                                                                                     [12/04/26 11:24:28] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_223069532_705619270.                         
+                             mp4'                                               
+                    INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_3822116013_214502017                         
+                             4.mp4'                                             
+                    INFO     Writing \int e^x\cos x\,dx\ tex_file_writing.py:111
+                             \to\ \int e^x\sin x\,dx\                           
+                             \to\ \dots to                                      
+                             media/Tex/4e26548f2211f422.                        
+                             tex                                                
+Animation 7: Write(MathTex('\\int e^x\\cos x\\,dx\\ \\to\\ \\int e^x\\sin x\\,dx\\ \\to\\ \\dots')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('\\int e^x\\cos x\\,dx\\ \\to\\ \\int e^x\\sin x\\,dx\\ \\to\\ \\dots')):  39%|███▉      | 7/18 [00:00<00:00, 66.77it/s]Animation 7: Write(MathTex('\\int e^x\\cos x\\,dx\\ \\to\\ \\int e^x\\sin x\\,dx\\ \\to\\ \\dots')):  78%|███████▊  | 14/18 [00:00<00:00, 63.79it/s]                                                                                                                                                    [12/04/26 11:24:29] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_1748958786_203135051                         
+                             7.mp4'                                             
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 73.44it/s]Animation 8: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 66.32it/s]Animation 8: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 63.26it/s]                                                                                      [12/04/26 11:24:30] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_4098179059_182037216                         
+                             9.mp4'                                             
+Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 78.96it/s]                                                                                  [12/04/26 11:24:31] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_2221712568_340478166                         
+                             7.mp4'                                             
+[12/04/26 11:24:33] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_563661722_1057506352                         
+                             .mp4'                                              
+Animation 11: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 64.33it/s]                                                                                  [12/04/26 11:24:34] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_4073969376_164821937                         
+                             9.mp4'                                             
+Animation 12: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 12: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 70.86it/s]Animation 12: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 66.94it/s]Animation 12: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 61.87it/s]                                                                                                           INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_283702723_453389638.                         
+                             mp4'                                               
+[12/04/26 11:24:36] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_885410336_2730728107                         
+                             .mp4'                                              
+Animation 14: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 66.57it/s]                                                                                  [12/04/26 11:24:37] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_2125142522_183943990                         
+                             3.mp4'                                             
+Animation 15: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 15: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 62.05it/s]Animation 15: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 59.51it/s]Animation 15: Create(SurroundingRectangle), etc.:  74%|███████▍  | 20/27 [00:00<00:00, 57.04it/s]Animation 15: Create(SurroundingRectangle), etc.:  96%|█████████▋| 26/27 [00:00<00:00, 54.61it/s]                                                                                                 [12/04/26 11:24:38] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_106522445_1043431604                         
+                             .mp4'                                              
+[12/04/26 11:24:41] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_3362762492_273395066                         
+                             1.mp4'                                             
+Animation 17: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 17: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 27.59it/s]Animation 17: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 27.10it/s]Animation 17: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 27.33it/s]Animation 17: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 27.23it/s]Animation 17: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 27.19it/s]                                                                                     [12/04/26 11:24:42] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_1455605259_952334174                         
+                             .mp4'                                              
+[12/04/26 11:24:43] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch1RU/1710                         
+                             96253_4221106504_322772781                         
+                             6.mp4'                                             
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/Maindef1Ch1R                         
+                             U.mp4'                                             
+                                                                                
+                    INFO     Rendered Maindef1Ch1RU                 scene.py:255
+                             Played 19 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Замена переменной')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Замена переменной')):  29%|██▉       | 7/24 [00:00<00:00, 62.58it/s]Animation 0: Write(Text('Замена переменной')):  58%|█████▊    | 14/24 [00:00<00:00, 62.68it/s]Animation 0: Write(Text('Замена переменной')):  88%|████████▊ | 21/24 [00:00<00:00, 61.98it/s]                                                                                              [12/04/26 11:24:44] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1739                         
+                             308149_2723806360_38884434                         
+                             97.mp4'                                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 80.93it/s]                                                                                                           [12/04/26 11:24:45] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_3426416041_178546279                         
+                             8.mp4'                                             
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_1545338636_735707239                         
+                             .mp4'                                              
+                    INFO     Writing \int                tex_file_writing.py:111
+                             f(x)\,dx=F(x)+C,\quad F'=f                         
+                             to                                                 
+                             media/Tex/0ba6627fe6a690c3.                        
+                             tex                                                
+Animation 3: Write(MathTex("\\int f(x)\\,dx=F(x)+C,\\quad F'=f")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex("\\int f(x)\\,dx=F(x)+C,\\quad F'=f")):  39%|███▉      | 7/18 [00:00<00:00, 69.36it/s]Animation 3: Write(MathTex("\\int f(x)\\,dx=F(x)+C,\\quad F'=f")):  78%|███████▊  | 14/18 [00:00<00:00, 56.27it/s]                                                                                                                  [12/04/26 11:24:46] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_1972599813_395355068                         
+                             1.mp4'                                             
+[12/04/26 11:24:48] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_898257998_2065214659                         
+                             .mp4'                                              
+                    INFO     Writing \int                tex_file_writing.py:111
+                             f(\varphi(x))\,\varphi'(x)\                        
+                             ,dx=\int f(t)\,dt to                               
+                             media/Tex/01e01c7e2a4822fe.                        
+                             tex                                                
+Animation 5: Write(MathTex("\\int f(\\varphi(x))\\,\\varphi'(x)\\,dx=\\int f(t)\\,dt")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex("\\int f(\\varphi(x))\\,\\varphi'(x)\\,dx=\\int f(t)\\,dt")):  39%|███▉      | 7/18 [00:00<00:00, 65.92it/s]Animation 5: Write(MathTex("\\int f(\\varphi(x))\\,\\varphi'(x)\\,dx=\\int f(t)\\,dt")):  78%|███████▊  | 14/18 [00:00<00:00, 63.96it/s]                                                                                                                                        [12/04/26 11:24:49] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_139411406_1192712994                         
+                             .mp4'                                              
+[12/04/26 11:24:52] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_2768707473_640619626                         
+                             .mp4'                                              
+Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 73.61it/s]Animation 7: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 66.17it/s]Animation 7: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 62.81it/s]                                                                                      [12/04/26 11:24:53] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_3147765871_635074710                         
+                             .mp4'                                              
+[12/04/26 11:24:54] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_1472087556_407261338                         
+                             7.mp4'                                             
+Animation 9: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 62.36it/s]                                                                                                     INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_2596850503_202715439                         
+                             1.mp4'                                             
+Animation 10: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 10: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 53.41it/s]Animation 10: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 53.42it/s]                                                                                     [12/04/26 11:24:55] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_521114575_9079072.mp                         
+                             4'                                                 
+                    INFO     Writing \int                tex_file_writing.py:111
+                             x\,e^{x^2}dx,\quad t=x^2,\                         
+                             dt=2x\,dx to                                       
+                             media/Tex/3197d266c37e43d6.                        
+                             tex                                                
+Animation 11: Write(MathTex('\\int x\\,e^{x^2}dx,\\quad t=x^2,\\ dt=2x\\,dx')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('\\int x\\,e^{x^2}dx,\\quad t=x^2,\\ dt=2x\\,dx')):  39%|███▉      | 7/18 [00:00<00:00, 68.73it/s]Animation 11: Write(MathTex('\\int x\\,e^{x^2}dx,\\quad t=x^2,\\ dt=2x\\,dx')):  78%|███████▊  | 14/18 [00:00<00:00, 66.02it/s]                                                                                                                               [12/04/26 11:24:56] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_1277768374_23670246.                         
+                             mp4'                                               
+[12/04/26 11:24:58] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_2528517986_134965338                         
+                             0.mp4'                                             
+                    INFO     Writing =\frac12\int        tex_file_writing.py:111
+                             e^t\,dt=\frac12e^{x^2}+C to                        
+                             media/Tex/a5044663d61a9893.                        
+                             tex                                                
+Animation 13: Write(MathTex('=\\frac12\\int e^t\\,dt=\\frac12e^{x^2}+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('=\\frac12\\int e^t\\,dt=\\frac12e^{x^2}+C')):  39%|███▉      | 7/18 [00:00<00:00, 69.71it/s]Animation 13: Write(MathTex('=\\frac12\\int e^t\\,dt=\\frac12e^{x^2}+C')):  78%|███████▊  | 14/18 [00:00<00:00, 67.18it/s]                                                                                                                          [12/04/26 11:24:59] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_2461115784_248577557                         
+                             9.mp4'                                             
+[12/04/26 11:25:03] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_3415067021_181184062                         
+                             8.mp4'                                             
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int\operatorname{tg}x\,dx=                        
+                             -\int\frac{d(\cos x)}{\cos                         
+                             x}=-\ln|\cos x|+C to                               
+                             media/Tex/07a63277e29115a9.                        
+                             tex                                                
+Animation 15: Write(MathTex('\\int\\operatorname{tg}x\\,dx=-\\int\\frac{d(\\cos x)}{\\cos x}=-\\ln|\\cos x|+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 15: Write(MathTex('\\int\\operatorname{tg}x\\,dx=-\\int\\frac{d(\\cos x)}{\\cos x}=-\\ln|\\cos x|+C')):  39%|███▉      | 7/18 [00:00<00:00, 62.57it/s]Animation 15: Write(MathTex('\\int\\operatorname{tg}x\\,dx=-\\int\\frac{d(\\cos x)}{\\cos x}=-\\ln|\\cos x|+C')):  78%|███████▊  | 14/18 [00:00<00:00, 60.28it/s]                                                                                                                                                                 [12/04/26 11:25:04] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_4204135742_223180480                         
+                             5.mp4'                                             
+[12/04/26 11:25:07] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_2164134680_159961203                         
+                             3.mp4'                                             
+                    INFO     Writing \left(-\ln|\cos     tex_file_writing.py:111
+                             x|\right)'=\frac{\sin                              
+                             x}{\cos x}\ \checkmark to                          
+                             media/Tex/287fa3c0328d05ab.                        
+                             tex                                                
+Animation 17: Write(MathTex("\\left(-\\ln|\\cos x|\\right)'=\\frac{\\sin x}{\\cos x}\\ \\checkmark")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 17: Write(MathTex("\\left(-\\ln|\\cos x|\\right)'=\\frac{\\sin x}{\\cos x}\\ \\checkmark")):  39%|███▉      | 7/18 [00:00<00:00, 68.12it/s]Animation 17: Write(MathTex("\\left(-\\ln|\\cos x|\\right)'=\\frac{\\sin x}{\\cos x}\\ \\checkmark")):  78%|███████▊  | 14/18 [00:00<00:00, 65.05it/s]                                                                                                                                                      [12/04/26 11:25:08] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_506430990_1557135486                         
+                             .mp4'                                              
+[12/04/26 11:25:10] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_2726853745_356843838                         
+                             3.mp4'                                             
+Animation 19: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 19: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 60.33it/s]Animation 19: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 56.82it/s]Animation 19: Create(SurroundingRectangle), etc.:  74%|███████▍  | 20/27 [00:00<00:00, 53.74it/s]Animation 19: Create(SurroundingRectangle), etc.:  96%|█████████▋| 26/27 [00:00<00:00, 51.19it/s]                                                                                                 [12/04/26 11:25:11] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_1971435549_354079846                         
+                             0.mp4'                                             
+[12/04/26 11:25:15] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_3682168099_360486662                         
+                             5.mp4'                                             
+Animation 21: FadeOut(MathTex('\\int x\\,e^{x^2}dx,\\quad t=x^2,\\ dt=2x\\,dx')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(MathTex('\\int x\\,e^{x^2}dx,\\quad t=x^2,\\ dt=2x\\,dx')), etc.:  20%|██        | 3/15 [00:00<00:00, 29.74it/s]Animation 21: FadeOut(MathTex('\\int x\\,e^{x^2}dx,\\quad t=x^2,\\ dt=2x\\,dx')), etc.:  40%|████      | 6/15 [00:00<00:00, 29.86it/s]Animation 21: FadeOut(MathTex('\\int x\\,e^{x^2}dx,\\quad t=x^2,\\ dt=2x\\,dx')), etc.:  60%|██████    | 9/15 [00:00<00:00, 29.92it/s]Animation 21: FadeOut(MathTex('\\int x\\,e^{x^2}dx,\\quad t=x^2,\\ dt=2x\\,dx')), etc.:  80%|████████  | 12/15 [00:00<00:00, 29.67it/s]Animation 21: FadeOut(MathTex('\\int x\\,e^{x^2}dx,\\quad t=x^2,\\ dt=2x\\,dx')), etc.: 100%|██████████| 15/15 [00:00<00:00, 29.53it/s]                                                                                                                                       [12/04/26 11:25:16] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_3581715451_351822996                         
+                             7.mp4'                                             
+                    INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch2RU/1710                         
+                             96253_3359909536_429096776                         
+                             1.mp4'                                             
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/Maindef1Ch2R                         
+                             U.mp4'                                             
+                                                                                
+                    INFO     Rendered Maindef1Ch2RU                 scene.py:255
+                             Played 23 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Интегрирование по частям')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Интегрирование по частям')):  29%|██▉       | 7/24 [00:00<00:00, 61.21it/s]Animation 0: Write(Text('Интегрирование по частям')):  58%|█████▊    | 14/24 [00:00<00:00, 59.20it/s]Animation 0: Write(Text('Интегрирование по частям')):  83%|████████▎ | 20/24 [00:00<00:00, 57.83it/s]                                                                                                     [12/04/26 11:25:18] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1739                         
+                             308149_1035650497_38884434                         
+                             97.mp4'                                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 79.89it/s]                                                                                                           [12/04/26 11:25:19] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_3426416041_153972086                         
+                             .mp4'                                              
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_3748717750_345255008                         
+                             .mp4'                                              
+                    INFO     Writing \int u\,dv=uv-\int  tex_file_writing.py:111
+                             v\,du to                                           
+                             media/Tex/06e6a2d2c90fbaca.                        
+                             tex                                                
+Animation 3: Write(MathTex('\\int u\\,dv=uv-\\int v\\,du')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('\\int u\\,dv=uv-\\int v\\,du')):  44%|████▍     | 8/18 [00:00<00:00, 72.63it/s]Animation 3: Write(MathTex('\\int u\\,dv=uv-\\int v\\,du')):  89%|████████▉ | 16/18 [00:00<00:00, 69.42it/s]                                                                                                            [12/04/26 11:25:20] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_1729338200_350589643                         
+                             6.mp4'                                             
+[12/04/26 11:25:23] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_662654383_4042834143                         
+                             .mp4'                                              
+Animation 5: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeOut(Mobject), etc.:  47%|████▋     | 7/15 [00:00<00:00, 69.53it/s]Animation 5: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 69.03it/s]                                                                                                        INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_2353054589_132467089                         
+                             8.mp4'                                             
+                    INFO     Writing \int x^2e^x\,dx to  tex_file_writing.py:111
+                             media/Tex/577171682e2b8772.                        
+                             tex                                                
+Animation 6: Write(MathTex('\\int x^2e^x\\,dx')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 6: Write(MathTex('\\int x^2e^x\\,dx')):  39%|███▉      | 7/18 [00:00<00:00, 67.52it/s]Animation 6: Write(MathTex('\\int x^2e^x\\,dx')):  78%|███████▊  | 14/18 [00:00<00:00, 65.17it/s]                                                                                                 [12/04/26 11:25:24] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_2364766197_358381272                         
+                             4.mp4'                                             
+[12/04/26 11:25:25] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_3639449000_241984815                         
+                             9.mp4'                                             
+                    INFO     Writing u=e^x:\ \           tex_file_writing.py:111
+                             \frac{x^3}3e^x-\int\frac{x^                        
+                             3}3e^x\,dx to                                      
+                             media/Tex/6ff199db9eba82a2.                        
+                             tex                                                
+Animation 8: Write(MathTex('u=e^x:\\ \\ \\frac{x^3}3e^x-\\int\\frac{x^3}3e^x\\,dx')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 8: Write(MathTex('u=e^x:\\ \\ \\frac{x^3}3e^x-\\int\\frac{x^3}3e^x\\,dx')):  39%|███▉      | 7/18 [00:00<00:00, 68.42it/s]Animation 8: Write(MathTex('u=e^x:\\ \\ \\frac{x^3}3e^x-\\int\\frac{x^3}3e^x\\,dx')):  78%|███████▊  | 14/18 [00:00<00:00, 66.09it/s]                                                                                                                                     [12/04/26 11:25:26] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_854234819_1186773971                         
+                             .mp4'                                              
+Animation 9: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 9: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 77.92it/s]Animation 9: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 74.58it/s]Animation 9: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 72.55it/s]                                                                                      [12/04/26 11:25:27] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_3430731534_236568680                         
+                             7.mp4'                                             
+[12/04/26 11:25:30] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_2666995001_354998952                         
+                             3.mp4'                                             
+Animation 11: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 74.90it/s]                                                                                  [12/04/26 11:25:31] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_1413330515_120416388                         
+                             3.mp4'                                             
+Animation 12: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 12: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 71.96it/s]Animation 12: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 66.56it/s]Animation 12: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 63.14it/s]                                                                                       [12/04/26 11:25:32] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_1143111916_868697367                         
+                             .mp4'                                              
+Animation 13: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 13: Create(Cross of 2 submobjects), etc.:  40%|████      | 6/15 [00:00<00:00, 51.62it/s]Animation 13: Create(Cross of 2 submobjects), etc.:  80%|████████  | 12/15 [00:00<00:00, 52.26it/s]                                                                                                   [12/04/26 11:25:33] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_2047374883_385770009                         
+                             .mp4'                                              
+[12/04/26 11:25:34] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_2311603696_403433353                         
+                             3.mp4'                                             
+Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 62.32it/s]                                                                                  [12/04/26 11:25:35] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_2609109320_369697415                         
+                             2.mp4'                                             
+                    INFO     Writing u=x^2:\ \           tex_file_writing.py:111
+                             x^2e^x-\int2x\,e^x\,dx to                          
+                             media/Tex/0a2f31cae2b6dcc7.                        
+                             tex                                                
+Animation 16: Write(MathTex('u=x^2:\\ \\ x^2e^x-\\int2x\\,e^x\\,dx')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 16: Write(MathTex('u=x^2:\\ \\ x^2e^x-\\int2x\\,e^x\\,dx')):  39%|███▉      | 7/18 [00:00<00:00, 68.54it/s]Animation 16: Write(MathTex('u=x^2:\\ \\ x^2e^x-\\int2x\\,e^x\\,dx')):  78%|███████▊  | 14/18 [00:00<00:00, 65.94it/s]                                                                                                                      [12/04/26 11:25:36] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_493484926_3874777726                         
+                             .mp4'                                              
+[12/04/26 11:25:38] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_4270680353_427719410                         
+                             3.mp4'                                             
+                    INFO     Writing                     tex_file_writing.py:111
+                             =e^x\left(x^2-2x+2\right)+C                        
+                             to                                                 
+                             media/Tex/769c4de8aef94e61.                        
+                             tex                                                
+Animation 18: Write(MathTex('=e^x\\left(x^2-2x+2\\right)+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 18: Write(MathTex('=e^x\\left(x^2-2x+2\\right)+C')):  44%|████▍     | 8/18 [00:00<00:00, 70.76it/s]Animation 18: Write(MathTex('=e^x\\left(x^2-2x+2\\right)+C')):  89%|████████▉ | 16/18 [00:00<00:00, 63.35it/s]                                                                                                              [12/04/26 11:25:39] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_965200521_1453021799                         
+                             .mp4'                                              
+[12/04/26 11:25:41] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_1611918793_295364324                         
+                             0.mp4'                                             
+Animation 20: _MethodAnimation(MathTex('\\int x^2e^x\\,dx')), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 20: _MethodAnimation(MathTex('\\int x^2e^x\\,dx')), etc.:  42%|████▏     | 5/12 [00:00<00:00, 45.96it/s]Animation 20: _MethodAnimation(MathTex('\\int x^2e^x\\,dx')), etc.:  83%|████████▎ | 10/12 [00:00<00:00, 44.67it/s]                                                                                                                   [12/04/26 11:25:43] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_1330529205_352192167                         
+                             7.mp4'                                             
+Animation 21: FadeIn(VGroup of 1 submobjects):   0%|          | 0/18 [00:00<?, ?it/s]Animation 21: FadeIn(VGroup of 1 submobjects):  28%|██▊       | 5/18 [00:00<00:00, 40.99it/s]Animation 21: FadeIn(VGroup of 1 submobjects):  56%|█████▌    | 10/18 [00:00<00:00, 40.86it/s]Animation 21: FadeIn(VGroup of 1 submobjects):  83%|████████▎ | 15/18 [00:00<00:00, 40.36it/s]                                                                                              [12/04/26 11:25:44] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_2477974039_368947517                         
+                             3.mp4'                                             
+[12/04/26 11:25:46] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_2393587070_206712733                         
+                             4.mp4'                                             
+Animation 23: FadeOut(MathTex('\\int x^2e^x\\,dx')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 23: FadeOut(MathTex('\\int x^2e^x\\,dx')), etc.:  20%|██        | 3/15 [00:00<00:00, 29.01it/s]Animation 23: FadeOut(MathTex('\\int x^2e^x\\,dx')), etc.:  40%|████      | 6/15 [00:00<00:00, 28.93it/s]Animation 23: FadeOut(MathTex('\\int x^2e^x\\,dx')), etc.:  60%|██████    | 9/15 [00:00<00:00, 29.11it/s]Animation 23: FadeOut(MathTex('\\int x^2e^x\\,dx')), etc.:  80%|████████  | 12/15 [00:00<00:00, 29.17it/s]Animation 23: FadeOut(MathTex('\\int x^2e^x\\,dx')), etc.: 100%|██████████| 15/15 [00:00<00:00, 28.83it/s]                                                                                                          [12/04/26 11:25:48] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_3081595790_381420620                         
+                             .mp4'                                              
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int\operatorname{arctg}x\,                        
+                             dx=x\operatorname{arctg}x-\                        
+                             frac12\ln(1+x^2)+C to                              
+                             media/Tex/c8b0ce3a5cc23ca7.                        
+                             tex                                                
+Animation 24: Write(MathTex('\\int\\operatorname{arctg}x\\,dx=x\\operatorname{arctg}x-\\frac12\\ln(1+x^2)+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 24: Write(MathTex('\\int\\operatorname{arctg}x\\,dx=x\\operatorname{arctg}x-\\frac12\\ln(1+x^2)+C')):  39%|███▉      | 7/18 [00:00<00:00, 62.42it/s]Animation 24: Write(MathTex('\\int\\operatorname{arctg}x\\,dx=x\\operatorname{arctg}x-\\frac12\\ln(1+x^2)+C')):  78%|███████▊  | 14/18 [00:00<00:00, 60.12it/s]                                                                                                                                                               [12/04/26 11:25:49] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_3145076110_146622782                         
+                             0.mp4'                                             
+[12/04/26 11:25:52] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_4266494019_308580761                         
+                             8.mp4'                                             
+Animation 26: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 26: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 69.07it/s]Animation 26: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 66.68it/s]Animation 26: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 63.49it/s]                                                                                                 [12/04/26 11:25:53] INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_1883851208_314702064                         
+                             .mp4'                                              
+[12/04/26 11:25:57] INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_4175959436_677745348                         
+                             .mp4'                                              
+Animation 28: FadeOut(MathTex('\\int\\operatorname{arctg}x\\,dx=x\\operatorname{arctg}x-\\frac12\\ln(1+x^2)+C')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 28: FadeOut(MathTex('\\int\\operatorname{arctg}x\\,dx=x\\operatorname{arctg}x-\\frac12\\ln(1+x^2)+C')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 47.76it/s]Animation 28: FadeOut(MathTex('\\int\\operatorname{arctg}x\\,dx=x\\operatorname{arctg}x-\\frac12\\ln(1+x^2)+C')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 48.08it/s]Animation 28: FadeOut(MathTex('\\int\\operatorname{arctg}x\\,dx=x\\operatorname{arctg}x-\\frac12\\ln(1+x^2)+C')), etc.: 100%|██████████| 15/15 [00:00<00:00, 47.53it/s]                                                                                                                                                                       [12/04/26 11:25:58] INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_2169229168_426017590                         
+                             2.mp4'                                             
+                    INFO     Animation 29 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch3RU/1710                         
+                             96253_364298075_4163078731                         
+                             .mp4'                                              
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/Maindef1Ch3R                         
+                             U.mp4'                                             
+                                                                                
+                    INFO     Rendered Maindef1Ch3RU                 scene.py:255
+                             Played 30 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Циклический интеграл')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Циклический интеграл')):  25%|██▌       | 6/24 [00:00<00:00, 59.51it/s]Animation 0: Write(Text('Циклический интеграл')):  50%|█████     | 12/24 [00:00<00:00, 59.46it/s]Animation 0: Write(Text('Циклический интеграл')):  79%|███████▉  | 19/24 [00:00<00:00, 59.91it/s]                                                                                                 [12/04/26 11:26:00] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1739                         
+                             308149_1192854514_38884434                         
+                             97.mp4'                                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 77.88it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_3426416041_28475752.                         
+                             mp4'                                               
+[12/04/26 11:26:01] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_1545338636_419713986                         
+                             4.mp4'                                             
+                    INFO     Writing I=\int e^x\sin      tex_file_writing.py:111
+                             x\,dx to                                           
+                             media/Tex/261c3fc2fcd865ac.                        
+                             tex                                                
+Animation 3: Write(MathTex('I=\\int e^x\\sin x\\,dx')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('I=\\int e^x\\sin x\\,dx')):  44%|████▍     | 8/18 [00:00<00:00, 70.48it/s]Animation 3: Write(MathTex('I=\\int e^x\\sin x\\,dx')):  89%|████████▉ | 16/18 [00:00<00:00, 66.51it/s]                                                                                                                           INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_692618846_863516245.                         
+                             mp4'                                               
+[12/04/26 11:26:03] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_1890562995_614106905                         
+                             .mp4'                                              
+                    INFO     Writing I=e^x\sin x-\int    tex_file_writing.py:111
+                             e^x\cos x\,dx to                                   
+                             media/Tex/5725c17ba7f47ee8.                        
+                             tex                                                
+Animation 5: Write(MathTex('I=e^x\\sin x-\\int e^x\\cos x\\,dx')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('I=e^x\\sin x-\\int e^x\\cos x\\,dx')):  39%|███▉      | 7/18 [00:00<00:00, 67.69it/s]Animation 5: Write(MathTex('I=e^x\\sin x-\\int e^x\\cos x\\,dx')):  78%|███████▊  | 14/18 [00:00<00:00, 65.94it/s]                                                                                                                  [12/04/26 11:26:04] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_1032477830_223155990                         
+                             1.mp4'                                             
+[12/04/26 11:26:06] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_4019661584_146887737                         
+                             9.mp4'                                             
+                    INFO     Writing \int e^x\cos        tex_file_writing.py:111
+                             x\,dx=e^x\cos x+I to                               
+                             media/Tex/fde05eca2a6566fe.                        
+                             tex                                                
+Animation 7: Write(MathTex('\\int e^x\\cos x\\,dx=e^x\\cos x+I')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('\\int e^x\\cos x\\,dx=e^x\\cos x+I')):  39%|███▉      | 7/18 [00:00<00:00, 68.60it/s]Animation 7: Write(MathTex('\\int e^x\\cos x\\,dx=e^x\\cos x+I')):  78%|███████▊  | 14/18 [00:00<00:00, 66.78it/s]                                                                                                                  [12/04/26 11:26:07] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_3662994973_183879685                         
+                             5.mp4'                                             
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 76.40it/s]Animation 8: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 72.29it/s]Animation 8: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 70.36it/s]                                                                                      [12/04/26 11:26:08] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_462205185_844495722.                         
+                             mp4'                                               
+[12/04/26 11:26:10] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_1211869159_248591821                         
+                             2.mp4'                                             
+Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 69.13it/s]                                                                                  [12/04/26 11:26:11] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_3235400616_152011262                         
+                             9.mp4'                                             
+                    INFO     Writing I=e^x\sin x-e^x\cos tex_file_writing.py:111
+                             x-I to                                             
+                             media/Tex/c31e6c8f931beb2e.                        
+                             tex                                                
+Animation 11: Write(MathTex('I=e^x\\sin x-e^x\\cos x-I')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('I=e^x\\sin x-e^x\\cos x-I')):  39%|███▉      | 7/18 [00:00<00:00, 68.15it/s]Animation 11: Write(MathTex('I=e^x\\sin x-e^x\\cos x-I')):  78%|███████▊  | 14/18 [00:00<00:00, 65.98it/s]                                                                                                          [12/04/26 11:26:12] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_180772743_1776268416                         
+                             .mp4'                                              
+[12/04/26 11:26:14] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_3534000992_119779390                         
+                             9.mp4'                                             
+                    INFO     Writing I=\frac{e^x(\sin    tex_file_writing.py:111
+                             x-\cos x)}2+C to                                   
+                             media/Tex/3b4dea18d52bb3ef.                        
+                             tex                                                
+Animation 13: _MethodAnimation(MathTex('I=\\int e^x\\sin x\\,dx')), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: _MethodAnimation(MathTex('I=\\int e^x\\sin x\\,dx')), etc.:  42%|████▏     | 5/12 [00:00<00:00, 41.60it/s]Animation 13: _MethodAnimation(MathTex('I=\\int e^x\\sin x\\,dx')), etc.:  83%|████████▎ | 10/12 [00:00<00:00, 42.05it/s]                                                                                                                         [12/04/26 11:26:15] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_3662842149_129816664                         
+                             2.mp4'                                             
+Animation 14: Write(MathTex('I=\\frac{e^x(\\sin x-\\cos x)}2+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: Write(MathTex('I=\\frac{e^x(\\sin x-\\cos x)}2+C')):  39%|███▉      | 7/18 [00:00<00:00, 68.75it/s]Animation 14: Write(MathTex('I=\\frac{e^x(\\sin x-\\cos x)}2+C')):  78%|███████▊  | 14/18 [00:00<00:00, 64.68it/s]                                                                                                                  [12/04/26 11:26:16] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_2186337022_142775580                         
+                             6.mp4'                                             
+[12/04/26 11:26:21] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_1879360534_402104728                         
+                             2.mp4'                                             
+Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 38.54it/s]Animation 16: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 38.50it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 38.47it/s]                                                                                     [12/04/26 11:26:22] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_344583503_3388526316                         
+                             .mp4'                                              
+                    INFO     Writing                     tex_file_writing.py:111
+                             \left(\frac{e^x(\sin x-\cos                        
+                             x)}2\right)'=e^x\sin x\                            
+                             \checkmark to                                      
+                             media/Tex/9cbb84e4f375168e.                        
+                             tex                                                
+Animation 17: Write(MathTex("\\left(\\frac{e^x(\\sin x-\\cos x)}2\\right)'=e^x\\sin x\\ \\checkmark")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 17: Write(MathTex("\\left(\\frac{e^x(\\sin x-\\cos x)}2\\right)'=e^x\\sin x\\ \\checkmark")):  39%|███▉      | 7/18 [00:00<00:00, 64.87it/s]Animation 17: Write(MathTex("\\left(\\frac{e^x(\\sin x-\\cos x)}2\\right)'=e^x\\sin x\\ \\checkmark")):  78%|███████▊  | 14/18 [00:00<00:00, 62.59it/s]                                                                                                                                                       [12/04/26 11:26:23] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_614619140_2896139110                         
+                             .mp4'                                              
+[12/04/26 11:26:26] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_728019962_3538413363                         
+                             .mp4'                                              
+Animation 19: FadeOut(MathTex("\\left(\\frac{e^x(\\sin x-\\cos x)}2\\right)'=e^x\\sin x\\ \\checkmark")), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeOut(MathTex("\\left(\\frac{e^x(\\sin x-\\cos x)}2\\right)'=e^x\\sin x\\ \\checkmark")), etc.:  47%|████▋     | 7/15 [00:00<00:00, 60.59it/s]Animation 19: FadeOut(MathTex("\\left(\\frac{e^x(\\sin x-\\cos x)}2\\right)'=e^x\\sin x\\ \\checkmark")), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 60.08it/s]                                                                                                                                                               [12/04/26 11:26:27] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_1220581979_579016217                         
+                             .mp4'                                              
+                    INFO     Writing \int x\ln x\,dx=\ ? tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/f92733afa390d7cc.                        
+                             tex                                                
+Animation 20: Write(MathTex('\\int x\\ln x\\,dx=\\ ?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 20: Write(MathTex('\\int x\\ln x\\,dx=\\ ?')):  44%|████▍     | 8/18 [00:00<00:00, 72.07it/s]Animation 20: Write(MathTex('\\int x\\ln x\\,dx=\\ ?')):  89%|████████▉ | 16/18 [00:00<00:00, 68.71it/s]                                                                                                                            INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_1701237788_289613911                         
+                             0.mp4'                                             
+Animation 21: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 21: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 77.86it/s]                                                                                   [12/04/26 11:26:28] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_554549594_3130767929                         
+                             .mp4'                                              
+[12/04/26 11:26:29] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_4287589709_295109546                         
+                             2.mp4'                                             
+Animation 23: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 23: FadeIn(VGroup of 2 submobjects):  67%|██████▋   | 6/9 [00:00<00:00, 59.09it/s]                                                                                                                INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_3814355016_364892402                         
+                             7.mp4'                                             
+[12/04/26 11:26:30] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_3877907558_883977681                         
+                             .mp4'                                              
+Animation 25: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 25: FadeOut(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 60.51it/s]                                                                                             [12/04/26 11:26:31] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_2552217848_183453678                         
+                             6.mp4'                                             
+                    INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_3125225416_413176481                         
+                             8.mp4'                                             
+                    INFO     Writing \frac{x^2}2\ln      tex_file_writing.py:111
+                             x-\frac{x^2}4+C to                                 
+                             media/Tex/4e31a29bb612f941.                        
+                             tex                                                
+Animation 27: Write(MathTex('\\frac{x^2}2\\ln x-\\frac{x^2}4+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 27: Write(MathTex('\\frac{x^2}2\\ln x-\\frac{x^2}4+C')):  39%|███▉      | 7/18 [00:00<00:00, 69.09it/s]Animation 27: Write(MathTex('\\frac{x^2}2\\ln x-\\frac{x^2}4+C')):  78%|███████▊  | 14/18 [00:00<00:00, 66.21it/s]                                                                                                                  [12/04/26 11:26:32] INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_1343205541_290669706                         
+                             7.mp4'                                             
+Animation 28: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 28: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 76.29it/s]                                                                                   [12/04/26 11:26:33] INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_2688822780_368786464                         
+                             .mp4'                                              
+[12/04/26 11:26:34] INFO     Animation 29 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_1172353605_252660167                         
+                             .mp4'                                              
+Animation 30: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 30: Create(SurroundingRectangle), etc.:  22%|██▏       | 6/27 [00:00<00:00, 59.54it/s]Animation 30: Create(SurroundingRectangle), etc.:  44%|████▍     | 12/27 [00:00<00:00, 56.11it/s]Animation 30: Create(SurroundingRectangle), etc.:  67%|██████▋   | 18/27 [00:00<00:00, 54.18it/s]Animation 30: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 51.54it/s]                                                                                                 [12/04/26 11:26:36] INFO     Animation 30 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_230591309_2570456196                         
+                             .mp4'                                              
+[12/04/26 11:26:39] INFO     Animation 31 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_3987987292_333107079                         
+                             1.mp4'                                             
+Animation 32: FadeOut(MathTex('\\int x\\ln x\\,dx=\\ ?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 32: FadeOut(MathTex('\\int x\\ln x\\,dx=\\ ?')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 42.90it/s]Animation 32: FadeOut(MathTex('\\int x\\ln x\\,dx=\\ ?')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 43.07it/s]Animation 32: FadeOut(MathTex('\\int x\\ln x\\,dx=\\ ?')), etc.: 100%|██████████| 15/15 [00:00<00:00, 42.80it/s]                                                                                                                [12/04/26 11:26:40] INFO     Animation 32 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_3398675020_386024978                         
+                             3.mp4'                                             
+                    INFO     Animation 33 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch4RU/1710                         
+                             96253_3397489187_106925432                         
+                             0.mp4'                                             
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+[12/04/26 11:26:41] INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/Maindef1Ch4R                         
+                             U.mp4'                                             
+                                                                                
+                    INFO     Rendered Maindef1Ch4RU                 scene.py:255
+                             Played 34 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Мини-итог: два метода')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: два метода')):  29%|██▉       | 7/24 [00:00<00:00, 62.62it/s]Animation 0: Write(Text('Мини-итог: два метода')):  58%|█████▊    | 14/24 [00:00<00:00, 60.86it/s]Animation 0: Write(Text('Мини-итог: два метода')):  88%|████████▊ | 21/24 [00:00<00:00, 59.61it/s]                                                                                                  [12/04/26 11:26:42] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1739                         
+                             308149_1120127279_38884434                         
+                             97.mp4'                                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 81.12it/s]                                                                                                           [12/04/26 11:26:43] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_3426416041_288962582                         
+                             3.mp4'                                             
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_1545338636_272201074                         
+                             2.mp4'                                             
+Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  60%|██████    | 9/15 [00:00<00:00, 83.21it/s]                                                                             [12/04/26 11:26:44] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_2505968722_187341860                         
+                             0.mp4'                                             
+                    INFO     Writing \int                tex_file_writing.py:111
+                             f(\varphi(x))\varphi'(x)dx=                        
+                             \int f(t)dt to                                     
+                             media/Tex/d0f30fb108c9b3a2.                        
+                             tex                                                
+Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  44%|████▍     | 8/18 [00:00<00:00, 71.90it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  89%|████████▉ | 16/18 [00:00<00:00, 70.15it/s]                                                                                             [12/04/26 11:26:45] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_1764973548_242148871                         
+                             3.mp4'                                             
+Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 56.84it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 58.40it/s]                                                                                                                 INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_3698312601_453978153                         
+                             .mp4'                                              
+[12/04/26 11:26:46] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_351792034_2999533413                         
+                             .mp4'                                              
+Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 70.35it/s]                                                                                            [12/04/26 11:26:47] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_1681531772_426607132                         
+                             5.mp4'                                             
+[12/04/26 11:26:48] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_4185498404_392145212                         
+                             4.mp4'                                             
+Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 63.64it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 50.87it/s]                                                                                             [12/04/26 11:26:49] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_24274320_1757544993.                         
+                             mp4'                                               
+[12/04/26 11:26:50] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_2076712037_164572047                         
+                             6.mp4'                                             
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 59.80it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 59.39it/s]                                                                                                                  INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_3222187483_171153556                         
+                             8.mp4'                                             
+[12/04/26 11:26:51] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_1498125273_218615809                         
+                             9.mp4'                                             
+Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  83%|████████▎ | 10/12 [00:00<00:00, 90.81it/s]                                                                                                     [12/04/26 11:26:52] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_3652313007_164471732                         
+                             9.mp4'                                             
+[12/04/26 11:26:53] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_41947507_619807529.m                         
+                             p4'                                                
+Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 79.54it/s]                                                                                                       INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_1858351854_396248496                         
+                             8.mp4'                                             
+[12/04/26 11:26:54] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_2336445374_139001665                         
+                             0.mp4'                                             
+Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  83%|████████▎ | 10/12 [00:00<00:00, 91.80it/s]                                                                                                     [12/04/26 11:26:55] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_3652313007_278093627                         
+                             4.mp4'                                             
+[12/04/26 11:26:56] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_180422898_3537950783                         
+                             .mp4'                                              
+Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  47%|████▋     | 7/15 [00:00<00:00, 61.82it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 62.13it/s]                                                                                                     [12/04/26 11:26:57] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_927964911_4073721117                         
+                             .mp4'                                              
+[12/04/26 11:26:59] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_2231846055_210543602                         
+                             .mp4'                                              
+Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 32.63it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 32.79it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 31.68it/s]                                                                                               [12/04/26 11:27:00] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_3801094548_338860045                         
+                             3.mp4'                                             
+[12/04/26 11:27:01] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch5RU/1710                         
+                             96253_2598325369_307254009                         
+                             3.mp4'                                             
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/Maindef1Ch5R                         
+                             U.mp4'                                             
+                                                                                
+                    INFO     Rendered Maindef1Ch5RU                 scene.py:255
+                             Played 23 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  29%|██▉       | 7/24 [00:00<00:00, 61.89it/s]Animation 0: Write(Text('Домашнее задание')):  58%|█████▊    | 14/24 [00:00<00:00, 61.46it/s]Animation 0: Write(Text('Домашнее задание')):  88%|████████▊ | 21/24 [00:00<00:00, 60.51it/s]                                                                                             [12/04/26 11:27:02] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1739                         
+                             308149_2337827336_38884434                         
+                             97.mp4'                                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 79.73it/s]                                                                                                           [12/04/26 11:27:03] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_3426416041_167907883                         
+                             9.mp4'                                             
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_1545338636_376645478                         
+                             8.mp4'                                             
+Animation 3: FadeIn(Text('1. Вычисли ∫₁ᵉ x ln x dx.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. Вычисли ∫₁ᵉ x ln x dx.')):  25%|██▌       | 6/24 [00:00<00:00, 56.24it/s]Animation 3: FadeIn(Text('1. Вычисли ∫₁ᵉ x ln x dx.')):  54%|█████▍    | 13/24 [00:00<00:00, 61.41it/s]Animation 3: FadeIn(Text('1. Вычисли ∫₁ᵉ x ln x dx.')):  83%|████████▎ | 20/24 [00:00<00:00, 61.37it/s]                                                                                                       [12/04/26 11:27:04] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_570051240_4256389809                         
+                             .mp4'                                              
+[12/04/26 11:27:05] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_3389070969_354649699                         
+                             1.mp4'                                             
+Animation 5: FadeIn(Text('2. Найди ∫eˣ cos x dx.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. Найди ∫eˣ cos x dx.')):  29%|██▉       | 7/24 [00:00<00:00, 65.77it/s]Animation 5: FadeIn(Text('2. Найди ∫eˣ cos x dx.')):  58%|█████▊    | 14/24 [00:00<00:00, 65.39it/s]Animation 5: FadeIn(Text('2. Найди ∫eˣ cos x dx.')):  88%|████████▊ | 21/24 [00:00<00:00, 63.93it/s]                                                                                                    [12/04/26 11:27:06] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_3241645162_136508176                         
+                             9.mp4'                                             
+[12/04/26 11:27:07] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_1048561370_183573871                         
+                             4.mp4'                                             
+Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  29%|██▉       | 7/24 [00:00<00:00, 52.15it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  58%|█████▊    | 14/24 [00:00<00:00, 57.19it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  83%|████████▎ | 20/24 [00:00<00:00, 55.39it/s]                                                                                                        [12/04/26 11:27:08] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_1642816795_275985362                         
+                             6.mp4'                                             
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 77.92it/s]Animation 8: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 72.71it/s]Animation 8: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 68.81it/s]                                                                                      [12/04/26 11:27:09] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_1130552642_415122747                         
+                             6.mp4'                                             
+Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 77.98it/s]                                                                                  [12/04/26 11:27:10] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_2107394781_897140893                         
+                             .mp4'                                              
+                    INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_494332566_2328802347                         
+                             .mp4'                                              
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  19%|█▉        | 4/21 [00:00<00:00, 31.01it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  38%|███▊      | 8/21 [00:00<00:00, 30.85it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  57%|█████▋    | 12/21 [00:00<00:00, 30.45it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  76%|███████▌  | 16/21 [00:00<00:00, 29.80it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  90%|█████████ | 19/21 [00:00<00:00, 29.71it/s]                                                                                              [12/04/26 11:27:12] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_1458571256_210853394                         
+                             1.mp4'                                             
+[12/04/26 11:27:14] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_3136257127_513964252                         
+                             .mp4'                                              
+Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 69.53it/s]                                                                                  [12/04/26 11:27:15] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_2620450562_242082963                         
+                             0.mp4'                                             
+Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  17%|█▋        | 7/42 [00:00<00:00, 61.63it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  33%|███▎      | 14/42 [00:00<00:00, 61.37it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  50%|█████     | 21/42 [00:00<00:00, 60.22it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  67%|██████▋   | 28/42 [00:00<00:00, 57.17it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  81%|████████  | 34/42 [00:00<00:00, 57.68it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  98%|█████████▊| 41/42 [00:00<00:00, 59.13it/s]                                                                                                              [12/04/26 11:27:17] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_1210292307_141371344                         
+                             5.mp4'                                             
+[12/04/26 11:27:18] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_1424219939_165379511                         
+                             4.mp4'                                             
+Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 22.71it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 22.70it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 22.60it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 22.54it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 22.45it/s]                                                                                     [12/04/26 11:27:20] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_2803705575_351566057                         
+                             1.mp4'                                             
+                    INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/partial_movi                         
+                             e_files/Maindef1Ch6RU/1710                         
+                             96253_1437581473_259894349                         
+                             1.mp4'                                             
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_1_zamena                         
+                             /media/videos/ma_ind_1_zam                         
+                             ena_ru/720p30/Maindef1Ch6R                         
+                             U.mp4'                                             
+                                                                                
+                    INFO     Rendered Maindef1Ch6RU                 scene.py:255
+                             Played 18 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55beb7ae0700] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ma_ind_1_zamena/final/ma_ind_1_zamena_ru_list.txt':
+  Duration: N/A, start: 0.000000, bitrate: 134 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 134 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ma_ind_1_zamena/final/ma_ind_1_zamena_ru.mp4':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 134 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x55beb7ae0700] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 4 times
+[out#0/mp4 @ 0x55beb7b669c0] video:6813kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.851744%
+size=    7008kB time=00:07:22.80 bitrate= 129.6kbits/s speed=3.86e+03x    
+=== Maindef1Ch1RU
+=== Maindef1Ch2RU
+=== Maindef1Ch3RU
+=== Maindef1Ch4RU
+=== Maindef1Ch5RU
+=== Maindef1Ch6RU
+Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ma_ind_1_zamena/final/ma_ind_1_zamena_ru.mp4  (7:23)
+0:00 Бесконечный цикл?
+0:49 Замена переменной
+2:31 Интегрирование по частям
+4:25 Циклический интеграл
+6:24 Мини-итог: два метода
+6:56 Домашнее задание
