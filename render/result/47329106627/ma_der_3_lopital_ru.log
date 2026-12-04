@@ -1,0 +1,1731 @@
+Manim Community v0.19.0
+
+Animation 0: FadeIn(Text('Матанализ: Производная · 3/5')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Матанализ: Производная · 3/5')), etc.:  54%|█████▍    | 13/24 [00:00<00:00, 123.66it/s]                                                                                                                 [12/04/26 11:57:26] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1739                         
+                             308149_2305392407_22313245                         
+                             7.mp4'                                             
+[12/04/26 11:57:27] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_4118170433_418879504                         
+                             7.mp4'                                             
+Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 116.43it/s]                                                                                                                   INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_3141291022_110168227                         
+                             7.mp4'                                             
+Animation 3: FadeIn(Text('Матанализ: Производная · 3/5 · Правило Лопиталя')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Матанализ: Производная · 3/5 · Правило Лопиталя')), etc.:  25%|██▌       | 6/24 [00:00<00:00, 50.05it/s]Animation 3: FadeIn(Text('Матанализ: Производная · 3/5 · Правило Лопиталя')), etc.:  50%|█████     | 12/24 [00:00<00:00, 49.98it/s]Animation 3: FadeIn(Text('Матанализ: Производная · 3/5 · Правило Лопиталя')), etc.:  71%|███████   | 17/24 [00:00<00:00, 46.56it/s]Animation 3: FadeIn(Text('Матанализ: Производная · 3/5 · Правило Лопиталя')), etc.:  92%|█████████▏| 22/24 [00:00<00:00, 45.11it/s]                                                                                                                                   [12/04/26 11:57:28] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_341626901_1666280314                         
+                             .mp4'                                              
+Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/04/26 11:57:29] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_3426416041_260380962                         
+                             4.mp4'                                             
+                    INFO     Writing                     tex_file_writing.py:111
+                             \lim_{x\to\infty}\frac{x+\s                        
+                             in                                                 
+                             x}{x}\quad\left[\frac\infty                        
+                             \infty\right] to                                   
+                             media/Tex/57b9e557ac57ad35.                        
+                             tex                                                
+Animation 5: Write(MathTex('\\lim_{x\\to\\infty}\\frac{x+\\sin x}{x}\\quad\\left[\\frac\\infty\\infty\\right]')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\lim_{x\\to\\infty}\\frac{x+\\sin x}{x}\\quad\\left[\\frac\\infty\\infty\\right]')):  50%|█████     | 9/18 [00:00<00:00, 80.49it/s]Animation 5: Write(MathTex('\\lim_{x\\to\\infty}\\frac{x+\\sin x}{x}\\quad\\left[\\frac\\infty\\infty\\right]')): 100%|██████████| 18/18 [00:00<00:00, 75.97it/s]                                                                                                                                                                 [12/04/26 11:57:30] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_2715323381_169136159                         
+                             3.mp4'                                             
+[12/04/26 11:57:31] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_273163283_1978281228                         
+                             .mp4'                                              
+                    INFO     Writing \frac{(x+\sin       tex_file_writing.py:111
+                             x)'}{x'}=1+\cos x\ \                               
+                             \Rightarrow\ \ \nexists to                         
+                             media/Tex/f9f2c52d73b920b6.                        
+                             tex                                                
+Animation 7: Write(MathTex("\\frac{(x+\\sin x)'}{x'}=1+\\cos x\\ \\ \\Rightarrow\\ \\ \\nexists")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex("\\frac{(x+\\sin x)'}{x'}=1+\\cos x\\ \\ \\Rightarrow\\ \\ \\nexists")):  44%|████▍     | 8/18 [00:00<00:00, 79.10it/s]Animation 7: Write(MathTex("\\frac{(x+\\sin x)'}{x'}=1+\\cos x\\ \\ \\Rightarrow\\ \\ \\nexists")):  89%|████████▉ | 16/18 [00:00<00:00, 78.31it/s]                                                                                                                                                                       INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_1917800197_844954833                         
+                             .mp4'                                              
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 86.78it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 79.89it/s]                                                                                      [12/04/26 11:57:32] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_103977084_2951423357                         
+                             .mp4'                                              
+[12/04/26 11:57:34] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_828720263_3334123150                         
+                             .mp4'                                              
+Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 78.21it/s]                                                                                                      INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_3243793534_334968912                         
+                             .mp4'                                              
+Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.97it/s]Animation 11: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 82.92it/s]                                                                                       [12/04/26 11:57:35] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_2940769052_387400830                         
+                             .mp4'                                              
+Animation 12: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  47%|████▋     | 7/15 [00:00<00:00, 66.84it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 66.05it/s]                                                                                                                       INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_2737914287_330471630                         
+                             4.mp4'                                             
+                    INFO     Writing =1+\frac{\sin       tex_file_writing.py:111
+                             x}x\to1 to                                         
+                             media/Tex/3d3bf880910011b4.                        
+                             tex                                                
+Animation 13: Write(MathTex('=1+\\frac{\\sin x}x\\to1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('=1+\\frac{\\sin x}x\\to1')):  50%|█████     | 9/18 [00:00<00:00, 84.33it/s]Animation 13: Write(MathTex('=1+\\frac{\\sin x}x\\to1')): 100%|██████████| 18/18 [00:00<00:00, 81.20it/s]                                                                                                         [12/04/26 11:57:36] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_2956475922_643109393                         
+                             .mp4'                                              
+[12/04/26 11:57:38] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_2666370089_118422982                         
+                             .mp4'                                              
+Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 78.70it/s]                                                                                                      INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_3383709531_346876659                         
+                             7.mp4'                                             
+Animation 16: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 16: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 79.16it/s]Animation 16: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 75.37it/s]Animation 16: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 72.39it/s]                                                                                                 [12/04/26 11:57:39] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_1213665161_289515756                         
+                             2.mp4'                                             
+[12/04/26 11:57:42] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_2965850955_358706496                         
+                             7.mp4'                                             
+Animation 18: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 35.32it/s]Animation 18: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 35.60it/s]Animation 18: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 35.51it/s]                                                                                     [12/04/26 11:57:43] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_2704935133_380790413                         
+                             6.mp4'                                             
+                    INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch1RU/1710                         
+                             96253_1619386755_152285696                         
+                             0.mp4'                                             
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/Mader3Ch1R                         
+                             U.mp4'                                             
+                                                                                
+                    INFO     Rendered Mader3Ch1RU                   scene.py:255
+                             Played 20 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Правило Лопиталя')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Правило Лопиталя')):  33%|███▎      | 8/24 [00:00<00:00, 75.58it/s]Animation 0: Write(Text('Правило Лопиталя')):  67%|██████▋   | 16/24 [00:00<00:00, 77.32it/s]Animation 0: Write(Text('Правило Лопиталя')): 100%|██████████| 24/24 [00:00<00:00, 74.99it/s]                                                                                             [12/04/26 11:57:45] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1739                         
+                             308149_547892968_258223132                         
+                             2.mp4'                                             
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_3426416041_159999138                         
+                             5.mp4'                                             
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_1545338636_275954199                         
+                             1.mp4'                                             
+                    INFO     Writing                     tex_file_writing.py:111
+                             \left[\frac00\right],\                             
+                             \left[\frac\infty\infty\rig                        
+                             ht],\ \ g'\ne0 to                                  
+                             media/Tex/3178d5812747a27c.                        
+                             tex                                                
+Animation 3: Write(MathTex("\\left[\\frac00\\right],\\ \\left[\\frac\\infty\\infty\\right],\\ \\ g'\\ne0")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex("\\left[\\frac00\\right],\\ \\left[\\frac\\infty\\infty\\right],\\ \\ g'\\ne0")):  50%|█████     | 9/18 [00:00<00:00, 82.25it/s]Animation 3: Write(MathTex("\\left[\\frac00\\right],\\ \\left[\\frac\\infty\\infty\\right],\\ \\ g'\\ne0")): 100%|██████████| 18/18 [00:00<00:00, 80.01it/s]                                                                                                                                                            [12/04/26 11:57:46] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_3272497409_149549731                         
+                             8.mp4'                                             
+[12/04/26 11:57:48] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_3208899483_125872644                         
+                             5.mp4'                                             
+                    INFO     Writing                     tex_file_writing.py:111
+                             \exists\lim\frac{f'}{g'}=L\                        
+                             \Rightarrow\ \lim\frac fg=L                        
+                             to                                                 
+                             media/Tex/c45d65be275de4a2.                        
+                             tex                                                
+Animation 5: Write(MathTex("\\exists\\lim\\frac{f'}{g'}=L\\ \\Rightarrow\\ \\lim\\frac fg=L")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex("\\exists\\lim\\frac{f'}{g'}=L\\ \\Rightarrow\\ \\lim\\frac fg=L")):  44%|████▍     | 8/18 [00:00<00:00, 79.87it/s]Animation 5: Write(MathTex("\\exists\\lim\\frac{f'}{g'}=L\\ \\Rightarrow\\ \\lim\\frac fg=L")):  89%|████████▉ | 16/18 [00:00<00:00, 77.31it/s]                                                                                                                                               [12/04/26 11:57:49] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_4105936290_112976545                         
+                             2.mp4'                                             
+[12/04/26 11:57:50] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_1457682588_598963279                         
+                             .mp4'                                              
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac{f(x)}{g(x)}=\frac{f(x                        
+                             )-f(a)}{g(x)-g(a)}=\frac{f'                        
+                             (c)}{g'(c)} to                                     
+                             media/Tex/2283769c4dfb2b93.                        
+                             tex                                                
+Animation 7: Write(MathTex("\\frac{f(x)}{g(x)}=\\frac{f(x)-f(a)}{g(x)-g(a)}=\\frac{f'(c)}{g'(c)}")):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex("\\frac{f(x)}{g(x)}=\\frac{f(x)-f(a)}{g(x)-g(a)}=\\frac{f'(c)}{g'(c)}")):  44%|████▍     | 8/18 [00:00<00:00, 70.34it/s]Animation 7: Write(MathTex("\\frac{f(x)}{g(x)}=\\frac{f(x)-f(a)}{g(x)-g(a)}=\\frac{f'(c)}{g'(c)}")):  89%|████████▉ | 16/18 [00:00<00:00, 67.16it/s]                                                                                                                                                    [12/04/26 11:57:51] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_2585967350_292559352                         
+                             4.mp4'                                             
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 84.35it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 77.06it/s]                                                                                      [12/04/26 11:57:52] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_2345046323_376615118                         
+                             4.mp4'                                             
+[12/04/26 11:57:55] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_209755477_2292700202                         
+                             .mp4'                                              
+Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 74.89it/s]                                                                                  [12/04/26 11:57:56] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_1645500791_397623830                         
+                             4.mp4'                                             
+                    INFO     Writing x\to a\             tex_file_writing.py:111
+                             \Rightarrow\ c\to a to                             
+                             media/Tex/a665bef0b8de3e1e.                        
+                             tex                                                
+Animation 11: Write(MathTex('x\\to a\\ \\Rightarrow\\ c\\to a')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('x\\to a\\ \\Rightarrow\\ c\\to a')):  50%|█████     | 9/18 [00:00<00:00, 85.56it/s]Animation 11: Write(MathTex('x\\to a\\ \\Rightarrow\\ c\\to a')): 100%|██████████| 18/18 [00:00<00:00, 82.39it/s]                                                                                                                                     INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_2296055589_352291020                         
+                             3.mp4'                                             
+[12/04/26 11:57:59] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_1579087977_383301839                         
+                             9.mp4'                                             
+Animation 13: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.67it/s]                                                                                                        INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_1858351854_505600217                         
+                             .mp4'                                              
+[12/04/26 11:58:00] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_2896338587_406843266                         
+                             2.mp4'                                             
+Animation 15: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 15: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 73.33it/s]Animation 15: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 69.61it/s]Animation 15: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 66.26it/s]                                                                                                 [12/04/26 11:58:01] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_981387297_4254088893                         
+                             .mp4'                                              
+[12/04/26 11:58:04] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_1883974608_274024686                         
+                             7.mp4'                                             
+Animation 17: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 17: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 39.83it/s]Animation 17: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 39.81it/s]Animation 17: FadeOut(Mobject), etc.:  87%|████████▋ | 13/15 [00:00<00:00, 40.04it/s]                                                                                     [12/04/26 11:58:05] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_2653660313_535491262                         
+                             .mp4'                                              
+                    INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch2RU/1710                         
+                             96253_3781235197_278988803                         
+                             5.mp4'                                             
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/Mader3Ch2R                         
+                             U.mp4'                                             
+                                                                                
+                    INFO     Rendered Mader3Ch2RU                   scene.py:255
+                             Played 19 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Примеры')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Примеры')):  33%|███▎      | 8/24 [00:00<00:00, 78.48it/s]Animation 0: Write(Text('Примеры')):  71%|███████   | 17/24 [00:00<00:00, 82.16it/s]                                                                                    [12/04/26 11:58:07] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1739                         
+                             308149_2503508297_25822313                         
+                             22.mp4'                                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_3426416041_979925247                         
+                             .mp4'                                              
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_1545338636_780456333                         
+                             .mp4'                                              
+                    INFO     Writing                     tex_file_writing.py:111
+                             \lim_{x\to0}\frac{e^x-1-x}{                        
+                             x^2} to                                            
+                             media/Tex/52a116a6e2f23437.                        
+                             tex                                                
+Animation 3: Write(MathTex('\\lim_{x\\to0}\\frac{e^x-1-x}{x^2}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('\\lim_{x\\to0}\\frac{e^x-1-x}{x^2}')):  50%|█████     | 9/18 [00:00<00:00, 81.93it/s]Animation 3: Write(MathTex('\\lim_{x\\to0}\\frac{e^x-1-x}{x^2}')): 100%|██████████| 18/18 [00:00<00:00, 79.67it/s]                                                                                                                  [12/04/26 11:58:08] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_2658009921_312453804                         
+                             .mp4'                                              
+[12/04/26 11:58:09] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_2498914482_339442047                         
+                             4.mp4'                                             
+                    INFO     Writing                     tex_file_writing.py:111
+                             =\lim\frac{e^x-1}{2x}=\lim\                        
+                             frac{e^x}2=\frac12 to                              
+                             media/Tex/29a0919e5dce3ec9.                        
+                             tex                                                
+Animation 5: Write(MathTex('=\\lim\\frac{e^x-1}{2x}=\\lim\\frac{e^x}2=\\frac12')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('=\\lim\\frac{e^x-1}{2x}=\\lim\\frac{e^x}2=\\frac12')):  44%|████▍     | 8/18 [00:00<00:00, 78.78it/s]Animation 5: Write(MathTex('=\\lim\\frac{e^x-1}{2x}=\\lim\\frac{e^x}2=\\frac12')):  89%|████████▉ | 16/18 [00:00<00:00, 75.57it/s]                                                                                                                                  [12/04/26 11:58:10] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_1273355790_209799137                         
+                             4.mp4'                                             
+[12/04/26 11:58:12] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_59967391_3253419518.                         
+                             mp4'                                               
+Animation 7: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeOut(Mobject), etc.:  47%|████▋     | 7/15 [00:00<00:00, 67.22it/s]Animation 7: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 67.26it/s]                                                                                                        INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_2968723097_261912393                         
+                             4.mp4'                                             
+                    INFO     Writing x\ln x=\frac{\ln    tex_file_writing.py:111
+                             x}{1/x}\ \                                         
+                             \left[\frac\infty\infty\rig                        
+                             ht] to                                             
+                             media/Tex/c7dd6bd631875971.                        
+                             tex                                                
+Animation 8: Write(MathTex('x\\ln x=\\frac{\\ln x}{1/x}\\ \\ \\left[\\frac\\infty\\infty\\right]')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 8: Write(MathTex('x\\ln x=\\frac{\\ln x}{1/x}\\ \\ \\left[\\frac\\infty\\infty\\right]')):  50%|█████     | 9/18 [00:00<00:00, 80.82it/s]Animation 8: Write(MathTex('x\\ln x=\\frac{\\ln x}{1/x}\\ \\ \\left[\\frac\\infty\\infty\\right]')): 100%|██████████| 18/18 [00:00<00:00, 77.98it/s]                                                                                                                                                    [12/04/26 11:58:13] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_529306616_4188668666                         
+                             .mp4'                                              
+Animation 9: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 9: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.60it/s]Animation 9: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 80.70it/s]                                                                                      [12/04/26 11:58:14] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_551141061_1233611461                         
+                             .mp4'                                              
+[12/04/26 11:58:16] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_1039328039_719041740                         
+                             .mp4'                                              
+Animation 11: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 76.28it/s]                                                                                                      INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_3054541870_384426075                         
+                             6.mp4'                                             
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac{1/x}{-1/x^2}=-x\to0                          
+                             to                                                 
+                             media/Tex/55986064448b0057.                        
+                             tex                                                
+Animation 12: Write(MathTex('\\frac{1/x}{-1/x^2}=-x\\to0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('\\frac{1/x}{-1/x^2}=-x\\to0')):  50%|█████     | 9/18 [00:00<00:00, 83.76it/s]Animation 12: Write(MathTex('\\frac{1/x}{-1/x^2}=-x\\to0')): 100%|██████████| 18/18 [00:00<00:00, 81.14it/s]                                                                                                            [12/04/26 11:58:17] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_2880487691_223048066                         
+                             4.mp4'                                             
+[12/04/26 11:58:18] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_86128494_2543019010.                         
+                             mp4'                                               
+                    INFO     Writing x^x=e^{x\ln x}\to   tex_file_writing.py:111
+                             e^0=1 to                                           
+                             media/Tex/dbc2583c34aef7e2.                        
+                             tex                                                
+Animation 14: Write(MathTex('x^x=e^{x\\ln x}\\to e^0=1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: Write(MathTex('x^x=e^{x\\ln x}\\to e^0=1')):  50%|█████     | 9/18 [00:00<00:00, 80.08it/s]Animation 14: Write(MathTex('x^x=e^{x\\ln x}\\to e^0=1')): 100%|██████████| 18/18 [00:00<00:00, 78.10it/s]                                                                                                          [12/04/26 11:58:19] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_3621052195_323455161                         
+                             8.mp4'                                             
+[12/04/26 11:58:21] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_2194472466_294147674                         
+                             7.mp4'                                             
+Animation 16: FadeOut(MathTex('x\\ln x=\\frac{\\ln x}{1/x}\\ \\ \\left[\\frac\\infty\\infty\\right]')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(MathTex('x\\ln x=\\frac{\\ln x}{1/x}\\ \\ \\left[\\frac\\infty\\infty\\right]')), etc.:  47%|████▋     | 7/15 [00:00<00:00, 63.67it/s]Animation 16: FadeOut(MathTex('x\\ln x=\\frac{\\ln x}{1/x}\\ \\ \\left[\\frac\\infty\\infty\\right]')), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 62.88it/s]                                                                                                                                                             [12/04/26 11:58:22] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_1144203836_863745342                         
+                             .mp4'                                              
+                    INFO     Writing \frac{\ln x}{x^a}:\ tex_file_writing.py:111
+                             \                                                  
+                             \frac{1/x}{a\,x^{a-1}}=\fra                        
+                             c1{a\,x^a}\to0 to                                  
+                             media/Tex/ecaedbedc85c1141.                        
+                             tex                                                
+Animation 17: Write(MathTex('\\frac{\\ln x}{x^a}:\\ \\ \\frac{1/x}{a\\,x^{a-1}}=\\frac1{a\\,x^a}\\to0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 17: Write(MathTex('\\frac{\\ln x}{x^a}:\\ \\ \\frac{1/x}{a\\,x^{a-1}}=\\frac1{a\\,x^a}\\to0')):  44%|████▍     | 8/18 [00:00<00:00, 77.89it/s]Animation 17: Write(MathTex('\\frac{\\ln x}{x^a}:\\ \\ \\frac{1/x}{a\\,x^{a-1}}=\\frac1{a\\,x^a}\\to0')):  89%|████████▉ | 16/18 [00:00<00:00, 73.96it/s]                                                                                                                                                                             INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_724983141_3156079303                         
+                             .mp4'                                              
+[12/04/26 11:58:25] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_2022610226_173555521                         
+                             .mp4'                                              
+                    INFO     Writing \ln x\ll x^a\ll e^x tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/c06bd670694e45e2.                        
+                             tex                                                
+Animation 19: Write(MathTex('\\ln x\\ll x^a\\ll e^x')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 19: Write(MathTex('\\ln x\\ll x^a\\ll e^x')):  50%|█████     | 9/18 [00:00<00:00, 85.26it/s]Animation 19: Write(MathTex('\\ln x\\ll x^a\\ll e^x')): 100%|██████████| 18/18 [00:00<00:00, 79.38it/s]                                                                                                       [12/04/26 11:58:26] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_2453212669_184733164                         
+                             8.mp4'                                             
+[12/04/26 11:58:27] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_485689466_207739741.                         
+                             mp4'                                               
+Animation 21: FadeOut(MathTex('\\frac{\\ln x}{x^a}:\\ \\ \\frac{1/x}{a\\,x^{a-1}}=\\frac1{a\\,x^a}\\to0')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(MathTex('\\frac{\\ln x}{x^a}:\\ \\ \\frac{1/x}{a\\,x^{a-1}}=\\frac1{a\\,x^a}\\to0')), etc.:  47%|████▋     | 7/15 [00:00<00:00, 68.08it/s]Animation 21: FadeOut(MathTex('\\frac{\\ln x}{x^a}:\\ \\ \\frac{1/x}{a\\,x^{a-1}}=\\frac1{a\\,x^a}\\to0')), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 68.10it/s]                                                                                                                                                                 [12/04/26 11:58:28] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_1109058530_213545877                         
+                             5.mp4'                                             
+                    INFO     Writing                     tex_file_writing.py:111
+                             \lim_{x\to1}\frac{\ln                              
+                             x}{x-1}=\ ? to                                     
+                             media/Tex/db019f43088f6691.                        
+                             tex                                                
+Animation 22: Write(MathTex('\\lim_{x\\to1}\\frac{\\ln x}{x-1}=\\ ?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 22: Write(MathTex('\\lim_{x\\to1}\\frac{\\ln x}{x-1}=\\ ?')):  50%|█████     | 9/18 [00:00<00:00, 81.95it/s]Animation 22: Write(MathTex('\\lim_{x\\to1}\\frac{\\ln x}{x-1}=\\ ?')): 100%|██████████| 18/18 [00:00<00:00, 78.34it/s]                                                                                                                                           INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_901425526_3156079303                         
+                             .mp4'                                              
+Animation 23: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 23: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.60it/s]                                                                                    [12/04/26 11:58:29] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_554549594_306356791.                         
+                             mp4'                                               
+[12/04/26 11:58:30] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_2023582728_833363233                         
+                             .mp4'                                              
+Animation 25: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 25: FadeIn(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 72.94it/s]                                                                                                                INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_3814355016_222537578                         
+                             2.mp4'                                             
+[12/04/26 11:58:31] INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_3877907558_269816748                         
+                             1.mp4'                                             
+Animation 27: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 27: FadeOut(VGroup of 2 submobjects):  89%|████████▉ | 8/9 [00:00<00:00, 73.22it/s]                                                                                                                 INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_2552217848_176033995                         
+                             3.mp4'                                             
+[12/04/26 11:58:32] INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_2969708645_184547666                         
+                             6.mp4'                                             
+                    INFO     Writing =\lim\frac{1/x}1=1  tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/0a8cb0d6a548ab47.                        
+                             tex                                                
+Animation 29: Write(MathTex('=\\lim\\frac{1/x}1=1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 29: Write(MathTex('=\\lim\\frac{1/x}1=1')):  50%|█████     | 9/18 [00:00<00:00, 82.52it/s]Animation 29: Write(MathTex('=\\lim\\frac{1/x}1=1')): 100%|██████████| 18/18 [00:00<00:00, 77.01it/s]                                                                                                                         INFO     Animation 29 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_3057615455_250128459                         
+                             4.mp4'                                             
+Animation 30: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 30: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.87it/s]                                                                                    [12/04/26 11:58:33] INFO     Animation 30 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_2688822780_266504534                         
+                             2.mp4'                                             
+[12/04/26 11:58:34] INFO     Animation 31 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_3861902703_632781938                         
+                             .mp4'                                              
+Animation 32: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 32: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 76.79it/s]Animation 32: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 72.63it/s]Animation 32: Create(SurroundingRectangle), etc.:  89%|████████▉ | 24/27 [00:00<00:00, 68.82it/s]                                                                                                                     INFO     Animation 32 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_1319759725_180459102                         
+                             0.mp4'                                             
+[12/04/26 11:58:38] INFO     Animation 33 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_647475617_1676180947                         
+                             .mp4'                                              
+Animation 34: FadeOut(MathTex('\\lim_{x\\to1}\\frac{\\ln x}{x-1}=\\ ?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 34: FadeOut(MathTex('\\lim_{x\\to1}\\frac{\\ln x}{x-1}=\\ ?')), etc.:  40%|████      | 6/15 [00:00<00:00, 56.17it/s]Animation 34: FadeOut(MathTex('\\lim_{x\\to1}\\frac{\\ln x}{x-1}=\\ ?')), etc.:  80%|████████  | 12/15 [00:00<00:00, 56.41it/s]                                                                                                                                                   INFO     Animation 34 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_547311074_3405093220                         
+                             .mp4'                                              
+[12/04/26 11:58:39] INFO     Animation 35 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch3RU/1710                         
+                             96253_4109193909_374103264                         
+                             8.mp4'                                             
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/Mader3Ch3R                         
+                             U.mp4'                                             
+                                                                                
+                    INFO     Rendered Mader3Ch3RU                   scene.py:255
+                             Played 36 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Когда правило молчит')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Когда правило молчит')):  33%|███▎      | 8/24 [00:00<00:00, 71.38it/s]Animation 0: Write(Text('Когда правило молчит')):  67%|██████▋   | 16/24 [00:00<00:00, 71.26it/s]Animation 0: Write(Text('Когда правило молчит')): 100%|██████████| 24/24 [00:00<00:00, 68.42it/s]                                                                                                 [12/04/26 11:58:40] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1739                         
+                             308149_3925322737_25822313                         
+                             22.mp4'                                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_3426416041_225468334                         
+                             2.mp4'                                             
+[12/04/26 11:58:41] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_1545338636_104710896                         
+                             9.mp4'                                             
+                    INFO     Writing \nexists\lim(1+\cos tex_file_writing.py:111
+                             x)\ \Rightarrow\                                   
+                             \nexists\lim\frac{x+\sin                           
+                             x}x to                                             
+                             media/Tex/3d90ce322761e9e9.                        
+                             tex                                                
+Animation 3: Write(MathTex('\\nexists\\lim(1+\\cos x)\\ \\Rightarrow\\ \\nexists\\lim\\frac{x+\\sin x}x')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('\\nexists\\lim(1+\\cos x)\\ \\Rightarrow\\ \\nexists\\lim\\frac{x+\\sin x}x')):  44%|████▍     | 8/18 [00:00<00:00, 76.69it/s]Animation 3: Write(MathTex('\\nexists\\lim(1+\\cos x)\\ \\Rightarrow\\ \\nexists\\lim\\frac{x+\\sin x}x')):  89%|████████▉ | 16/18 [00:00<00:00, 73.19it/s]                                                                                                                                                           [12/04/26 11:58:42] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_184380213_2970359240                         
+                             .mp4'                                              
+Animation 4: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 4: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 83.22it/s]Animation 4: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 76.83it/s]                                                                                                          INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_2861238217_102730101                         
+                             0.mp4'                                             
+[12/04/26 11:58:44] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_785853944_4178490161                         
+                             .mp4'                                              
+Animation 6: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 6: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 73.19it/s]                                                                                                     INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_3102708053_600817872                         
+                             .mp4'                                              
+Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 87.99it/s]Animation 7: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 80.65it/s]                                                                                      [12/04/26 11:58:45] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_1965498151_240029855                         
+                             2.mp4'                                             
+Animation 8: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 8: Create(Cross of 2 submobjects), etc.:  47%|████▋     | 7/15 [00:00<00:00, 60.84it/s]Animation 8: Create(Cross of 2 submobjects), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 62.19it/s]                                                                                                  [12/04/26 11:58:46] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_1770806738_256776013                         
+                             1.mp4'                                             
+[12/04/26 11:58:47] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_584079802_171252709.                         
+                             mp4'                                               
+Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 76.91it/s]                                                                                  [12/04/26 11:58:48] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_678843077_3338445624                         
+                             .mp4'                                              
+                    INFO     Writing \frac{x+\sin        tex_file_writing.py:111
+                             x}x=1+\frac{\sin x}x\to1 to                        
+                             media/Tex/bd738ccb550ae87d.                        
+                             tex                                                
+Animation 11: Write(MathTex('\\frac{x+\\sin x}x=1+\\frac{\\sin x}x\\to1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('\\frac{x+\\sin x}x=1+\\frac{\\sin x}x\\to1')):  44%|████▍     | 8/18 [00:00<00:00, 78.26it/s]Animation 11: Write(MathTex('\\frac{x+\\sin x}x=1+\\frac{\\sin x}x\\to1')):  89%|████████▉ | 16/18 [00:00<00:00, 76.07it/s]                                                                                                                           [12/04/26 11:58:49] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_2146325305_877946363                         
+                             .mp4'                                              
+[12/04/26 11:58:50] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_2355080802_381246438                         
+                             5.mp4'                                             
+Animation 13: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 13: FadeOut(Mobject), etc.:  47%|████▋     | 7/15 [00:00<00:00, 60.33it/s]Animation 13: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 60.55it/s]                                                                                     [12/04/26 11:58:51] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_1702215561_149016764                         
+                             8.mp4'                                             
+                    INFO     Writing                     tex_file_writing.py:111
+                             \lim_{x\to0^+}\frac{x+1}{x}                        
+                             \quad\left[\frac10\right]                          
+                             to                                                 
+                             media/Tex/d98dbed50a82baa1.                        
+                             tex                                                
+Animation 14: Write(MathTex('\\lim_{x\\to0^+}\\frac{x+1}{x}\\quad\\left[\\frac10\\right]')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: Write(MathTex('\\lim_{x\\to0^+}\\frac{x+1}{x}\\quad\\left[\\frac10\\right]')):  50%|█████     | 9/18 [00:00<00:00, 80.44it/s]Animation 14: Write(MathTex('\\lim_{x\\to0^+}\\frac{x+1}{x}\\quad\\left[\\frac10\\right]')): 100%|██████████| 18/18 [00:00<00:00, 78.10it/s]                                                                                                                                            [12/04/26 11:58:52] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_541407486_3544393064                         
+                             .mp4'                                              
+[12/04/26 11:58:54] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_978363931_655075840.                         
+                             mp4'                                               
+                    INFO     Writing \frac{1}{1}=1\ \ ?? tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/0a0b9e560d9263b6.                        
+                             tex                                                
+Animation 16: Write(MathTex('\\frac{1}{1}=1\\ \\ ??')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 16: Write(MathTex('\\frac{1}{1}=1\\ \\ ??')):  50%|█████     | 9/18 [00:00<00:00, 85.51it/s]Animation 16: Write(MathTex('\\frac{1}{1}=1\\ \\ ??')): 100%|██████████| 18/18 [00:00<00:00, 84.18it/s]                                                                                                                           INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_3027008330_31380235.                         
+                             mp4'                                               
+Animation 17: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 17: Create(Cross of 2 submobjects), etc.:  60%|██████    | 9/15 [00:00<00:00, 87.14it/s]                                                                                                  [12/04/26 11:58:55] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_2990967048_189972526                         
+                             5.mp4'                                             
+                    INFO     Writing =+\infty to         tex_file_writing.py:111
+                             media/Tex/2ed16b2eda5d3116.                        
+                             tex                                                
+Animation 18: Write(MathTex('=+\\infty')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 18: Write(MathTex('=+\\infty')):  50%|█████     | 9/18 [00:00<00:00, 86.93it/s]Animation 18: Write(MathTex('=+\\infty')): 100%|██████████| 18/18 [00:00<00:00, 85.08it/s]                                                                                          [12/04/26 11:58:56] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_3633445105_347908143                         
+                             1.mp4'                                             
+[12/04/26 11:58:57] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_1423191989_257032025                         
+                             0.mp4'                                             
+Animation 20: FadeOut(MathTex('\\lim_{x\\to0^+}\\frac{x+1}{x}\\quad\\left[\\frac10\\right]')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 20: FadeOut(MathTex('\\lim_{x\\to0^+}\\frac{x+1}{x}\\quad\\left[\\frac10\\right]')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 70.43it/s]                                                                                                                                                                       INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_1567623605_164154340                         
+                             7.mp4'                                             
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac{x}{\sqrt{x^2+1}}\                            
+                             \to\                                               
+                             \frac{\sqrt{x^2+1}}{x}\                            
+                             \to\                                               
+                             \frac{x}{\sqrt{x^2+1}}\                            
+                             \dots to                                           
+                             media/Tex/fc11fba02474051f.                        
+                             tex                                                
+Animation 21: Write(MathTex('\\frac{x}{\\sqrt{x^2+1}}\\ \\to\\ \\frac{\\sqrt{x^2+1}}{x}\\ \\to\\ \\frac{x}{\\sqrt{x^2+1}}\\ \\dots')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 21: Write(MathTex('\\frac{x}{\\sqrt{x^2+1}}\\ \\to\\ \\frac{\\sqrt{x^2+1}}{x}\\ \\to\\ \\frac{x}{\\sqrt{x^2+1}}\\ \\dots')):  44%|████▍     | 8/18 [00:00<00:00, 74.40it/s]Animation 21: Write(MathTex('\\frac{x}{\\sqrt{x^2+1}}\\ \\to\\ \\frac{\\sqrt{x^2+1}}{x}\\ \\to\\ \\frac{x}{\\sqrt{x^2+1}}\\ \\dots')):  89%|████████▉ | 16/18 [00:00<00:00, 71.26it/s]                                                                                                                                                                                      [12/04/26 11:58:58] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_3782287422_354439306                         
+                             4.mp4'                                             
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac{x}{\sqrt{x^2+1}}=\fra                        
+                             c1{\sqrt{1+1/x^2}}\to1 to                          
+                             media/Tex/d3511a0a57f9a25c.                        
+                             tex                                                
+Animation 22: Write(MathTex('\\frac{x}{\\sqrt{x^2+1}}=\\frac1{\\sqrt{1+1/x^2}}\\to1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 22: Write(MathTex('\\frac{x}{\\sqrt{x^2+1}}=\\frac1{\\sqrt{1+1/x^2}}\\to1')):  44%|████▍     | 8/18 [00:00<00:00, 77.15it/s]Animation 22: Write(MathTex('\\frac{x}{\\sqrt{x^2+1}}=\\frac1{\\sqrt{1+1/x^2}}\\to1')):  89%|████████▉ | 16/18 [00:00<00:00, 75.51it/s]                                                                                                                                       [12/04/26 11:58:59] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_1287339575_563785241                         
+                             .mp4'                                              
+[12/04/26 11:59:02] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_1114934377_135695314                         
+                             3.mp4'                                             
+Animation 24: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 24: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 85.15it/s]                                                                                                       INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_2033694852_267223323                         
+                             3.mp4'                                             
+[12/04/26 11:59:03] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_3158022198_318920652                         
+                             1.mp4'                                             
+Animation 26: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 26: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 71.28it/s]Animation 26: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 66.60it/s]Animation 26: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 64.25it/s]                                                                                                 [12/04/26 11:59:04] INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_3103169049_287147848                         
+                             5.mp4'                                             
+[12/04/26 11:59:07] INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_2322761088_619425175                         
+                             .mp4'                                              
+Animation 28: FadeOut(MathTex('\\frac{x}{\\sqrt{x^2+1}}\\ \\to\\ \\frac{\\sqrt{x^2+1}}{x}\\ \\to\\ \\frac{x}{\\sqrt{x^2+1}}\\ \\dots')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 28: FadeOut(MathTex('\\frac{x}{\\sqrt{x^2+1}}\\ \\to\\ \\frac{\\sqrt{x^2+1}}{x}\\ \\to\\ \\frac{x}{\\sqrt{x^2+1}}\\ \\dots')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 46.91it/s]Animation 28: FadeOut(MathTex('\\frac{x}{\\sqrt{x^2+1}}\\ \\to\\ \\frac{\\sqrt{x^2+1}}{x}\\ \\to\\ \\frac{x}{\\sqrt{x^2+1}}\\ \\dots')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 47.53it/s]Animation 28: FadeOut(MathTex('\\frac{x}{\\sqrt{x^2+1}}\\ \\to\\ \\frac{\\sqrt{x^2+1}}{x}\\ \\to\\ \\frac{x}{\\sqrt{x^2+1}}\\ \\dots')), etc.: 100%|██████████| 15/15 [00:00<00:00, 46.62it/s]                                                                                                                                                                                              [12/04/26 11:59:08] INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_4084929027_349398242                         
+                             3.mp4'                                             
+                    INFO     Animation 29 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch4RU/1710                         
+                             96253_3395280328_397270302                         
+                             .mp4'                                              
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/Mader3Ch4R                         
+                             U.mp4'                                             
+                                                                                
+                    INFO     Rendered Mader3Ch4RU                   scene.py:255
+                             Played 30 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Мини-итог: Лопиталь')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: Лопиталь')):  33%|███▎      | 8/24 [00:00<00:00, 73.03it/s]Animation 0: Write(Text('Мини-итог: Лопиталь')):  67%|██████▋   | 16/24 [00:00<00:00, 73.00it/s]Animation 0: Write(Text('Мини-итог: Лопиталь')): 100%|██████████| 24/24 [00:00<00:00, 71.62it/s]                                                                                                [12/04/26 11:59:09] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1739                         
+                             308149_1158971241_25822313                         
+                             22.mp4'                                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/04/26 11:59:10] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_3426416041_838773419                         
+                             .mp4'                                              
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_1545338636_496409679                         
+                             .mp4'                                              
+Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  67%|██████▋   | 10/15 [00:00<00:00, 94.77it/s]                                                                                                  INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_2505968722_171920260                         
+                             6.mp4'                                             
+                    INFO     Writing \frac00,\           tex_file_writing.py:111
+                             \frac\infty\infty:\                                
+                             \lim\frac                                          
+                             fg=\lim\frac{f'}{g'} to                            
+                             media/Tex/a4add188eabe33b1.                        
+                             tex                                                
+[12/04/26 11:59:11] INFO     Writing 0\cdot\infty,\      tex_file_writing.py:111
+                             \infty-\infty,\ 1^\infty,\                         
+                             0^0 to                                             
+                             media/Tex/a201ea2c78105a36.                        
+                             tex                                                
+Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  50%|█████     | 9/18 [00:00<00:00, 82.69it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.: 100%|██████████| 18/18 [00:00<00:00, 80.96it/s]                                                                                                                 INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_2023565926_418409974                         
+                             3.mp4'                                             
+Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 74.69it/s]                                                                                            [12/04/26 11:59:12] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_3849475097_181421696                         
+                             1.mp4'                                             
+[12/04/26 11:59:13] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_3481604167_315456771                         
+                             0.mp4'                                             
+Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 70.92it/s]                                                                                            [12/04/26 11:59:14] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_655245638_1158556654                         
+                             .mp4'                                              
+[12/04/26 11:59:15] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_2392234141_890789662                         
+                             .mp4'                                              
+Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 66.76it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 66.05it/s]                                                                                             [12/04/26 11:59:16] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_3128231756_239610868                         
+                             2.mp4'                                             
+[12/04/26 11:59:17] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_647941759_556337793.                         
+                             mp4'                                               
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  60%|██████    | 9/15 [00:00<00:00, 82.31it/s]                                                                                             [12/04/26 11:59:18] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_1777270728_362057122                         
+                             8.mp4'                                             
+                    INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_466149333_1303117678                         
+                             .mp4'                                              
+Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 108.53it/s]                                                                                                      [12/04/26 11:59:19] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_93910481_3772914688.                         
+                             mp4'                                               
+[12/04/26 11:59:20] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_3400444552_720105772                         
+                             .mp4'                                              
+Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.33it/s]                                                                                                        INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_1858351854_574160204                         
+                             .mp4'                                              
+[12/04/26 11:59:22] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_3377030623_173264692                         
+                             .mp4'                                              
+Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 106.90it/s]                                                                                                      [12/04/26 11:59:23] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_93910481_382263479.m                         
+                             p4'                                                
+[12/04/26 11:59:24] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_1794864247_944272800                         
+                             .mp4'                                              
+Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 73.99it/s]                                                                                                    [12/04/26 11:59:25] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_1238251279_213362066                         
+                             7.mp4'                                             
+[12/04/26 11:59:26] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_2614433004_297269864                         
+                             2.mp4'                                             
+Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 37.61it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 37.87it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 38.00it/s]                                                                                               [12/04/26 11:59:28] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_507483513_1647230083                         
+                             .mp4'                                              
+                    INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch5RU/1710                         
+                             96253_497260072_39667520.m                         
+                             p4'                                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/Mader3Ch5R                         
+                             U.mp4'                                             
+                                                                                
+                    INFO     Rendered Mader3Ch5RU                   scene.py:255
+                             Played 23 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  33%|███▎      | 8/24 [00:00<00:00, 75.00it/s]Animation 0: Write(Text('Домашнее задание')):  67%|██████▋   | 16/24 [00:00<00:00, 76.70it/s]Animation 0: Write(Text('Домашнее задание')): 100%|██████████| 24/24 [00:00<00:00, 74.23it/s]                                                                                             [12/04/26 11:59:29] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1739                         
+                             308149_2940482385_25822313                         
+                             22.mp4'                                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/04/26 11:59:30] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_3426416041_183920718                         
+                             8.mp4'                                             
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_1545338636_111766165                         
+                             9.mp4'                                             
+Animation 3: FadeIn(Text('1. Найди lim (x − sin x)/x³ при x → 0.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. Найди lim (x − sin x)/x³ при x → 0.')):  29%|██▉       | 7/24 [00:00<00:00, 69.51it/s]Animation 3: FadeIn(Text('1. Найди lim (x − sin x)/x³ при x → 0.')):  58%|█████▊    | 14/24 [00:00<00:00, 69.37it/s]Animation 3: FadeIn(Text('1. Найди lim (x − sin x)/x³ при x → 0.')):  88%|████████▊ | 21/24 [00:00<00:00, 68.75it/s]                                                                                                                    [12/04/26 11:59:31] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_682868195_3668780765                         
+                             .mp4'                                              
+[12/04/26 11:59:32] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_2517083044_246224407                         
+                             9.mp4'                                             
+Animation 5: FadeIn(Text('2. Найди lim x²/eˣ при x → +∞.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. Найди lim x²/eˣ при x → +∞.')):  33%|███▎      | 8/24 [00:00<00:00, 71.09it/s]Animation 5: FadeIn(Text('2. Найди lim x²/eˣ при x → +∞.')):  67%|██████▋   | 16/24 [00:00<00:00, 70.32it/s]Animation 5: FadeIn(Text('2. Найди lim x²/eˣ при x → +∞.')): 100%|██████████| 24/24 [00:00<00:00, 67.56it/s]                                                                                                            [12/04/26 11:59:33] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_668780007_1051046214                         
+                             .mp4'                                              
+[12/04/26 11:59:34] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_3617635369_314846785                         
+                             6.mp4'                                             
+Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  33%|███▎      | 8/24 [00:00<00:00, 77.65it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  67%|██████▋   | 16/24 [00:00<00:00, 73.29it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')): 100%|██████████| 24/24 [00:00<00:00, 69.33it/s]                                                                                                        [12/04/26 11:59:35] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_1642816795_382773055                         
+                             9.mp4'                                             
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 89.92it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.91it/s]                                                                                                          INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_1130552642_261028960                         
+                             7.mp4'                                             
+Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  83%|████████▎ | 10/12 [00:00<00:00, 91.16it/s]                                                                                   [12/04/26 11:59:36] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_2107394781_148655852                         
+                             2.mp4'                                             
+                    INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_757451802_297760229.                         
+                             mp4'                                               
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  14%|█▍        | 3/21 [00:00<00:00, 29.88it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  33%|███▎      | 7/21 [00:00<00:00, 30.27it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  52%|█████▏    | 11/21 [00:00<00:00, 30.32it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  71%|███████▏  | 15/21 [00:00<00:00, 29.79it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  86%|████████▌ | 18/21 [00:00<00:00, 29.58it/s]Animation 11: FadeIn(VGroup of 2 submobjects): 100%|██████████| 21/21 [00:00<00:00, 29.37it/s]                                                                                              [12/04/26 11:59:38] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_4069631041_333207501                         
+                             5.mp4'                                             
+[12/04/26 11:59:40] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_929465856_3234369664                         
+                             .mp4'                                              
+Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group): 100%|██████████| 9/9 [00:00<00:00, 82.24it/s]                                                                                  [12/04/26 11:59:41] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_2620450562_206152268                         
+                             9.mp4'                                             
+Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  19%|█▉        | 8/42 [00:00<00:00, 70.62it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  38%|███▊      | 16/42 [00:00<00:00, 68.88it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  57%|█████▋    | 24/42 [00:00<00:00, 71.14it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  76%|███████▌  | 32/42 [00:00<00:00, 72.25it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  95%|█████████▌| 40/42 [00:00<00:00, 69.78it/s]                                                                                                              [12/04/26 11:59:43] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_1429538574_957065723                         
+                             .mp4'                                              
+[12/04/26 11:59:44] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_1968357568_643686418                         
+                             .mp4'                                              
+Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 22.85it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 22.97it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 22.99it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 23.00it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 22.96it/s]                                                                                     [12/04/26 11:59:46] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_3805819796_200947970                         
+                             5.mp4'                                             
+                    INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/partial_mo                         
+                             vie_files/Mader3Ch6RU/1710                         
+                             96253_3359066417_112810158                         
+                             5.mp4'                                             
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_der_3_lopita                         
+                             l/media/videos/ma_der_3_lo                         
+                             pital_ru/720p30/Mader3Ch6R                         
+                             U.mp4'                                             
+                                                                                
+                    INFO     Rendered Mader3Ch6RU                   scene.py:255
+                             Played 18 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x558927c54700] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ma_der_3_lopital/final/ma_der_3_lopital_ru_list.txt':
+  Duration: N/A, start: 0.000000, bitrate: 133 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 133 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ma_der_3_lopital/final/ma_der_3_lopital_ru.mp4':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 133 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x558927c54700] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 4 times
+[out#0/mp4 @ 0x558927cda900] video:5930kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.238349%
+size=    6122kB time=00:07:17.80 bitrate= 114.6kbits/s speed=5.3e+03x    
+=== Mader3Ch1RU
+=== Mader3Ch2RU
+=== Mader3Ch3RU
+=== Mader3Ch4RU
+=== Mader3Ch5RU
+=== Mader3Ch6RU
+Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ma_der_3_lopital/final/ma_der_3_lopital_ru.mp4  (7:18)
+0:00 Лопиталь «не сработал»
+0:49 Правило Лопиталя
+2:10 Примеры
+4:13 Когда правило молчит
+5:46 Мини-итог: Лопиталь
+6:44 Домашнее задание

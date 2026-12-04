@@ -1,0 +1,1718 @@
+Manim Community v0.19.0
+
+Animation 0: FadeIn(Text('Матанализ: Неопределённый интеграл · 2/4')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Матанализ: Неопределённый интеграл · 2/4')), etc.:  12%|█▎        | 3/24 [00:00<00:02,  7.59it/s]Animation 0: FadeIn(Text('Матанализ: Неопределённый интеграл · 2/4')), etc.:  50%|█████     | 12/24 [00:00<00:00, 29.01it/s]Animation 0: FadeIn(Text('Матанализ: Неопределённый интеграл · 2/4')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 42.52it/s]                                                                                                                            [12/04/26 12:11:28] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/173930                         
+                             8149_265719234_223132457.m                         
+                             p4'                                                
+[12/04/26 12:11:29] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_1625046072_1198041740.                         
+                             mp4'                                               
+Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  60%|██████    | 9/15 [00:00<00:00, 84.82it/s]                                                                                                                 INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_2635924223_1101682277.                         
+                             mp4'                                               
+Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 2/4 · Рациональные дроби')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 2/4 · Рациональные дроби')), etc.:  17%|█▋        | 4/24 [00:00<00:00, 39.08it/s]Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 2/4 · Рациональные дроби')), etc.:  33%|███▎      | 8/24 [00:00<00:00, 38.04it/s]Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 2/4 · Рациональные дроби')), etc.:  50%|█████     | 12/24 [00:00<00:00, 37.29it/s]Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 2/4 · Рациональные дроби')), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 36.50it/s]Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 2/4 · Рациональные дроби')), etc.:  83%|████████▎ | 20/24 [00:00<00:00, 35.65it/s]Animation 3: FadeIn(Text('Матанализ: Неопределённый интеграл · 2/4 · Рациональные дроби')), etc.: 100%|██████████| 24/24 [00:00<00:00, 35.06it/s]                                                                                                                                                 [12/04/26 12:11:31] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_4195526158_1666280314.                         
+                             mp4'                                               
+Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 78.89it/s]                                                                                                                               INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_3426416041_3819643849.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int\frac{3x+5}{(x+1)(x+2)}                        
+                             \,dx to                                            
+                             media/Tex/b186bc7ab184541d.                        
+                             tex                                                
+Animation 5: Write(MathTex('\\int\\frac{3x+5}{(x+1)(x+2)}\\,dx')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\int\\frac{3x+5}{(x+1)(x+2)}\\,dx')):  44%|████▍     | 8/18 [00:00<00:00, 70.02it/s]Animation 5: Write(MathTex('\\int\\frac{3x+5}{(x+1)(x+2)}\\,dx')):  89%|████████▉ | 16/18 [00:00<00:00, 66.33it/s]                                                                                                                  [12/04/26 12:11:32] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_2513219300_580825441.m                         
+                             p4'                                                
+[12/04/26 12:11:34] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_3642582937_1860765084.                         
+                             mp4'                                               
+                    INFO     Writing \ln|(x+1)(x+2)| to  tex_file_writing.py:111
+                             media/Tex/aa3a958324511ac8.                        
+                             tex                                                
+Animation 7: Write(MathTex('\\ln|(x+1)(x+2)|')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('\\ln|(x+1)(x+2)|')):  44%|████▍     | 8/18 [00:00<00:00, 71.88it/s]Animation 7: Write(MathTex('\\ln|(x+1)(x+2)|')):  89%|████████▉ | 16/18 [00:00<00:00, 69.63it/s]                                                                                                [12/04/26 12:11:35] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_2571214614_1363857157.                         
+                             mp4'                                               
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 76.18it/s]Animation 8: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 70.09it/s]Animation 8: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 66.49it/s]                                                                                                          INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_1192038087_3852063434.                         
+                             mp4'                                               
+[12/04/26 12:11:36] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_3032125878_1458283386.                         
+                             mp4'                                               
+Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 66.96it/s]                                                                                  [12/04/26 12:11:37] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_729952522_120041863.mp                         
+                             4'                                                 
+Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 74.04it/s]Animation 11: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 66.73it/s]Animation 11: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 62.43it/s]                                                                                       [12/04/26 12:11:38] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_1940397734_2683968356.                         
+                             mp4'                                               
+Animation 12: Create(Cross of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  40%|████      | 6/15 [00:00<00:00, 54.69it/s]Animation 12: Create(Cross of 2 submobjects), etc.:  80%|████████  | 12/15 [00:00<00:00, 54.34it/s]                                                                                                   [12/04/26 12:11:39] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_3653015846_3186262359.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             2\ln|x+1|+\ln|x+2|+C to                            
+                             media/Tex/7903af9669fa896d.                        
+                             tex                                                
+Animation 13: Write(MathTex('2\\ln|x+1|+\\ln|x+2|+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('2\\ln|x+1|+\\ln|x+2|+C')):  39%|███▉      | 7/18 [00:00<00:00, 66.01it/s]Animation 13: Write(MathTex('2\\ln|x+1|+\\ln|x+2|+C')):  78%|███████▊  | 14/18 [00:00<00:00, 64.18it/s]                                                                                                       [12/04/26 12:11:40] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_2600162559_1734226141.                         
+                             mp4'                                               
+[12/04/26 12:11:43] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_1091706311_232307086.m                         
+                             p4'                                                
+Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 61.64it/s]                                                                                  [12/04/26 12:11:44] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_3198606968_2774278576.                         
+                             mp4'                                               
+Animation 16: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 16: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 62.26it/s]Animation 16: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 57.82it/s]Animation 16: Create(SurroundingRectangle), etc.:  74%|███████▍  | 20/27 [00:00<00:00, 54.96it/s]Animation 16: Create(SurroundingRectangle), etc.:  96%|█████████▋| 26/27 [00:00<00:00, 52.61it/s]                                                                                                 [12/04/26 12:11:45] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_455140003_4275706069.m                         
+                             p4'                                                
+[12/04/26 12:11:48] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_887690943_3438504073.m                         
+                             p4'                                                
+Animation 18: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 25.17it/s]Animation 18: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 25.60it/s]Animation 18: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 25.66it/s]Animation 18: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 25.62it/s]Animation 18: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 25.75it/s]                                                                                     [12/04/26 12:11:49] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_1286369104_1981076333.                         
+                             mp4'                                               
+[12/04/26 12:11:50] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch1RU/171096                         
+                             253_3781235197_751604645.m                         
+                             p4'                                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/Maindef2Ch1RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Maindef2Ch1RU                 scene.py:255
+                             Played 20 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Целая часть')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Целая часть')):  29%|██▉       | 7/24 [00:00<00:00, 64.38it/s]Animation 0: Write(Text('Целая часть')):  58%|█████▊    | 14/24 [00:00<00:00, 63.86it/s]Animation 0: Write(Text('Целая часть')):  88%|████████▊ | 21/24 [00:00<00:00, 63.11it/s]                                                                                        [12/04/26 12:11:52] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/173930                         
+                             8149_3603178709_638095923.                         
+                             mp4'                                               
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 77.22it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_3426416041_4145659158.                         
+                             mp4'                                               
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_3748717750_819824316.m                         
+                             p4'                                                
+                    INFO     Writing \deg P<\deg Q to    tex_file_writing.py:111
+                             media/Tex/b6d3b38b465854b2.                        
+                             tex                                                
+Animation 3: Write(MathTex('\\deg P<\\deg Q')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('\\deg P<\\deg Q')):  44%|████▍     | 8/18 [00:00<00:00, 74.48it/s]Animation 3: Write(MathTex('\\deg P<\\deg Q')):  89%|████████▉ | 16/18 [00:00<00:00, 71.01it/s]                                                                                               [12/04/26 12:11:53] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_675913328_4163864184.m                         
+                             p4'                                                
+[12/04/26 12:11:55] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_979916525_2644267249.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac{x^3+2x}{x^2+1}=x+\fra                        
+                             c{x}{x^2+1} to                                     
+                             media/Tex/d3eb82b1734b198d.                        
+                             tex                                                
+Animation 5: Write(MathTex('\\frac{x^3+2x}{x^2+1}=x+\\frac{x}{x^2+1}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\frac{x^3+2x}{x^2+1}=x+\\frac{x}{x^2+1}')):  39%|███▉      | 7/18 [00:00<00:00, 64.27it/s]Animation 5: Write(MathTex('\\frac{x^3+2x}{x^2+1}=x+\\frac{x}{x^2+1}')):  78%|███████▊  | 14/18 [00:00<00:00, 60.43it/s]                                                                                                                        [12/04/26 12:11:56] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_1275391969_2621716973.                         
+                             mp4'                                               
+Animation 6: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 6: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 76.79it/s]Animation 6: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 71.17it/s]Animation 6: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 66.53it/s]                                                                                      [12/04/26 12:11:57] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_3395408440_4059908181.                         
+                             mp4'                                               
+[12/04/26 12:12:00] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_2079562293_322496293.m                         
+                             p4'                                                
+Animation 8: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 8: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 66.94it/s]                                                                                                     INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_3682742893_4022507195.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int=\frac{x^2}2+\frac12\ln                        
+                             (x^2+1)+C to                                       
+                             media/Tex/361b05ff747f8062.                        
+                             tex                                                
+Animation 9: Write(MathTex('\\int=\\frac{x^2}2+\\frac12\\ln(x^2+1)+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 9: Write(MathTex('\\int=\\frac{x^2}2+\\frac12\\ln(x^2+1)+C')):  39%|███▉      | 7/18 [00:00<00:00, 69.46it/s]Animation 9: Write(MathTex('\\int=\\frac{x^2}2+\\frac12\\ln(x^2+1)+C')):  78%|███████▊  | 14/18 [00:00<00:00, 66.83it/s]                                                                                                                        [12/04/26 12:12:01] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_304850599_480906147.mp                         
+                             4'                                                 
+[12/04/26 12:12:03] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_2480830179_343924378.m                         
+                             p4'                                                
+                    INFO     Writing \frac73=2+\frac13   tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/383cfc16c1ce78a3.                        
+                             tex                                                
+Animation 11: Write(MathTex('\\frac73=2+\\frac13')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 11: Write(MathTex('\\frac73=2+\\frac13')):  44%|████▍     | 8/18 [00:00<00:00, 74.32it/s]Animation 11: Write(MathTex('\\frac73=2+\\frac13')):  89%|████████▉ | 16/18 [00:00<00:00, 72.56it/s]                                                                                                    [12/04/26 12:12:04] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_1467021520_3299645681.                         
+                             mp4'                                               
+[12/04/26 12:12:06] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_393815238_1029497839.m                         
+                             p4'                                                
+Animation 13: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 13: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 63.98it/s]Animation 13: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 60.34it/s]Animation 13: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 57.02it/s]Animation 13: Create(SurroundingRectangle), etc.: 100%|██████████| 27/27 [00:00<00:00, 55.51it/s]                                                                                                 [12/04/26 12:12:07] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_416512991_3941222025.m                         
+                             p4'                                                
+[12/04/26 12:12:09] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_2319660564_2192591296.                         
+                             mp4'                                               
+Animation 15: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 15: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 37.87it/s]Animation 15: FadeOut(Mobject), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 38.40it/s]Animation 15: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 38.41it/s]                                                                                     [12/04/26 12:12:10] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_2166500009_2851925.mp4                         
+                             '                                                  
+[12/04/26 12:12:11] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch2RU/171096                         
+                             253_3781235197_2299145442.                         
+                             mp4'                                               
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/Maindef2Ch2RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Maindef2Ch2RU                 scene.py:255
+                             Played 17 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Простейшие дроби')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Простейшие дроби')):  29%|██▉       | 7/24 [00:00<00:00, 62.94it/s]Animation 0: Write(Text('Простейшие дроби')):  58%|█████▊    | 14/24 [00:00<00:00, 61.91it/s]Animation 0: Write(Text('Простейшие дроби')):  88%|████████▊ | 21/24 [00:00<00:00, 60.59it/s]                                                                                             [12/04/26 12:12:12] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/173930                         
+                             8149_132397266_638095923.m                         
+                             p4'                                                
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 80.60it/s]                                                                                                           [12/04/26 12:12:13] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_3426416041_2151320972.                         
+                             mp4'                                               
+[12/04/26 12:12:14] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_96208947_388311364.mp4                         
+                             '                                                  
+                    INFO     Writing \frac A{x-a},\qquad tex_file_writing.py:111
+                             \frac{A_1}{x-a}+\dots+\frac                        
+                             {A_k}{(x-a)^k} to                                  
+                             media/Tex/559ede1b2cd14e0d.                        
+                             tex                                                
+Animation 3: Write(MathTex('\\frac A{x-a},\\qquad \\frac{A_1}{x-a}+\\dots+\\frac{A_k}{(x-a)^k}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('\\frac A{x-a},\\qquad \\frac{A_1}{x-a}+\\dots+\\frac{A_k}{(x-a)^k}')):  39%|███▉      | 7/18 [00:00<00:00, 67.05it/s]Animation 3: Write(MathTex('\\frac A{x-a},\\qquad \\frac{A_1}{x-a}+\\dots+\\frac{A_k}{(x-a)^k}')):  78%|███████▊  | 14/18 [00:00<00:00, 65.12it/s]                                                                                                                                                  [12/04/26 12:12:15] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_3752658147_2491520492.                         
+                             mp4'                                               
+[12/04/26 12:12:17] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_2508174160_2173193404.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac{Mx+N}{x^2+px+q},\quad                        
+                             p^2-4q<0 to                                        
+                             media/Tex/50e2bb0de5fbdba2.                        
+                             tex                                                
+Animation 5: Write(MathTex('\\frac{Mx+N}{x^2+px+q},\\quad p^2-4q<0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('\\frac{Mx+N}{x^2+px+q},\\quad p^2-4q<0')):  39%|███▉      | 7/18 [00:00<00:00, 63.26it/s]Animation 5: Write(MathTex('\\frac{Mx+N}{x^2+px+q},\\quad p^2-4q<0')):  78%|███████▊  | 14/18 [00:00<00:00, 63.26it/s]                                                                                                                      [12/04/26 12:12:19] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_3425126290_813747556.m                         
+                             p4'                                                
+[12/04/26 12:12:20] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_2532855147_3238969629.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int\frac{A\,dx}{x-a}=A\ln|                        
+                             x-a|+C to                                          
+                             media/Tex/c080a81438403965.                        
+                             tex                                                
+Animation 7: Write(MathTex('\\int\\frac{A\\,dx}{x-a}=A\\ln|x-a|+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 7: Write(MathTex('\\int\\frac{A\\,dx}{x-a}=A\\ln|x-a|+C')):  39%|███▉      | 7/18 [00:00<00:00, 69.71it/s]Animation 7: Write(MathTex('\\int\\frac{A\\,dx}{x-a}=A\\ln|x-a|+C')):  78%|███████▊  | 14/18 [00:00<00:00, 67.90it/s]                                                                                                                     [12/04/26 12:12:21] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_1735646884_1569300553.                         
+                             mp4'                                               
+[12/04/26 12:12:22] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_2906681259_3156317744.                         
+                             mp4'                                               
+Animation 9: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 45.52it/s]Animation 9: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 45.88it/s]Animation 9: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 45.57it/s]                                                                                    [12/04/26 12:12:23] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_3537757880_226510617.m                         
+                             p4'                                                
+                    INFO     Writing 3x+5=A(x+2)+B(x+1)  tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/1f743461e7ebfa2d.                        
+                             tex                                                
+Animation 10: Write(MathTex('3x+5=A(x+2)+B(x+1)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 10: Write(MathTex('3x+5=A(x+2)+B(x+1)')):  44%|████▍     | 8/18 [00:00<00:00, 70.11it/s]Animation 10: Write(MathTex('3x+5=A(x+2)+B(x+1)')):  89%|████████▉ | 16/18 [00:00<00:00, 66.68it/s]                                                                                                   [12/04/26 12:12:24] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_2572573453_1295473605.                         
+                             mp4'                                               
+[12/04/26 12:12:28] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_4275285936_1638604954.                         
+                             mp4'                                               
+Animation 12: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 12: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 75.77it/s]Animation 12: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 69.64it/s]Animation 12: LaggedStart(Group), etc.:  96%|█████████▌| 23/24 [00:00<00:00, 65.60it/s]                                                                                       [12/04/26 12:12:29] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_3841250636_3368771391.                         
+                             mp4'                                               
+                    INFO     Writing x=-1:\ A=2;\qquad   tex_file_writing.py:111
+                             x=-2:\ B=1 to                                      
+                             media/Tex/25620d8267e28923.                        
+                             tex                                                
+Animation 13: Write(MathTex('x=-1:\\ A=2;\\qquad x=-2:\\ B=1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 13: Write(MathTex('x=-1:\\ A=2;\\qquad x=-2:\\ B=1')):  39%|███▉      | 7/18 [00:00<00:00, 67.88it/s]Animation 13: Write(MathTex('x=-1:\\ A=2;\\qquad x=-2:\\ B=1')):  78%|███████▊  | 14/18 [00:00<00:00, 65.88it/s]                                                                                                                [12/04/26 12:12:30] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_3487949346_1538326830.                         
+                             mp4'                                               
+[12/04/26 12:12:32] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_1062523607_4216462359.                         
+                             mp4'                                               
+Animation 15: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 64.96it/s]                                                                                  [12/04/26 12:12:33] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_1558161257_2122418933.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac2{x+1}+\frac1{x+2}=\fr                        
+                             ac{3x+5}{(x+1)(x+2)}\                              
+                             \checkmark to                                      
+                             media/Tex/16a1f22ac605d533.                        
+                             tex                                                
+Animation 16: Write(MathTex('\\frac2{x+1}+\\frac1{x+2}=\\frac{3x+5}{(x+1)(x+2)}\\ \\checkmark')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 16: Write(MathTex('\\frac2{x+1}+\\frac1{x+2}=\\frac{3x+5}{(x+1)(x+2)}\\ \\checkmark')):  39%|███▉      | 7/18 [00:00<00:00, 64.83it/s]Animation 16: Write(MathTex('\\frac2{x+1}+\\frac1{x+2}=\\frac{3x+5}{(x+1)(x+2)}\\ \\checkmark')):  78%|███████▊  | 14/18 [00:00<00:00, 61.99it/s]                                                                                                                                                 [12/04/26 12:12:34] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_4183129888_3529700372.                         
+                             mp4'                                               
+[12/04/26 12:12:36] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_507298940_2672885531.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int=2\ln|x+1|+\ln|x+2|+C                          
+                             to                                                 
+                             media/Tex/d8de7c9e73bc2764.                        
+                             tex                                                
+Animation 18: Write(MathTex('\\int=2\\ln|x+1|+\\ln|x+2|+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 18: Write(MathTex('\\int=2\\ln|x+1|+\\ln|x+2|+C')):  39%|███▉      | 7/18 [00:00<00:00, 63.40it/s]Animation 18: Write(MathTex('\\int=2\\ln|x+1|+\\ln|x+2|+C')):  78%|███████▊  | 14/18 [00:00<00:00, 58.72it/s]                                                                                                             [12/04/26 12:12:38] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_1738171988_2263853835.                         
+                             mp4'                                               
+[12/04/26 12:12:39] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_784477275_1182684107.m                         
+                             p4'                                                
+Animation 20: FadeOut(MathTex('3x+5=A(x+2)+B(x+1)')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 20: FadeOut(MathTex('3x+5=A(x+2)+B(x+1)')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 42.15it/s]Animation 20: FadeOut(MathTex('3x+5=A(x+2)+B(x+1)')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 42.33it/s]Animation 20: FadeOut(MathTex('3x+5=A(x+2)+B(x+1)')), etc.: 100%|██████████| 15/15 [00:00<00:00, 42.02it/s]                                                                                                           [12/04/26 12:12:40] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_3760608235_2585469819.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac1{x^2(x+1)}=\frac                             
+                             Ax+\frac B{x^2}+\frac                              
+                             C{x+1} to                                          
+                             media/Tex/a2ad5cf0b09a571d.                        
+                             tex                                                
+Animation 21: Write(MathTex('\\frac1{x^2(x+1)}=\\frac Ax+\\frac B{x^2}+\\frac C{x+1}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 21: Write(MathTex('\\frac1{x^2(x+1)}=\\frac Ax+\\frac B{x^2}+\\frac C{x+1}')):  39%|███▉      | 7/18 [00:00<00:00, 66.66it/s]Animation 21: Write(MathTex('\\frac1{x^2(x+1)}=\\frac Ax+\\frac B{x^2}+\\frac C{x+1}')):  78%|███████▊  | 14/18 [00:00<00:00, 64.62it/s]                                                                                                                                        [12/04/26 12:12:41] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_601519480_3557409472.m                         
+                             p4'                                                
+                    INFO     Writing B=1,\ \ C=1,\ \     tex_file_writing.py:111
+                             A=-1 to                                            
+                             media/Tex/1c735c4e83c463b1.                        
+                             tex                                                
+Animation 22: Write(MathTex('B=1,\\ \\ C=1,\\ \\ A=-1')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 22: Write(MathTex('B=1,\\ \\ C=1,\\ \\ A=-1')):  44%|████▍     | 8/18 [00:00<00:00, 72.34it/s]Animation 22: Write(MathTex('B=1,\\ \\ C=1,\\ \\ A=-1')):  89%|████████▉ | 16/18 [00:00<00:00, 69.52it/s]                                                                                                         [12/04/26 12:12:42] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_3546987884_3447139640.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int=-\ln|x|-\frac1x+\ln|x+                        
+                             1|+C to                                            
+                             media/Tex/bf8389149bfd0820.                        
+                             tex                                                
+Animation 23: Write(MathTex('\\int=-\\ln|x|-\\frac1x+\\ln|x+1|+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 23: Write(MathTex('\\int=-\\ln|x|-\\frac1x+\\ln|x+1|+C')):  39%|███▉      | 7/18 [00:00<00:00, 68.78it/s]Animation 23: Write(MathTex('\\int=-\\ln|x|-\\frac1x+\\ln|x+1|+C')):  78%|███████▊  | 14/18 [00:00<00:00, 66.70it/s]                                                                                                                    [12/04/26 12:12:43] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_3919358692_2982726329.                         
+                             mp4'                                               
+[12/04/26 12:12:49] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_1217557442_261800412.m                         
+                             p4'                                                
+Animation 25: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 25: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 63.55it/s]Animation 25: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 59.93it/s]Animation 25: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 56.49it/s]Animation 25: Create(SurroundingRectangle), etc.: 100%|██████████| 27/27 [00:00<00:00, 54.00it/s]                                                                                                 [12/04/26 12:12:51] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_2700291416_3576190713.                         
+                             mp4'                                               
+[12/04/26 12:12:55] INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_3640985222_442766706.m                         
+                             p4'                                                
+Animation 27: FadeOut(MathTex('\\frac1{x^2(x+1)}=\\frac Ax+\\frac B{x^2}+\\frac C{x+1}')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 27: FadeOut(MathTex('\\frac1{x^2(x+1)}=\\frac Ax+\\frac B{x^2}+\\frac C{x+1}')), etc.:  27%|██▋       | 4/15 [00:00<00:00, 38.50it/s]Animation 27: FadeOut(MathTex('\\frac1{x^2(x+1)}=\\frac Ax+\\frac B{x^2}+\\frac C{x+1}')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 38.62it/s]Animation 27: FadeOut(MathTex('\\frac1{x^2(x+1)}=\\frac Ax+\\frac B{x^2}+\\frac C{x+1}')), etc.:  80%|████████  | 12/15 [00:00<00:00, 38.47it/s]                                                                                                                                                [12/04/26 12:12:56] INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_1641866917_2941699263.                         
+                             mp4'                                               
+                    INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch3RU/171096                         
+                             253_3486876579_3981608834.                         
+                             mp4'                                               
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+[12/04/26 12:12:57] INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/Maindef2Ch3RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Maindef2Ch3RU                 scene.py:255
+                             Played 29 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Трёхчлен без корней')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Трёхчлен без корней')):  29%|██▉       | 7/24 [00:00<00:00, 60.94it/s]Animation 0: Write(Text('Трёхчлен без корней')):  58%|█████▊    | 14/24 [00:00<00:00, 59.94it/s]Animation 0: Write(Text('Трёхчлен без корней')):  83%|████████▎ | 20/24 [00:00<00:00, 58.92it/s]                                                                                                [12/04/26 12:12:58] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/173930                         
+                             8149_1556846822_638095923.                         
+                             mp4'                                               
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 69.94it/s]                                                                                                           [12/04/26 12:12:59] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_3426416041_1799344405.                         
+                             mp4'                                               
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_2498644238_4125066232.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int\frac{dx}{x^2+2x+5} to                         
+                             media/Tex/a6105445cd594710.                        
+                             tex                                                
+Animation 3: Write(MathTex('\\int\\frac{dx}{x^2+2x+5}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('\\int\\frac{dx}{x^2+2x+5}')):  44%|████▍     | 8/18 [00:00<00:00, 73.17it/s]Animation 3: Write(MathTex('\\int\\frac{dx}{x^2+2x+5}')):  89%|████████▉ | 16/18 [00:00<00:00, 70.25it/s]                                                                                                         [12/04/26 12:13:00] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_3047165866_1827539292.                         
+                             mp4'                                               
+[12/04/26 12:13:01] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_3660685962_1618496249.                         
+                             mp4'                                               
+                    INFO     Writing D=4-20<0\           tex_file_writing.py:111
+                             \Rightarrow\ ??? to                                
+                             media/Tex/27be6a2ba6c803fc.                        
+                             tex                                                
+Animation 5: Write(MathTex('D=4-20<0\\ \\Rightarrow\\ ???')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('D=4-20<0\\ \\Rightarrow\\ ???')):  44%|████▍     | 8/18 [00:00<00:00, 72.47it/s]Animation 5: Write(MathTex('D=4-20<0\\ \\Rightarrow\\ ???')):  89%|████████▉ | 16/18 [00:00<00:00, 69.76it/s]                                                                                                             [12/04/26 12:13:02] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_3888840956_2931855255.                         
+                             mp4'                                               
+Animation 6: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 6: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 71.64it/s]Animation 6: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 52.84it/s]Animation 6: LaggedStart(Group), etc.:  92%|█████████▏| 22/24 [00:00<00:00, 55.00it/s]                                                                                      [12/04/26 12:13:03] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_3830214675_2207303650.                         
+                             mp4'                                               
+[12/04/26 12:13:05] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_887274490_4229586554.m                         
+                             p4'                                                
+Animation 8: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 8: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 64.52it/s]                                                                                 [12/04/26 12:13:06] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_2609590447_2433956551.                         
+                             mp4'                                               
+Animation 9: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 9: LaggedStart(Group), etc.:  29%|██▉       | 7/24 [00:00<00:00, 69.31it/s]Animation 9: LaggedStart(Group), etc.:  58%|█████▊    | 14/24 [00:00<00:00, 67.56it/s]Animation 9: LaggedStart(Group), etc.:  88%|████████▊ | 21/24 [00:00<00:00, 64.96it/s]                                                                                      [12/04/26 12:13:07] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_687113932_1492582949.m                         
+                             p4'                                                
+[12/04/26 12:13:08] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_4227980474_188323971.m                         
+                             p4'                                                
+Animation 11: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: AnimationGroup(Group):  78%|███████▊  | 7/9 [00:00<00:00, 63.25it/s]                                                                                                      INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_2970745372_2467916873.                         
+                             mp4'                                               
+                    INFO     Writing x^2+2x+5=(x+1)^2+4  tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/484907c9f447ff36.                        
+                             tex                                                
+Animation 12: Write(MathTex('x^2+2x+5=(x+1)^2+4')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('x^2+2x+5=(x+1)^2+4')):  39%|███▉      | 7/18 [00:00<00:00, 65.76it/s]Animation 12: Write(MathTex('x^2+2x+5=(x+1)^2+4')):  78%|███████▊  | 14/18 [00:00<00:00, 66.28it/s]                                                                                                   [12/04/26 12:13:09] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_1730513356_922292380.m                         
+                             p4'                                                
+[12/04/26 12:13:11] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_213583929_1891421089.m                         
+                             p4'                                                
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int\frac{dt}{t^2+a^2}=\fra                        
+                             c1a\operatorname{arctg}\fra                        
+                             c ta+C to                                          
+                             media/Tex/d312d112651c30a9.                        
+                             tex                                                
+Animation 14: Write(MathTex('\\int\\frac{dt}{t^2+a^2}=\\frac1a\\operatorname{arctg}\\frac ta+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: Write(MathTex('\\int\\frac{dt}{t^2+a^2}=\\frac1a\\operatorname{arctg}\\frac ta+C')):  39%|███▉      | 7/18 [00:00<00:00, 66.92it/s]Animation 14: Write(MathTex('\\int\\frac{dt}{t^2+a^2}=\\frac1a\\operatorname{arctg}\\frac ta+C')):  78%|███████▊  | 14/18 [00:00<00:00, 63.69it/s]                                                                                                                                                  [12/04/26 12:13:12] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_435518935_1872585583.m                         
+                             p4'                                                
+[12/04/26 12:13:14] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_3413902079_1157306074.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             =\frac12\operatorname{arctg                        
+                             }\frac{x+1}2+C to                                  
+                             media/Tex/f24c49f038b6e08b.                        
+                             tex                                                
+Animation 16: _MethodAnimation(MathTex('\\int\\frac{dx}{x^2+2x+5}')), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 16: _MethodAnimation(MathTex('\\int\\frac{dx}{x^2+2x+5}')), etc.:  42%|████▏     | 5/12 [00:00<00:00, 45.03it/s]Animation 16: _MethodAnimation(MathTex('\\int\\frac{dx}{x^2+2x+5}')), etc.:  83%|████████▎ | 10/12 [00:00<00:00, 45.40it/s]                                                                                                                           [12/04/26 12:13:15] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_1390335128_3478497398.                         
+                             mp4'                                               
+Animation 17: Write(MathTex('=\\frac12\\operatorname{arctg}\\frac{x+1}2+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 17: Write(MathTex('=\\frac12\\operatorname{arctg}\\frac{x+1}2+C')):  39%|███▉      | 7/18 [00:00<00:00, 68.79it/s]Animation 17: Write(MathTex('=\\frac12\\operatorname{arctg}\\frac{x+1}2+C')):  78%|███████▊  | 14/18 [00:00<00:00, 68.26it/s]                                                                                                                             [12/04/26 12:13:16] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_470429201_602586936.mp                         
+                             4'                                                 
+[12/04/26 12:13:18] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_1138796623_2887954439.                         
+                             mp4'                                               
+Animation 19: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 40.46it/s]Animation 19: FadeOut(Mobject), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 39.97it/s]Animation 19: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 40.36it/s]                                                                                     [12/04/26 12:13:19] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_1647500360_2887953465.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac{x+3}{x^2+2x+5}=\frac1                        
+                             2\cdot\frac{2x+2}{x^2+2x+5}                        
+                             +\frac{2}{x^2+2x+5} to                             
+                             media/Tex/6e718fdda8ae9f23.                        
+                             tex                                                
+Animation 20: Write(MathTex('\\frac{x+3}{x^2+2x+5}=\\frac12\\cdot\\frac{2x+2}{x^2+2x+5}+\\frac{2}{x^2+2x+5}')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 20: Write(MathTex('\\frac{x+3}{x^2+2x+5}=\\frac12\\cdot\\frac{2x+2}{x^2+2x+5}+\\frac{2}{x^2+2x+5}')):  39%|███▉      | 7/18 [00:00<00:00, 60.39it/s]Animation 20: Write(MathTex('\\frac{x+3}{x^2+2x+5}=\\frac12\\cdot\\frac{2x+2}{x^2+2x+5}+\\frac{2}{x^2+2x+5}')):  78%|███████▊  | 14/18 [00:00<00:00, 58.63it/s]                                                                                                                                                               [12/04/26 12:13:20] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_3085942359_3172232583.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int=\frac12\ln(x^2+2x+5)+\                        
+                             operatorname{arctg}\frac{x+                        
+                             1}2+C to                                           
+                             media/Tex/3ab086e83486c644.                        
+                             tex                                                
+Animation 21: Write(MathTex('\\int=\\frac12\\ln(x^2+2x+5)+\\operatorname{arctg}\\frac{x+1}2+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 21: Write(MathTex('\\int=\\frac12\\ln(x^2+2x+5)+\\operatorname{arctg}\\frac{x+1}2+C')):  39%|███▉      | 7/18 [00:00<00:00, 65.74it/s]Animation 21: Write(MathTex('\\int=\\frac12\\ln(x^2+2x+5)+\\operatorname{arctg}\\frac{x+1}2+C')):  78%|███████▊  | 14/18 [00:00<00:00, 62.31it/s]                                                                                                                                                 [12/04/26 12:13:21] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_3559309241_1713420092.                         
+                             mp4'                                               
+[12/04/26 12:13:25] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_636243498_3247253506.m                         
+                             p4'                                                
+Animation 23: FadeOut(MathTex('\\frac{x+3}{x^2+2x+5}=\\frac12\\cdot\\frac{2x+2}{x^2+2x+5}+\\frac{2}{x^2+2x+5}')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 23: FadeOut(MathTex('\\frac{x+3}{x^2+2x+5}=\\frac12\\cdot\\frac{2x+2}{x^2+2x+5}+\\frac{2}{x^2+2x+5}')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 44.25it/s]Animation 23: FadeOut(MathTex('\\frac{x+3}{x^2+2x+5}=\\frac12\\cdot\\frac{2x+2}{x^2+2x+5}+\\frac{2}{x^2+2x+5}')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 44.36it/s]Animation 23: FadeOut(MathTex('\\frac{x+3}{x^2+2x+5}=\\frac12\\cdot\\frac{2x+2}{x^2+2x+5}+\\frac{2}{x^2+2x+5}')), etc.: 100%|██████████| 15/15 [00:00<00:00, 44.74it/s]                                                                                                                                                                                           INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_46599665_1502621717.mp                         
+                             4'                                                 
+                    INFO     Writing                     tex_file_writing.py:111
+                             \int\frac{dx}{x^2+9}=\ ? to                        
+                             media/Tex/21f14f6336f9f8f1.                        
+                             tex                                                
+Animation 24: Write(MathTex('\\int\\frac{dx}{x^2+9}=\\ ?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 24: Write(MathTex('\\int\\frac{dx}{x^2+9}=\\ ?')):  44%|████▍     | 8/18 [00:00<00:00, 73.03it/s]Animation 24: Write(MathTex('\\int\\frac{dx}{x^2+9}=\\ ?')):  89%|████████▉ | 16/18 [00:00<00:00, 71.49it/s]                                                                                                            [12/04/26 12:13:26] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_424420278_3172232583.m                         
+                             p4'                                                
+Animation 25: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 25: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 78.24it/s]                                                                                   [12/04/26 12:13:27] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_992055284_3124909961.m                         
+                             p4'                                                
+[12/04/26 12:13:28] INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_2996817417_2606051857.                         
+                             mp4'                                               
+Animation 27: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 27: FadeIn(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 61.37it/s]                                                                                                                INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_3814355016_2185539947.                         
+                             mp4'                                               
+[12/04/26 12:13:29] INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_3877907558_3591179578.                         
+                             mp4'                                               
+Animation 29: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 29: FadeOut(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 61.98it/s]                                                                                             [12/04/26 12:13:30] INFO     Animation 29 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_2552217848_3118150023.                         
+                             mp4'                                               
+                    INFO     Animation 30 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_2985336889_3647089044.                         
+                             mp4'                                               
+                    INFO     Writing                     tex_file_writing.py:111
+                             \frac13\operatorname{arctg}                        
+                             \frac x3+C to                                      
+                             media/Tex/910910af29e2031c.                        
+                             tex                                                
+Animation 31: Write(MathTex('\\frac13\\operatorname{arctg}\\frac x3+C')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 31: Write(MathTex('\\frac13\\operatorname{arctg}\\frac x3+C')):  39%|███▉      | 7/18 [00:00<00:00, 69.74it/s]Animation 31: Write(MathTex('\\frac13\\operatorname{arctg}\\frac x3+C')):  78%|███████▊  | 14/18 [00:00<00:00, 69.50it/s]                                                                                                                         [12/04/26 12:13:31] INFO     Animation 31 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_96967392_2029653447.mp                         
+                             4'                                                 
+Animation 32: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 32: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 78.55it/s]                                                                                   [12/04/26 12:13:32] INFO     Animation 32 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_1705713094_835166950.m                         
+                             p4'                                                
+[12/04/26 12:13:33] INFO     Animation 33 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_2182610229_1735071443.                         
+                             mp4'                                               
+Animation 34: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 34: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 71.68it/s]Animation 34: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 68.93it/s]Animation 34: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 66.88it/s]                                                                                                 [12/04/26 12:13:34] INFO     Animation 34 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_2835754235_2050066067.                         
+                             mp4'                                               
+[12/04/26 12:13:37] INFO     Animation 35 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_2326093757_4161605144.                         
+                             mp4'                                               
+Animation 36: FadeOut(MathTex('\\int\\frac{dx}{x^2+9}=\\ ?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 36: FadeOut(MathTex('\\int\\frac{dx}{x^2+9}=\\ ?')), etc.:  40%|████      | 6/15 [00:00<00:00, 51.46it/s]Animation 36: FadeOut(MathTex('\\int\\frac{dx}{x^2+9}=\\ ?')), etc.:  80%|████████  | 12/15 [00:00<00:00, 52.02it/s]                                                                                                                                        INFO     Animation 36 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_896835207_2428867881.m                         
+                             p4'                                                
+[12/04/26 12:13:38] INFO     Animation 37 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch4RU/171096                         
+                             253_4109193909_520196661.m                         
+                             p4'                                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/Maindef2Ch4RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Maindef2Ch4RU                 scene.py:255
+                             Played 38 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Мини-итог: рациональные дроби')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: рациональные дроби')):  25%|██▌       | 6/24 [00:00<00:00, 57.51it/s]Animation 0: Write(Text('Мини-итог: рациональные дроби')):  50%|█████     | 12/24 [00:00<00:00, 57.21it/s]Animation 0: Write(Text('Мини-итог: рациональные дроби')):  75%|███████▌  | 18/24 [00:00<00:00, 56.04it/s]Animation 0: Write(Text('Мини-итог: рациональные дроби')): 100%|██████████| 24/24 [00:00<00:00, 54.58it/s]                                                                                                          [12/04/26 12:13:40] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/173930                         
+                             8149_248433750_638095923.m                         
+                             p4'                                                
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:  89%|████████▉ | 8/9 [00:00<00:00, 77.46it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_3426416041_1091844173.                         
+                             mp4'                                               
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_1545338636_2226084714.                         
+                             mp4'                                               
+Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  53%|█████▎    | 8/15 [00:00<00:00, 78.92it/s]                                                                             [12/04/26 12:13:41] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_2505968722_2870060186.                         
+                             mp4'                                               
+                    INFO     Writing \frac A{x-a},\      tex_file_writing.py:111
+                             \frac A{(x-a)^k},\                                 
+                             \frac{Mx+N}{x^2+px+q} to                           
+                             media/Tex/91dc1e93fdd19d71.                        
+                             tex                                                
+Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  44%|████▍     | 8/18 [00:00<00:00, 71.43it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  89%|████████▉ | 16/18 [00:00<00:00, 69.59it/s]                                                                                             [12/04/26 12:13:42] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_1511616647_3836711708.                         
+                             mp4'                                               
+Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 55.16it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 55.53it/s]                                                                                             [12/04/26 12:13:43] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_1376036888_2697471723.                         
+                             mp4'                                               
+                    INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_3162914037_1370659484.                         
+                             mp4'                                               
+Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 62.18it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 60.53it/s]                                                                                             [12/04/26 12:13:44] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_3869246674_1985052593.                         
+                             mp4'                                               
+[12/04/26 12:13:46] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_2101243983_2494775895.                         
+                             mp4'                                               
+Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  33%|███▎      | 5/15 [00:00<00:00, 37.35it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  73%|███████▎  | 11/15 [00:00<00:00, 46.36it/s]                                                                                             [12/04/26 12:13:47] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_1502673495_2144621662.                         
+                             mp4'                                               
+[12/04/26 12:13:48] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_3620847845_704773034.m                         
+                             p4'                                                
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 55.11it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 56.11it/s]                                                                                              [12/04/26 12:13:49] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_2786724307_1672858722.                         
+                             mp4'                                               
+[12/04/26 12:13:50] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_2784398731_771054365.m                         
+                             p4'                                                
+Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  83%|████████▎ | 10/12 [00:00<00:00, 92.15it/s]                                                                                                                         INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_3652313007_1123506860.                         
+                             mp4'                                               
+[12/04/26 12:13:51] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_3001578647_1804257393.                         
+                             mp4'                                               
+Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 80.65it/s]                                                                                   [12/04/26 12:13:52] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_1858351854_106180099.m                         
+                             p4'                                                
+[12/04/26 12:13:54] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_846128995_1898496479.m                         
+                             p4'                                                
+Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  83%|████████▎ | 10/12 [00:00<00:00, 93.52it/s]                                                                                                     [12/04/26 12:13:55] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_3652313007_363857974.m                         
+                             p4'                                                
+[12/04/26 12:13:56] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_1917855446_3460806553.                         
+                             mp4'                                               
+Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  47%|████▋     | 7/15 [00:00<00:00, 64.47it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 64.85it/s]                                                                                                     [12/04/26 12:13:57] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_2636066646_1480539124.                         
+                             mp4'                                               
+[12/04/26 12:13:59] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_720916318_4054746210.m                         
+                             p4'                                                
+Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  20%|██        | 3/15 [00:00<00:00, 25.62it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  40%|████      | 6/15 [00:00<00:00, 25.73it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  60%|██████    | 9/15 [00:00<00:00, 25.66it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 25.57it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.: 100%|██████████| 15/15 [00:00<00:00, 25.14it/s]                                                                                               [12/04/26 12:14:01] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_62627067_3807816013.mp                         
+                             4'                                                 
+                    INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch5RU/171096                         
+                             253_3048854723_2968458268.                         
+                             mp4'                                               
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/Maindef2Ch5RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Maindef2Ch5RU                 scene.py:255
+                             Played 23 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  25%|██▌       | 6/24 [00:00<00:00, 54.57it/s]Animation 0: Write(Text('Домашнее задание')):  54%|█████▍    | 13/24 [00:00<00:00, 58.78it/s]Animation 0: Write(Text('Домашнее задание')):  79%|███████▉  | 19/24 [00:00<00:00, 59.03it/s]                                                                                             [12/04/26 12:14:03] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/173930                         
+                             8149_3822291620_638095923.                         
+                             mp4'                                               
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 80.60it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_3426416041_2381883783.                         
+                             mp4'                                               
+[12/04/26 12:14:04] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_1545338636_2139799666.                         
+                             mp4'                                               
+Animation 3: FadeIn(Text('1. Вычисли ∫₀¹ dx/(x² + 3x + 2).')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. Вычисли ∫₀¹ dx/(x² + 3x + 2).')):  29%|██▉       | 7/24 [00:00<00:00, 61.99it/s]Animation 3: FadeIn(Text('1. Вычисли ∫₀¹ dx/(x² + 3x + 2).')):  58%|█████▊    | 14/24 [00:00<00:00, 60.65it/s]Animation 3: FadeIn(Text('1. Вычисли ∫₀¹ dx/(x² + 3x + 2).')):  88%|████████▊ | 21/24 [00:00<00:00, 59.77it/s]                                                                                                              [12/04/26 12:14:05] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_485291741_3140456566.m                         
+                             p4'                                                
+[12/04/26 12:14:06] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_2517083044_4073070122.                         
+                             mp4'                                               
+Animation 5: FadeIn(Text('2. Найди ∫x²/(x + 1) dx.')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. Найди ∫x²/(x + 1) dx.')):  29%|██▉       | 7/24 [00:00<00:00, 64.80it/s]Animation 5: FadeIn(Text('2. Найди ∫x²/(x + 1) dx.')):  58%|█████▊    | 14/24 [00:00<00:00, 64.29it/s]Animation 5: FadeIn(Text('2. Найди ∫x²/(x + 1) dx.')):  88%|████████▊ | 21/24 [00:00<00:00, 63.34it/s]                                                                                                      [12/04/26 12:14:07] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_4255067055_3866928750.                         
+                             mp4'                                               
+[12/04/26 12:14:08] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_2252298846_1681901216.                         
+                             mp4'                                               
+Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  29%|██▉       | 7/24 [00:00<00:00, 60.73it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  58%|█████▊    | 14/24 [00:00<00:00, 57.84it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  83%|████████▎ | 20/24 [00:00<00:00, 55.21it/s]                                                                                                        [12/04/26 12:14:09] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_1642816795_4219806325.                         
+                             mp4'                                               
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  33%|███▎      | 8/24 [00:00<00:00, 76.25it/s]Animation 8: LaggedStart(Group), etc.:  67%|██████▋   | 16/24 [00:00<00:00, 71.37it/s]Animation 8: LaggedStart(Group), etc.: 100%|██████████| 24/24 [00:00<00:00, 68.50it/s]                                                                                      [12/04/26 12:14:10] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_1130552642_4226539013.                         
+                             mp4'                                               
+Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  67%|██████▋   | 8/12 [00:00<00:00, 74.66it/s]                                                                                  [12/04/26 12:14:11] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_2107394781_1448365339.                         
+                             mp4'                                               
+                    INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_1424312423_2979373931.                         
+                             mp4'                                               
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  19%|█▉        | 4/21 [00:00<00:00, 30.22it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  38%|███▊      | 8/21 [00:00<00:00, 30.12it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  57%|█████▋    | 12/21 [00:00<00:00, 30.09it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  76%|███████▌  | 16/21 [00:00<00:00, 30.06it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  95%|█████████▌| 20/21 [00:00<00:00, 29.94it/s]                                                                                              [12/04/26 12:14:13] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_1866284897_1394884734.                         
+                             mp4'                                               
+[12/04/26 12:14:15] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_2150163159_3945951505.                         
+                             mp4'                                               
+Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 71.26it/s]                                                                                  [12/04/26 12:14:16] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_2620450562_2077559527.                         
+                             mp4'                                               
+Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  17%|█▋        | 7/42 [00:00<00:00, 61.91it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  33%|███▎      | 14/42 [00:00<00:00, 61.48it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  50%|█████     | 21/42 [00:00<00:00, 55.57it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  67%|██████▋   | 28/42 [00:00<00:00, 57.79it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  83%|████████▎ | 35/42 [00:00<00:00, 59.13it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  98%|█████████▊| 41/42 [00:00<00:00, 58.86it/s]                                                                                                              [12/04/26 12:14:17] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_2142695302_471830342.m                         
+                             p4'                                                
+[12/04/26 12:14:19] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_3966288560_2046211325.                         
+                             mp4'                                               
+Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 22.11it/s]Animation 16: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 22.17it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 22.04it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 21.99it/s]Animation 16: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 21.72it/s]                                                                                     [12/04/26 12:14:21] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_3781541989_2420411769.                         
+                             mp4'                                               
+                    INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/partial_movie_                         
+                             files/Maindef2Ch6RU/171096                         
+                             253_2482226471_1012417438.                         
+                             mp4'                                               
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_ind_2_drobi/                         
+                             media/videos/ma_ind_2_drob                         
+                             i_ru/720p30/Maindef2Ch6RU.                         
+                             mp4'                                               
+                                                                                
+                    INFO     Rendered Maindef2Ch6RU                 scene.py:255
+                             Played 18 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5626454e9640] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ma_ind_2_drobi/final/ma_ind_2_drobi_ru_list.txt':
+  Duration: N/A, start: 0.000000, bitrate: 156 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 156 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ma_ind_2_drobi/final/ma_ind_2_drobi_ru.mp4':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 156 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x5626454e9640] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 4 times
+[out#0/mp4 @ 0x5626454f0140] video:6556kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.841707%
+size=    6742kB time=00:07:04.83 bitrate= 130.0kbits/s speed=3.29e+03x    
+=== Maindef2Ch1RU
+=== Maindef2Ch2RU
+=== Maindef2Ch3RU
+=== Maindef2Ch4RU
+=== Maindef2Ch5RU
+=== Maindef2Ch6RU
+Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ma_ind_2_drobi/final/ma_ind_2_drobi_ru.mp4  (7:05)
+0:00 Логарифм знаменателя?
+0:50 Целая часть
+1:50 Простейшие дроби
+4:21 Трёхчлен без корней
+6:00 Мини-итог: рациональные дроби
+6:38 Домашнее задание

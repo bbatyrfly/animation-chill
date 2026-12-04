@@ -1,0 +1,1725 @@
+Manim Community v0.19.0
+
+Animation 0: FadeIn(Text('Матанализ: Предел и непрерывность функции · 3/5')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: FadeIn(Text('Матанализ: Предел и непрерывность функции · 3/5')), etc.:  38%|███▊      | 9/24 [00:00<00:00, 84.91it/s]Animation 0: FadeIn(Text('Матанализ: Предел и непрерывность функции · 3/5')), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.02it/s]                                                                                                                                   [12/04/26 11:57:46] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/1739308149_325786017                         
+                             9_223132457.mp4'                                   
+[12/04/26 11:57:47] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_1928592829                         
+                             _17407497.mp4'                                     
+Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 2: FadeOut(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 75.84it/s]                                                                                             [12/04/26 11:57:48] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_1150109095                         
+                             _1101682277.mp4'                                   
+Animation 3: FadeIn(Text('Матанализ: Предел и непрерывность функции · 3/5 · Свойства непрерывных функций')), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('Матанализ: Предел и непрерывность функции · 3/5 · Свойства непрерывных функций')), etc.:  21%|██        | 5/24 [00:00<00:00, 40.72it/s]Animation 3: FadeIn(Text('Матанализ: Предел и непрерывность функции · 3/5 · Свойства непрерывных функций')), etc.:  42%|████▏     | 10/24 [00:00<00:00, 39.74it/s]Animation 3: FadeIn(Text('Матанализ: Предел и непрерывность функции · 3/5 · Свойства непрерывных функций')), etc.:  58%|█████▊    | 14/24 [00:00<00:00, 38.97it/s]Animation 3: FadeIn(Text('Матанализ: Предел и непрерывность функции · 3/5 · Свойства непрерывных функций')), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 38.26it/s]Animation 3: FadeIn(Text('Матанализ: Предел и непрерывность функции · 3/5 · Свойства непрерывных функций')), etc.:  92%|█████████▏| 22/24 [00:00<00:00, 37.34it/s]                                                                                                                                                                  [12/04/26 11:57:49] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_1183725590                         
+                             _1666280314.mp4'                                   
+Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 88.87it/s]                                                                                                                               INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_3426416041                         
+                             _1770287607.mp4'                                   
+                    INFO     Writing x^3+x-1=0 to        tex_file_writing.py:111
+                             media/Tex/7d895d41345a517a.                        
+                             tex                                                
+Animation 5: Write(MathTex('x^3+x-1=0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('x^3+x-1=0')):  50%|█████     | 9/18 [00:00<00:00, 83.57it/s]Animation 5: Write(MathTex('x^3+x-1=0')): 100%|██████████| 18/18 [00:00<00:00, 81.83it/s]                                                                                         [12/04/26 11:57:50] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_1674342624                         
+                             _2775394219.mp4'                                   
+[12/04/26 11:57:51] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_2633774581                         
+                             _3974944519.mp4'                                   
+Animation 7: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 80.35it/s]Animation 7: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 73.84it/s]                                                                                      [12/04/26 11:57:52] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_2047580007                         
+                             _3366867400.mp4'                                   
+Animation 8: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 8: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 89.20it/s]                                                                                                      INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_380261465_                         
+                             2650144846.mp4'                                    
+[12/04/26 11:57:53] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_2418035079                         
+                             _2074596671.mp4'                                   
+Animation 10: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 71.22it/s]                                                                                  [12/04/26 11:57:54] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_2974264499                         
+                             _2656779808.mp4'                                   
+Animation 11: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 11: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 84.31it/s]Animation 11: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 79.53it/s]                                                                                                           INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_3186401686                         
+                             _520822903.mp4'                                    
+[12/04/26 11:57:55] INFO     Writing \tfrac12 to         tex_file_writing.py:111
+                             media/Tex/e17f88333fa63c98.                        
+                             tex                                                
+                    INFO     Writing 1 to                tex_file_writing.py:111
+                             media/Tex/6ecf9f51170c1a70.                        
+                             tex                                                
+                    INFO     Writing -1 to               tex_file_writing.py:111
+                             media/Tex/dc9f1eb78129c30d.                        
+                             tex                                                
+                    INFO     Writing x to                tex_file_writing.py:111
+                             media/Tex/d3c1af651a272204.                        
+                             tex                                                
+                    INFO     Writing y to                tex_file_writing.py:111
+                             media/Tex/3ecdda5b14fcaacb.                        
+                             tex                                                
+Animation 12: Create(VGroup of 14 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 12: Create(VGroup of 14 submobjects):  21%|██▏       | 9/42 [00:00<00:00, 85.56it/s]Animation 12: Create(VGroup of 14 submobjects):  43%|████▎     | 18/42 [00:00<00:00, 77.30it/s]Animation 12: Create(VGroup of 14 submobjects):  62%|██████▏   | 26/42 [00:00<00:00, 73.95it/s]Animation 12: Create(VGroup of 14 submobjects):  81%|████████  | 34/42 [00:00<00:00, 72.09it/s]Animation 12: Create(VGroup of 14 submobjects): 100%|██████████| 42/42 [00:00<00:00, 71.17it/s]                                                                                               [12/04/26 11:57:57] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_1232452686                         
+                             _4253773900.mp4'                                   
+[12/04/26 11:57:58] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_2055754851                         
+                             _2839861896.mp4'                                   
+Animation 14: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 75.00it/s]                                                                                  [12/04/26 11:57:59] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_1676154642                         
+                             _3026777243.mp4'                                   
+                    INFO     Writing x\approx0{,}6823 to tex_file_writing.py:111
+                             media/Tex/c18275154ae3abd8.                        
+                             tex                                                
+Animation 15: _MethodAnimation(MathTex('x^3+x-1=0')), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: _MethodAnimation(MathTex('x^3+x-1=0')), etc.:  58%|█████▊    | 7/12 [00:00<00:00, 63.19it/s]                                                                                                          [12/04/26 11:58:00] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_2427444083                         
+                             _1559705820.mp4'                                   
+Animation 16: Write(MathTex('x\\approx0{,}6823')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 16: Write(MathTex('x\\approx0{,}6823')):  44%|████▍     | 8/18 [00:00<00:00, 74.83it/s]Animation 16: Write(MathTex('x\\approx0{,}6823')):  89%|████████▉ | 16/18 [00:00<00:00, 72.42it/s]                                                                                                                      INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_2396760286                         
+                             _200825144.mp4'                                    
+[12/04/26 11:58:02] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_1806371787                         
+                             _4254161509.mp4'                                   
+Animation 18: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 18: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 72.17it/s]Animation 18: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 68.22it/s]Animation 18: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 64.37it/s]                                                                                                 [12/04/26 11:58:03] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_4237398284                         
+                             _3452396887.mp4'                                   
+[12/04/26 11:58:05] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_1242480559                         
+                             _832049809.mp4'                                    
+Animation 20: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 20: FadeOut(Mobject), etc.:  20%|██        | 3/15 [00:00<00:00, 28.95it/s]Animation 20: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 29.11it/s]Animation 20: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 29.16it/s]Animation 20: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 29.21it/s]Animation 20: FadeOut(Mobject), etc.: 100%|██████████| 15/15 [00:00<00:00, 28.71it/s]                                                                                     [12/04/26 11:58:07] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_2365206014                         
+                             _829506858.mp4'                                    
+                    INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch1RU/171096253_4221106504                         
+                             _161937234.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             Malim3Ch1RU.mp4'                                   
+                                                                                
+                    INFO     Rendered Malim3Ch1RU                   scene.py:255
+                             Played 22 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Непрерывность и разрывы')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Непрерывность и разрывы')):  29%|██▉       | 7/24 [00:00<00:00, 68.01it/s]Animation 0: Write(Text('Непрерывность и разрывы')):  58%|█████▊    | 14/24 [00:00<00:00, 66.07it/s]Animation 0: Write(Text('Непрерывность и разрывы')):  88%|████████▊ | 21/24 [00:00<00:00, 64.76it/s]                                                                                                    [12/04/26 11:58:09] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/1739308149_86248608_                         
+                             3030099729.mp4'                                    
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 88.15it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_3426416041                         
+                             _3417512117.mp4'                                   
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_2498644238                         
+                             _4206152976.mp4'                                   
+                    INFO     Writing \lim_{x\to          tex_file_writing.py:111
+                             a}f(x)=f(a) to                                     
+                             media/Tex/4ae4efe67148dd85.                        
+                             tex                                                
+Animation 3: Write(MathTex('\\lim_{x\\to a}f(x)=f(a)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('\\lim_{x\\to a}f(x)=f(a)')):  44%|████▍     | 8/18 [00:00<00:00, 78.80it/s]Animation 3: Write(MathTex('\\lim_{x\\to a}f(x)=f(a)')):  89%|████████▉ | 16/18 [00:00<00:00, 75.65it/s]                                                                                                        [12/04/26 11:58:10] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_3005701521                         
+                             _3101057777.mp4'                                   
+[12/04/26 11:58:14] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_1363388554                         
+                             _3274602991.mp4'                                   
+                    INFO     Writing \frac{\sin x}x to   tex_file_writing.py:111
+                             media/Tex/24d54c197d99c72b.                        
+                             tex                                                
+Animation 5: Create(VGroup of 5 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 5: Create(VGroup of 5 submobjects):  21%|██▏       | 9/42 [00:00<00:00, 81.43it/s]Animation 5: Create(VGroup of 5 submobjects):  43%|████▎     | 18/42 [00:00<00:00, 74.82it/s]Animation 5: Create(VGroup of 5 submobjects):  62%|██████▏   | 26/42 [00:00<00:00, 71.51it/s]Animation 5: Create(VGroup of 5 submobjects):  81%|████████  | 34/42 [00:00<00:00, 69.50it/s]Animation 5: Create(VGroup of 5 submobjects):  98%|█████████▊| 41/42 [00:00<00:00, 68.29it/s]                                                                                             [12/04/26 11:58:15] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_3126558864                         
+                             _709415406.mp4'                                    
+Animation 6: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 6: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 84.24it/s]Animation 6: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 77.16it/s]                                                                                      [12/04/26 11:58:16] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_2543405603                         
+                             _2934746691.mp4'                                   
+[12/04/26 11:58:18] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_1242875982                         
+                             _3916252813.mp4'                                   
+Animation 8: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 8: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 75.43it/s]                                                                                 [12/04/26 11:58:19] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_1922702292                         
+                             _2120659001.mp4'                                   
+Animation 9: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 59.04it/s]Animation 9: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 59.11it/s]                                                                                                        INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_274311721_                         
+                             4125826257.mp4'                                    
+                    INFO     Writing \operatorname{sgn}x tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/cd2f96e10d927260.                        
+                             tex                                                
+Animation 10: Create(VGroup of 6 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 10: Create(VGroup of 6 submobjects):  21%|██▏       | 9/42 [00:00<00:00, 82.43it/s]Animation 10: Create(VGroup of 6 submobjects):  43%|████▎     | 18/42 [00:00<00:00, 77.49it/s]Animation 10: Create(VGroup of 6 submobjects):  62%|██████▏   | 26/42 [00:00<00:00, 68.99it/s]Animation 10: Create(VGroup of 6 submobjects):  79%|███████▊  | 33/42 [00:00<00:00, 64.56it/s]Animation 10: Create(VGroup of 6 submobjects):  95%|█████████▌| 40/42 [00:00<00:00, 61.54it/s]                                                                                              [12/04/26 11:58:21] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_3655476789                         
+                             _3312607714.mp4'                                   
+[12/04/26 11:58:22] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_3161417846                         
+                             _1277783014.mp4'                                   
+                    INFO     Writing \frac1x,\quad       tex_file_writing.py:111
+                             \sin\frac1x\quad (x\to0) to                        
+                             media/Tex/de1ba4e4536c7c87.                        
+                             tex                                                
+Animation 12: Write(MathTex('\\frac1x,\\quad \\sin\\frac1x\\quad (x\\to0)')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 12: Write(MathTex('\\frac1x,\\quad \\sin\\frac1x\\quad (x\\to0)')):  44%|████▍     | 8/18 [00:00<00:00, 78.32it/s]Animation 12: Write(MathTex('\\frac1x,\\quad \\sin\\frac1x\\quad (x\\to0)')):  89%|████████▉ | 16/18 [00:00<00:00, 75.93it/s]                                                                                                                                                 INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_3644669155                         
+                             _2134710950.mp4'                                   
+[12/04/26 11:58:24] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_3245213829                         
+                             _3289701099.mp4'                                   
+Animation 14: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 86.50it/s]                                                                                   [12/04/26 11:58:25] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_554549594_                         
+                             1990182555.mp4'                                    
+[12/04/26 11:58:26] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_3588099347                         
+                             _4240687412.mp4'                                   
+Animation 16: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 16: Create(SurroundingRectangle), etc.:  26%|██▌       | 7/27 [00:00<00:00, 66.38it/s]Animation 16: Create(SurroundingRectangle), etc.:  52%|█████▏    | 14/27 [00:00<00:00, 63.16it/s]Animation 16: Create(SurroundingRectangle), etc.:  78%|███████▊  | 21/27 [00:00<00:00, 60.71it/s]                                                                                                 [12/04/26 11:58:27] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_2461315731                         
+                             _931460198.mp4'                                    
+[12/04/26 11:58:30] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_418795789_                         
+                             3059714255.mp4'                                    
+Animation 18: FadeOut(VGroup of 6 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 18: FadeOut(VGroup of 6 submobjects), etc.:  33%|███▎      | 5/15 [00:00<00:00, 41.62it/s]Animation 18: FadeOut(VGroup of 6 submobjects), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 41.59it/s]Animation 18: FadeOut(VGroup of 6 submobjects), etc.: 100%|██████████| 15/15 [00:00<00:00, 41.48it/s]                                                                                                     [12/04/26 11:58:31] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_2296631937                         
+                             _1882909767.mp4'                                   
+                    INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch2RU/171096253_758121000_                         
+                             2367002562.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             Malim3Ch2RU.mp4'                                   
+                                                                                
+                    INFO     Rendered Malim3Ch2RU                   scene.py:255
+                             Played 20 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Теорема Больцано — Коши')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Теорема Больцано — Коши')):  29%|██▉       | 7/24 [00:00<00:00, 67.99it/s]Animation 0: Write(Text('Теорема Больцано — Коши')):  58%|█████▊    | 14/24 [00:00<00:00, 67.64it/s]Animation 0: Write(Text('Теорема Больцано — Коши')):  88%|████████▊ | 21/24 [00:00<00:00, 66.47it/s]                                                                                                    [12/04/26 11:58:33] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/1739308149_324641228                         
+                             5_3030099729.mp4'                                  
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 86.20it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_3426416041                         
+                             _2039237374.mp4'                                   
+[12/04/26 11:58:34] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_3748717750                         
+                             _2256857885.mp4'                                   
+                    INFO     Writing f\in C[a;b],\ \     tex_file_writing.py:111
+                             f(a)\,f(b)<0\ \Rightarrow\                         
+                             \exists c:\ f(c)=0 to                              
+                             media/Tex/4f7fe88efaeca3b0.                        
+                             tex                                                
+Animation 3: Write(MathTex('f\\in C[a;b],\\ \\ f(a)\\,f(b)<0\\ \\Rightarrow\\ \\exists c:\\ f(c)=0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('f\\in C[a;b],\\ \\ f(a)\\,f(b)<0\\ \\Rightarrow\\ \\exists c:\\ f(c)=0')):  39%|███▉      | 7/18 [00:00<00:00, 65.88it/s]Animation 3: Write(MathTex('f\\in C[a;b],\\ \\ f(a)\\,f(b)<0\\ \\Rightarrow\\ \\exists c:\\ f(c)=0')):  78%|███████▊  | 14/18 [00:00<00:00, 66.55it/s]                                                                                                                                                      [12/04/26 11:58:35] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_2929398563                         
+                             _2517012988.mp4'                                   
+[12/04/26 11:58:37] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_979916525_                         
+                             855209701.mp4'                                     
+Animation 5: Create(VGroup of 15 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 5: Create(VGroup of 15 submobjects):  19%|█▉        | 8/42 [00:00<00:00, 79.57it/s]Animation 5: Create(VGroup of 15 submobjects):  38%|███▊      | 16/42 [00:00<00:00, 74.79it/s]Animation 5: Create(VGroup of 15 submobjects):  57%|█████▋    | 24/42 [00:00<00:00, 68.74it/s]Animation 5: Create(VGroup of 15 submobjects):  74%|███████▍  | 31/42 [00:00<00:00, 66.13it/s]Animation 5: Create(VGroup of 15 submobjects):  90%|█████████ | 38/42 [00:00<00:00, 64.40it/s]                                                                                              [12/04/26 11:58:38] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_2740997016                         
+                             _1503286047.mp4'                                   
+Animation 6: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 6: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 83.19it/s]Animation 6: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 76.27it/s]                                                                                      [12/04/26 11:58:39] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_3073485305                         
+                             _865895790.mp4'                                    
+[12/04/26 11:58:41] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_3096895417                         
+                             _629429398.mp4'                                    
+Animation 8: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 8: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 75.13it/s]                                                                                                     INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_1038653887                         
+                             _3983489003.mp4'                                   
+Animation 9: ReplacementTransform(VGroup of 15 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 9: ReplacementTransform(VGroup of 15 submobjects):  33%|███▎      | 7/21 [00:00<00:00, 65.90it/s]Animation 9: ReplacementTransform(VGroup of 15 submobjects):  67%|██████▋   | 14/21 [00:00<00:00, 65.63it/s]Animation 9: ReplacementTransform(VGroup of 15 submobjects): 100%|██████████| 21/21 [00:00<00:00, 64.93it/s]                                                                                                            [12/04/26 11:58:42] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_2766247249                         
+                             _1154493190.mp4'                                   
+[12/04/26 11:58:44] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_676250357_                         
+                             343656156.mp4'                                     
+Animation 11: ReplacementTransform(VGroup of 15 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: ReplacementTransform(VGroup of 15 submobjects):  33%|███▎      | 7/21 [00:00<00:00, 66.30it/s]Animation 11: ReplacementTransform(VGroup of 15 submobjects):  67%|██████▋   | 14/21 [00:00<00:00, 66.25it/s]Animation 11: ReplacementTransform(VGroup of 15 submobjects): 100%|██████████| 21/21 [00:00<00:00, 65.67it/s]                                                                                                             [12/04/26 11:58:45] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_1187440527                         
+                             _3747981514.mp4'                                   
+[12/04/26 11:58:46] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_3077109185                         
+                             _2189938138.mp4'                                   
+                    INFO     Writing                     tex_file_writing.py:111
+                             [0;1]\supset[\frac12;1]\sup                        
+                             set[\frac12;\frac34]\supset                        
+                             \dots\to c to                                      
+                             media/Tex/2b6239b2997cf7d1.                        
+                             tex                                                
+Animation 13: _MethodAnimation(MathTex('f\\in C[a;b],\\ \\ f(a)\\,f(b)<0\\ \\Rightarrow\\ \\exists c:\\ f(c)=0')), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: _MethodAnimation(MathTex('f\\in C[a;b],\\ \\ f(a)\\,f(b)<0\\ \\Rightarrow\\ \\exists c:\\ f(c)=0')), etc.:  50%|█████     | 6/12 [00:00<00:00, 54.88it/s]Animation 13: _MethodAnimation(MathTex('f\\in C[a;b],\\ \\ f(a)\\,f(b)<0\\ \\Rightarrow\\ \\exists c:\\ f(c)=0')), etc.: 100%|██████████| 12/12 [00:00<00:00, 55.62it/s]                                                                                                                                                                        [12/04/26 11:58:48] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_4084084795                         
+                             _3013103145.mp4'                                   
+Animation 14: Write(MathTex('[0;1]\\supset[\\frac12;1]\\supset[\\frac12;\\frac34]\\supset\\dots\\to c')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 14: Write(MathTex('[0;1]\\supset[\\frac12;1]\\supset[\\frac12;\\frac34]\\supset\\dots\\to c')):  44%|████▍     | 8/18 [00:00<00:00, 73.32it/s]Animation 14: Write(MathTex('[0;1]\\supset[\\frac12;1]\\supset[\\frac12;\\frac34]\\supset\\dots\\to c')):  89%|████████▉ | 16/18 [00:00<00:00, 72.10it/s]                                                                                                                                                                             INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_2795909561                         
+                             _4020631318.mp4'                                   
+[12/04/26 11:58:50] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_1536443999                         
+                             _709501139.mp4'                                    
+                    INFO     Writing f(a_k)<0<f(b_k)\    tex_file_writing.py:111
+                             \Rightarrow\ f(c)=0 to                             
+                             media/Tex/9be210c0ef5f1e9c.                        
+                             tex                                                
+Animation 16: _MethodAnimation(MathTex('f\\in C[a;b],\\ \\ f(a)\\,f(b)<0\\ \\Rightarrow\\ \\exists c:\\ f(c)=0')), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 16: _MethodAnimation(MathTex('f\\in C[a;b],\\ \\ f(a)\\,f(b)<0\\ \\Rightarrow\\ \\exists c:\\ f(c)=0')), etc.:  42%|████▏     | 5/12 [00:00<00:00, 46.27it/s]Animation 16: _MethodAnimation(MathTex('f\\in C[a;b],\\ \\ f(a)\\,f(b)<0\\ \\Rightarrow\\ \\exists c:\\ f(c)=0')), etc.:  83%|████████▎ | 10/12 [00:00<00:00, 47.54it/s]                                                                                                                                                                        [12/04/26 11:58:51] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_4104131908                         
+                             _390946267.mp4'                                    
+Animation 17: Write(MathTex('f(a_k)<0<f(b_k)\\ \\Rightarrow\\ f(c)=0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 17: Write(MathTex('f(a_k)<0<f(b_k)\\ \\Rightarrow\\ f(c)=0')):  44%|████▍     | 8/18 [00:00<00:00, 75.04it/s]Animation 17: Write(MathTex('f(a_k)<0<f(b_k)\\ \\Rightarrow\\ f(c)=0')):  89%|████████▉ | 16/18 [00:00<00:00, 71.50it/s]                                                                                                                        [12/04/26 11:58:52] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_4120248510                         
+                             _966637628.mp4'                                    
+[12/04/26 11:58:55] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_3759145843                         
+                             _1382557030.mp4'                                   
+                    INFO     Writing c\approx0{,}682328  tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/b2f3f711122920d9.                        
+                             tex                                                
+Animation 19: _MethodAnimation(MathTex('f\\in C[a;b],\\ \\ f(a)\\,f(b)<0\\ \\Rightarrow\\ \\exists c:\\ f(c)=0')), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 19: _MethodAnimation(MathTex('f\\in C[a;b],\\ \\ f(a)\\,f(b)<0\\ \\Rightarrow\\ \\exists c:\\ f(c)=0')), etc.:  42%|████▏     | 5/12 [00:00<00:00, 43.11it/s]Animation 19: _MethodAnimation(MathTex('f\\in C[a;b],\\ \\ f(a)\\,f(b)<0\\ \\Rightarrow\\ \\exists c:\\ f(c)=0')), etc.:  83%|████████▎ | 10/12 [00:00<00:00, 43.33it/s]                                                                                                                                                                        [12/04/26 11:58:56] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_3149868336                         
+                             _546330149.mp4'                                    
+Animation 20: Write(MathTex('c\\approx0{,}682328')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 20: Write(MathTex('c\\approx0{,}682328')):  44%|████▍     | 8/18 [00:00<00:00, 79.87it/s]Animation 20: Write(MathTex('c\\approx0{,}682328')):  89%|████████▉ | 16/18 [00:00<00:00, 77.25it/s]                                                                                                    [12/04/26 11:58:57] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_4010480348                         
+                             _1329418405.mp4'                                   
+[12/04/26 11:58:58] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_577047413_                         
+                             3575857739.mp4'                                    
+Animation 22: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 22: FadeOut(Mobject), etc.:  33%|███▎      | 5/15 [00:00<00:00, 39.86it/s]Animation 22: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 39.04it/s]Animation 22: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 39.81it/s]                                                                                     [12/04/26 11:59:00] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_95063235_6                         
+                             57042989.mp4'                                      
+                    INFO     Writing f(a)=2,\ f(b)=5\    tex_file_writing.py:111
+                             \Rightarrow\ \exists x:\                           
+                             f(x)=3 to                                          
+                             media/Tex/049a776826fbc00b.                        
+                             tex                                                
+Animation 23: Write(MathTex('f(a)=2,\\ f(b)=5\\ \\Rightarrow\\ \\exists x:\\ f(x)=3')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 23: Write(MathTex('f(a)=2,\\ f(b)=5\\ \\Rightarrow\\ \\exists x:\\ f(x)=3')):  44%|████▍     | 8/18 [00:00<00:00, 74.51it/s]Animation 23: Write(MathTex('f(a)=2,\\ f(b)=5\\ \\Rightarrow\\ \\exists x:\\ f(x)=3')):  89%|████████▉ | 16/18 [00:00<00:00, 71.54it/s]                                                                                                                                       [12/04/26 11:59:01] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_947852978_                         
+                             601635715.mp4'                                     
+[12/04/26 11:59:03] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_2022808924                         
+                             _836784646.mp4'                                    
+Animation 25: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 25: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 71.01it/s]Animation 25: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 67.88it/s]Animation 25: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 64.17it/s]                                                                                                 [12/04/26 11:59:04] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_3347913499                         
+                             _3506630187.mp4'                                   
+[12/04/26 11:59:07] INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_1199462887                         
+                             _3081487340.mp4'                                   
+Animation 27: FadeOut(MathTex('f(a)=2,\\ f(b)=5\\ \\Rightarrow\\ \\exists x:\\ f(x)=3')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 27: FadeOut(MathTex('f(a)=2,\\ f(b)=5\\ \\Rightarrow\\ \\exists x:\\ f(x)=3')), etc.:  40%|████      | 6/15 [00:00<00:00, 53.04it/s]Animation 27: FadeOut(MathTex('f(a)=2,\\ f(b)=5\\ \\Rightarrow\\ \\exists x:\\ f(x)=3')), etc.:  80%|████████  | 12/15 [00:00<00:00, 53.57it/s]                                                                                                                                               [12/04/26 11:59:08] INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_223772572_                         
+                             1965810172.mp4'                                    
+                    INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch3RU/171096253_4056240568                         
+                             _420625700.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             Malim3Ch3RU.mp4'                                   
+                                                                                
+                    INFO     Rendered Malim3Ch3RU                   scene.py:255
+                             Played 29 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Теорема Вейерштрасса')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Теорема Вейерштрасса')):  29%|██▉       | 7/24 [00:00<00:00, 66.17it/s]Animation 0: Write(Text('Теорема Вейерштрасса')):  58%|█████▊    | 14/24 [00:00<00:00, 67.42it/s]Animation 0: Write(Text('Теорема Вейерштрасса')):  88%|████████▊ | 21/24 [00:00<00:00, 67.09it/s]                                                                                                 [12/04/26 11:59:10] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/1739308149_393634021                         
+                             0_3030099729.mp4'                                  
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 89.91it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_3426416041                         
+                             _956201508.mp4'                                    
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_1545338636                         
+                             _2061663224.mp4'                                   
+                    INFO     Writing f\in C[a;b]\        tex_file_writing.py:111
+                             \Rightarrow\                                       
+                             \exists\,\max,\ \min to                            
+                             media/Tex/d4bc9db4900fffd3.                        
+                             tex                                                
+Animation 3: Write(MathTex('f\\in C[a;b]\\ \\Rightarrow\\ \\exists\\,\\max,\\ \\min')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 3: Write(MathTex('f\\in C[a;b]\\ \\Rightarrow\\ \\exists\\,\\max,\\ \\min')):  44%|████▍     | 8/18 [00:00<00:00, 77.67it/s]Animation 3: Write(MathTex('f\\in C[a;b]\\ \\Rightarrow\\ \\exists\\,\\max,\\ \\min')):  89%|████████▉ | 16/18 [00:00<00:00, 75.63it/s]                                                                                                                                       [12/04/26 11:59:11] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_1357699852                         
+                             _1480400612.mp4'                                   
+[12/04/26 11:59:13] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_3228542261                         
+                             _259439576.mp4'                                    
+                    INFO     Writing f(x_n)\to\infty,\ \ tex_file_writing.py:111
+                             x_{n_k}\to c\in[a;b]\                              
+                             \Rightarrow\ f(c)=\infty\                          
+                             ?\ \bot to                                         
+                             media/Tex/2120c6663de15fc9.                        
+                             tex                                                
+Animation 5: Write(MathTex('f(x_n)\\to\\infty,\\ \\ x_{n_k}\\to c\\in[a;b]\\ \\Rightarrow\\ f(c)=\\infty\\ ?\\ \\bot')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 5: Write(MathTex('f(x_n)\\to\\infty,\\ \\ x_{n_k}\\to c\\in[a;b]\\ \\Rightarrow\\ f(c)=\\infty\\ ?\\ \\bot')):  44%|████▍     | 8/18 [00:00<00:00, 71.24it/s]Animation 5: Write(MathTex('f(x_n)\\to\\infty,\\ \\ x_{n_k}\\to c\\in[a;b]\\ \\Rightarrow\\ f(c)=\\infty\\ ?\\ \\bot')):  89%|████████▉ | 16/18 [00:00<00:00, 68.65it/s]                                                                                                                                                                        [12/04/26 11:59:14] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_3296119558                         
+                             _4044071795.mp4'                                   
+[12/04/26 11:59:18] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_4284630025                         
+                             _3063859310.mp4'                                   
+Animation 7: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeOut(Mobject), etc.:  40%|████      | 6/15 [00:00<00:00, 59.49it/s]Animation 7: FadeOut(Mobject), etc.:  87%|████████▋ | 13/15 [00:00<00:00, 59.84it/s]                                                                                                        INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_703138619_                         
+                             2904667079.mp4'                                    
+Animation 8: Create(VGroup of 10 submobjects):   0%|          | 0/42 [00:00<?, ?it/s]Animation 8: Create(VGroup of 10 submobjects):  21%|██▏       | 9/42 [00:00<00:00, 80.85it/s]Animation 8: Create(VGroup of 10 submobjects):  43%|████▎     | 18/42 [00:00<00:00, 79.49it/s]Animation 8: Create(VGroup of 10 submobjects):  62%|██████▏   | 26/42 [00:00<00:00, 78.37it/s]Animation 8: Create(VGroup of 10 submobjects):  81%|████████  | 34/42 [00:00<00:00, 77.83it/s]Animation 8: Create(VGroup of 10 submobjects): 100%|██████████| 42/42 [00:00<00:00, 74.61it/s]                                                                                              [12/04/26 11:59:19] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_803402018_                         
+                             1922526616.mp4'                                    
+Animation 9: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 9: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 86.18it/s]Animation 9: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 80.85it/s]                                                                                      [12/04/26 11:59:20] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_48708184_2                         
+                             321058063.mp4'                                     
+[12/04/26 11:59:21] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_3527236757                         
+                             _3757916290.mp4'                                   
+Animation 11: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 78.56it/s]                                                                                  [12/04/26 11:59:22] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_2319836938                         
+                             _2664746527.mp4'                                   
+Animation 12: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 12: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 82.21it/s]Animation 12: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 77.06it/s]                                                                                                           INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_979367481_                         
+                             1031125025.mp4'                                    
+[12/04/26 11:59:24] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_242041786_                         
+                             3163123811.mp4'                                    
+Animation 14: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 14: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 74.89it/s]                                                                                                      INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_501208775_                         
+                             955084682.mp4'                                     
+                    INFO     Writing \sup_{(0;1)}x=1,\ \ tex_file_writing.py:111
+                             \max\ \nexists to                                  
+                             media/Tex/41ee994549b1ed6c.                        
+                             tex                                                
+Animation 15: Write(MathTex('\\sup_{(0;1)}x=1,\\ \\ \\max\\ \\nexists')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 15: Write(MathTex('\\sup_{(0;1)}x=1,\\ \\ \\max\\ \\nexists')):  44%|████▍     | 8/18 [00:00<00:00, 77.37it/s]Animation 15: Write(MathTex('\\sup_{(0;1)}x=1,\\ \\ \\max\\ \\nexists')):  89%|████████▉ | 16/18 [00:00<00:00, 74.84it/s]                                                                                                                         [12/04/26 11:59:25] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_3130803015                         
+                             _3637900176.mp4'                                   
+[12/04/26 11:59:27] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_643944139_                         
+                             1036556885.mp4'                                    
+                    INFO     Writing \frac1x,\ \         tex_file_writing.py:111
+                             x\in(0;1]:\ \ \sup=+\infty                         
+                             to                                                 
+                             media/Tex/01d56c9e5b0da3aa.                        
+                             tex                                                
+Animation 17: _MethodAnimation(VGroup of 10 submobjects), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: _MethodAnimation(VGroup of 10 submobjects), etc.:  50%|█████     | 6/12 [00:00<00:00, 55.17it/s]Animation 17: _MethodAnimation(VGroup of 10 submobjects), etc.: 100%|██████████| 12/12 [00:00<00:00, 54.93it/s]                                                                                                                                   INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_2200678759                         
+                             _2744171021.mp4'                                   
+Animation 18: Write(MathTex('\\frac1x,\\ \\ x\\in(0;1]:\\ \\ \\sup=+\\infty')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 18: Write(MathTex('\\frac1x,\\ \\ x\\in(0;1]:\\ \\ \\sup=+\\infty')):  44%|████▍     | 8/18 [00:00<00:00, 72.46it/s]Animation 18: Write(MathTex('\\frac1x,\\ \\ x\\in(0;1]:\\ \\ \\sup=+\\infty')):  89%|████████▉ | 16/18 [00:00<00:00, 71.90it/s]                                                                                                                               [12/04/26 11:59:28] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_1705246643                         
+                             _2785386215.mp4'                                   
+[12/04/26 11:59:30] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_2583034825                         
+                             _1436739296.mp4'                                   
+Animation 20: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 20: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 86.69it/s]                                                                                                       INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_70020011_2                         
+                             015898306.mp4'                                     
+[12/04/26 11:59:32] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_42986479_2                         
+                             276881702.mp4'                                     
+Animation 22: FadeOut(VGroup of 10 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 22: FadeOut(VGroup of 10 submobjects), etc.:  33%|███▎      | 5/15 [00:00<00:00, 47.65it/s]Animation 22: FadeOut(VGroup of 10 submobjects), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 48.47it/s]Animation 22: FadeOut(VGroup of 10 submobjects), etc.: 100%|██████████| 15/15 [00:00<00:00, 48.14it/s]                                                                                                      [12/04/26 11:59:33] INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_353233870_                         
+                             3516923516.mp4'                                    
+                    INFO     Writing x^2,\ \             tex_file_writing.py:111
+                             x\in[-1;2]:\ \ \max=?\ \                           
+                             \min=? to                                          
+                             media/Tex/7ae51ce09a026a2b.                        
+                             tex                                                
+Animation 23: Write(MathTex('x^2,\\ \\ x\\in[-1;2]:\\ \\ \\max=?\\ \\ \\min=?')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 23: Write(MathTex('x^2,\\ \\ x\\in[-1;2]:\\ \\ \\max=?\\ \\ \\min=?')):  44%|████▍     | 8/18 [00:00<00:00, 74.34it/s]Animation 23: Write(MathTex('x^2,\\ \\ x\\in[-1;2]:\\ \\ \\max=?\\ \\ \\min=?')):  89%|████████▉ | 16/18 [00:00<00:00, 71.84it/s]                                                                                                                                 [12/04/26 11:59:34] INFO     Animation 23 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_4244203111                         
+                             _3357238538.mp4'                                   
+Animation 24: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 24: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 87.00it/s]                                                                                   [12/04/26 11:59:35] INFO     Animation 24 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_972352778_                         
+                             3063084504.mp4'                                    
+[12/04/26 11:59:36] INFO     Animation 25 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_2669282374                         
+                             _2536841221.mp4'                                   
+Animation 26: FadeIn(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 26: FadeIn(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 69.39it/s]                                                                                                                INFO     Animation 26 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_3814355016                         
+                             _4237307888.mp4'                                   
+[12/04/26 11:59:37] INFO     Animation 27 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_3877907558                         
+                             _831253805.mp4'                                    
+Animation 28: FadeOut(VGroup of 2 submobjects):   0%|          | 0/9 [00:00<?, ?it/s]Animation 28: FadeOut(VGroup of 2 submobjects):  78%|███████▊  | 7/9 [00:00<00:00, 68.81it/s]                                                                                             [12/04/26 11:59:38] INFO     Animation 28 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_2552217848                         
+                             _1784754746.mp4'                                   
+                    INFO     Animation 29 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_935175295_                         
+                             1694011601.mp4'                                    
+                    INFO     Writing \max=f(2)=4,\quad   tex_file_writing.py:111
+                             \min=f(0)=0 to                                     
+                             media/Tex/458ebf593a104cf2.                        
+                             tex                                                
+Animation 30: Write(MathTex('\\max=f(2)=4,\\quad \\min=f(0)=0')):   0%|          | 0/18 [00:00<?, ?it/s]Animation 30: Write(MathTex('\\max=f(2)=4,\\quad \\min=f(0)=0')):  44%|████▍     | 8/18 [00:00<00:00, 73.76it/s]Animation 30: Write(MathTex('\\max=f(2)=4,\\quad \\min=f(0)=0')):  89%|████████▉ | 16/18 [00:00<00:00, 70.41it/s]                                                                                                                 [12/04/26 11:59:39] INFO     Animation 30 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_1823767550                         
+                             _3411541499.mp4'                                   
+Animation 31: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 31: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 88.02it/s]                                                                                   [12/04/26 11:59:40] INFO     Animation 31 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_1705713094                         
+                             _3062766886.mp4'                                   
+[12/04/26 11:59:41] INFO     Animation 32 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_700303907_                         
+                             3739379704.mp4'                                    
+Animation 33: Create(SurroundingRectangle), etc.:   0%|          | 0/27 [00:00<?, ?it/s]Animation 33: Create(SurroundingRectangle), etc.:  30%|██▉       | 8/27 [00:00<00:00, 71.07it/s]Animation 33: Create(SurroundingRectangle), etc.:  59%|█████▉    | 16/27 [00:00<00:00, 67.15it/s]Animation 33: Create(SurroundingRectangle), etc.:  85%|████████▌ | 23/27 [00:00<00:00, 64.04it/s]                                                                                                 [12/04/26 11:59:42] INFO     Animation 33 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_1247626550                         
+                             _1709031819.mp4'                                   
+[12/04/26 11:59:45] INFO     Animation 34 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_986795700_                         
+                             2791873194.mp4'                                    
+Animation 35: FadeOut(MathTex('x^2,\\ \\ x\\in[-1;2]:\\ \\ \\max=?\\ \\ \\min=?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 35: FadeOut(MathTex('x^2,\\ \\ x\\in[-1;2]:\\ \\ \\max=?\\ \\ \\min=?')), etc.:  33%|███▎      | 5/15 [00:00<00:00, 46.99it/s]Animation 35: FadeOut(MathTex('x^2,\\ \\ x\\in[-1;2]:\\ \\ \\max=?\\ \\ \\min=?')), etc.:  67%|██████▋   | 10/15 [00:00<00:00, 47.71it/s]Animation 35: FadeOut(MathTex('x^2,\\ \\ x\\in[-1;2]:\\ \\ \\max=?\\ \\ \\min=?')), etc.: 100%|██████████| 15/15 [00:00<00:00, 47.14it/s]                                                                                                                                         [12/04/26 11:59:46] INFO     Animation 35 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_1634560100                         
+                             _2993751639.mp4'                                   
+                    INFO     Animation 36 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch4RU/171096253_806822396_                         
+                             4204526631.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+[12/04/26 11:59:47] INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             Malim3Ch4RU.mp4'                                   
+                                                                                
+                    INFO     Rendered Malim3Ch4RU                   scene.py:255
+                             Played 37 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Мини-итог: непрерывные функции')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Мини-итог: непрерывные функции')):  21%|██        | 5/24 [00:00<00:00, 48.91it/s]Animation 0: Write(Text('Мини-итог: непрерывные функции')):  50%|█████     | 12/24 [00:00<00:00, 58.17it/s]Animation 0: Write(Text('Мини-итог: непрерывные функции')):  79%|███████▉  | 19/24 [00:00<00:00, 61.76it/s]                                                                                                           [12/04/26 11:59:48] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/1739308149_84656685_                         
+                             3030099729.mp4'                                    
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                   [12/04/26 11:59:49] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_3426416041                         
+                             _2303368094.mp4'                                   
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_1545338636                         
+                             _1586547283.mp4'                                   
+Animation 3: FadeOut(Mobject):   0%|          | 0/15 [00:00<?, ?it/s]Animation 3: FadeOut(Mobject):  67%|██████▋   | 10/15 [00:00<00:00, 92.24it/s]                                                                                                  INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_2505968722                         
+                             _4091578303.mp4'                                   
+                    INFO     Writing                     tex_file_writing.py:111
+                             f(a)f(b)<0\Rightarrow\exist                        
+                             s c\in(a;b):\ f(c)=0 to                            
+                             media/Tex/63c8e9b26e815651.                        
+                             tex                                                
+Animation 4: FadeIn(Text('Мини-итог')), etc.:   0%|          | 0/18 [00:00<?, ?it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.:  50%|█████     | 9/18 [00:00<00:00, 80.54it/s]Animation 4: FadeIn(Text('Мини-итог')), etc.: 100%|██████████| 18/18 [00:00<00:00, 75.15it/s]                                                                                             [12/04/26 11:59:51] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_855568297_                         
+                             587896359.mp4'                                     
+Animation 5: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 59.02it/s]Animation 5: FadeIn(VGroup of 2 submobjects):  80%|████████  | 12/15 [00:00<00:00, 59.52it/s]                                                                                                                 INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_277661684_                         
+                             263340780.mp4'                                     
+[12/04/26 11:59:52] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_674029366_                         
+                             2175834237.mp4'                                    
+Animation 7: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 7: FadeIn(VGroup of 2 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 71.89it/s]                                                                                            [12/04/26 11:59:53] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_1110795812                         
+                             _4073947094.mp4'                                   
+[12/04/26 11:59:54] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_3586108400                         
+                             _2499559070.mp4'                                   
+Animation 9: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  47%|████▋     | 7/15 [00:00<00:00, 62.85it/s]Animation 9: FadeIn(VGroup of 2 submobjects):  93%|█████████▎| 14/15 [00:00<00:00, 62.96it/s]                                                                                             [12/04/26 11:59:55] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_3468416441                         
+                             _3001531395.mp4'                                   
+[12/04/26 11:59:56] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_2820597299                         
+                             _3915226807.mp4'                                   
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  40%|████      | 6/15 [00:00<00:00, 59.39it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  87%|████████▋ | 13/15 [00:00<00:00, 59.70it/s]                                                                                              [12/04/26 11:59:57] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_774488530_                         
+                             3546094753.mp4'                                    
+[12/04/26 11:59:58] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_2130128868                         
+                             _864243804.mp4'                                    
+Animation 13: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 13: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 102.60it/s]                                                                                                      [12/04/26 11:59:59] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_93910481_6                         
+                             67332515.mp4'                                      
+[12/04/26 12:00:00] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_1971782559                         
+                             _2620856465.mp4'                                   
+Animation 15: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 15: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 87.26it/s]                                                                                   [12/04/26 12:00:01] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_1858351854                         
+                             _1402528266.mp4'                                   
+[12/04/26 12:00:02] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_1676182683                         
+                             _3550992336.mp4'                                   
+Animation 17: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 17: CharacterMotion(MrsY of 8 submobjects):  92%|█████████▏| 11/12 [00:00<00:00, 102.98it/s]                                                                                                      [12/04/26 12:00:03] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_93910481_2                         
+                             76223296.mp4'                                      
+[12/04/26 12:00:04] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_295634421_                         
+                             3595293303.mp4'                                    
+Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 19: FadeIn(Text('Сделай скриншот!')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 72.47it/s]                                                                                                    [12/04/26 12:00:05] INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_2047298438                         
+                             _1753498912.mp4'                                   
+[12/04/26 12:00:07] INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_2326684629                         
+                             _2189523921.mp4'                                   
+Animation 21: FadeOut(Text('Мини-итог')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  20%|██        | 3/15 [00:00<00:00, 27.80it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  40%|████      | 6/15 [00:00<00:00, 26.84it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  60%|██████    | 9/15 [00:00<00:00, 26.90it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.:  80%|████████  | 12/15 [00:00<00:00, 26.75it/s]Animation 21: FadeOut(Text('Мини-итог')), etc.: 100%|██████████| 15/15 [00:00<00:00, 26.64it/s]                                                                                               [12/04/26 12:00:09] INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_3942273584                         
+                             _1717113820.mp4'                                   
+                    INFO     Animation 22 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch5RU/171096253_3048854723                         
+                             _3970486653.mp4'                                   
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             Malim3Ch5RU.mp4'                                   
+                                                                                
+                    INFO     Rendered Malim3Ch5RU                   scene.py:255
+                             Played 23 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  33%|███▎      | 8/24 [00:00<00:00, 70.14it/s]Animation 0: Write(Text('Домашнее задание')):  67%|██████▋   | 16/24 [00:00<00:00, 70.14it/s]Animation 0: Write(Text('Домашнее задание')): 100%|██████████| 24/24 [00:00<00:00, 69.46it/s]                                                                                             [12/04/26 12:00:11] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/1739308149_403622735                         
+                             5_3030099729.mp4'                                  
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/9 [00:00<?, ?it/s]Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.: 100%|██████████| 9/9 [00:00<00:00, 89.92it/s]                                                                                                                               INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_3426416041                         
+                             _103477086.mp4'                                    
+[12/04/26 12:00:12] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_1545338636                         
+                             _4211221091.mp4'                                   
+Animation 3: FadeIn(Text('1. Сколько корней у x³ − 3x + 1 = 0 на\nотрезке [−2; 2]?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 3: FadeIn(Text('1. Сколько корней у x³ − 3x + 1 = 0 на\nотрезке [−2; 2]?')):  25%|██▌       | 6/24 [00:00<00:00, 58.82it/s]Animation 3: FadeIn(Text('1. Сколько корней у x³ − 3x + 1 = 0 на\nотрезке [−2; 2]?')):  50%|█████     | 12/24 [00:00<00:00, 57.99it/s]Animation 3: FadeIn(Text('1. Сколько корней у x³ − 3x + 1 = 0 на\nотрезке [−2; 2]?')):  75%|███████▌  | 18/24 [00:00<00:00, 57.12it/s]Animation 3: FadeIn(Text('1. Сколько корней у x³ − 3x + 1 = 0 на\nотрезке [−2; 2]?')): 100%|██████████| 24/24 [00:00<00:00, 56.56it/s]                                                                                                                                      [12/04/26 12:00:13] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_1093713680                         
+                             _3749524796.mp4'                                   
+[12/04/26 12:00:14] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_1101257752                         
+                             _3863462871.mp4'                                   
+Animation 5: FadeIn(Text('2. Достигает ли f(x) = x на интервале\n(0; 1) наибольшего значения?')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 5: FadeIn(Text('2. Достигает ли f(x) = x на интервале\n(0; 1) наибольшего значения?')):  25%|██▌       | 6/24 [00:00<00:00, 52.31it/s]Animation 5: FadeIn(Text('2. Достигает ли f(x) = x на интервале\n(0; 1) наибольшего значения?')):  50%|█████     | 12/24 [00:00<00:00, 51.69it/s]Animation 5: FadeIn(Text('2. Достигает ли f(x) = x на интервале\n(0; 1) наибольшего значения?')):  75%|███████▌  | 18/24 [00:00<00:00, 50.87it/s]Animation 5: FadeIn(Text('2. Достигает ли f(x) = x на интервале\n(0; 1) наибольшего значения?')): 100%|██████████| 24/24 [00:00<00:00, 50.50it/s]                                                                                                                                                 [12/04/26 12:00:15] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_2531271107                         
+                             _4054953366.mp4'                                   
+[12/04/26 12:00:17] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_1228556058                         
+                             _1051118306.mp4'                                   
+Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/24 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  33%|███▎      | 8/24 [00:00<00:00, 75.79it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  67%|██████▋   | 16/24 [00:00<00:00, 71.60it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')): 100%|██████████| 24/24 [00:00<00:00, 68.46it/s]                                                                                                        [12/04/26 12:00:18] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_1642816795                         
+                             _2609722083.mp4'                                   
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/24 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  38%|███▊      | 9/24 [00:00<00:00, 85.44it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 18/24 [00:00<00:00, 81.82it/s]                                                                                      [12/04/26 12:00:19] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_1130552642                         
+                             _85660567.mp4'                                     
+Animation 9: AnimationGroup(Group):   0%|          | 0/12 [00:00<?, ?it/s]Animation 9: AnimationGroup(Group):  75%|███████▌  | 9/12 [00:00<00:00, 87.35it/s]                                                                                                      INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_2107394781                         
+                             _3894281089.mp4'                                   
+[12/04/26 12:00:20] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_2729100099                         
+                             _3306995108.mp4'                                   
+Animation 11: FadeIn(VGroup of 2 submobjects):   0%|          | 0/21 [00:00<?, ?it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  19%|█▉        | 4/21 [00:00<00:00, 33.19it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  38%|███▊      | 8/21 [00:00<00:00, 32.89it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  57%|█████▋    | 12/21 [00:00<00:00, 32.46it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  76%|███████▌  | 16/21 [00:00<00:00, 31.79it/s]Animation 11: FadeIn(VGroup of 2 submobjects):  95%|█████████▌| 20/21 [00:00<00:00, 31.33it/s]                                                                                              [12/04/26 12:00:22] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_2531586426                         
+                             _2619960544.mp4'                                   
+[12/04/26 12:00:24] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_312335644_                         
+                             2855510624.mp4'                                    
+Animation 13: AnimationGroup(Group):   0%|          | 0/9 [00:00<?, ?it/s]Animation 13: AnimationGroup(Group):  89%|████████▉ | 8/9 [00:00<00:00, 78.51it/s]                                                                                  [12/04/26 12:00:25] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_2620450562                         
+                             _2123025426.mp4'                                   
+Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/42 [00:00<?, ?it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  17%|█▋        | 7/42 [00:00<00:00, 69.28it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  36%|███▌      | 15/42 [00:00<00:00, 70.04it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  55%|█████▍    | 23/42 [00:00<00:00, 70.53it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  74%|███████▍  | 31/42 [00:00<00:00, 70.71it/s]Animation 14: CharacterMotion(MisterX of 8 submobjects), etc.:  93%|█████████▎| 39/42 [00:00<00:00, 70.46it/s]                                                                                                              [12/04/26 12:00:27] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_1429538574                         
+                             _3051348566.mp4'                                   
+[12/04/26 12:00:28] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_2351714822                         
+                             _3930109653.mp4'                                   
+Animation 16: FadeOut(Mobject), etc.:   0%|          | 0/15 [00:00<?, ?it/s]Animation 16: FadeOut(Mobject), etc.:  13%|█▎        | 2/15 [00:00<00:00, 19.53it/s]Animation 16: FadeOut(Mobject), etc.:  27%|██▋       | 4/15 [00:00<00:00, 19.68it/s]Animation 16: FadeOut(Mobject), etc.:  47%|████▋     | 7/15 [00:00<00:00, 19.82it/s]Animation 16: FadeOut(Mobject), etc.:  60%|██████    | 9/15 [00:00<00:00, 19.84it/s]Animation 16: FadeOut(Mobject), etc.:  80%|████████  | 12/15 [00:00<00:00, 19.92it/s]Animation 16: FadeOut(Mobject), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 19.89it/s]                                                                                     [12/04/26 12:00:30] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_2999922440                         
+                             _2451651365.mp4'                                   
+[12/04/26 12:00:31] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             partial_movie_files/Malim3                         
+                             Ch6RU/171096253_331974381_                         
+                             3896764733.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ma_lim_3_neprer                         
+                             yvnost/media/videos/ma_lim                         
+                             _3_nepreryvnost_ru/720p30/                         
+                             Malim3Ch6RU.mp4'                                   
+                                                                                
+                    INFO     Rendered Malim3Ch6RU                   scene.py:255
+                             Played 18 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x555c843e9800] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ma_lim_3_nepreryvnost/final/ma_lim_3_nepreryvnost_ru_list.txt':
+  Duration: N/A, start: 0.000000, bitrate: 146 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, 146 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ma_lim_3_nepreryvnost/final/ma_lim_3_nepreryvnost_ru.mp4':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 146 kb/s, 30 fps, 30 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=-00:00:00.06 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x555c843e9800] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 4 times
+[out#0/mp4 @ 0x555c844dfd00] video:7141kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 2.652983%
+size=    7330kB time=00:07:11.80 bitrate= 139.1kbits/s speed=5.05e+03x    
+=== Malim3Ch1RU
+=== Malim3Ch2RU
+=== Malim3Ch3RU
+=== Malim3Ch4RU
+=== Malim3Ch5RU
+=== Malim3Ch6RU
+Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ma_lim_3_nepreryvnost/final/ma_lim_3_nepreryvnost_ru.mp4  (7:12)
+0:00 Кубическое без формулы
+0:51 Непрерывность и разрывы
+2:09 Теорема Больцано — Коши
+4:01 Теорема Вейерштрасса
+5:51 Мини-итог: непрерывные функции
+6:36 Домашнее задание
