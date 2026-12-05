@@ -157,6 +157,8 @@ class EScene(NishScene):
             m = self.lines(*arg, **opt)
         elif kind == "venn":
             m = self.venn(*arg, **opt)
+        elif kind == "nest":
+            m = self.nest(*arg, **opt)
         elif kind == "plane":
             m = self.plane(*arg, **opt)
         elif kind == "poly":
@@ -228,7 +230,7 @@ class EScene(NishScene):
     def do(self, a):
         k = a[0]
         if k in ("t", "raw", "tm", "m", "digits", "row", "nl", "bars", "pies", "plane", "poly", "table",
-                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn"):
+                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn", "nest"):
             _id = a[1]
             opt = a[3] if len(a) > 3 and isinstance(a[3], dict) else (a[-1] if isinstance(a[-1], dict) else {})
             if k == "plane":
@@ -243,7 +245,7 @@ class EScene(NishScene):
                 arg, opt = (a[2], a[3]), (a[4] if len(a) > 4 else {})
             elif k == "grid":
                 arg, opt = (a[2], a[3], a[4], a[5]), (a[6] if len(a) > 6 else {})
-            elif k in ("clock", "circ", "cube", "net", "lines", "venn"):
+            elif k in ("clock", "circ", "cube", "net", "lines", "venn", "nest"):
                 arg = tuple(x for x in a[2:] if not isinstance(x, dict))
                 opt = a[-1] if isinstance(a[-1], dict) else {}
             else:
@@ -254,7 +256,7 @@ class EScene(NishScene):
                 anim = Write(m)
             elif k == "fn":
                 anim = Create(m)
-            elif k in ("nl", "bars", "pies", "plane", "poly", "table", "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn"):
+            elif k in ("nl", "bars", "pies", "plane", "poly", "table", "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "nest"):
                 anim = Create(m) if k in ("nl", "plane", "poly") else FadeIn(m, shift=UP * 0.15)
             else:
                 anim = FadeIn(m, shift=UP * 0.2)
@@ -593,6 +595,30 @@ class EScene(NishScene):
                 g.add(lab)
         if out:
             g.add(MathTex(out, font_size=34, color=GREY_B).move_to(g[0].get_corner(DR) + UL * 0.3 + LEFT * 0.1))
+        return g
+
+    def nest(self, levels, w0=2.0, dw=1.9, h0=1.3, dh=1.05, size=36, **_):
+        """Вложенные множества (эллипсы): levels = [(имя-формула, цвет, [числа-формулы]), …] — изнутри наружу.
+        Имя — у верхнего края своего кольца, числа — в кольце слева и справа (во внутреннем — в центре)."""
+        g = VGroup()
+        prev = None
+        for i, (name, c, nums) in enumerate(levels):
+            w, h = w0 + dw * i, h0 + dh * i
+            e = Ellipse(width=w, height=h, color=col(c), stroke_width=4, fill_color=col(c), fill_opacity=0.10)
+            g.add(e)
+            if prev is None:
+                g.add(MathTex(name, font_size=size + 4, color=col(c)).move_to([0, h / 2 - 0.3, 0]))
+                spots = [[0, -0.12, 0], [0, -0.12, 0]]
+                if len(nums) > 1:
+                    spots = [[-w / 5, -0.12, 0], [w / 5, -0.12, 0]]
+            else:
+                pw, ph = prev
+                g.add(MathTex(name, font_size=size + 4, color=col(c)).move_to([0, (h + ph) / 4, 0]))
+                xb = (w + pw) / 4
+                spots = [[-xb, -0.05, 0], [xb, -0.05, 0]]
+            for t, pnt in zip(nums, spots):
+                g.add(MathTex(t, font_size=size, color=YELLOW).move_to(pnt))
+            prev = (w, h)
         return g
 
     def net(self, cells, side=0.6, c="b", **_):
