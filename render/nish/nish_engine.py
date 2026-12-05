@@ -597,7 +597,7 @@ class EScene(NishScene):
             g.add(MathTex(out, font_size=34, color=GREY_B).move_to(g[0].get_corner(DR) + UL * 0.3 + LEFT * 0.1))
         return g
 
-    def nest(self, levels, w0=2.0, dw=1.9, h0=1.3, dh=1.05, size=36, **_):
+    def nest(self, levels, w0=2.2, dw=2.1, h0=1.4, dh=1.15, size=46, **_):
         """Вложенные множества (эллипсы): levels = [(имя-формула, цвет, [числа-формулы]), …] — изнутри наружу.
         Имя — у верхнего края своего кольца, числа — в кольце слева и справа (во внутреннем — в центре)."""
         g = VGroup()
