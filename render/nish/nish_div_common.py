@@ -280,17 +280,41 @@ class NishScene(Scene):
     def title_card(self, rt=0.8):
         meta = self.TXT.META
         s = self.series()
-        top = self.T(f"{s['name']} · {meta['n']}/{len(s['videos'])}", 40, GREY_A)
         name = self.T(s["videos"][meta["n"] - 1], 72, YELLOW, weight=BOLD)
+        if meta.get("minimal"):                      # без названия серии, номера и знака параграфа
+            g = VGroup(name).move_to(UP * 0.4)
+            line = Line(LEFT * 3, RIGHT * 3, color=C_TITLE, stroke_width=4).next_to(g, DOWN, buff=0.5)
+            self.play(Write(name), Create(line), run_time=rt)
+            return VGroup(g, line)
+        top = self.T(f"{s['name']} · {meta['n']}/{len(s['videos'])}", 40, GREY_A)
         g = VGroup(top, name).arrange(DOWN, buff=0.5).move_to(UP * 0.4)
         fit(g, 13)
         line = Line(LEFT * 4, RIGHT * 4, color=C_TITLE, stroke_width=4).next_to(g, DOWN, buff=0.5)
         self.play(FadeIn(top, shift=DOWN * 0.3), Write(name), Create(line), run_time=rt)
         return VGroup(g, line)
 
-    def intro(self, appear=False, rt=0.8):
+    def intro(self, appear=False, rt=0.8, notitle=False):
         s = self.series()
         meta = self.TXT.META
+        if meta.get("minimal"):                      # без постоянной шапки: название главы видно только в её начале
+            self.plate = None
+            self.x = MisterX(height=CHAR_H).move_to(X_POS)
+            self.y = MrsY(height=CHAR_H).move_to(Y_POS)
+            self.keep += [self.x, self.y]
+            anims = [self.x.appear(), self.y.appear()] if appear else []
+            if not appear:
+                self.add(self.x, self.y)
+            self.title = None
+            if not notitle:
+                title = self.T(self.tx(f"{self.CH}_title"), 44, C_TITLE, weight=BOLD)
+                fit(title, 12.5)
+                title.move_to(UP * 3.25)
+                self.title = title
+                anims.append(Write(title))
+            if anims:
+                self.play(*anims, run_time=rt)
+            self.play(self.x.look(LEFT), self.y.look(LEFT), run_time=0.3)
+            return
         plate = self.T(f"{s['name']} · {meta['n']}/{len(s['videos'])} · {s['videos'][meta['n'] - 1]}", 22, GREY_B)
         plate.to_corner(UL, buff=0.3)
         title = self.T(self.tx(f"{self.CH}_title"), 38, C_TITLE, weight=BOLD)

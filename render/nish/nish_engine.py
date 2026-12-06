@@ -76,7 +76,10 @@ class EScene(NishScene):
             self.at(beat)
             if k == 0 and self.CH == "ch1":
                 self.play(FadeOut(card), run_time=0.5)
-                self.intro(appear=True)
+                self.intro(appear=True, notitle=self.TXT.META.get("minimal", False))
+            elif k == 0 and self.TXT.META.get("minimal") and self.title is not None:
+                self.play(FadeOut(self.title), run_time=0.4)
+                self.title = None
             for a in actions:
                 self.do(a)
         self.finish()
