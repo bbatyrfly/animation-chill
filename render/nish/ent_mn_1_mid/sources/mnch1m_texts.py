@@ -3,7 +3,7 @@ from nish_series import SERIES, tx
 
 NZ = [(r"\mathbb N", "b", []), (r"\mathbb Z", "o", [])]
 NZQ = [(r"\mathbb N", "b", []), (r"\mathbb Z", "o", []), (r"\mathbb Q", "g", [])]
-NZQR = [(r"\mathbb N", "b", []), (r"\mathbb Z", "o", []), (r"\mathbb Q", "g", []), (r"\mathbb R", "r", [r"\mathbb I", r"\mathbb I"])]
+NZQR = [(r"\mathbb N", "b", []), (r"\mathbb Z", "o", []), (r"\mathbb Q", "g", [], {"op": 0.45}), (r"\mathbb R", "r", [r"\mathbb I", r"\mathbb I"])]
 PTS = [(-2, "", "y"), (-1, "", "y"), (0, "", "y"), (1, "", "y"), (2, "", "y"), (3, "", "y")]
 
 NARR = {

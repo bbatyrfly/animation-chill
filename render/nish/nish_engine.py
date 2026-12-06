@@ -605,9 +605,11 @@ class EScene(NishScene):
         Имя — у верхнего края своего кольца, числа — в кольце слева и справа (во внутреннем — в центре)."""
         g = VGroup()
         prev = None
-        for i, (name, c, nums) in enumerate(levels):
+        for i, lev in enumerate(levels):
+            name, c, nums = lev[:3]
+            o = lev[3] if len(lev) > 3 else {}               # {"op": 0.4} — заливка кольца плотнее (полупрозрачное множество)
             w, h = w0 + dw * i, h0 + dh * i
-            e = Ellipse(width=w, height=h, color=col(c), stroke_width=4, fill_color=col(c), fill_opacity=0.10)
+            e = Ellipse(width=w, height=h, color=col(c), stroke_width=4, fill_color=col(c), fill_opacity=o.get("op", 0.10))
             g.add(e)
             if prev is None:
                 g.add(MathTex(name, font_size=size + 4, color=col(c)).move_to([0, h / 2 - 0.3, 0]))
