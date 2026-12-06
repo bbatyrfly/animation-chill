@@ -1,5 +1,5 @@
 name: asr
-# Запись урока лежит и выгружается только в зашифрованном виде (ключ — секрет VOICE_KEY).
+# Записи лежат и выгружаются только в зашифрованном виде (ключ — секрет VOICE_KEY).
 on:
   push:
     branches: [voice]
@@ -10,6 +10,9 @@ jobs:
   asr:
     runs-on: ubuntu-latest
     timeout-minutes: 150
+    strategy:
+      matrix:
+        include: [{name: ru, lang: ru}, {name: kz, lang: kk}]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -18,15 +21,15 @@ jobs:
       - run: pip install -q faster-whisper
       - name: decrypt
         env: { K: "${{ secrets.VOICE_KEY }}" }
-        run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:K -in rec/audio.m4a.enc -out rec/audio.m4a
-      - run: python asr.py kk
+        run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:K -in rec/${{ matrix.name }}.m4a.enc -out rec/${{ matrix.name }}.m4a
+      - run: python asr.py ${{ matrix.name }} ${{ matrix.lang }}
       - name: encrypt and commit
         if: always()
         env: { K: "${{ secrets.VOICE_KEY }}" }
         run: |
           mkdir -p results/${{ github.run_id }}
-          [ -f out/asr.json ] && openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:K -in out/asr.json -out results/${{ github.run_id }}/asr.json.enc
-          rm -rf out rec/audio.m4a
+          [ -f out/${{ matrix.name }}.json ] && openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:K -in out/${{ matrix.name }}.json -out results/${{ github.run_id }}/${{ matrix.name }}.json.enc
+          rm -rf out rec/*.m4a
           git config user.name "github-actions" && git config user.email "actions@github.com"
-          git checkout -- . && git add results && git commit -qm "asr: результат [skip ci]"
+          git checkout -- . && git add results && git commit -qm "asr: результат ${{ matrix.name }} [skip ci]"
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 5; done
