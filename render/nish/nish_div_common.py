@@ -282,6 +282,7 @@ class NishScene(Scene):
         s = self.series()
         name = self.T(s["videos"][meta["n"] - 1], 72, YELLOW, weight=BOLD)
         if meta.get("minimal"):                      # без названия серии, номера и знака параграфа
+            fit(name, 12.0)
             g = VGroup(name).move_to(UP * 0.4)
             line = Line(LEFT * 3, RIGHT * 3, color=C_TITLE, stroke_width=4).next_to(g, DOWN, buff=0.5)
             self.play(Write(name), Create(line), run_time=rt)
