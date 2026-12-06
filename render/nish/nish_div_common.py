@@ -535,8 +535,9 @@ class NishScene(Scene):
             self.say(self.y, self.tx("y_hw"))
             self.play(self.x.change("wink"), run_time=0.4)
             self.at("series")
-            sc = self.series_card()
-            self.play(FadeIn(sc, shift=LEFT * 0.2), run_time=0.7)
+            if not self.TXT.META.get("minimal"):        # в минималистичном виде список серии не показываем
+                sc = self.series_card()
+                self.play(FadeIn(sc, shift=LEFT * 0.2), run_time=0.7)
             self.at("bye")
             self.unsay()
             self.play(self.x.wave(), self.y.change("happy"), run_time=1.4)
