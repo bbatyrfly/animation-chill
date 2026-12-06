@@ -1,0 +1,1711 @@
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Разложение на простые множители')), etc.:   0%|          | 0/12 [00:00<?, ?it/s]                                                                                                         [12/06/26 23:21:42] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/68315177_324                         
+                             1382004_223132457.mp4'                             
+[12/06/26 23:21:43] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_1                         
+                             013951386_3236595822.mp4'                          
+Animation 2: FadeOut(VGroup of 2 submobjects):   0%|          | 0/8 [00:00<?, ?it/s]                                                                                                        INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_2                         
+                             931343525_1101682277.mp4'                          
+Animation 3: GrowFromCenter(MisterX of 8 submobjects), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 3: GrowFromCenter(MisterX of 8 submobjects), etc.:  75%|███████▌  | 9/12 [00:00<00:00, 87.72it/s]                                                                                                                               INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_3                         
+                             01016792_1666280314.mp4'                           
+Animation 4: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/5 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_3                         
+                             426416041_2041671289.mp4'                          
+                    INFO     Writing 2,\ 3,\ 5,\ 7,\     tex_file_writing.py:111
+                             11,\ 13,\ \dots to                                 
+                             media/Tex/0375d4d24601a9e7.                        
+                             tex                                                
+Animation 5: Write(MathTex('2,\\ 3,\\ 5,\\ 7,\\ 11,\\ 13,\\ \\dots')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 5: Write(MathTex('2,\\ 3,\\ 5,\\ 7,\\ 11,\\ 13,\\ \\dots')): 100%|██████████| 9/9 [00:00<00:00, 85.42it/s]                                                                                                                    [12/06/26 23:21:44] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_3                         
+                             437485767_2357667430.mp4'                          
+Animation 6: AnimationGroup(Group):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                             INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_1                         
+                             858351854_3019720481.mp4'                          
+                    INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_1                         
+                             585671304_3761635402.mp4'                          
+                    INFO     Writing n=p_1\cdot          tex_file_writing.py:111
+                             p_2\cdot\ldots\cdot p_k to                         
+                             media/Tex/6f31981bef588b4d.                        
+                             tex                                                
+Animation 8: Write(MathTex('n=p_1\\cdot p_2\\cdot\\ldots\\cdot p_k')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 8: Write(MathTex('n=p_1\\cdot p_2\\cdot\\ldots\\cdot p_k')): 100%|██████████| 9/9 [00:00<00:00, 86.06it/s]                                                                                                                    [12/06/26 23:21:45] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_2                         
+                             229793315_362379714.mp4'                           
+                    INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_2                         
+                             141862855_3953981121.mp4'                          
+                    INFO     Writing 12=2\cdot2\cdot3 to tex_file_writing.py:111
+                             media/Tex/43f3748ef4af6cb8.                        
+                             tex                                                
+Animation 10: Write(MathTex('12=2\\cdot2\\cdot3')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 10: Write(MathTex('12=2\\cdot2\\cdot3')): 100%|██████████| 9/9 [00:00<00:00, 89.40it/s]                                                                                                 [12/06/26 23:21:46] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_9                         
+                             82508797_1791894436.mp4'                           
+Animation 11: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                                               INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_3                         
+                             652313007_1745614655.mp4'                          
+                    INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_1                         
+                             48766859_2527741844.mp4'                           
+Animation 13: FadeOut(Mobject), etc.:   0%|          | 0/8 [00:00<?, ?it/s]Animation 13: FadeOut(Mobject), etc.: 100%|██████████| 8/8 [00:00<00:00, 71.17it/s]                                                                                                       INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_1                         
+                             987606201_2619827801.mp4'                          
+[12/06/26 23:21:47] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh1RU/1820683715_1                         
+                             160620598_2839772385.mp4'                          
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/Mnch3mCh1RU.mp4'                           
+                                                                                
+                    INFO     Rendered Mnch3mCh1RU                   scene.py:255
+                             Played 15 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Основная теорема арифметики')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 0: Write(Text('Основная теорема арифметики')):  67%|██████▋   | 8/12 [00:00<00:00, 75.77it/s]                                                                                                       [12/06/26 23:21:48] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/68315177_257                         
+                             7880930_3434975306.mp4'                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/5 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_3                         
+                             426416041_49860799.mp4'                            
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_3                         
+                             951296509_123840542.mp4'                           
+Animation 3: FadeOut(Text('Основная теорема арифметики')):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                                                    INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_1                         
+                             619686378_2743982238.mp4'                          
+                    INFO     Writing n>1:\quad           tex_file_writing.py:111
+                             n=p_1\cdot                                         
+                             p_2\cdot\ldots\cdot p_k to                         
+                             media/Tex/8cc09de8bf085458.                        
+                             tex                                                
+Animation 4: Write(MathTex('n>1:\\quad n=p_1\\cdot p_2\\cdot\\ldots\\cdot p_k')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 4: Write(MathTex('n>1:\\quad n=p_1\\cdot p_2\\cdot\\ldots\\cdot p_k')): 100%|██████████| 9/9 [00:00<00:00, 84.13it/s]                                                                                                                               [12/06/26 23:21:49] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_3                         
+                             587230328_4079456565.mp4'                          
+Animation 5: AnimationGroup(Group):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                             INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_5                         
+                             54549594_3395478519.mp4'                           
+                    INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_1                         
+                             772258409_4199127132.mp4'                          
+                    INFO     Writing 12=2\cdot6=3\cdot4  tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/5ab33691ad6f9b74.                        
+                             tex                                                
+Animation 7: Write(MathTex('12=2\\cdot6=3\\cdot4')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 7: Write(MathTex('12=2\\cdot6=3\\cdot4')): 100%|██████████| 9/9 [00:00<00:00, 88.46it/s]                                                                                                  [12/06/26 23:21:50] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_1                         
+                             860150287_2177651738.mp4'                          
+                    INFO     Writing 6=2\cdot3,\quad     tex_file_writing.py:111
+                             4=2\cdot2 to                                       
+                             media/Tex/c126f5f5d225e812.                        
+                             tex                                                
+Animation 8: Write(MathTex('6=2\\cdot3,\\quad 4=2\\cdot2')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 8: Write(MathTex('6=2\\cdot3,\\quad 4=2\\cdot2')): 100%|██████████| 9/9 [00:00<00:00, 88.22it/s]                                                                                                                              INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_1                         
+                             023385116_4195441303.mp4'                          
+[12/06/26 23:21:51] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_4                         
+                             74949702_3950761960.mp4'                           
+Animation 10: FadeOut(Mobject), etc.:   0%|          | 0/8 [00:00<?, ?it/s]Animation 10: FadeOut(Mobject), etc.:  75%|███████▌  | 6/8 [00:00<00:00, 55.02it/s]                                                                                                       INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_2                         
+                             835199582_3462312848.mp4'                          
+Animation 11: Write(MathTex('12=2\\cdot2\\cdot3')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                             INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_3                         
+                             679479759_2698389851.mp4'                          
+[12/06/26 23:21:52] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_1                         
+                             358780483_442116873.mp4'                           
+                    INFO     Writing 12=2^2\cdot3 to     tex_file_writing.py:111
+                             media/Tex/676ae260c07501de.                        
+                             tex                                                
+Animation 13: Write(MathTex('12=2^2\\cdot3')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                        INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_4                         
+                             189594477_3390927178.mp4'                          
+Animation 14: AnimationGroup(Group):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                              INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_2                         
+                             688822780_4228259581.mp4'                          
+[12/06/26 23:21:53] INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_1                         
+                             74800413_2493577220.mp4'                           
+Animation 16: FadeOut(MathTex('12=2\\cdot2\\cdot3')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]                                                                                                                     INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_3                         
+                             552274057_3048090952.mp4'                          
+                    INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh2RU/1820683715_4                         
+                             157627484_2984892006.mp4'                          
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/Mnch3mCh2RU.mp4'                           
+                                                                                
+                    INFO     Rendered Mnch3mCh2RU                   scene.py:255
+                             Played 18 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Как раскладывать')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 0: Write(Text('Как раскладывать')):  75%|███████▌  | 9/12 [00:00<00:00, 81.82it/s]                                                                                            [12/06/26 23:21:54] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/68315177_246                         
+                             1016697_3434975306.mp4'                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/5 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_3                         
+                             426416041_4099170276.mp4'                          
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_2                         
+                             357892132_3685535446.mp4'                          
+Animation 3: FadeOut(Text('Как раскладывать')):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                     [12/06/26 23:21:55] INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_1                         
+                             368946056_2811893868.mp4'                          
+                    INFO     Writing 2,\ 3,\ 5,\ 7,\     tex_file_writing.py:111
+                             \dots to                                           
+                             media/Tex/18752fb5820d6f7e.                        
+                             tex                                                
+Animation 4: Write(MathTex('2,\\ 3,\\ 5,\\ 7,\\ \\dots')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 4: Write(MathTex('2,\\ 3,\\ 5,\\ 7,\\ \\dots')): 100%|██████████| 9/9 [00:00<00:00, 89.61it/s]                                                                                                                            INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_1                         
+                             505293931_4079456565.mp4'                          
+                    INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_4                         
+                             291093807_997079032.mp4'                           
+                    INFO     Writing \dots\ \to\ 1 to    tex_file_writing.py:111
+                             media/Tex/2d63bf798c2399cb.                        
+                             tex                                                
+Animation 6: Write(MathTex('\\dots\\ \\to\\ 1')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                       [12/06/26 23:21:56] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_3                         
+                             872069200_1037062272.mp4'                          
+                    INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_2                         
+                             512384625_321334878.mp4'                           
+Animation 8: FadeOut(Mobject), etc.:   0%|          | 0/8 [00:00<?, ?it/s]                                                                                              INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_7                         
+                             81005333_4235373868.mp4'                           
+Animation 9: CharacterMotion(MisterX of 8 submobjects):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                                                 INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_9                         
+                             53012898_3993585121.mp4'                           
+[12/06/26 23:21:57] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_2                         
+                             450163033_2434593590.mp4'                          
+                    INFO     Writing                     tex_file_writing.py:111
+                             \begin{array}{r|l}360&2\\18                        
+                             0&2\\90&2\\45&\end{array}                          
+                             to                                                 
+                             media/Tex/69617e72d22d71d6.                        
+                             tex                                                
+Animation 11: Write(MathTex('\\begin{array}{r|l}360&2\\\\180&2\\\\90&2\\\\45&\\end{array}')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: Write(MathTex('\\begin{array}{r|l}360&2\\\\180&2\\\\90&2\\\\45&\\end{array}')): 100%|██████████| 9/9 [00:00<00:00, 82.59it/s]                                                                                                                                                               INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_2                         
+                             599919605_2916008294.mp4'                          
+[12/06/26 23:21:58] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_3                         
+                             101163288_3451701993.mp4'                          
+                    INFO     Writing                     tex_file_writing.py:111
+                             \begin{array}{r|l}360&2\\18                        
+                             0&2\\90&2\\45&3\\15&3\\5&5\                        
+                             \1&\end{array} to                                  
+                             media/Tex/329b599de44a89b7.                        
+                             tex                                                
+Animation 13: ReplacementTransform(MathTex('\\begin{array}{r|l}360&2\\\\180&2\\\\90&2\\\\45&\\end{array}')):   0%|          | 0/11 [00:00<?, ?it/s]Animation 13: ReplacementTransform(MathTex('\\begin{array}{r|l}360&2\\\\180&2\\\\90&2\\\\45&\\end{array}')):  73%|███████▎  | 8/11 [00:00<00:00, 73.23it/s]                                                                                                                                                                               INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_1                         
+                             56111833_2768463444.mp4'                           
+[12/06/26 23:21:59] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_6                         
+                             57520772_3870274813.mp4'                           
+                    INFO     Writing                     tex_file_writing.py:111
+                             360=2^3\cdot3^2\cdot5 to                           
+                             media/Tex/98ad110cb4cee9fd.                        
+                             tex                                                
+Animation 15: Write(MathTex('360=2^3\\cdot3^2\\cdot5')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 15: Write(MathTex('360=2^3\\cdot3^2\\cdot5')): 100%|██████████| 9/9 [00:00<00:00, 86.44it/s]                                                                                                                          INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_3                         
+                             306864035_3843808176.mp4'                          
+Animation 16: AnimationGroup(Group):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                              INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_1                         
+                             858351854_3380474695.mp4'                          
+[12/06/26 23:22:00] INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_3                         
+                             151675399_2093316497.mp4'                          
+Animation 18: FadeOut(Mobject), etc.:   0%|          | 0/8 [00:00<?, ?it/s]Animation 18: FadeOut(Mobject), etc.: 100%|██████████| 8/8 [00:00<00:00, 70.37it/s]                                                                                                       INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_4                         
+                             66284171_3935062587.mp4'                           
+                    INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh3RU/1820683715_2                         
+                             166172351_1755919353.mp4'                          
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/Mnch3mCh3RU.mp4'                           
+                                                                                
+                    INFO     Rendered Mnch3mCh3RU                   scene.py:255
+                             Played 20 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Ещё пример')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 0: Write(Text('Ещё пример')):  75%|███████▌  | 9/12 [00:00<00:00, 85.36it/s]                                                                                      [12/06/26 23:22:01] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/68315177_205                         
+                             7260960_3434975306.mp4'                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/5 [00:00<?, ?it/s]                                                                                                   [12/06/26 23:22:02] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_3                         
+                             426416041_2381235051.mp4'                          
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_2                         
+                             357892132_1725130514.mp4'                          
+Animation 3: FadeOut(Text('Ещё пример')):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                                   INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_4                         
+                             003891280_1801010046.mp4'                          
+                    INFO     Writing 252 to              tex_file_writing.py:111
+                             media/Tex/7aa4f9411ec193ba.                        
+                             tex                                                
+Animation 4: Write(MathTex('252')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                             INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_1                         
+                             890007798_4079456565.mp4'                          
+                    INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_2                         
+                             221913988_1657871420.mp4'                          
+                    INFO     Writing                     tex_file_writing.py:111
+                             \begin{array}{r|l}252&2\\12                        
+                             6&2\\63&\end{array} to                             
+                             media/Tex/ca23f141f46b50ac.                        
+                             tex                                                
+Animation 6: ReplacementTransform(MathTex('252')):   0%|          | 0/11 [00:00<?, ?it/s]Animation 6: ReplacementTransform(MathTex('252')):  82%|████████▏ | 9/11 [00:00<00:00, 85.00it/s]                                                                                                 [12/06/26 23:22:03] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_8                         
+                             24986307_2234831484.mp4'                           
+                    INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_2                         
+                             073051400_2512328080.mp4'                          
+                    INFO     Writing 6+3=9\ \vdots\ 3 to tex_file_writing.py:111
+                             media/Tex/1741e0e0a2185818.                        
+                             tex                                                
+Animation 8: Write(MathTex('6+3=9\\ \\vdots\\ 3')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 8: Write(MathTex('6+3=9\\ \\vdots\\ 3')): 100%|██████████| 9/9 [00:00<00:00, 89.56it/s]                                                                                                 [12/06/26 23:22:04] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_3                         
+                             146986427_4240629466.mp4'                          
+                    INFO     Writing                     tex_file_writing.py:111
+                             \begin{array}{r|l}252&2\\12                        
+                             6&2\\63&3\\21&3\\7&7\\1&\en                        
+                             d{array} to                                        
+                             media/Tex/c44966204009def4.                        
+                             tex                                                
+Animation 9: ReplacementTransform(MathTex('\\begin{array}{r|l}252&2\\\\126&2\\\\63&\\end{array}')):   0%|          | 0/11 [00:00<?, ?it/s]Animation 9: ReplacementTransform(MathTex('\\begin{array}{r|l}252&2\\\\126&2\\\\63&\\end{array}')):  55%|█████▍    | 6/11 [00:00<00:00, 55.66it/s]                                                                                                                                                                      INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_8                         
+                             36549156_1100453327.mp4'                           
+[12/06/26 23:22:05] INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_3                         
+                             092843578_1322265408.mp4'                          
+                    INFO     Writing                     tex_file_writing.py:111
+                             252=2^2\cdot3^2\cdot7 to                           
+                             media/Tex/329a5ff53a3a903d.                        
+                             tex                                                
+Animation 11: Write(MathTex('252=2^2\\cdot3^2\\cdot7')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: Write(MathTex('252=2^2\\cdot3^2\\cdot7')): 100%|██████████| 9/9 [00:00<00:00, 88.72it/s]                                                                                                                          INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_4                         
+                             163398162_3003501092.mp4'                          
+Animation 12: CharacterMotion(MrsY of 8 submobjects):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                                               INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_9                         
+                             3910481_3108954210.mp4'                            
+[12/06/26 23:22:06] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_1                         
+                             162154140_3685377522.mp4'                          
+Animation 14: FadeOut(Mobject), etc.:   0%|          | 0/8 [00:00<?, ?it/s]Animation 14: FadeOut(Mobject), etc.:  88%|████████▊ | 7/8 [00:00<00:00, 68.74it/s]                                                                                                       INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_2                         
+                             157158761_111078729.mp4'                           
+                    INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh4RU/1820683715_4                         
+                             157627484_2676145397.mp4'                          
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/Mnch3mCh4RU.mp4'                           
+                                                                                
+                    INFO     Rendered Mnch3mCh4RU                   scene.py:255
+                             Played 16 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Типичные ошибки')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 0: Write(Text('Типичные ошибки')):  75%|███████▌  | 9/12 [00:00<00:00, 84.76it/s]                                                                                           [12/06/26 23:22:07] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/68315177_838                         
+                             391225_3434975306.mp4'                             
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/5 [00:00<?, ?it/s]                                                                                                   [12/06/26 23:22:08] INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_3                         
+                             426416041_272626334.mp4'                           
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_2                         
+                             357892132_2907406300.mp4'                          
+Animation 3: FadeOut(Text('Типичные ошибки')):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                                        INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_2                         
+                             855338082_415513684.mp4'                           
+                    INFO     Writing 36=4\cdot9 to       tex_file_writing.py:111
+                             media/Tex/0d1b8abee1788bc0.                        
+                             tex                                                
+Animation 4: Write(MathTex('36=4\\cdot9')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                     INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_2                         
+                             559064682_4079456565.mp4'                          
+Animation 5: Create(Cross of 2 submobjects), etc.:   0%|          | 0/8 [00:00<?, ?it/s]                                                                                        [12/06/26 23:22:09] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_3                         
+                             571714005_2371476694.mp4'                          
+                    INFO     Writing 36=2^2\cdot3^2 to   tex_file_writing.py:111
+                             media/Tex/c6e84e454cc2bfc6.                        
+                             tex                                                
+Animation 6: Write(MathTex('36=2^2\\cdot3^2')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                         INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_1                         
+                             218840362_3447010075.mp4'                          
+Animation 7: CharacterMotion(MisterX of 8 submobjects):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                                                 INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_2                         
+                             710919625_545678180.mp4'                           
+[12/06/26 23:22:10] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_3                         
+                             136918477_423827608.mp4'                           
+Animation 9: FadeOut(Mobject), etc.:   0%|          | 0/8 [00:00<?, ?it/s]                                                                                              INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_1                         
+                             533546506_1117082067.mp4'                          
+                    INFO     Writing 1 to                tex_file_writing.py:111
+                             media/Tex/6ecf9f51170c1a70.                        
+                             tex                                                
+Animation 10: Write(MathTex('1')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                            INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_3                         
+                             090765676_704947568.mp4'                           
+Animation 11: Create(Cross of 2 submobjects), etc.:   0%|          | 0/8 [00:00<?, ?it/s]                                                                                                             INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_3                         
+                             47356823_1942925815.mp4'                           
+Animation 12: Write(MathTex('2,\\ 3,\\ 5,\\ 7,\\ \\dots')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 12: Write(MathTex('2,\\ 3,\\ 5,\\ 7,\\ \\dots')): 100%|██████████| 9/9 [00:00<00:00, 87.50it/s]                                                                                                         [12/06/26 23:22:11] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_2                         
+                             354427132_362231681.mp4'                           
+Animation 13: AnimationGroup(Group):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                              INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_2                         
+                             107394781_1828460260.mp4'                          
+                    INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_8                         
+                             83085306_2572270680.mp4'                           
+Animation 15: FadeOut(MathTex('1')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]                                                                                                    INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_1                         
+                             18261572_579199283.mp4'                            
+                    INFO     Writing 72=2^3\cdot3^2 to   tex_file_writing.py:111
+                             media/Tex/b5a4b9e9c4b39ec5.                        
+                             tex                                                
+Animation 16: Write(MathTex('72=2^3\\cdot3^2')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                      [12/06/26 23:22:12] INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_2                         
+                             531615151_2603665306.mp4'                          
+                    INFO     Writing \{2;\,3\}\ \to\ 2   tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/ed95f6d241ccb212.                        
+                             tex                                                
+Animation 17: Write(MathTex('\\{2;\\,3\\}\\ \\to\\ 2')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                  INFO     Animation 17 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_3                         
+                             328125495_1025607600.mp4'                          
+                    INFO     Writing                     tex_file_writing.py:111
+                             2\cdot2\cdot2\cdot3\cdot3\                         
+                             \to\ 5 to                                          
+                             media/Tex/2e3a8b39f6ea79ac.                        
+                             tex                                                
+Animation 18: Write(MathTex('2\\cdot2\\cdot2\\cdot3\\cdot3\\ \\to\\ 5')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 18: Write(MathTex('2\\cdot2\\cdot2\\cdot3\\cdot3\\ \\to\\ 5')): 100%|██████████| 9/9 [00:00<00:00, 87.98it/s]                                                                                                                       [12/06/26 23:22:13] INFO     Animation 18 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_1                         
+                             544451956_2048535434.mp4'                          
+                    INFO     Animation 19 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_4                         
+                             69886614_2690770844.mp4'                           
+Animation 20: FadeOut(MathTex('72=2^3\\cdot3^2')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]Animation 20: FadeOut(MathTex('72=2^3\\cdot3^2')), etc.: 100%|██████████| 8/8 [00:00<00:00, 76.44it/s]                                                                                                                          INFO     Animation 20 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_8                         
+                             42243378_2650783248.mp4'                           
+                    INFO     Animation 21 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh5RU/1820683715_1                         
+                             718820696_1939456056.mp4'                          
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+[12/06/26 23:22:14] INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/Mnch3mCh5RU.mp4'                           
+                                                                                
+                    INFO     Rendered Mnch3mCh5RU                   scene.py:255
+                             Played 22 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Как проверить, что число простое')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 0: Write(Text('Как проверить, что число простое')):  67%|██████▋   | 8/12 [00:00<00:00, 73.60it/s]                                                                                                            [12/06/26 23:22:15] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/68315177_185                         
+                             8411098_3434975306.mp4'                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/5 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_3                         
+                             426416041_273545441.mp4'                           
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_3                         
+                             996043208_3923561168.mp4'                          
+Animation 3: FadeOut(Text('Как проверить, что число простое')):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                                                         INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_3                         
+                             761330713_2504223921.mp4'                          
+                    INFO     Writing p\le\sqrt n to      tex_file_writing.py:111
+                             media/Tex/7dc7cfa203df61a1.                        
+                             tex                                                
+Animation 4: Write(MathTex('p\\le\\sqrt n')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                   [12/06/26 23:22:16] INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_3                         
+                             408827732_4079456565.mp4'                          
+                    INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_3                         
+                             119980476_3739038582.mp4'                          
+                    INFO     Writing \sqrt{97}<10:\ \    tex_file_writing.py:111
+                             97\ \not\vdots\                                    
+                             2,\,3,\,5,\,7 to                                   
+                             media/Tex/3c7d9b7c6224e502.                        
+                             tex                                                
+Animation 6: Write(MathTex('\\sqrt{97}<10:\\ \\ 97\\ \\not\\vdots\\ 2,\\,3,\\,5,\\,7')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 6: Write(MathTex('\\sqrt{97}<10:\\ \\ 97\\ \\not\\vdots\\ 2,\\,3,\\,5,\\,7')): 100%|██████████| 9/9 [00:00<00:00, 85.02it/s]                                                                                                                                      [12/06/26 23:22:17] INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_2                         
+                             581552147_2928770131.mp4'                          
+Animation 7: AnimationGroup(Group):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                             INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_1                         
+                             858351854_1305175257.mp4'                          
+                    INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_1                         
+                             145300690_1865865337.mp4'                          
+                    INFO     Writing 91=7\cdot13 to      tex_file_writing.py:111
+                             media/Tex/084043c146a7b885.                        
+                             tex                                                
+Animation 9: Write(MathTex('91=7\\cdot13')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                  [12/06/26 23:22:18] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_4                         
+                             019731983_2258813725.mp4'                          
+Animation 10: AnimationGroup(Group):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                              INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_2                         
+                             69987303_117348400.mp4'                            
+                    INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_2                         
+                             893235824_2843204614.mp4'                          
+Animation 12: FadeOut(Mobject), etc.:   0%|          | 0/8 [00:00<?, ?it/s]Animation 12: FadeOut(Mobject), etc.: 100%|██████████| 8/8 [00:00<00:00, 75.83it/s]                                                                                   [12/06/26 23:22:19] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_3                         
+                             173910347_2234450507.mp4'                          
+                    INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh6RU/1820683715_2                         
+                             56931066_3637247009.mp4'                           
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/Mnch3mCh6RU.mp4'                           
+                                                                                
+                    INFO     Rendered Mnch3mCh6RU                   scene.py:255
+                             Played 14 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Число делителей')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 0: Write(Text('Число делителей')):  75%|███████▌  | 9/12 [00:00<00:00, 84.46it/s]                                                                                           [12/06/26 23:22:20] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/68315177_276                         
+                             2270025_3434975306.mp4'                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/5 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_3                         
+                             426416041_3999265918.mp4'                          
+                    INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_2                         
+                             357892132_2704189607.mp4'                          
+Animation 3: FadeOut(Text('Число делителей')):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                                        INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_2                         
+                             578079908_549768429.mp4'                           
+Animation 4: AnimationGroup(Group):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                             INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_5                         
+                             54549594_1956869069.mp4'                           
+[12/06/26 23:22:21] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_3                         
+                             1501184_1105698356.mp4'                            
+                    INFO     Writing n=p^a\cdot q^b\cdot tex_file_writing.py:111
+                             r^c\ \Rightarrow\                                  
+                             (a+1)(b+1)(c+1) to                                 
+                             media/Tex/2a9531e1a4667989.                        
+                             tex                                                
+Animation 6: Write(MathTex('n=p^a\\cdot q^b\\cdot r^c\\ \\Rightarrow\\ (a+1)(b+1)(c+1)')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 6: Write(MathTex('n=p^a\\cdot q^b\\cdot r^c\\ \\Rightarrow\\ (a+1)(b+1)(c+1)')):  89%|████████▉ | 8/9 [00:00<00:00, 79.75it/s]                                                                                                                                                            INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_2                         
+                             262205202_1077790810.mp4'                          
+                    INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_3                         
+                             716944458_988629301.mp4'                           
+                    INFO     Writing 12=2^2\cdot3:\ \    tex_file_writing.py:111
+                             (2+1)(1+1)=6 to                                    
+                             media/Tex/fa0ed1b5225a6beb.                        
+                             tex                                                
+Animation 8: Write(MathTex('12=2^2\\cdot3:\\ \\ (2+1)(1+1)=6')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 8: Write(MathTex('12=2^2\\cdot3:\\ \\ (2+1)(1+1)=6')): 100%|██████████| 9/9 [00:00<00:00, 83.05it/s]                                                                                                              [12/06/26 23:22:22] INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_2                         
+                             567518802_525991710.mp4'                           
+                    INFO     Writing 1,\ 2,\ 3,\ 4,\ 6,\ tex_file_writing.py:111
+                             12 to                                              
+                             media/Tex/2094b2570b6cbf15.                        
+                             tex                                                
+Animation 9: Write(MathTex('1,\\ 2,\\ 3,\\ 4,\\ 6,\\ 12')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 9: Write(MathTex('1,\\ 2,\\ 3,\\ 4,\\ 6,\\ 12')): 100%|██████████| 9/9 [00:00<00:00, 87.67it/s]                                                                                                         [12/06/26 23:22:23] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_2                         
+                             327769968_1288713243.mp4'                          
+                    INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_2                         
+                             634162858_1452561238.mp4'                          
+                    INFO     Writing                     tex_file_writing.py:111
+                             360=2^3\cdot3^2\cdot5:\ \                          
+                             4\cdot3\cdot2=24 to                                
+                             media/Tex/7c1b1b1be63a57ef.                        
+                             tex                                                
+Animation 11: Write(MathTex('360=2^3\\cdot3^2\\cdot5:\\ \\ 4\\cdot3\\cdot2=24')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: Write(MathTex('360=2^3\\cdot3^2\\cdot5:\\ \\ 4\\cdot3\\cdot2=24')): 100%|██████████| 9/9 [00:00<00:00, 82.36it/s]                                                                                                                               [12/06/26 23:22:24] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_4                         
+                             158220235_2759112415.mp4'                          
+Animation 12: AnimationGroup(Group):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                              INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_2                         
+                             688822780_184423409.mp4'                           
+[12/06/26 23:22:25] INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_4                         
+                             2814210_1019880386.mp4'                            
+Animation 14: FadeOut(Mobject), etc.:   0%|          | 0/8 [00:00<?, ?it/s]Animation 14: FadeOut(Mobject), etc.:  75%|███████▌  | 6/8 [00:00<00:00, 55.90it/s]                                                                                                       INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_3                         
+                             692603133_1594145537.mp4'                          
+                    INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh7RU/1820683715_1                         
+                             718820696_2984892006.mp4'                          
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/Mnch3mCh7RU.mp4'                           
+                                                                                
+                    INFO     Rendered Mnch3mCh7RU                   scene.py:255
+                             Played 16 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Задача ЕНТ')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 0: Write(Text('Задача ЕНТ')):  75%|███████▌  | 9/12 [00:00<00:00, 85.42it/s]                                                                                      [12/06/26 23:22:26] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/68315177_213                         
+                             6133197_3434975306.mp4'                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/5 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_3                         
+                             426416041_3235234997.mp4'                          
+[12/06/26 23:22:27] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_2                         
+                             357892132_3764664399.mp4'                          
+Animation 3: FadeOut(Text('Задача ЕНТ')):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                                   INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_1                         
+                             711141418_3660716855.mp4'                          
+                    INFO     Writing 72\cdot x=k^2,\quad tex_file_writing.py:111
+                             x_{\min}\ ? to                                     
+                             media/Tex/a058511e1f952703.                        
+                             tex                                                
+Animation 4: Write(MathTex('72\\cdot x=k^2,\\quad x_{\\min}\\ ?')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 4: Write(MathTex('72\\cdot x=k^2,\\quad x_{\\min}\\ ?')): 100%|██████████| 9/9 [00:00<00:00, 86.20it/s]                                                                                                                                     INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_2                         
+                             348322898_4079456565.mp4'                          
+[12/06/26 23:22:28] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_1                         
+                             163042465_1038271125.mp4'                          
+Animation 6: Write(MathTex('72=2^3\\cdot3^2')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                         INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_3                         
+                             508022813_2001217193.mp4'                          
+                    INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_3                         
+                             455143552_2801814525.mp4'                          
+                    INFO     Writing 2^3\to2^4,\qquad    tex_file_writing.py:111
+                             3^2\ \checkmark to                                 
+                             media/Tex/fa676d099ca11d6c.                        
+                             tex                                                
+Animation 8: Write(MathTex('2^3\\to2^4,\\qquad 3^2\\ \\checkmark')):   0%|          | 0/9 [00:00<?, ?it/s]                                                                                                                              INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_2                         
+                             114092151_2706900356.mp4'                          
+Animation 9: AnimationGroup(Group):   0%|          | 0/6 [00:00<?, ?it/s]                                                                         [12/06/26 23:22:29] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_5                         
+                             54549594_1716796181.mp4'                           
+                    INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_3                         
+                             617356209_1484481334.mp4'                          
+                    INFO     Writing 72\cdot2=144=12^2   tex_file_writing.py:111
+                             to                                                 
+                             media/Tex/95d208c337d2bc7b.                        
+                             tex                                                
+Animation 11: Write(MathTex('72\\cdot2=144=12^2')):   0%|          | 0/9 [00:00<?, ?it/s]Animation 11: Write(MathTex('72\\cdot2=144=12^2')): 100%|██████████| 9/9 [00:00<00:00, 87.09it/s]                                                                                                 [12/06/26 23:22:30] INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_1                         
+                             911736835_3026514165.mp4'                          
+Animation 12: AnimationGroup(Group):   0%|          | 0/6 [00:00<?, ?it/s]                                                                                              INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_2                         
+                             688822780_748971056.mp4'                           
+                    INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_8                         
+                             28554431_936192037.mp4'                            
+Animation 14: FadeOut(Mobject), etc.:   0%|          | 0/8 [00:00<?, ?it/s]Animation 14: FadeOut(Mobject), etc.:  88%|████████▊ | 7/8 [00:00<00:00, 68.10it/s]                                                                                   [12/06/26 23:22:31] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_3                         
+                             691233226_1715859432.mp4'                          
+                    INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh8RU/1820683715_4                         
+                             157627484_2984892006.mp4'                          
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/Mnch3mCh8RU.mp4'                           
+                                                                                
+                    INFO     Rendered Mnch3mCh8RU                   scene.py:255
+                             Played 16 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+Manim Community v0.19.0
+
+Animation 0: Write(Text('Домашнее задание')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 0: Write(Text('Домашнее задание')):  75%|███████▌  | 9/12 [00:00<00:00, 81.93it/s]                                                                                            [12/06/26 23:22:32] INFO     Animation 0 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/68315177_414                         
+                             5120384_3434975306.mp4'                            
+Animation 1: _MethodAnimation(VGroup of 2 submobjects), etc.:   0%|          | 0/5 [00:00<?, ?it/s]                                                                                                                       INFO     Animation 1 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_3                         
+                             426416041_307783681.mp4'                           
+                    INFO     Writing 196 to              tex_file_writing.py:111
+                             media/Tex/aa70f92a4f8bb22d.                        
+                             tex                                                
+                    INFO     Writing 100 to              tex_file_writing.py:111
+                             media/Tex/9916f31dc33d5397.                        
+                             tex                                                
+[12/06/26 23:22:33] INFO     Animation 2 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_2                         
+                             357892132_1193025749.mp4'                          
+Animation 3: FadeIn(VGroup of 2 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 3: FadeIn(VGroup of 2 submobjects):  58%|█████▊    | 7/12 [00:00<00:00, 69.12it/s]                                                                                                                INFO     Animation 3 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_3                         
+                             817630145_3227903416.mp4'                          
+                    INFO     Animation 4 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_3                         
+                             1501184_639450934.mp4'                             
+Animation 5: FadeIn(VGroup of 3 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]Animation 5: FadeIn(VGroup of 3 submobjects):  67%|██████▋   | 8/12 [00:00<00:00, 70.75it/s]                                                                                            [12/06/26 23:22:34] INFO     Animation 5 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_2                         
+                             209382844_1305587106.mp4'                          
+                    INFO     Animation 6 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_2                         
+                             381914000_1555666247.mp4'                          
+Animation 7: Write(Text('Пиши ответы в комментариях!')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 7: Write(Text('Пиши ответы в комментариях!')):  67%|██████▋   | 8/12 [00:00<00:00, 77.80it/s]                                                                                                       [12/06/26 23:22:35] INFO     Animation 7 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_1                         
+                             642816795_3627678336.mp4'                          
+Animation 8: LaggedStart(Group), etc.:   0%|          | 0/12 [00:00<?, ?it/s]Animation 8: LaggedStart(Group), etc.:  75%|███████▌  | 9/12 [00:00<00:00, 83.20it/s]                                                                                                         INFO     Animation 8 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_3                         
+                             126133723_79463550.mp4'                            
+Animation 9: AnimationGroup(Group):   0%|          | 0/6 [00:00<?, ?it/s]                                                                         [12/06/26 23:22:36] INFO     Animation 9 : Partial      scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_2                         
+                             107394781_2403719320.mp4'                          
+                    INFO     Animation 10 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_1                         
+                             873365908_3433695189.mp4'                          
+                    INFO     Animation 11 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_1                         
+                             246146147_3711744269.mp4'                          
+Animation 12: AnimationGroup(Group):   0%|          | 0/5 [00:00<?, ?it/s]                                                                          [12/06/26 23:22:37] INFO     Animation 12 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_2                         
+                             620450562_3063077827.mp4'                          
+Animation 13: CharacterMotion(MisterX of 8 submobjects), etc.:   0%|          | 0/21 [00:00<?, ?it/s]Animation 13: CharacterMotion(MisterX of 8 submobjects), etc.:  38%|███▊      | 8/21 [00:00<00:00, 77.00it/s]Animation 13: CharacterMotion(MisterX of 8 submobjects), etc.:  76%|███████▌  | 16/21 [00:00<00:00, 77.02it/s]                                                                                                                                  INFO     Animation 13 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_1                         
+                             933585988_4221452863.mp4'                          
+[12/06/26 23:22:38] INFO     Animation 14 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_2                         
+                             23530002_1862110201.mp4'                           
+Animation 15: FadeOut(Text('Домашнее задание')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]Animation 15: FadeOut(Text('Домашнее задание')), etc.:  50%|█████     | 4/8 [00:00<00:00, 39.86it/s]                                                                                                                        INFO     Animation 15 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_2                         
+                             364832815_828158494.mp4'                           
+                    INFO     Animation 16 : Partial     scene_file_writer.py:588
+                             movie file written in                              
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/partial_movie_file                         
+                             s/Mnch3mCh9RU/1820683715_1                         
+                             160620598_1498374534.mp4'                          
+                    INFO     Combining to Movie file.   scene_file_writer.py:739
+                    INFO                                scene_file_writer.py:886
+                             File ready at                                      
+                             '/home/runner/work/animati                         
+                             on-chill/animation-chill/r                         
+                             ender/nish/ent_mn_3_mid/me                         
+                             dia/videos/ent_mn_3_mid_ru                         
+                             /480p15/Mnch3mCh9RU.mp4'                           
+                                                                                
+                    INFO     Rendered Mnch3mCh9RU                   scene.py:255
+                             Played 17 animations                               
+You are using manim version v0.19.0, but version v0.22.1 is available.
+You should consider upgrading via pip install -U manim
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55e14d9f6a00] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from '/home/runner/work/animation-chill/animation-chill/render/nish/ent_mn_3_mid/final/ent_mn_3_mid_ru_draft_list.txt':
+  Duration: N/A, start: 0.000000, bitrate: 48 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 854x480, 48 kb/s, 15 fps, 15 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Output #0, mp4, to '/home/runner/work/animation-chill/animation-chill/render/nish/ent_mn_3_mid/final/ent_mn_3_mid_ru_draft.mp4':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 854x480, q=2-31, 48 kb/s, 15 fps, 15 tbr, 90k tbn
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Press [q] to stop, [?] for help
+size=       0kB time=-00:00:00.13 bitrate=  -0.0kbits/s speed=N/A    [mov,mp4,m4a,3gp,3g2,mj2 @ 0x55e14d9f6a00] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 7 times
+[out#0/mp4 @ 0x55e14d9f8d40] video:1958kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 3.577243%
+size=    2028kB time=00:05:18.33 bitrate=  52.2kbits/s speed=8.57e+03x    
+=== Mnch3mCh1RU
+=== Mnch3mCh2RU
+=== Mnch3mCh3RU
+=== Mnch3mCh4RU
+=== Mnch3mCh5RU
+=== Mnch3mCh6RU
+=== Mnch3mCh7RU
+=== Mnch3mCh8RU
+=== Mnch3mCh9RU
+Готово: /home/runner/work/animation-chill/animation-chill/render/nish/ent_mn_3_mid/final/ent_mn_3_mid_ru_draft.mp4  (5:19)
+0:00 Разложение на простые множители
+0:31 Основная теорема арифметики
+1:07 Как раскладывать
+2:03 Ещё пример
+2:37 Типичные ошибки
+3:13 Как проверить, что число простое
+3:47 Число делителей
+4:29 Задача ЕНТ
+5:03 Домашнее задание
