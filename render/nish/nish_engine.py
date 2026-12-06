@@ -315,7 +315,11 @@ class EScene(NishScene):
             fit(new)
             sc = min(1.0, old.height / new.height) if any(it is old for it in self.stack) and old.height < new.height \
                 and old.width < BOARD_W - 0.3 and new.height > 0 else 1.0
-            new.scale(max(sc, 0.8)).move_to(old)
+            if opt.get("top"):                      # растущий объект (столбик деления): верх на месте, ниже сдвигается курсор
+                new.move_to(old).align_to(old, UP)
+                self.cur = min(self.cur, new.get_bottom()[1] - 0.28)
+            else:
+                new.scale(max(sc, 0.8)).move_to(old)
             for i, it in enumerate(self.stack):
                 if it is old:
                     self.stack[i] = new
