@@ -624,7 +624,8 @@ class EScene(NishScene):
             for t, pnt in zip(nums, spots):
                 g.add(MathTex(t, font_size=size, color=YELLOW).move_to(pnt))
             prev = (w, h)
-        return g
+        rings = [m for m in g if isinstance(m, Ellipse)]          # подписи поверх всех заливок
+        return VGroup(*rings, *[m for m in g if not isinstance(m, Ellipse)])
 
     def net(self, cells, side=0.6, c="b", **_):
         """Клетки (строка, столбец, подпись, цвет?) — развёртка куба, виды из кубиков."""
