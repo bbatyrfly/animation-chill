@@ -52,7 +52,8 @@ jobs:
         run: |
           mkdir -p ../../out
           set -o pipefail
-          python ../nish_build.py . ${{ matrix.video }} ${{ matrix.lang }} -qm 2>&1 | tee ../../out/${{ matrix.video }}_${{ matrix.lang }}.log
+          Q=$(cat ../quality.txt 2>/dev/null || echo -qm)   # качество: render/nish/quality.txt (-qm 720p30, -qh 1080p60)
+          python ../nish_build.py . ${{ matrix.video }} ${{ matrix.lang }} $Q 2>&1 | tee ../../out/${{ matrix.video }}_${{ matrix.lang }}.log
       - name: Collect
         if: always()
         run: |
