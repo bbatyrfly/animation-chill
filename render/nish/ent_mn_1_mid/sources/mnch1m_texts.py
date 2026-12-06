@@ -168,8 +168,8 @@ SCRIPT = {
         ("a", [("venn", "w", ("", "", ""), (r"\mathbb Q", r"\mathbb I"), {"mode": "apart"}), ("emo", "x", "thinking")]),
         ("b", [("cross", "w"), ("emo", "x", "shake")]),
         ("c", [("clear",), ("nest", "v", NZQR, {})]),
-        ("d", [("emo", "x", "happy")]),
-        ("e", [("m", "u", r"\mathbb Q\cup\mathbb I=\mathbb R", {"size": 62, "c": "y"})]),
+        ("d", [("fill", "v", [(2, 0.12)]), ("ring", "v", 3, 2, "r", 0.45), ("emo", "x", "happy")]),
+        ("e", [("fill", "v", [(2, 0.45), (4, 0, 0)]), ("m", "u", r"\mathbb Q\cup\mathbb I=\mathbb R", {"size": 62, "c": "y"})]),
         ("f", [("emo", "y", "nod")]),
     ],
     "ch7": [

@@ -321,6 +321,17 @@ class EScene(NishScene):
                     self.stack[i] = new
             self.items[a[1]] = new
             self.play(ReplacementTransform(old, new), run_time=0.7)
+        elif k == "fill":                            # ("fill", id, [(номер части, заливка[, обводка]), …]) — изменить заливку колец «nest»
+            g = self.items[a[1]]
+            self.play(*[g[p[0]].animate.set_fill(opacity=p[1]).set_stroke(opacity=p[2] if len(p) > 2 else 1)
+                        for p in a[2]], run_time=0.6)
+        elif k == "ring":                            # ("ring", id, внешнее, внутреннее, цвет, заливка) — подсветка кольца между овалами;
+            g = self.items[a[1]]                     # кольцо встаёт в группу после овалов (номер = число овалов), подписи остаются поверх
+            n = sum(isinstance(m, Ellipse) for m in g)
+            r = Difference(g[a[2]], g[a[3]], color=col(a[4]), fill_color=col(a[4]), fill_opacity=a[5], stroke_width=8)
+            g.submobjects.insert(n, r)
+            labs = [m for m in g if m.__dict__.get("_ring") == a[2]]
+            self.play(FadeIn(r), *[Indicate(m, color=YELLOW, scale_factor=1.4) for m in labs], run_time=0.8)
         elif k == "fade":
             ms = [self.items.pop(i) for i in a[1:] if i in self.items]
             self.stack = [it for it in self.stack if not any(it is m or m in it.submobjects for m in ms)]
@@ -622,7 +633,9 @@ class EScene(NishScene):
                 xb = (w + pw) / 4
                 spots = [[-xb, -0.05, 0], [xb, -0.05, 0]]
             for t, pnt in zip(nums, spots):
-                g.add(MathTex(t, font_size=size, color=YELLOW).move_to(pnt))
+                lab = MathTex(t, font_size=size, color=YELLOW).move_to(pnt)
+                lab.__dict__["_ring"] = i                 # подпись в кольце i (для подсветки кольца)
+                g.add(lab)
             prev = (w, h)
         rings = [m for m in g if isinstance(m, Ellipse)]          # подписи поверх всех заливок
         return VGroup(*rings, *[m for m in g if not isinstance(m, Ellipse)])
