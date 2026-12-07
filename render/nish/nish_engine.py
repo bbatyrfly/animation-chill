@@ -597,7 +597,8 @@ class EScene(NishScene):
         col_ = col(c) if c else WHITE
         h = 0.62 * size / 60
         nums = [MathTex(str(a), font_size=size, color=col_) for a, b in rows]
-        divs = [MathTex(str(b) if b != "" else r"\phantom{0}", font_size=size, color=col_) for a, b in rows]
+        divs = [MathTex(str(b) if b != "" else "0", font_size=size, color=col_).set_opacity(1 if b != "" else 0)
+                for a, b in rows]                                       # пустой делитель — невидимый ноль
         w = max(n.width for n in nums)
         rws = VGroup()
         for k, (n, d) in enumerate(zip(nums, divs)):
