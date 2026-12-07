@@ -309,7 +309,7 @@ class EScene(NishScene):
             self._attach(a[1], cr)
         elif k == "rv":                             # ("rv", id, часть[, часть…]) — дописать части объекта (номер или (строка, ячейка))
             m = self.items[a[1]]
-            self.play(Write(VGroup(*[self._part(m, i) for i in a[2:]])), run_time=0.35)
+            self.play(Write(VGroup(*[self._part(m, i) for i in a[2:]])), run_time=0.3)
         elif k == "cols":                           # ("cols", [(id, цвет, часть), …]) — перекрасить сразу несколько частей
             self.play(*[self._part(self.items[i], j).animate.set_color(col(c)) for i, c, j in a[1]], run_time=0.3)
         elif k == "col":
