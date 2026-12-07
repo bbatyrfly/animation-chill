@@ -172,6 +172,8 @@ class EScene(NishScene):
             m = self.chart(*arg, **opt)
         elif kind == "fn":
             m = self.fn(*arg, **opt)
+        elif kind == "lad":
+            m = self.lad(arg, **opt)
         elif kind == "grid":
             m = self.grid(*arg, **({"side": opt["side"]} if "side" in opt else {}))
         else:
@@ -233,7 +235,7 @@ class EScene(NishScene):
     def do(self, a):
         k = a[0]
         if k in ("t", "raw", "tm", "m", "digits", "row", "nl", "bars", "pies", "plane", "poly", "table",
-                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn", "nest"):
+                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn", "nest", "lad"):
             _id = a[1]
             opt = a[3] if len(a) > 3 and isinstance(a[3], dict) else (a[-1] if isinstance(a[-1], dict) else {})
             if k == "plane":
@@ -255,7 +257,9 @@ class EScene(NishScene):
                 arg = a[2]
             m = self.place(self.mk(k, arg, opt), opt)
             self.items[_id] = m
-            if k in ("m", "digits"):
+            if "show" in opt:                       # пишем только часть объекта, остальное — действием «rv» на нужном слове
+                anim = Write(VGroup(*[self._part(m, i) for i in opt["show"]]))
+            elif k in ("m", "digits"):
                 anim = Write(m)
             elif k == "fn":
                 anim = Create(m)
@@ -303,6 +307,9 @@ class EScene(NishScene):
             self.items[a[1] + "_cross"] = cr
             self.play(Create(cr), m.animate.set_color(C_ERR), run_time=0.5)
             self._attach(a[1], cr)
+        elif k == "rv":                             # ("rv", id, часть[, часть…]) — дописать части объекта (номер или (строка, ячейка))
+            m = self.items[a[1]]
+            self.play(Write(VGroup(*[self._part(m, i) for i in a[2:]])), run_time=0.35)
         elif k == "col":
             m = self.items[a[1]]
             tgt = m[a[3]] if len(a) > 3 else m
@@ -576,6 +583,30 @@ class EScene(NishScene):
                                    fill_color=c, fill_opacity=0.55, stroke_color=WHITE, stroke_width=1.5)
                     g.add(VGroup(front, top, side))
         return g
+
+    @staticmethod
+    def _part(m, i):
+        if isinstance(i, (list, tuple)):
+            for j in i:
+                m = m[j]
+            return m
+        return m[i]
+
+    def lad(self, rows, size=60, c=None, **_):
+        """Столбик деления: VGroup(черта, строка 1, строка 2, …); строка = VGroup(число, делитель)."""
+        col_ = col(c) if c else WHITE
+        h = 0.62 * size / 60
+        nums = [MathTex(str(a), font_size=size, color=col_) for a, b in rows]
+        divs = [MathTex(str(b) if b != "" else r"\phantom{0}", font_size=size, color=col_) for a, b in rows]
+        w = max(n.width for n in nums)
+        rws = VGroup()
+        for k, (n, d) in enumerate(zip(nums, divs)):
+            y = -k * h
+            n.move_to([0, y, 0], aligned_edge=RIGHT).shift(LEFT * 0.18)
+            d.move_to([0, y, 0], aligned_edge=LEFT).shift(RIGHT * 0.18)
+            rws.add(VGroup(n, d))
+        line = Line([0, h * 0.5, 0], [0, -(len(rows) - 0.5) * h, 0], stroke_width=3, color=col_)
+        return VGroup(line, *rws)
 
     def lines(self, segs, scale=1.0, c="b", pts=None, labs=None, size=30, **_):
         """Отрезки [(x1, y1, x2, y2, цвет?)] в общей системе координат; pts — точки, labs — {(x, y): tex}."""
