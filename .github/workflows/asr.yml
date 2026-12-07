@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 150
     strategy:
       matrix:
-        include: [{name: ru, lang: ru}, {name: kz, lang: kk}]
+        include: [{name: kzseg, lang: kk, opt: novad}]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,7 +22,7 @@ jobs:
       - name: decrypt
         env: { K: "${{ secrets.VOICE_KEY }}" }
         run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:K -in rec/${{ matrix.name }}.m4a.enc -out rec/${{ matrix.name }}.m4a
-      - run: python asr.py ${{ matrix.name }} ${{ matrix.lang }}
+      - run: python asr.py ${{ matrix.name }} ${{ matrix.lang }} ${{ matrix.opt }}
       - name: encrypt and commit
         if: always()
         env: { K: "${{ secrets.VOICE_KEY }}" }
