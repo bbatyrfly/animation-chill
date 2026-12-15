@@ -46,6 +46,30 @@ def main():
         print(f"=== {cls}")
         subprocess.run(["manim", q, scene_file, cls], cwd=project, check=True)
         parts.append(project / "media" / "videos" / f"{base}_{lang}" / QUALITY_DIR[q] / f"{cls}.mp4")
+    # озвучка автора: каждая глава обрезается ровно до своего окна из audio/timings_<lang>.json,
+    # иначе лишние кадры в конце глав копятся и картинка отстаёт от голоса
+    tf = project / "audio" / f"timings_{lang}.json"
+    if tf.exists():
+        import json
+        tm = json.loads(tf.read_text(encoding="utf-8"))
+        fps = {"-ql": 15, "-qm": 30, "-qh": 60, "-qk": 60}[q]
+        cum, done, cut = 0.0, 0, []
+        for ch, p in zip(chapters, parts):
+            if ch not in tm:
+                cut.append(p)
+                continue
+            cum += tm[ch]["end"]
+            n = round(cum * fps) - done
+            have = round(duration(p) * fps)
+            print(f"глава {ch}: кадров {have}, окно {n}")
+            if have > n:
+                o = p.with_name(p.stem + "_cut.mp4")
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(p), "-frames:v", str(n), "-c", "copy", str(o)], check=True)
+                p = o
+                have = n
+            done += have
+            cut.append(p)
+        parts = cut
     final = project / "final"
     final.mkdir(exist_ok=True)
     name = f"{base}_{lang}" + ("_draft" if q == "-ql" else "")
