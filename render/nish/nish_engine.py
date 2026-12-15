@@ -98,7 +98,7 @@ class EScene(NishScene):
             m = self.T(arg, opt.get("size", 34), c)
         elif kind == "tm":
             parts = self.text_of(arg)
-            m = self.TM(*parts, size=opt.get("size", 34), color=c)
+            m = self.TM(*parts, size=opt.get("size", 34), color=c, **({"mscale": opt["mscale"]} if "mscale" in opt else {}))
         elif kind == "m":
             parts = arg if isinstance(arg, (list, tuple)) else [arg]
             parts = [p.replace(r"\tfrac", r"\frac") for p in parts]          # полноразмерные дроби
