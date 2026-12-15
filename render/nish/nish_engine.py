@@ -343,6 +343,7 @@ class EScene(NishScene):
             g = VGroup(*boxes, ln)
             self.items[f"{a[1]}_pr_{a[2][0]}"] = g
             self.play(*[Create(b) for b in boxes], Create(ln), *[x.animate.set_color(cc) for x in xs], run_time=0.5)
+            m.add(g)                                 # рамки — часть формулы: при ужатии доски едут вместе с ней
         elif k == "cut":                            # ("cut", id, [слот, слот], [новое, новое]) — зачеркнуть пару, рядом новые числа
             m = self.items[a[1]]
             xs = [m.slots[x] for x in a[2]]
@@ -359,6 +360,9 @@ class EScene(NishScene):
                 anims += [Create(sl), x.animate.set_color(GREY_B), FadeIn(nv, shift=(DOWN if key[0] == "n" else UP) * 0.15)]
             self.items[f"{a[1]}_ct_{a[2][0]}"] = add
             self.play(*anims, run_time=0.6)
+            if pr is not None:
+                m.remove(pr)
+            m.add(add)                               # зачёркивания и новые числа — часть формулы
         elif k == "rv":                             # ("rv", id, часть[, часть…]) — дописать части объекта (номер или (строка, ячейка))
             m = self.items[a[1]]
             self.play(Write(VGroup(*[self._part(m, i) for i in a[2:]])), run_time=0.3)
