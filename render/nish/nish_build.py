@@ -58,7 +58,7 @@ def main():
     t, rows = 0.0, []
     for i, (ch, p) in enumerate(zip(chapters, parts), 1):
         m, s = divmod(int(round(t)), 60)
-        rows.append(f"{m}:{s:02d} {txt.TX[lang][f'{ch}_title']}")
+        rows.append(f"{m}:{s:02d} {txt.TX[lang].get(f'{ch}_title', ch)}")
         t += duration(p)
     (project / "texts").mkdir(exist_ok=True)
     (project / "texts" / f"{base}_{lang}_chapters.txt").write_text("\n".join(rows) + "\n", encoding="utf-8")

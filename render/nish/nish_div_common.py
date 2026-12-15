@@ -21,6 +21,10 @@ from pathlib import Path
 
 import numpy as np
 from manim import *
+try:
+    config.disable_caching = True      # кэш пропускает запись кадров — часы по кадрам сбились бы
+except Exception:
+    pass
 
 for _p in Path(__file__).resolve().parents:          # корень проекта, где лежит mister_x.py
     if (_p / "mister_x.py").exists():
@@ -227,6 +231,23 @@ class NishScene(Scene):
         self.keep = []
         self.bub_owner = None
         self.x = self.y = None
+        # точные часы: считаем реально записанные кадры (manim округляет каждую анимацию до кадра вверх, паузу — вниз,
+        # и renderer.time расходится с видео на ~1 кадр за действие — на длинной главе набегает больше секунды)
+        self._fr_n = None
+        r = self.renderer
+        if hasattr(r, "add_frame"):
+            orig = r.add_frame
+
+            def counted(frame, num_frames=1, _o=orig):
+                self._fr_n = (self._fr_n or 0) + num_frames
+                return _o(frame, num_frames)
+            r.add_frame = counted
+
+    def now(self):
+        """Время главы по числу записанных кадров (в сухом прогоне — по часам рендерера)."""
+        if getattr(self, "_fr_n", None) is None:
+            return self.renderer.time
+        return self._fr_n / config.frame_rate
 
     def series(self):
         ser = self.TXT.META.get("series")
@@ -253,7 +274,7 @@ class NishScene(Scene):
 
     def at(self, beat):
         t = self.beats[beat]
-        now = self.renderer.time
+        now = self.now()
         if t - now > 1 / 30:
             self.wait(t - now)
         elif now - t > 0.3:
@@ -262,8 +283,8 @@ class NishScene(Scene):
     def finish(self):
         """За 0,7 с до конца главы убрать всё, кроме шапки и персонажей."""
         t = self.end - 0.7
-        if t - self.renderer.time > 1 / 30:
-            self.wait(t - self.renderer.time)
+        if t - self.now() > 1 / 30:
+            self.wait(t - self.now())
         prot = self._protected(with_bubbles=False)
         rest = [m for m in self.mobjects if not (set(m.get_family()) & prot)]
         for who in (self.x, self.y):
@@ -272,7 +293,7 @@ class NishScene(Scene):
         self.bub_owner = None
         if rest:
             self.play(*[FadeOut(m) for m in rest], run_time=0.5)
-        left = self.end - self.renderer.time
+        left = self.end - self.now()
         if left > 1 / 30:
             self.wait(left)
 
