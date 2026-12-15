@@ -134,7 +134,7 @@ SCRIPT = {
 HW = (None, None)
 
 META = dict(
-    n=2, prefix="Drob2", minimal=True, notitles=True, hw_size=48, hw_mscale=1.6, series=SERIES["drob"],
+    n=2, prefix="Drob2", minimal=True, notitles=True, hw_size=48, hw_mscale=1.6, hw_top=3.5, series=SERIES["drob"],
     scenario=dict(),
     answers=["1) 7/10 + 4/15 = 29/30.", "2) 3/4 − 1/6 = 7/12.", "3) 3 1/4 − 1 5/6 = 1 5/12."],
 )

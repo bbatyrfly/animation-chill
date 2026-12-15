@@ -543,12 +543,13 @@ class NishScene(Scene):
             q1, q2 = hw("hw1"), hw("hw2")
             q3 = hw("hw3") if "hw3" in self.TXT.TX[self.LANG] else None     # третья задача — если есть в текстах
             qs = [q for q in (q1, q2, q3) if q is not None]
+            top = self.TXT.META.get("hw_top", 1.9)       # hw_top — верх заданий (без шапки можно выше)
             tot = sum(q.height for q in qs) + 0.5 * (len(qs) - 1)
-            if tot > 1.9 + 2.15:                         # длинные условия: ужать задачи над «Пиши ответы»
-                k = (1.9 + 2.15) / tot
+            if tot > top + 2.15:                         # длинные условия: ужать задачи над «Пиши ответы»
+                k = (top + 2.15) / tot
                 for q in qs:
                     q.scale(k)
-            q1.move_to([BOARD_CX, 1.9 - q1.height / 2, 0])
+            q1.move_to([BOARD_CX, top - q1.height / 2, 0])
             for a_, b_ in zip(qs, qs[1:]):
                 b_.next_to(a_, DOWN, buff=0.45).set_x(BOARD_CX)
             for n_, q in enumerate(qs):
