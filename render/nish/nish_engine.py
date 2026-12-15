@@ -129,6 +129,41 @@ class EScene(NishScene):
             m = VGroup(body, Dot(body.get_top() + UP * pad, radius=0.001).set_opacity(0),
                        Dot(body.get_bottom() + DOWN * pad, radius=0.001).set_opacity(0))
             m.slots, m.fs = slots, fs
+        elif kind == "colm":                        # столбик: {"rows": ["12,5 ", " 3,48"], "op": "+", "res": "15,98"} — строки одной длины
+            fs = opt.get("size", 96)
+            cw = MathTex("0", font_size=fs).width * 1.25
+            rows = arg["rows"] + [arg["res"]]
+            n = max(len(r) for r in rows)
+            xs, x = [], 0.0
+            for j in range(n):                       # запятая — узкая колонка
+                w = cw * (0.45 if any(r.rjust(n)[j] == "," for r in rows) else 1.0)
+                xs.append(x + w / 2)
+                x += w
+            m = VGroup()
+            m.cells, m.res = [], []
+            hstep = MathTex("0", font_size=fs).height * 1.6
+            for i, r in enumerate(rows):
+                r = r.rjust(n)
+                cells = []
+                for j, ch in enumerate(r):
+                    if ch == " ":
+                        d = MathTex("0", font_size=fs).set_opacity(0)
+                    else:
+                        d = MathTex("{,}" if ch == "," else ch, font_size=fs, color=c)
+                    y = -i * hstep - (0.25 * hstep if i == len(rows) - 1 else 0)
+                    d.move_to([xs[j], y, 0])
+                    if ch == ",":
+                        d.align_to(MathTex("0", font_size=fs).move_to([0, y, 0]), DOWN).shift(DOWN * 0.08)
+                    if i == len(rows) - 1:
+                        d.set_opacity(0)
+                    cells.append(d)
+                    m.add(d)
+                m.cells.append(cells)
+            op = MathTex(arg.get("op", "+"), font_size=fs, color=c).move_to([xs[0] - cw * 0.9, -hstep * (len(rows) - 2) * 0.5 - (hstep * 0.5 if len(rows) > 2 else 0), 0])
+            m.add(op)
+            ly = -(len(rows) - 2) * hstep - hstep * 0.62
+            m.add(Line([xs[0] - cw * 1.2, ly, 0], [x, ly, 0], stroke_width=4, color=c))
+            m.res = m.cells[-1]
         elif kind == "digits":
             m = digits_mob(arg, opt.get("size", 96), c)
         elif kind == "row":
@@ -258,7 +293,7 @@ class EScene(NishScene):
     def do(self, a):
         k = a[0]
         if k in ("t", "raw", "tm", "m", "fp", "digits", "row", "nl", "bars", "pies", "plane", "poly", "table",
-                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn", "nest", "lad"):
+                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn", "nest", "lad", "colm"):
             _id = a[1]
             opt = a[3] if len(a) > 3 and isinstance(a[3], dict) else (a[-1] if isinstance(a[-1], dict) else {})
             if k == "plane":
@@ -363,6 +398,46 @@ class EScene(NishScene):
             self.items[f"{a[1]}_ct_{a[2][0]}"] = add
             self.play(*anims, run_time=0.6)
             m.add(add)                               # зачёркивания и новые числа — часть формулы
+        elif k == "cshow":                          # ("cshow", id, [номера знаков ответа слева]) — дописать ответ столбика
+            m = self.items[a[1]]
+            self.play(*[m.res[j].animate.set_opacity(1) for j in a[2]], run_time=0.35)
+        elif k == "ccol":                           # ("ccol", id, колонка, цвет) — подсветить колонку столбика (запятые)
+            m = self.items[a[1]]
+            self.play(*[r[a[2]].animate.set_color(col(a[3])) for r in m.cells[:-1]], run_time=0.35)
+        elif k == "cset":                           # ("cset", id, строка, колонка, знак, цвет) — дописать знак (ноль)
+            m = self.items[a[1]]
+            old_ = m.cells[a[2]][a[3]]
+            nw = MathTex(a[4], font_size=old_.font_size if hasattr(old_, "font_size") else 96, color=col(a[5])).move_to(old_)
+            m.cells[a[2]][a[3]] = nw
+            m.remove(old_)
+            m.add(nw)
+            self.play(FadeIn(nw, scale=1.4), run_time=0.35)
+        elif k == "box":                            # ("box", id, часть, цвет) — рамка вокруг части; убрать: ("fade", "<id>_bx<часть>")
+            m = self.items[a[1]]
+            bx = SurroundingRectangle(self._part(m, a[2]), color=col(a[3]), buff=0.08, stroke_width=5)
+            self.items[f"{a[1]}_bx{a[2]}"] = bx
+            self.play(Create(bx), self._part(m, a[2]).animate.set_color(col(a[3])), run_time=0.4)
+            bx._child = True
+            m.add(bx)
+        elif k == "strike":                         # ("strike", id, часть) — зачеркнуть часть красным
+            m = self.items[a[1]]
+            x = self._part(m, a[2])
+            sl = Line(x.get_corner(DL) + LEFT * 0.05, x.get_corner(UR) + RIGHT * 0.05, color=C_ERR, stroke_width=6)
+            self.items[f"{a[1]}_st{a[2]}"] = sl
+            self.play(Create(sl), x.animate.set_color(C_ERR), run_time=0.4)
+            sl._child = True
+            m.add(sl)
+        elif k == "under":                          # ("under", id, часть, ключ TX, цвет, ряд) — подпись под частью со стрелкой-линией
+            m = self.items[a[1]]
+            x = self._part(m, a[2])
+            lb = self.T(self.text_of(a[3]), 30, col(a[4]))
+            lb.move_to([x.get_x(), m.get_bottom()[1] - 0.45 - 0.55 * a[5], 0])
+            ln = Line(x.get_bottom() + DOWN * 0.08, lb.get_top() + UP * 0.06, color=col(a[4]), stroke_width=3)
+            g = VGroup(ln, lb)
+            self.items[f"{a[1]}_un{a[2]}"] = g
+            self.play(Create(ln), FadeIn(lb), x.animate.set_color(col(a[4])), run_time=0.45)
+            g._child = True
+            m.add(g)
         elif k == "rv":                             # ("rv", id, часть[, часть…]) — дописать части объекта (номер или (строка, ячейка))
             m = self.items[a[1]]
             self.play(Write(VGroup(*[self._part(m, i) for i in a[2:]])), run_time=0.3)
@@ -403,7 +478,12 @@ class EScene(NishScene):
             self.play(FadeIn(r), *[Indicate(m, color=YELLOW, scale_factor=1.4) for m in labs], run_time=0.8)
         elif k == "fade":
             ms = [self.items.pop(i) for i in a[1:] if i in self.items]
-            self.stack = [it for it in self.stack if not any(it is m or m in it.submobjects for m in ms)]
+            sub = [m for m in ms if getattr(m, "_child", False)]   # рамки, подписи — часть формулы: вынуть, не трогая стек
+            for m in sub:
+                for it in self.items.values():
+                    if m in it.submobjects:
+                        it.remove(m)
+            self.stack = [it for it in self.stack if not any((it is m or m in it.submobjects) and m not in sub for m in ms)]
             for i in list(self.items):
                 if any(i.startswith(x + "_") for x in a[1:]):
                     ms.append(self.items.pop(i))
