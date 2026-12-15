@@ -349,6 +349,8 @@ class EScene(NishScene):
             xs = [m.slots[x] for x in a[2]]
             cc = xs[0].get_color()
             pr = self.items.pop(f"{a[1]}_pr_{a[2][0]}", None)
+            if pr is not None:
+                m.remove(pr)                         # вынуть рамки из формулы, иначе FadeOut их не уберёт
             anims = [FadeOut(pr)] if pr is not None else []
             add = VGroup()
             for key, x, v in zip(a[2], xs, a[3]):
@@ -360,8 +362,6 @@ class EScene(NishScene):
                 anims += [Create(sl), x.animate.set_color(GREY_B), FadeIn(nv, shift=(DOWN if key[0] == "n" else UP) * 0.15)]
             self.items[f"{a[1]}_ct_{a[2][0]}"] = add
             self.play(*anims, run_time=0.6)
-            if pr is not None:
-                m.remove(pr)
             m.add(add)                               # зачёркивания и новые числа — часть формулы
         elif k == "rv":                             # ("rv", id, часть[, часть…]) — дописать части объекта (номер или (строка, ячейка))
             m = self.items[a[1]]
