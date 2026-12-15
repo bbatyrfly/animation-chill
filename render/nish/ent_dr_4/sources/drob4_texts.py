@@ -44,11 +44,11 @@ TX = tx(
 )
 
 
-def row(id_, items, size=44):
+def row(id_, items, size=56):
     return ("row", id_, items, {"size": size})
 
 
-def to_row(id_, items, size=44):
+def to_row(id_, items, size=56):
     return ("to", id_, ("row", items, {"size": size}))
 
 
@@ -60,7 +60,7 @@ SCRIPT = {
         ("c", [("clear",), ("m", "e1", r"0{,}7=\frac{7}{10}", {"size": 96})]),
         ("d", [("m", "e2", r"0{,}25=\frac{25}{100}", {"size": 96})]),
         ("e", [("m", "e3", [r"3{,}", "125", r"=3\frac{125}{1000}"], {"size": 96})]),
-        ("f", [("t", "r", "rule", {"size": 36, "c": "y", "bold": True})]),
+        ("f", [("fade", "e1", "e2"), ("t", "r", "rule", {"size": 36, "c": "y", "bold": True})]),
         ("f1", [("col", "e3", "y", 1), ("col", "e3", "y", 2),
                 ("emo", "x", "happy")]),
     ],
@@ -69,9 +69,9 @@ SCRIPT = {
         ("a1", [("under", "n", 1, "d1", "b", 0)]),
         ("a2", [("under", "n", 2, "d2", "o", 1)]),
         ("a3", [("under", "n", 3, "d3", "p", 2), ("gap", 1.9)]),
-        ("b1", [("m", "p1", r"\frac{1}{10}", {"size": 72, "c": "b", "x": -2.2})]),
-        ("b2", [("m", "p2", r"\frac{2}{100}", {"size": 72, "c": "o"})]),
-        ("b3", [("m", "p3", r"\frac{5}{1000}", {"size": 72, "c": "p"}), ("emo", "x", "happy")]),
+        ("b1", [("at", -1.1), ("m", "p", [r"\frac{1}{10}", r"+\frac{2}{100}", r"+\frac{5}{1000}"], {"size": 72, "show": [0], "cols": {0: "b", 1: "o", 2: "p"}})]),
+        ("b2", [("rv", "p", 1)]),
+        ("b3", [("rv", "p", 2), ("emo", "x", "happy")]),
         ("c", [("clear",)]),
         ("c1", [("m", "z", [r"0{,}5", r"=0{,}5", "0", r"=0{,}5", "00"], {"size": 100, "cols": {2: "y", 4: "y"}})]),
         ("d", [("m", "f", r"\frac{5}{10}=\frac{50}{100}", {"size": 96, "c": "g"}), ("emo", "y", "nod")]),
