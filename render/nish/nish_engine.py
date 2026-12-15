@@ -106,6 +106,29 @@ class EScene(NishScene):
             m = MathTex(*parts, font_size=fs * 0.85 if any(r"\frac" in p for p in parts) else fs, color=c)
             for i, cc in (opt.get("cols") or {}).items():
                 m[i].set_color(col(cc))
+        elif kind == "fp":                          # произведение дробей с адресуемыми числами: m.slots["n0"], ["d1"]…
+            fs = opt.get("size", 96) * 0.85
+            parts, slots = [], {}
+            if opt.get("pre"):
+                parts.append(MathTex(opt["pre"], font_size=fs, color=c))
+            for i, (n, d) in enumerate(arg):
+                num, den = MathTex(n, font_size=fs, color=c), MathTex(d, font_size=fs, color=c)
+                w = max(num.width, den.width) + 0.22
+                bar = Line(LEFT * w / 2, RIGHT * w / 2, stroke_width=fs / 22, color=c)
+                num.next_to(bar, UP, buff=0.13)
+                den.next_to(bar, DOWN, buff=0.13)
+                slots[f"n{i}"], slots[f"d{i}"] = num, den
+                parts.append(VGroup(num, bar, den))
+                if i < len(arg) - 1:
+                    parts.append(MathTex(opt.get("op", r"\cdot"), font_size=fs, color=c))
+            body = VGroup(*parts).arrange(RIGHT, buff=0.3)
+            for p_ in parts:                         # знаки и «=» — по черте дроби
+                if isinstance(p_, MathTex):
+                    p_.set_y(parts[-1][1].get_y() if isinstance(parts[-1], VGroup) else p_.get_y())
+            pad = 0.62 * fs / 81                     # место сверху и снизу под новые числа после сокращения
+            m = VGroup(body, Dot(body.get_top() + UP * pad, radius=0.001).set_opacity(0),
+                       Dot(body.get_bottom() + DOWN * pad, radius=0.001).set_opacity(0))
+            m.slots, m.fs = slots, fs
         elif kind == "digits":
             m = digits_mob(arg, opt.get("size", 96), c)
         elif kind == "row":
@@ -234,7 +257,7 @@ class EScene(NishScene):
     # ---------------------------------------------------------------- действия
     def do(self, a):
         k = a[0]
-        if k in ("t", "raw", "tm", "m", "digits", "row", "nl", "bars", "pies", "plane", "poly", "table",
+        if k in ("t", "raw", "tm", "m", "fp", "digits", "row", "nl", "bars", "pies", "plane", "poly", "table",
                  "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn", "nest", "lad"):
             _id = a[1]
             opt = a[3] if len(a) > 3 and isinstance(a[3], dict) else (a[-1] if isinstance(a[-1], dict) else {})
@@ -307,6 +330,35 @@ class EScene(NishScene):
             self.items[a[1] + "_cross"] = cr
             self.play(Create(cr), m.animate.set_color(C_ERR), run_time=0.5)
             self._attach(a[1], cr)
+        elif k == "pair":                           # ("pair", id, [слот, слот], цвет) — показать, что с чем сокращается
+            m = self.items[a[1]]
+            xs = [m.slots[x] for x in a[2]]
+            cc = col(a[3])
+            boxes = [SurroundingRectangle(x, color=cc, buff=0.1, corner_radius=0.1, stroke_width=5) for x in xs]
+            c0, c1 = boxes[0].get_center(), boxes[1].get_center()
+            u = (c1 - c0) / max(np.linalg.norm(c1 - c0), 1e-6)
+            r0 = 0.5 * min(boxes[0].width / max(abs(u[0]), 1e-6), boxes[0].height / max(abs(u[1]), 1e-6))
+            r1 = 0.5 * min(boxes[1].width / max(abs(u[0]), 1e-6), boxes[1].height / max(abs(u[1]), 1e-6))
+            ln = DashedLine(c0 + u * r0, c1 - u * r1, color=cc, stroke_width=4, dash_length=0.12)
+            g = VGroup(*boxes, ln)
+            self.items[f"{a[1]}_pr_{a[2][0]}"] = g
+            self.play(*[Create(b) for b in boxes], Create(ln), *[x.animate.set_color(cc) for x in xs], run_time=0.5)
+        elif k == "cut":                            # ("cut", id, [слот, слот], [новое, новое]) — зачеркнуть пару, рядом новые числа
+            m = self.items[a[1]]
+            xs = [m.slots[x] for x in a[2]]
+            cc = xs[0].get_color()
+            pr = self.items.pop(f"{a[1]}_pr_{a[2][0]}", None)
+            anims = [FadeOut(pr)] if pr is not None else []
+            add = VGroup()
+            for key, x, v in zip(a[2], xs, a[3]):
+                sl = Line(x.get_corner(DL) + LEFT * 0.04 + DOWN * 0.04, x.get_corner(UR) + RIGHT * 0.04 + UP * 0.04,
+                          color=cc, stroke_width=5)
+                nv = MathTex(v, font_size=m.fs * 0.62, color=cc)
+                nv.next_to(x, UP if key[0] == "n" else DOWN, buff=0.08)
+                add.add(sl, nv)
+                anims += [Create(sl), x.animate.set_color(GREY_B), FadeIn(nv, shift=(DOWN if key[0] == "n" else UP) * 0.15)]
+            self.items[f"{a[1]}_ct_{a[2][0]}"] = add
+            self.play(*anims, run_time=0.6)
         elif k == "rv":                             # ("rv", id, часть[, часть…]) — дописать части объекта (номер или (строка, ячейка))
             m = self.items[a[1]]
             self.play(Write(VGroup(*[self._part(m, i) for i in a[2:]])), run_time=0.3)
