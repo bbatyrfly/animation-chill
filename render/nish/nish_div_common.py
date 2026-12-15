@@ -295,7 +295,7 @@ class NishScene(Scene):
             self.play(*[FadeOut(m) for m in rest], run_time=min(0.5, max(0.2, self.end - self.now() - 0.03)))
         left = self.end - self.now()
         if left > 0:                                 # пауза округляется до кадра вниз — добавляем почти кадр, лишнее срежет сборка
-            self.wait(left + 0.95 / config.frame_rate)
+            self.wait(left + 0.95 / getattr(config, "frame_rate", 30))
 
     # -------- заставка, шапка, персонажи
     def title_card(self, rt=0.8):

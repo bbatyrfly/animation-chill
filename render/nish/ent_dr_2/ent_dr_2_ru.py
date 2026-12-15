@@ -1,0 +1,8 @@
+"""Ролик ent_dr_2, язык ru. Весь ролик: python ..\\nish_build.py . ent_dr_2 ru -ql"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ent_dr_2 import make_scenes  # noqa: E402
+
+globals().update(make_scenes("ru", __name__))
