@@ -306,7 +306,7 @@ class NishScene(Scene):
             if not appear:
                 self.add(self.x, self.y)
             self.title = None
-            if not notitle:
+            if not notitle and not meta.get("notitles"):   # notitles: озвучка без названий глав — заголовки не показываем
                 title = self.T(self.tx(f"{self.CH}_title"), 44, C_TITLE, weight=BOLD)
                 fit(title, 12.5)
                 title.move_to(UP * 3.25)
@@ -519,17 +519,19 @@ class NishScene(Scene):
                     return fit(self.TM(*v, size=36, mscale=1.35))
                 return fit(self.T(wrap(v), 36, line_spacing=0.9))
             q1, q2 = hw("hw1"), hw("hw2")
-            tot = q1.height + q2.height + 0.5
-            if tot > 1.9 + 2.15:                         # длинные условия: ужать обе задачи над «Пиши ответы»
+            q3 = hw("hw3") if "hw3" in self.TXT.TX[self.LANG] else None     # третья задача — если есть в текстах
+            qs = [q for q in (q1, q2, q3) if q is not None]
+            tot = sum(q.height for q in qs) + 0.5 * (len(qs) - 1)
+            if tot > 1.9 + 2.15:                         # длинные условия: ужать задачи над «Пиши ответы»
                 k = (1.9 + 2.15) / tot
-                q1.scale(k)
-                q2.scale(k)
+                for q in qs:
+                    q.scale(k)
             q1.move_to([BOARD_CX, 1.9 - q1.height / 2, 0])
-            q2.next_to(q1, DOWN, buff=0.45).set_x(BOARD_CX)
-            self.at("q1")
-            self.play(FadeIn(q1, shift=UP * 0.2), run_time=0.8)
-            self.at("q2")
-            self.play(FadeIn(q2, shift=UP * 0.2), run_time=0.8)
+            for a_, b_ in zip(qs, qs[1:]):
+                b_.next_to(a_, DOWN, buff=0.45).set_x(BOARD_CX)
+            for n_, q in enumerate(qs):
+                self.at(f"q{n_ + 1}")
+                self.play(FadeIn(q, shift=UP * 0.2), run_time=0.8)
             self.at("com")
             com = on_board(self.T(self.tx("comments"), 38, YELLOW, weight=BOLD), -2.6)
             self.play(Write(com), run_time=0.8)

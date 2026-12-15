@@ -523,7 +523,7 @@ class EScene(NishScene):
         rows.arrange(DOWN, buff=0.2, aligned_edge=RIGHT)
         return rows
 
-    def pies(self, fr, r=0.75, size=40, **_):
+    def pies(self, fr, r=0.75, size=40, lab=True, **_):
         g = VGroup()
         for n, d, c in fr:
             sect = VGroup()
@@ -532,8 +532,11 @@ class EScene(NishScene):
                            fill_color=col(c), fill_opacity=0.85 if i < n else 0.08,
                            stroke_color=WHITE, stroke_width=2)
                 sect.add(s)
-            lab = MathTex(r"\frac{%d}{%d}" % (n, d), font_size=size * 0.8, color=col(c)).next_to(sect, DOWN, buff=0.15)
-            g.add(VGroup(sect, lab))
+            if lab:
+                lb = MathTex(r"\frac{%d}{%d}" % (n, d), font_size=size * 0.8, color=col(c)).next_to(sect, DOWN, buff=0.15)
+                g.add(VGroup(sect, lb))
+            else:                                    # lab=False — круги без подписи-дроби
+                g.add(VGroup(sect))
         return g.arrange(RIGHT, buff=0.8)
 
     def clock(self, h, mi, r=1.35, arc=True, **_):
