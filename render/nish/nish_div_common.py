@@ -21,6 +21,11 @@ from pathlib import Path
 
 import numpy as np
 from manim import *
+try:                                    # \cancel — зачёркивание при сокращении дробей
+    config.tex_template = TexTemplate()
+    config.tex_template.add_to_preamble(r"\usepackage{cancel}")
+except Exception:
+    pass
 try:
     config.disable_caching = True      # кэш пропускает запись кадров — часы по кадрам сбились бы
 except Exception:

@@ -512,14 +512,19 @@ class EScene(NishScene):
         g.add(MathTex(names[1], font_size=size, color=GREY_B).next_to(ax.y_axis.get_end(), LEFT, buff=0.1))
         return g
 
-    def bars(self, fr, w=6.0, h=0.5, size=40, **_):
+    def bars(self, fr, w=6.0, h=0.5, size=40, lab=True, **_):
         rows = VGroup()
-        for n, d, c in fr:
+        for item in fr:
+            n, d, c = item[:3]
+            n2, c2 = (item[3], item[4]) if len(item) > 3 else (0, c)   # (n, d, c, n2, c2): ещё n2 клеток цветом c2
             cells = VGroup(*[Rectangle(width=w / d, height=h, stroke_color=WHITE, stroke_width=2,
-                                       fill_color=col(c), fill_opacity=0.85 if i < n else 0.0)
+                                       fill_color=col(c if i < n else c2), fill_opacity=0.85 if i < n + n2 else 0.0)
                              for i in range(d)]).arrange(RIGHT, buff=0)
-            lab = MathTex(r"\frac{%d}{%d}" % (n, d), font_size=size * 0.8, color=col(c))
-            rows.add(VGroup(lab, cells).arrange(RIGHT, buff=0.35))
+            if lab:
+                lb = MathTex(r"\frac{%d}{%d}" % (n, d), font_size=size * 0.8, color=col(c))
+                rows.add(VGroup(lb, cells).arrange(RIGHT, buff=0.35))
+            else:                                    # lab=False — полоска без подписи
+                rows.add(VGroup(cells))
         rows.arrange(DOWN, buff=0.2, aligned_edge=RIGHT)
         return rows
 
