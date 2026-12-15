@@ -67,6 +67,16 @@ def main():
                 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(p), "-frames:v", str(n), "-c", "copy", str(o)], check=True)
                 p = o
                 have = n
+            elif n - have > 3:                       # глава заметно короче окна — дотянуть последним кадром
+                o = p.with_name(p.stem + "_pad.mp4")
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(p), "-vf",
+                                f"tpad=stop_mode=clone:stop_duration={(n - have + 0.5) / fps:.4f}", "-frames:v", str(n),
+                                "-r", str(fps), "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-pix_fmt", "yuv420p",
+                                "-an", str(o)], check=True)
+                p = o
+                have = n
+            else:
+                n = have                             # нехватка в 1–3 кадра: оставляем как есть, учтётся в следующей главе
             done += have
             cut.append(p)
         parts = cut

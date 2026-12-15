@@ -291,11 +291,11 @@ class NishScene(Scene):
             if who is not None:
                 who.bubble = None
         self.bub_owner = None
-        if rest:
-            self.play(*[FadeOut(m) for m in rest], run_time=0.5)
+        if rest:                                     # последнее действие затянулось — гасим доску быстрее, но не обрывом
+            self.play(*[FadeOut(m) for m in rest], run_time=min(0.5, max(0.2, self.end - self.now() - 0.03)))
         left = self.end - self.now()
-        if left > 1 / 30:
-            self.wait(left)
+        if left > 0:                                 # пауза округляется до кадра вниз — добавляем почти кадр, лишнее срежет сборка
+            self.wait(left + 0.95 / config.frame_rate)
 
     # -------- заставка, шапка, персонажи
     def title_card(self, rt=0.8):
