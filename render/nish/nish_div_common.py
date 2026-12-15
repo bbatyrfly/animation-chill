@@ -537,7 +537,8 @@ class NishScene(Scene):
             def hw(k):
                 v = self.tx(k)
                 if isinstance(v, (list, tuple)):          # «текст + формула»
-                    return fit(self.TM(*v, size=36, mscale=1.35))
+                    hs = self.TXT.META.get("hw_size", 36)     # hw_size — крупнее задания (формулы растут вместе с текстом)
+                    return fit(self.TM(*v, size=hs, mscale=self.TXT.META.get("hw_mscale", 1.35)))
                 return fit(self.T(wrap(v), 36, line_spacing=0.9))
             q1, q2 = hw("hw1"), hw("hw2")
             q3 = hw("hw3") if "hw3" in self.TXT.TX[self.LANG] else None     # третья задача — если есть в текстах

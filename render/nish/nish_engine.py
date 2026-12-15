@@ -525,11 +525,13 @@ class EScene(NishScene):
 
     def pies(self, fr, r=0.75, size=40, lab=True, **_):
         g = VGroup()
-        for n, d, c in fr:
+        for item in fr:
+            n, d, c = item[:3]
+            n2, c2 = (item[3], item[4]) if len(item) > 3 else (0, c)   # (n, d, c, n2, c2): ещё n2 частей цветом c2
             sect = VGroup()
             for i in range(d):
                 s = Sector(radius=r, start_angle=PI / 2 - i * TAU / d, angle=-TAU / d,
-                           fill_color=col(c), fill_opacity=0.85 if i < n else 0.08,
+                           fill_color=col(c if i < n else c2), fill_opacity=0.85 if i < n + n2 else 0.08,
                            stroke_color=WHITE, stroke_width=2)
                 sect.add(s)
             if lab:

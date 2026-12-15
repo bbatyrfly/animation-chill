@@ -48,7 +48,7 @@ SCRIPT = {
     "ch1": [
         ("a", [pie("p", [(0, 8, "o")], 1.3), ("emo", "x", "happy")]),
         ("a1", [to_pie("p", [(3, 8, "o")], 1.3)]),
-        ("a2", [to_pie("p", [(5, 8, "o")], 1.3)]),
+        ("a2", [to_pie("p", [(3, 8, "o", 2, "b")], 1.3)]),
         ("b", [("emo", "x", "thinking")]),
         ("b1", [("m", "s", [r"\frac{3}{8}+\frac{2}{8}", r"=\frac{5}{8}"], {"size": 96, "show": [0]})]),
         ("c", [("rv", "s", 1), ("col", "s", "y", 1)]),
@@ -112,6 +112,7 @@ SCRIPT = {
         ("a1", [("m", "q", r"4\frac{1}{5}-1\frac{3}{5}", {"size": 96})]),
         ("b", [("m", "bad", r"\frac{1}{5}-\frac{3}{5}\ ?", {"size": 84, "c": "r"}), ("emo", "x", "shake")]),
         ("c1", [("to", "bad", ("m", r"4\frac{1}{5}=3\frac{6}{5}", {"size": 90, "c": "y"}))]),
+        ("d", [("clear",), ("m", "q3", r"3\frac{6}{5}-1\frac{3}{5}", {"size": 96, "c": "y"})]),
         ("d1", [("m", "p1", [r"3-1=2", r",\qquad\frac{6}{5}-\frac{3}{5}=\frac{3}{5}"], {"size": 80, "show": [0]})]),
         ("d2", [("rv", "p1", 1)]),
         ("e1", [("m", "ans", r"4\frac{1}{5}-1\frac{3}{5}=2\frac{3}{5}", {"size": 92, "c": "g"}), ("emo", "x", "happy")]),
@@ -133,7 +134,7 @@ SCRIPT = {
 HW = (None, None)
 
 META = dict(
-    n=2, prefix="Drob2", minimal=True, notitles=True, series=SERIES["drob"],
+    n=2, prefix="Drob2", minimal=True, notitles=True, hw_size=48, hw_mscale=1.6, series=SERIES["drob"],
     scenario=dict(),
     answers=["1) 7/10 + 4/15 = 29/30.", "2) 3/4 − 1/6 = 7/12.", "3) 3 1/4 − 1 5/6 = 1 5/12."],
 )
