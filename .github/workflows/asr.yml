@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 150
     strategy:
       matrix:
-        include: [{name: dr2ru, lang: ru, opt: vad}, {name: dr2kz, lang: kk, opt: vad}]
+        include: [{name: dr3ru, lang: ru, opt: vad}, {name: dr3kz, lang: kk, opt: novad}]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
