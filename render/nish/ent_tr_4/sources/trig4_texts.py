@@ -40,12 +40,13 @@ CTG = ["-", r"\sqrt3", "1", r"\frac{\sqrt3}{3}", "0"]
 RAD = ["0", r"\frac{\pi}{6}", r"\frac{\pi}{4}", r"\frac{\pi}{3}", r"\frac{\pi}{2}"]
 ROOTS = [r"\frac{\sqrt0}{2}", r"\frac{\sqrt1}{2}", r"\frac{\sqrt2}{2}", r"\frac{\sqrt3}{2}", r"\frac{\sqrt4}{2}"]
 
-FIG = {"x": -4.1, "y": -0.6, "keep": True, "c": "b", "fill": 0.12, "size": 50}   # чертёж слева
+TB = {"x": -1.4, "maxw": 10.2, "cw": 1.5, "rh": 1.0, "size": 46}   # таблица значений
+FIG = {"x": -4.3, "y": -0.5, "keep": True, "c": "b", "fill": 0.12, "size": 46, "scale": 1.45}   # чертёж слева
 
 
 def R(size=84, **kw):
     """Формула в правой колонке (рядом с чертежом)."""
-    d = {"size": size, "x": 1.2, "maxw": 4.6}
+    d = {"size": size, "x": 0.5, "maxw": 4.2}
     d.update(kw)
     return d
 
@@ -59,7 +60,7 @@ def C(size=96, **kw):
 
 SCRIPT = {
     "ch1": [
-        ("t0", [("ttab", "tb", HEAD, ROWS3, {"rt": 1.4})]),
+        ("t0", [("ttab", "tb", HEAD, ROWS3, dict(TB, rt=1.0))]),
         ("a", [("emo", "x", "happy")]),
         ("b", [("emo", "y", "thinking")]),
     ],
@@ -69,7 +70,7 @@ SCRIPT = {
         ("c", [("m", "dg", r"\sqrt{1^2+1^2}=\sqrt2", R(84))]),
         ("d", [("m", "s", [r"\sin45^\circ=\frac{1}{\sqrt2}", r"=\frac{\sqrt2}{2}"], R(90, show=[0], c="sn"))]),
         ("d1", [("rv", "s", 1)]),
-        ("e", [("m", "c", r"\cos45^\circ=\frac{\sqrt2}{2}", R(90, c="cs")), ("emo", "x", "happy")]),
+        ("e<0.6", [("m", "c", r"\cos45^\circ=\frac{\sqrt2}{2}", R(90, c="cs")), ("emo", "x", "happy")]),
     ],
     "ch3": [
         ("a", [("poly", "eq", [(0, 0), (3.2, 0), (1.6, 2.77)], {}, [(0, 1, "2"), (1, 2, "2"), (2, 0, "2")],
@@ -79,18 +80,18 @@ SCRIPT = {
                 dict(FIG, x=-4.6, angs={0: (r"60^\circ", "y"), 2: (r"30^\circ", "y")}))]),
         ("d", [("m", "s3", r"\sin30^\circ=\frac{1}{2}", R(86, c="sn"))]),
         ("d1", [("m", "c3", r"\cos30^\circ=\frac{\sqrt3}{2}", R(86, c="cs"))]),
-        ("e", [("m", "s6", r"\sin60^\circ=\frac{\sqrt3}{2}", R(86, c="sn")),
+        ("e<0.4", [("m", "s6", r"\sin60^\circ=\frac{\sqrt3}{2}", R(86, c="sn")),
                ("m", "c6", r"\cos60^\circ=\frac{1}{2}", R(86, c="cs")), ("emo", "x", "happy")]),
     ],
     "ch4": [
-        ("a", [("ttab", "tb", HEAD, ROWS3, {"rt": 0.8}), ("emo", "x", "wink")]),
+        ("a", [("ttab", "tb", HEAD, ROWS3, dict(TB, rt=0.8)), ("emo", "x", "wink")]),
         ("b", [("tfill", "tb", 1, ROOTS, "y", {"rt": 2.2})]),
         ("c1", [("tfill", "tb", 1, SIN, "sn", {"rt": 2.4})]),
-        ("d", [("tfill", "tb", 2, COS, "cs", {"rt": 2.0}), ("emo", "x", "happy")]),
+        ("d<0.7", [("tfill", "tb", 2, COS, "cs", {"rt": 1.6}), ("emo", "x", "happy")]),
     ],
     "ch5": [
         ("a", [("m", "f", r"\tg\alpha=\frac{\sin\alpha}{\cos\alpha}", C(84, c="g")),
-               ("ttab", "tb", HEAD, ROWS3, {"rt": 0.8, "pre": {1: SIN, 2: COS}})]),
+               ("ttab", "tb", HEAD, ROWS3, dict(TB, rt=0.8, pre={1: SIN, 2: COS}))]),
         ("b", [("to", "f", ("m", r"\tg30^\circ=\frac{1}{2}:\frac{\sqrt3}{2}", {"size": 84, "c": "g"}))]),
         ("b1", [("to", "f", ("m", r"\tg30^\circ=\frac{1}{\sqrt3}", {"size": 84, "c": "g"}))]),
         ("b2", [("to", "f", ("m", r"\tg30^\circ=\frac{\sqrt3}{3}", {"size": 84, "c": "g"})),
@@ -99,7 +100,7 @@ SCRIPT = {
         ("d", [("tfill", "tb", 3, ["-"], "g", {"from": 5, "rt": 0.6}), ("emo", "x", "happy")]),
     ],
     "ch6b": [
-        ("a", [("ttab", "tb", HEAD, ROWS5, {"rt": 0.8, "hide": (4, 5), "pre": {1: SIN, 2: COS, 3: TG}}),
+        ("a", [("ttab", "tb", HEAD, ROWS5, dict(TB, rt=0.8, hide=(4, 5), pre={1: SIN, 2: COS, 3: TG})),
                ("tfill", "tb", 4, [], "o", {"lab": True, "rt": 0.3})]),
         ("b1", [("tfill", "tb", 4, CTG, "o", {"rt": 2.2})]),
         ("c", [("tfill", "tb", 5, [], "y", {"lab": True, "rt": 0.3})]),
