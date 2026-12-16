@@ -265,7 +265,7 @@ class NishScene(Scene):
     def T(self, s, size=34, color=WHITE, **kw):
         return Text(s, font=self.font, font_size=size, color=color, **kw)
 
-    def TM(self, *parts, size=34, color=WHITE, buff=0.15, mscale=1.2):
+    def TM(self, *parts, size=34, color=WHITE, buff=0.2, mscale=1.2):
         """Строка «текст + формула»: строки с префиксом '$' — MathTex, остальные — Text."""
         mobs = []
         for p in parts:
@@ -279,7 +279,7 @@ class NishScene(Scene):
 
         def base(m):                                 # линия строки: медиана низов знаков (запятые и хвосты букв — меньшинство)
             ys = sorted(l.get_bottom()[1] for l in m.family_members_with_points() if l.height > 0.02)
-            return ys[len(ys) // 2] if ys else m.get_bottom()[1]
+            return ys[(len(ys) - 1) // 2] if ys else m.get_bottom()[1]
         if len(mobs) > 1:
             b0 = base(mobs[0])
             for m in mobs[1:]:
