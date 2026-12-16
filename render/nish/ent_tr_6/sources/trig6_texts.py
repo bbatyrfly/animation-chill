@@ -48,11 +48,11 @@ TX = tx(
          pl3=["3)", "$\\sin,\\ \\cos", "немесе", "$\\tg"], flow="Сызба → формула → тексеру", hw1=HW1, hw2=HW2, hw3=HW3),
 )
 
-L = {"x": -4.7, "y": 0.4, "keep": True}
+L = {"x": -4.9, "y": 0.3, "keep": True}
 S3 = 3 ** 0.5
 
 
-def TRI(sides, angs, pts=((0, 0), (3.2, 0), (3.2, 2.0)), scale=1.0, id="tri", **kw):
+def TRI(sides, angs, pts=((0, 0), (3.2, 0), (3.2, 2.0)), scale=1.3, id="tri", **kw):
     d = dict(L, c="s", fill=0.12, size=50, scale=scale, angs=angs)
     d.update(kw)
     return ("poly", id, [list(p) for p in pts], {}, sides, d)
@@ -66,7 +66,7 @@ P30 = ((0, 0), (2.0 * S3, 0), (2.0 * S3, 2.0))
 
 
 def R(size=80, **kw):
-    d = {"size": size, "x": -0.2, "maxw": 4.6}
+    d = {"size": size, "x": 0.3, "maxw": 5.2}
     d.update(kw)
     return d
 
@@ -99,7 +99,7 @@ SCRIPT = {
                ("m", "c3", r"\cos60^\circ=\frac{1}{2}", C(84, c="cs")), ("emo", "x", "happy")]),
     ],
     "ch4": [
-        ("a", [TRI([(0, 2, "8"), (1, 2, "a"), (0, 1, "b")], {0: (r"60^\circ", "y")}, pts=P60)]),
+        ("a", [TRI([(0, 2, "8"), (1, 2, "a"), (0, 1, "b")], {0: (r"60^\circ", "y")}, pts=P60, scale=1.5)]),
         ("b", [("m", "a", [r"a=8\cdot\frac{\sqrt{3}}{2}", r"=4\sqrt{3}"], R(84, show=[0]))]),
         ("b1", [("rv", "a", 1)]),
         ("c", [("m", "b", [r"b=8\cdot\frac{1}{2}", r"=4"], R(84, show=[0]))]),
@@ -150,8 +150,8 @@ SCRIPT = {
     "ch8": [
         ("a", [("m", "w1", r"a=\frac{b}{2}", C(96)), ("emo", "x", "thinking")]),
         ("b", [("cross", "w1"), ("m", "o1", r"a=\frac{c}{2}", C(96, c="g")), ("emo", "x", "shake")]),
-        ("c", [("m", "w2", r"b=c\cdot\sin\alpha", C(90))]),
-        ("d", [("cross", "w2"), ("m", "o2", r"b=c\cdot\cos\alpha", C(90, c="g")), ("emo", "x", "happy")]),
+        ("c", [("wait", 0.4), ("clear",), ("m", "w2", r"b=c\cdot\sin\alpha", C(96))]),
+        ("d", [("cross", "w2"), ("m", "o2", r"b=c\cdot\cos\alpha", C(96, c="g")), ("emo", "x", "happy")]),
     ],
     "ch8b": [
         ("a1", [("m", "t", r"\tg\alpha=\frac{h}{t}", C(96, c="y"))]),
@@ -164,7 +164,7 @@ SCRIPT = {
         ("b", [("m", "h", r"h=9\cdot\tg45^\circ", R(84))]),
         ("b1", [("m", "h2", r"h=9", R(110, c="g")), ("emo", "x", "happy")]),
         ("c", [("wait", 0.5), ("clear",)]),
-        ("c1", [TRI([(0, 2, "5"), (1, 2, "h")], {0: (r"60^\circ", "y")}, pts=P60, id="lad", c="o")]),
+        ("c1", [TRI([(0, 2, "5"), (1, 2, "h")], {0: (r"60^\circ", "y")}, pts=P60, id="lad", c="o", scale=1.5)]),
         ("e", [("m", "l1", r"h=5\cdot\sin60^\circ", R(84))]),
         ("f", [("m", "l2", r"=\frac{5\sqrt{3}}{2}", R(84))]),
         ("g", [("m", "l3", r"\approx4{,}3", R(96, c="g")), ("emo", "x", "happy")]),
