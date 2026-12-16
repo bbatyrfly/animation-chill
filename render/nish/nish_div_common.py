@@ -275,7 +275,20 @@ class NishScene(Scene):
                 mobs.append(MathTex(p[1:], font_size=size * mscale, color=color))
             else:
                 mobs.append(self.T(p, size, color))
-        return VGroup(*mobs).arrange(RIGHT, buff=buff)
+        g = VGroup(*mobs).arrange(RIGHT, buff=buff)
+
+        def base(m):                                 # линия строки: медиана низов знаков (запятые и хвосты букв — меньшинство)
+            ys = sorted(l.get_bottom()[1] for l in m.family_members_with_points() if l.height > 0.02)
+            return ys[len(ys) // 2] if ys else m.get_bottom()[1]
+        if len(mobs) > 1:
+            b0 = base(mobs[0])
+            for m in mobs[1:]:
+                m.shift(UP * (b0 - base(m)))
+            for i, p in enumerate(parts[:-1]):       # после двоеточия — заметный пробел
+                if isinstance(p, str) and not p.startswith("$") and p.rstrip().endswith(":"):
+                    for m in mobs[i + 1:]:
+                        m.shift(RIGHT * buff)
+        return g
 
     def at(self, beat):
         t = self.beats[beat]
