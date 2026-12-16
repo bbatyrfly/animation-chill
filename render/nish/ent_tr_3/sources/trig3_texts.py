@@ -53,8 +53,8 @@ def C(size=96, **kw):
 SCRIPT = {
     "ch1": [
         ("a", [("m", "sg", r"10\%", C(130, c="y")), ("emo", "x", "thinking")]),
-        ("a1", [("poly", "sl", [(0, 0), (7, 0), (7, 2.1)], {}, [(0, 1, "100"), (1, 2, "10")],
-                 {"c": "s", "fill": 0.12, "size": 46, "angs": {0: (r"\alpha", "y")}})]),
+        ("a1", [("poly", "sl", [(0, 0), (4.2, 0), (4.2, 1.3)], {}, [(0, 1, "100"), (1, 2, "10")],
+                 {"c": "s", "fill": 0.12, "size": 50, "angs": {0: (r"\alpha", "y")}})]),
         ("b", [("m", "tg", [r"\tg\alpha=\frac{10}{100}", r"=0{,}1"], C(100, show=[0]))]),
         ("c<0.3", [("rv", "tg", 1), ("col", "tg", "g", 1), ("emo", "x", "happy")]),
     ],
@@ -87,10 +87,10 @@ SCRIPT = {
         ("b", [("tanl", "uc", 35, {"line": True})]),
         ("c", [("emo", "x", "thinking")]),
         ("d", [("tanl", "uc", 35, {"rt0": 1.0})]),
-        ("e", [("m", "h", r"\tg35^\circ\approx0{,}7", R(90, c="g", x=1.6))]),
+        ("e", [("m", "h", r"\tg35^\circ\approx0{,}7", R(90, c="g", x=1.2, maxw=5.4))]),
         ("f", [("tanl", "uc", 35, 86, {"rt": 3.0}), ("emo", "x", "surprised")]),
-        ("g", [("wait", 0.45), ("fade", "h"), ("at", 2.3), ("m", "any", r"-1\le\sin\alpha\le1", R(84, c="sn", x=1.6)),
-               ("m", "any2", r"\tg\alpha\in(-\infty;\,+\infty)", R(84, c="g", x=1.6))]),
+        ("g", [("wait", 0.45), ("fade", "h"), ("at", 2.3), ("m", "any", r"-1\le\sin\alpha\le1", R(84, c="sn", x=1.2, maxw=5.4)),
+               ("m", "any2", r"\tg\alpha\in(-\infty;\,+\infty)", R(84, c="g", x=1.2, maxw=5.4))]),
     ],
     "ch5": [
         ("a", [("uc", "uc", None, UC)]),
@@ -138,7 +138,7 @@ SCRIPT = {
 HW = (None, None)
 
 META = dict(
-    n=3, prefix="Trig3", minimal=True, notitles=True, hw_size=48, hw_mscale=1.6, hw_top=3.5, series=SERIES["trig"],
+    n=3, prefix="Trig3", minimal=True, hw_same=True, notitles=True, hw_size=48, hw_mscale=1.6, hw_top=3.5, series=SERIES["trig"],
     scenario=dict(),
     answers=["1) ctg α = (12/13) : (−5/13) = −12/5.", "2) 1 + 1 = 2.", "3) 2 + ctg α = 5."],
 )

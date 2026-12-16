@@ -592,6 +592,16 @@ class NishScene(Scene):
             q1, q2 = hw("hw1"), hw("hw2")
             q3 = hw("hw3") if "hw3" in self.TXT.TX[self.LANG] else None     # третья задача — если есть в текстах
             qs = [q for q in (q1, q2, q3) if q is not None]
+            if self.TXT.META.get("hw_same"):             # все задания одного размера — по самому ужатому
+                hs = self.TXT.META.get("hw_size", 36)
+                ks = []
+                for k in ("hw1", "hw2", "hw3")[:len(qs)]:
+                    v = self.tx(k)
+                    raw = self.TM(*v, size=hs, mscale=self.TXT.META.get("hw_mscale", 1.35)) if isinstance(v, (list, tuple)) else None
+                    ks.append(1.0 if raw is None or raw.width == 0 else qs[len(ks)].width / raw.width)
+                kmin = min(ks)
+                for q, k in zip(qs, ks):
+                    q.scale(kmin / k)
             top = self.TXT.META.get("hw_top", 1.9)       # hw_top — верх заданий (без шапки можно выше)
             tot = sum(q.height for q in qs) + 0.5 * (len(qs) - 1)
             if tot > top + 2.15:                         # длинные условия: ужать задачи над «Пиши ответы»
