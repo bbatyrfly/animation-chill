@@ -52,12 +52,12 @@ TX = tx(
          hw3=["3)", "$\\cos\\alpha=-0{,}6,", "III ширек,", "$\\sin\\alpha-?"]),
 )
 
-UC = {"x": -3.7, "y": -0.5, "keep": True, "r": 1.9}     # окружность слева
+UC = {"x": -5.0, "y": 0.2, "keep": True, "r": 1.55}     # окружность слева
 
 
 def R(size=80, **kw):
     """Формула в правой колонке (рядом с окружностью)."""
-    d = {"size": size, "x": 1.05, "maxw": 3.6}
+    d = {"size": size, "x": -0.2, "maxw": 4.6}
     d.update(kw)
     return d
 
@@ -82,7 +82,7 @@ SCRIPT = {
         ("b", [("proj", "uc", 50, "tri", {"lab": False})]),
         ("c", [("emo", "x", "thinking")]),
         ("d", [("fade", "uc_tri"), ("proj", "uc", 50, "tri")]),
-        ("e", [("m", "h", r"R=1", R(90, c="b"))]),
+        ("e", [("emo", "x", "thinking")]),
         ("f", [("m", "pf", r"\sin^2\alpha+\cos^2\alpha=1", R(84, c="y"))]),
         ("g", [("box", "pf", 0, "y"), ("emo", "x", "happy")]),
         ("h", [("emo", "y", "nod")]),
@@ -131,8 +131,9 @@ SCRIPT = {
         ("b", [("m", "f", r"1+\tg^2\alpha=\frac{1}{\cos^2\alpha}", C(70, c="s"))]),
         ("b1", [("m", "r1", r"1+\frac{9}{16}=\frac{25}{16}", C(80))]),
         ("c", [("m", "r2", r"\cos^2\alpha=\frac{16}{25}", C(80))]),
-        ("d1", [("m", "c", r"\cos\alpha=-\frac{4}{5}", C(84, c="cs"))]),
-        ("e1<0.8", [("m", "s", r"\sin\alpha=\frac{3}{4}\cdot\left(-\frac{4}{5}\right)=-\frac{3}{5}", C(84, c="sn")),
+        ("d", [("wait", 0.4), ("clear",), ("m", "r3", r"\cos^2\alpha=\frac{16}{25},\ \ \alpha\in\mathrm{III}", C(84, c="y"))]),
+        ("d1", [("m", "c", r"\cos\alpha=-\frac{4}{5}", C(90, c="cs"))]),
+        ("e1<0.8", [("m", "s", r"\sin\alpha=\frac{3}{4}\cdot\left(-\frac{4}{5}\right)=-\frac{3}{5}", C(90, c="sn")),
                 ("emo", "x", "happy")]),
     ],
     "ch7b": [
@@ -175,7 +176,7 @@ SCRIPT = {
     "ch9": [
         ("a", [("m", "g", r"\sin\alpha+\cos\alpha=1{,}2", C(90, c="y"))]),
         ("a1", [("m", "q", r"\sin\alpha\cos\alpha=\,?", C(84))]),
-        ("b1", [("m", "s1", r"\sin^2\alpha+\cos^2\alpha+2\sin\alpha\cos\alpha=1{,}44", C(72))]),
+        ("b1", [("m", "s1", r"\sin^2\alpha+\cos^2\alpha+2\sin\alpha\cos\alpha=1{,}44", C(80))]),
         ("c", [("m", "s2", r"1+2\sin\alpha\cos\alpha=1{,}44", C(80))]),
         ("d", [("m", "s3", r"2\sin\alpha\cos\alpha=0{,}44", C(80))]),
         ("e", [("m", "s4", r"\sin\alpha\cos\alpha=0{,}22", C(96, c="g")), ("emo", "x", "happy"), ("emo", "y", "hop")]),
