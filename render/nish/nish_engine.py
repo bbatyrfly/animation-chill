@@ -1128,11 +1128,21 @@ class EScene(NishScene):
             mid = (P[i] + P[j]) / 2
             d = mid - cen
             d = d / (np.linalg.norm(d) + 1e-9)
-            g.add(MathTex(tex, font_size=size - 2, color=YELLOW).move_to(mid + d * 0.35))
-        for i, (tex, cc) in (angs or {}).items():  # подписи углов внутри фигуры
-            d = cen - P[i]
-            d = d / (np.linalg.norm(d) + 1e-9)
-            g.add(MathTex(tex, font_size=size - 4, color=col(cc)).move_to(P[i] + d * 0.75))
+            lb = MathTex(tex, font_size=size - 2, color=YELLOW)
+            ext = abs(d[0]) * lb.width / 2 + abs(d[1]) * lb.height / 2   # зазор от стороны до ближнего края подписи
+            g.add(lb.move_to(mid + d * (0.14 + ext)))
+        for i, (tex, cc) in (angs or {}).items():  # подписи углов внутри фигуры — по биссектрисе, чтобы влезли в угол
+            n = len(P)
+            a1 = P[i - 1] - P[i]
+            a2 = P[(i + 1) % n] - P[i]
+            a1, a2 = a1 / np.linalg.norm(a1), a2 / np.linalg.norm(a2)
+            u = a1 + a2
+            u = u / (np.linalg.norm(u) + 1e-9)
+            half = np.arccos(np.clip(np.dot(a1, a2), -1, 1)) / 2
+            lb = MathTex(tex, font_size=size - 4, color=col(cc))
+            rad = max(lb.width, lb.height) / 2 + 0.06
+            r = max(0.75, rad / max(np.sin(half), 0.05) + 0.05)
+            g.add(lb.move_to(P[i] + u * r))
         return g
 
     def cell(self, s, size):
