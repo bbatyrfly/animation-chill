@@ -821,7 +821,10 @@ class EScene(NishScene):
         opt = opt or {}
         m, c0, R = self._uc(_id)
         dot = Dot(c0 + R * self._u(d), radius=0.08, color=col(c))
-        lb = self._lab(lab, opt.get("size", 30), col(c)).move_to(c0 + (R + opt.get("lr", 0.45)) * self._u(d))
+        lb = self._lab(lab, opt.get("size", 30), col(c))
+        u = self._u(d)                              # подпись снаружи: ближний к точке край — на зазоре gap
+        ext = abs(u[0]) * lb.width / 2 + abs(u[1]) * lb.height / 2
+        lb.move_to(c0 + (R + opt.get("gap", 0.15) + ext) * u)
         g = VGroup(dot, lb)
         g._child = True
         m.add(g)
