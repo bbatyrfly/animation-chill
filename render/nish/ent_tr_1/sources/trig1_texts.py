@@ -77,7 +77,7 @@ SCRIPT = {
         ("f", [("fade", "uc_q1", "uc_q2", "uc_q3", "uc_q4", "q1", "q2", "q3", "q4"), ("at", 2.3),
                ("ray", "uc", 0, 200, {"lab": r"200^\circ"})]),
         ("g", [("m", "i", r"180^\circ<200^\circ<270^\circ", R(97))]),
-        ("h", [("quad", "uc", 3, "p"), ("emo", "x", "happy")]),
+        ("h<0.5", [("quad", "uc", 3, "p"), ("emo", "x", "happy")]),
     ],
     "ch4": [
         ("b", [("uc", "uc", None, dict(UC, axes=False))]),
@@ -98,7 +98,7 @@ SCRIPT = {
         ("c", [("clear",), ("m", "fm2", r"\pi\ \to\ 180^\circ", {"size": 96, "c": "y"})]),
         ("d", [("m", "e2", [r"\frac{5\pi}{6}", r"=\frac{5\cdot180^\circ}{6}", r"=150^\circ"], {"size": 96, "show": [0]})]),
         ("d1", [("rv", "e2", 1)]),
-        ("d2", [("rv", "e2", 2), ("col", "e2", "g", 2), ("emo", "y", "nod")]),
+        ("d2<0.3", [("rv", "e2", 2), ("col", "e2", "g", 2), ("emo", "y", "nod")]),
     ],
     "ch5b": [
         ("a", [("uc", "uc", None, dict(UC, x=-4.4, r=1.75, xy=False))]),
@@ -118,15 +118,15 @@ SCRIPT = {
         ("a1", [("rv", "e1", 1)]),
         ("a2", [("rv", "e1", 2), ("ray", "uc", 0, 225, {"lab": r"225^\circ"})]),
         ("a3", [("quad", "uc", 3, "p"), ("emo", "x", "happy")]),
-        ("b", [("fade", "e1", "uc_ray", "uc_q3"), ("at", 2.3),
+        ("b", [("wait", 0.4), ("fade", "e1", "uc_ray", "uc_q3"), ("at", 2.3),
                ("m", "e2", [r"750^\circ", r"-2\cdot360^\circ\\", r"=30^\circ"], R(108, show=[0]))]),
         ("b1", [("rv", "e2", 1), ("ray", "uc", 0, 720, {"rt": 2.0, "c": "s"})]),
         ("b2", [("rv", "e2", 2), ("ray", "uc", 0, 30, {"lab": r"30^\circ", "rt": 0.6})]),
         ("b3", [("quad", "uc", 1, "b"), ("emo", "y", "nod")]),
-        ("c", [("clear",), ("uc", "cl", None, CL), ("ray", "cl", 90, 90, {"c": "b", "arc": False, "rt": 0.3})]),
+        ("c", [("wait", 0.7), ("clear",), ("uc", "cl", None, CL), ("ray", "cl", 90, 90, {"c": "b", "arc": False, "rt": 0.3})]),
         ("c1", [("ray", "cl", 90, -270, {"c": "b", "rt": 2.0}), ("tm", "h", "hour", R(95, mscale=1.4))]),
         ("c2", [("m", "t", r"\frac{20}{60}=\frac{1}{3}", R(108))]),
-        ("c3", [("ray", "cl", 90, -30, {"c": "y", "rt": 0.7}),
+        ("c3<1.0", [("ray", "cl", 90, -30, {"c": "y", "rt": 0.7}),
                 ("m", "an", r"360^\circ:3=120^\circ\\=\frac{2\pi}{3}", R(86, c="g"))]),
     ],
     "ch8": [
@@ -134,7 +134,7 @@ SCRIPT = {
         ("b", [("uc", "uc", None, dict(UC, axes=False)), ("ray", "uc", 0, 0, {"arc": False, "c": "w", "lab": "R=6", "lp": (-14, 0.55), "rt": 0.3})]),
         ("b1", [("ray", "uc", 0, 60, {"keep": True, "c": "o", "lab": r"\frac{\pi}{3}"}), ("arcR", "uc", 0, 60, "g", "l")]),
         ("c", [("m", "e", [r"l=6\cdot\frac{\pi}{3}", r"=2\pi"], R(110, show=[0]))]),
-        ("c1", [("rv", "e", 1), ("col", "e", "g", 1), ("emo", "x", "happy")]),
+        ("c1<0.9", [("rv", "e", 1), ("col", "e", "g", 1), ("emo", "x", "happy")]),
     ],
     "ch9": [
         ("a1", [("tm", "w", "radwrong", {"size": 64, "mscale": 1.6})]),
@@ -149,7 +149,7 @@ SCRIPT = {
         ("b1", [("m", "e", [r"1000^\circ", r"-2\cdot360^\circ\\", r"=280^\circ"], R(102, show=[0, 1]))]),
         ("b2", [("rv", "e", 2), ("ray", "uc", 0, 1000, {"lab": r"1000^\circ", "rt": 2.4, "lp": (280, 1.35)})]),
         ("c", [("m", "i", r"270^\circ<280^\circ<360^\circ", R(97))]),
-        ("d", [("quad", "uc", 4, "g"), ("emo", "x", "happy"), ("emo", "y", "hop")]),
+        ("d<0.3", [("quad", "uc", 4, "g"), ("emo", "x", "happy"), ("emo", "y", "hop")]),
     ],
 }
 

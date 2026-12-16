@@ -315,8 +315,11 @@ class NishScene(Scene):
         self._last_show = None
 
     def at(self, beat):
+        lead = 0.0
+        if "<" in beat:                              # «c3<0.5» — начать на 0,5 с раньше слова
+            beat, lead = beat.split("<")[0], float(beat.split("<")[1])
         self._beat = beat
-        t = self.beats[beat]
+        t = max(self.beats[beat] - lead, 0)
         now = self.now()
         if t - now > 1 / 30:
             self.wait(t - now)
@@ -325,7 +328,7 @@ class NishScene(Scene):
 
     def finish(self):
         """За 0,7 с до конца главы убрать всё, кроме шапки и персонажей."""
-        t = self.end - 0.7
+        t = self.end - 0.3                           # гасим позже и быстрее: картинка дольше на экране
         self._hold_check("END", t)
         if t - self.now() > 1 / 30:
             self.wait(t - self.now())
@@ -336,7 +339,7 @@ class NishScene(Scene):
                 who.bubble = None
         self.bub_owner = None
         if rest:                                     # последнее действие затянулось — гасим доску быстрее, но не обрывом
-            self.play(*[FadeOut(m) for m in rest], run_time=min(0.5, max(0.2, self.end - self.now() - 0.03)))
+            self.play(*[FadeOut(m) for m in rest], run_time=min(0.25, max(0.15, self.end - self.now() - 0.03)))
         left = self.end - self.now()
         if left > 0:                                 # пауза округляется до кадра вниз — добавляем почти кадр, лишнее срежет сборка
             self.wait(left + 0.95 / getattr(config, "frame_rate", 30))

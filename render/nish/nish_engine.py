@@ -299,7 +299,7 @@ class EScene(NishScene):
         if k in ("fade", "clear", "sum"):
             self._hold_check(getattr(self, "_beat", "?"))
         self._do(a)
-        if k not in ("fade", "clear", "sum", "gap", "at", "emo", "say", "unsay", "pause"):
+        if k not in ("fade", "clear", "sum", "gap", "at", "wait", "emo", "say", "unsay", "pause"):
             self._last_show = self.now()
 
     def _do(self, a):
@@ -511,6 +511,8 @@ class EScene(NishScene):
                     ms.append(self.items.pop(i))
             if ms:
                 self.play(*[FadeOut(m) for m in ms], run_time=0.4)
+        elif k == "wait":                           # ("wait", с) — подержать картинку перед следующим действием
+            self.wait(a[1])
         elif k == "clear":
             self.clear_board()
             self.items, self.cur, self.stack = {}, TOP, []
