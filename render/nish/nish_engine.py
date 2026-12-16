@@ -232,6 +232,8 @@ class EScene(NishScene):
             m = self.fn(*arg, **opt)
         elif kind == "lad":
             m = self.lad(arg, **opt)
+        elif kind == "uc":
+            m = self.ucirc(**opt)
         elif kind == "grid":
             m = self.grid(*arg, **({"side": opt["side"]} if "side" in opt else {}))
         else:
@@ -247,6 +249,8 @@ class EScene(NishScene):
         x = opt.get("x", BOARD_CX)
         if "y" in opt:
             m.move_to([x, opt["y"], 0])
+            if opt.get("keep"):                     # картинка сбоку: курсор доски не трогаем
+                return m
             if opt.get("left"):
                 m.move_to([BOARD_L + 0.2, m.get_y(), 0], aligned_edge=LEFT)
             self.cur = min(self.cur, m.get_bottom()[1] - opt.get("gap", 0.28))
@@ -293,7 +297,7 @@ class EScene(NishScene):
     def do(self, a):
         k = a[0]
         if k in ("t", "raw", "tm", "m", "fp", "digits", "row", "nl", "bars", "pies", "plane", "poly", "table",
-                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn", "nest", "lad", "colm"):
+                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn", "nest", "lad", "colm", "uc"):
             _id = a[1]
             opt = a[3] if len(a) > 3 and isinstance(a[3], dict) else (a[-1] if isinstance(a[-1], dict) else {})
             if k == "plane":
@@ -320,6 +324,8 @@ class EScene(NishScene):
             elif k in ("m", "digits"):
                 anim = Write(m)
             elif k == "fn":
+                anim = Create(m)
+            elif k == "uc":
                 anim = Create(m)
             elif k in ("nl", "bars", "pies", "plane", "poly", "table", "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "nest"):
                 anim = Create(m) if k in ("nl", "plane", "poly") else FadeIn(m, shift=UP * 0.15)
@@ -476,6 +482,14 @@ class EScene(NishScene):
             g.submobjects.insert(n, r)
             labs = [m for m in g if m.__dict__.get("_ring") == a[2]]
             self.play(FadeIn(r), *[Indicate(m, color=YELLOW, scale_factor=1.4) for m in labs], run_time=0.8)
+        elif k == "ray":                            # ("ray", uc, от°, до°[, opt]) — луч поворачивается, дуга-спираль, подпись угла
+            self.uc_ray(*a[1:])
+        elif k == "quad":                           # ("quad", uc, номер, цвет) — закрасить четверть с римской цифрой
+            self.uc_quad(*a[1:])
+        elif k == "pt":                             # ("pt", uc, угол°, tex, цвет[, opt]) — точка на окружности с подписью
+            self.uc_pt(*a[1:])
+        elif k == "arcR":                           # ("arcR", uc, от°, до°, цвет, подпись[, opt]) — выделить дугу окружности
+            self.uc_arc(*a[1:])
         elif k == "fade":
             ms = [self.items.pop(i) for i in a[1:] if i in self.items]
             sub = [m for m in ms if getattr(m, "_child", False)]   # рамки, подписи — часть формулы: вынуть, не трогая стек
@@ -700,6 +714,126 @@ class EScene(NishScene):
             a0, ang = (am, d) if d <= PI else (ah, TAU - d)
             g.add(Arc(radius=r * 0.32, start_angle=a0, angle=ang, color=YELLOW, stroke_width=5))
         return g
+
+    def ucirc(self, r=1.6, axes=True, ticks=False, **_):
+        """Окружность с осями (или циферблат) для углов поворота."""
+        g = VGroup()
+        if axes:
+            for d in (RIGHT, UP):
+                g.add(Arrow(-d * (r + 0.4), d * (r + 0.55), buff=0, stroke_width=3, color=GREY_B,
+                            max_tip_length_to_length_ratio=0.06))
+            g.add(MathTex("x", font_size=30, color=GREY_B).move_to(RIGHT * (r + 0.55) + DOWN * 0.25),
+                  MathTex("y", font_size=30, color=GREY_B).move_to(UP * (r + 0.55) + LEFT * 0.25))
+        circ = Circle(radius=r, color=C_COMMON, stroke_width=4)
+        g.add(circ)
+        if ticks:
+            for k in range(12):
+                an = PI / 2 - k * TAU / 12
+                p = np.array([np.cos(an), np.sin(an), 0])
+                g.add(Line(p * r * 0.88, p * r, color=GREY_B, stroke_width=3))
+                g.add(MathTex(str(12 if k == 0 else k), font_size=26, color=GREY_A).move_to(p * r * 0.72))
+        g.add(Dot(ORIGIN, radius=0.06, color=WHITE))
+        g.circ = circ
+        g.rg = None
+        return g
+
+    @staticmethod
+    def _u(d):
+        return np.array([np.cos(d * DEGREES), np.sin(d * DEGREES), 0])
+
+    def _lab(self, lab, size, c):
+        if lab.startswith("@"):
+            return self.TM(*self.text_of(lab[1:]), size=size, color=c) if isinstance(self.text_of(lab[1:]), (list, tuple)) \
+                else self.T(self.text_of(lab[1:]), size, c)
+        return self.T(lab, size, c) if _has_cyr(lab) else MathTex(lab, font_size=size * 1.2, color=c)
+
+    def _uc(self, _id):
+        m = self.items[_id]
+        c0 = m.circ.get_center()
+        R = m.circ.width / 2
+        return m, c0, R
+
+    def uc_ray(self, _id, d0, d1, opt=None):
+        opt = opt or {}
+        m, c0, R = self._uc(_id)
+        cc = col(opt.get("c", "y"))
+        old = m.rg
+        if old is not None and not opt.get("keep"):
+            m.remove(old)
+            self.items.pop(f"{_id}_ray", None)
+            self.play(FadeOut(old), run_time=0.25)
+        r0 = 0.3 * R / 1.6
+        u = self._u
+
+        def spiral(d):
+            if not opt.get("arc", True) or abs(d - d0) < 0.5:
+                return VMobject()
+            n = max(3, int(abs(d - d0) / 3))
+            pts = [c0 + (r0 + 0.1 * R / 1.6 * abs(s - d0) / 360) * u(s) for s in np.linspace(d0, d, n)]
+            return VMobject(stroke_color=cc, stroke_width=5).set_points_smoothly(pts)
+
+        grp = VGroup(Line(c0, c0 + R * u(d0), color=cc, stroke_width=6), Dot(c0 + R * u(d0), radius=0.08, color=cc),
+                     spiral(d0))
+
+        def upd(mob, al):
+            d = d0 + (d1 - d0) * al
+            mob[0].become(Line(c0, c0 + R * u(d), color=cc, stroke_width=6))
+            mob[1].move_to(c0 + R * u(d))
+            mob[2].become(spiral(d))
+
+        self.add(grp)
+        self.play(UpdateFromAlphaFunc(grp, upd), run_time=opt.get("rt", 0.8 + abs(d1 - d0) / 360 * 0.9))
+        if opt.get("lab"):
+            la, lr = opt.get("lp", ((d0 + d1) / 2 if abs(d1 - d0) <= 200 else d1, None))
+            lr = (r0 + 0.55) if lr is None and abs(d1 - d0) <= 200 else (R + 0.5 if lr is None else lr * R)
+            lb = self._lab(opt["lab"], opt.get("size", 30), cc).move_to(c0 + lr * u(la))
+            grp.add(lb)
+            self.play(FadeIn(lb, scale=0.8), run_time=0.3)
+        if old is not None and opt.get("keep"):
+            grp = VGroup(old, grp)
+            m.remove(old)
+        m.rg = grp
+        grp._child = True
+        m.add(grp)
+        self.items[f"{_id}_ray"] = grp
+
+    def uc_quad(self, _id, n, c="b", opt=None):
+        m, c0, R = self._uc(_id)
+        sec = AnnularSector(inner_radius=0, outer_radius=R, angle=PI / 2, start_angle=(n - 1) * PI / 2, arc_center=c0,
+                            fill_color=col(c), fill_opacity=0.32, stroke_width=0)
+        lb = MathTex(["I", "II", "III", "IV"][n - 1], font_size=44, color=col(c)).move_to(c0 + 0.6 * R * self._u(45 + 90 * (n - 1)))
+        g = VGroup(sec, lb)
+        g._child = True
+        m.add(g)
+        self.items[f"{_id}_q{n}"] = g
+        self.play(FadeIn(g), run_time=0.45)
+
+    def uc_pt(self, _id, d, lab, c="y", opt=None):
+        opt = opt or {}
+        m, c0, R = self._uc(_id)
+        dot = Dot(c0 + R * self._u(d), radius=0.08, color=col(c))
+        lb = self._lab(lab, opt.get("size", 30), col(c)).move_to(c0 + (R + opt.get("lr", 0.45)) * self._u(d))
+        g = VGroup(dot, lb)
+        g._child = True
+        m.add(g)
+        self.items[f"{_id}_p{d}"] = g
+        self.play(FadeIn(dot, scale=1.6), FadeIn(lb), run_time=0.35)
+
+    def uc_arc(self, _id, d0, d1, c="y", lab=None, opt=None):
+        opt = opt or {}
+        m, c0, R = self._uc(_id)
+        g = VGroup(Arc(radius=R, start_angle=d0 * DEGREES, angle=(d1 - d0) * DEGREES, arc_center=c0, color=col(c),
+                       stroke_width=10))
+        if opt.get("radii"):
+            g.add(Line(c0, c0 + R * self._u(d0), color=col(c), stroke_width=4),
+                  Line(c0, c0 + R * self._u(d1), color=col(c), stroke_width=4))
+        if lab:
+            g.add(self._lab(lab, opt.get("size", 30), col(c)).move_to(c0 + (R + opt.get("lr", 0.38)) * self._u((d0 + d1) / 2)))
+        g._child = True
+        m.add(g)
+        k = sum(1 for i in self.items if i.startswith(f"{_id}_a"))
+        self.items[f"{_id}_a{k}"] = g
+        self.play(Create(g[0]), *[FadeIn(x) for x in g[1:]], run_time=opt.get("rt", 0.6))
 
     def circ(self, R, r=0, lab=None, c="b", **_):
         """Круг радиуса R (опц. внутренний r — кольцо) с радиусом-отрезком и подписью."""
