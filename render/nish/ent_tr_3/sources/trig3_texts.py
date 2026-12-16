@@ -24,7 +24,7 @@ NARR = {"ru": {
     "ch6": "{q1}Сізге тапсырма. Біріншісі: синус минус он үштен беске, косинус он үштен он екіге тең, котангенсті табыңыз. {q2}Екіншісі: отыз градустың тангенсін отыз градустың котангенсіне көбейтіп, қырық бес градустың тангенсін қосыңыз. {q3}Үшіншісі: котангенс альфа үшке тең, бөлшекті табыңыз: екі синус қосу косинус, бөлімінде синус. {com}Жауаптарыңызды пікірге жазыңыз. {series}Келесі сабақта — негізгі тригонометриялық тепе-теңдіктер. {bye}Сау болыңыз!",
 }}
 
-HW1 = ["1)", "$\\sin\\alpha=-\\frac{5}{13},\\ \\ \\cos\\alpha=\\frac{12}{13},\\ \\ \\ctg\\alpha=\\,?"]
+HW1 = ["1)", "$\\sin\\alpha=-\\frac{5}{13};\\,\\cos\\alpha=\\frac{12}{13};\\,\\ctg\\alpha-?"]
 HW2 = ["2)", "$\\tg30^\\circ\\cdot\\ctg30^\\circ+\\tg45^\\circ"]
 HW3 = ["3)", "$\\ctg\\alpha=3,\\ \\ \\frac{2\\sin\\alpha+\\cos\\alpha}{\\sin\\alpha}=\\,?"]
 TX = tx(
@@ -53,10 +53,10 @@ def C(size=96, **kw):
 SCRIPT = {
     "ch1": [
         ("a", [("m", "sg", r"10\%", C(130, c="y")), ("emo", "x", "thinking")]),
-        ("a1", [("poly", "sl", [(0, 0), (5.5, 0), (5.5, 1.4)], {}, [(0, 1, "100"), (1, 2, "10")],
-                 {"c": "s", "fill": 0.12, "angs": {0: (r"\alpha", "y")}})]),
+        ("a1", [("poly", "sl", [(0, 0), (7, 0), (7, 2.1)], {}, [(0, 1, "100"), (1, 2, "10")],
+                 {"c": "s", "fill": 0.12, "size": 46, "angs": {0: (r"\alpha", "y")}})]),
         ("b", [("m", "tg", [r"\tg\alpha=\frac{10}{100}", r"=0{,}1"], C(100, show=[0]))]),
-        ("c", [("rv", "tg", 1), ("col", "tg", "g", 1), ("emo", "x", "happy")]),
+        ("c<0.3", [("rv", "tg", 1), ("col", "tg", "g", 1), ("emo", "x", "happy")]),
     ],
     "ch2": [
         ("a", [("m", "d1", r"\tg\alpha=\frac{\sin\alpha}{\cos\alpha}", C(100, c="g"))]),
@@ -75,7 +75,7 @@ SCRIPT = {
                ("m", "c9", r"\cos90^\circ=0", R(90, c="cs"))]),
         ("b", [("m", "t9", r"\tg90^\circ=\frac{1}{0}", R(90))]),
         ("b1", [("cross", "t9"), ("t", "n1", "nex", R(48, c="r")), ("emo", "x", "shake")]),
-        ("c", [("pt", "uc", 0, r"(1;\,0)", "y", {"la": 50, "gap": 0.28})]),
+        ("c", [("pt", "uc", 0, r"(1;\,0)", "y", {"la": -55, "gap": 0.28})]),
         ("c1", [("m", "k0", r"\ctg0^\circ=\frac{1}{0}", R(90)), ("cross", "k0")]),
         ("d", [("wait", 0.5), ("fade", "c9", "t9", "t9_cross", "n1", "k0", "k0_cross", "uc_p90"), ("at", 2.3),
                ("m", "z", r"\tg0^\circ=0", R(96, c="g"))]),
@@ -89,14 +89,14 @@ SCRIPT = {
         ("d", [("tanl", "uc", 35, {"rt0": 1.0})]),
         ("e", [("m", "h", r"\tg35^\circ\approx0{,}7", R(90, c="g", x=1.6))]),
         ("f", [("tanl", "uc", 35, 86, {"rt": 3.0}), ("emo", "x", "surprised")]),
-        ("g", [("fade", "h"), ("at", 2.3), ("m", "any", r"-1\le\sin\alpha\le1", R(84, c="sn", x=1.6)),
-               ("tm", "any2", "tgany", R(60, c="g", x=1.6))]),
+        ("g", [("wait", 0.45), ("fade", "h"), ("at", 2.3), ("m", "any", r"-1\le\sin\alpha\le1", R(84, c="sn", x=1.6)),
+               ("m", "any2", r"\tg\alpha\in(-\infty;\,+\infty)", R(84, c="g", x=1.6))]),
     ],
     "ch5": [
         ("a", [("uc", "uc", None, UC)]),
         ("b1", [("quad", "uc", 1, "g"), ("quad", "uc", 3, "g"), ("m", "p", r"\tg\alpha>0", R(100, c="g"))]),
         ("c1", [("quad", "uc", 2, "o"), ("quad", "uc", 4, "o"), ("m", "n", r"\tg\alpha<0", R(100, c="o"))]),
-        ("d", [("wait", 0.4), ("fade", "p", "n"), ("at", 2.3),
+        ("d", [("wait", 0.75), ("fade", "p", "n"), ("at", 2.3),
                ("m", "sc", [r"\sin\alpha=0{,}6\\", r"\cos\alpha=-0{,}8"], R(84))]),
         ("e", [("m", "t", r"\tg\alpha=-0{,}75", R(96, c="o")), ("emo", "x", "happy")]),
         ("f", [("wait", 0.5), ("clear",)]),
@@ -114,7 +114,7 @@ SCRIPT = {
         ("c1", [("m", "fr", r"\frac{\sin^2\alpha+\sin\alpha\cos\alpha}{\cos^2\alpha}", C(96))]),
         ("d", [("m", "sp", r"=\frac{\sin^2\alpha}{\cos^2\alpha}+\frac{\sin\alpha\cos\alpha}{\cos^2\alpha}", C(84))]),
         ("d1", [("m", "rs", [r"=\tg^2\alpha+\tg\alpha", r"=4+2=6"], C(90, show=[0]))]),
-        ("d2", [("rv", "rs", 1), ("col", "rs", "g", 1), ("emo", "x", "happy")]),
+        ("d2<0.3", [("rv", "rs", 1), ("col", "rs", "g", 1), ("emo", "x", "happy")]),
     ],
     "ch8": [
         ("a", [("m", "w", r"\ctg\alpha=-\tg\alpha", C(110))]),
@@ -127,11 +127,11 @@ SCRIPT = {
     "ch9": [
         ("a", [("m", "g", r"\tg\alpha=2", C(96, c="y"))]),
         ("a1", [("m", "q", r"\frac{\sin\alpha+\cos\alpha}{\sin\alpha-\cos\alpha}=\,?", C(100))]),
-        ("b", [("m", "s1", [r"\frac{\sin\alpha+\cos\alpha}{\sin\alpha-\cos\alpha}", r"=\frac{\tg\alpha+1}{\tg\alpha-1}"],
+        ("b", [("fade", "q"), ("at", 1.2), ("m", "s1", [r"\frac{\sin\alpha+\cos\alpha}{\sin\alpha-\cos\alpha}", r"=\frac{\tg\alpha+1}{\tg\alpha-1}"],
                 C(96, show=[0]))]),
         ("c", [("rv", "s1", 1)]),
         ("d", [("m", "s2", [r"=\frac{2+1}{2-1}", r"=3"], C(96, show=[0]))]),
-        ("e<0.3", [("rv", "s2", 1), ("col", "s2", "g", 1), ("emo", "x", "happy"), ("emo", "y", "hop")]),
+        ("e<0.6", [("rv", "s2", 1), ("col", "s2", "g", 1), ("emo", "x", "happy"), ("emo", "y", "hop")]),
     ],
 }
 
