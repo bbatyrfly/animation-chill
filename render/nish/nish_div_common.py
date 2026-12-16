@@ -296,6 +296,7 @@ class NishScene(Scene):
                 else:
                     b = m.get_bottom()[1]
             mobs.append(m); bases.append(b - m.get_bottom()[1])     # высота линии над низом объекта
+        buff = buff * size / 34                      # пробел растёт вместе со шрифтом
         g = VGroup(*mobs).arrange(RIGHT, buff=buff)
         y0 = mobs[0].get_bottom()[1] + bases[0]
         for m, b in zip(mobs[1:], bases[1:]):
