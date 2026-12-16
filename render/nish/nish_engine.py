@@ -715,15 +715,16 @@ class EScene(NishScene):
             g.add(Arc(radius=r * 0.32, start_angle=a0, angle=ang, color=YELLOW, stroke_width=5))
         return g
 
-    def ucirc(self, r=1.6, axes=True, ticks=False, **_):
+    def ucirc(self, r=1.6, axes=True, ticks=False, xy=True, **_):
         """Окружность с осями (или циферблат) для углов поворота."""
         g = VGroup()
         if axes:
             for d in (RIGHT, UP):
                 g.add(Arrow(-d * (r + 0.4), d * (r + 0.55), buff=0, stroke_width=3, color=GREY_B,
                             max_tip_length_to_length_ratio=0.06))
-            g.add(MathTex("x", font_size=30, color=GREY_B).move_to(RIGHT * (r + 0.55) + DOWN * 0.25),
-                  MathTex("y", font_size=30, color=GREY_B).move_to(UP * (r + 0.55) + LEFT * 0.25))
+            if xy:
+                g.add(MathTex("x", font_size=30, color=GREY_B).move_to(RIGHT * (r + 0.55) + DOWN * 0.25),
+                      MathTex("y", font_size=30, color=GREY_B).move_to(UP * (r + 0.55) + LEFT * 0.25))
         circ = Circle(radius=r, color=C_COMMON, stroke_width=4)
         g.add(circ)
         if ticks:

@@ -41,13 +41,13 @@ TX = tx(
          hw3=["3)", "$-100^\\circ", "— қай ширек?"]),
 )
 
-UC = {"x": -4.55, "y": -0.2, "keep": True, "r": 1.65}     # окружность слева
-CL = {"x": -4.55, "y": -0.2, "keep": True, "r": 1.65, "axes": False, "ticks": True}
+UC = {"x": -5.0, "y": -0.2, "keep": True, "r": 1.45}     # окружность слева
+CL = {"x": -5.0, "y": -0.2, "keep": True, "r": 1.45, "axes": False, "ticks": True}
 
 
 def R(size=80, **kw):
     """Формула в правой колонке."""
-    d = {"size": size, "x": 0.1, "maxw": 4.3}
+    d = {"size": size, "x": -0.3, "maxw": 5.0}
     d.update(kw)
     return d
 
@@ -66,7 +66,7 @@ SCRIPT = {
         ("b", [("m", "p", r"\alpha=60^\circ>0", R(80, c="g"))]),
         ("c", [("ray", "uc", 0, -60, {"c": "o", "lab": r"-60^\circ"}), ("m", "n", r"\alpha=-60^\circ<0", R(80, c="o"))]),
         ("d", [("fade", "p", "n"), ("at", 2.3)]),
-        ("e", [("ray", "uc", 0, 450, {"lab": r"450^\circ", "rt": 1.8, "lp": (60, 1.35)})]),
+        ("e", [("ray", "uc", 0, 450, {"lab": r"450^\circ", "rt": 1.3, "lp": (60, 1.35)})]),
         ("e1", [("m", "f", r"450^\circ=360^\circ+90^\circ", R(72, c="y", y=0.2)), ("emo", "x", "happy")]),
     ],
     "ch3": [
@@ -84,7 +84,7 @@ SCRIPT = {
         ("b", [("uc", "uc", None, dict(UC, axes=False))]),
         ("b1", [("ray", "uc", 0, 0, {"arc": False, "c": "w", "lab": "R", "lp": (-12, 0.55), "rt": 0.3}),
                 ("arcR", "uc", 0, 57.2958, "y", "R", {"rt": 1.0})]),
-        ("c", [("ray", "uc", 0, 57.2958, {"keep": True, "c": "w", "lab": "@rad1", "size": 26, "lp": (28.6, 0.55)})]),
+        ("c", [("ray", "uc", 0, 57.2958, {"keep": True, "c": "w", "arc": False})]),
         ("d", [("tm", "r1", "rad1", R(56, c="y", mscale=1.6))]),
         ("e", [("arcR", "uc", 57.2958, 114.5916, "o", "R"), ("arcR", "uc", 114.5916, 171.8873, "p", "R"),
                ("arcR", "uc", 171.8873, 180, "g", None, {"rt": 0.3})]),
@@ -102,13 +102,13 @@ SCRIPT = {
         ("d2", [("rv", "e2", 2), ("col", "e2", "g", 2), ("emo", "y", "nod")]),
     ],
     "ch5b": [
-        ("a", [("uc", "uc", None, dict(UC, x=-4.3, r=1.75))]),
-        ("a1", [("pt", "uc", 30, r"\frac{\pi}{6}"), ("m", "f", r"30^\circ=\frac{\pi}{6}", R(96, y=0.2))]),
-        ("a2", [("pt", "uc", 45, r"\frac{\pi}{4}"), ("to", "f", ("m", r"45^\circ=\frac{\pi}{4}", {"size": 96}))]),
+        ("a", [("uc", "uc", None, dict(UC, x=-4.4, r=1.75, xy=False))]),
+        ("a1", [("pt", "uc", 30, r"\frac{\pi}{6}"), ("m", "f", r"30^\circ=\frac{\pi}{6}", R(96, y=0.2, x=0.7, maxw=3.2))]),
+        ("a2", [("pt", "uc", 45, r"\frac{\pi}{4}", "y", {"lr": 0.95}), ("to", "f", ("m", r"45^\circ=\frac{\pi}{4}", {"size": 96}))]),
         ("a3", [("pt", "uc", 60, r"\frac{\pi}{3}"), ("to", "f", ("m", r"60^\circ=\frac{\pi}{3}", {"size": 96}))]),
         ("a4", [("pt", "uc", 90, r"\frac{\pi}{2}"), ("to", "f", ("m", r"90^\circ=\frac{\pi}{2}", {"size": 96}))]),
         ("b1", [("pt", "uc", 120, r"\frac{2\pi}{3}", "o"), ("to", "f", ("m", r"120^\circ=\frac{2\pi}{3}", {"size": 96, "c": "o"}))]),
-        ("b2", [("pt", "uc", 135, r"\frac{3\pi}{4}", "o"), ("to", "f", ("m", r"135^\circ=\frac{3\pi}{4}", {"size": 96, "c": "o"}))]),
+        ("b2", [("pt", "uc", 135, r"\frac{3\pi}{4}", "o", {"lr": 0.95}), ("to", "f", ("m", r"135^\circ=\frac{3\pi}{4}", {"size": 96, "c": "o"}))]),
         ("b3", [("pt", "uc", 150, r"\frac{5\pi}{6}", "o"), ("to", "f", ("m", r"150^\circ=\frac{5\pi}{6}", {"size": 96, "c": "o"}))]),
         ("c", [("pt", "uc", 180, r"\pi", "g"), ("to", "f", ("m", r"180^\circ=\pi", {"size": 96, "c": "g"}))]),
         ("c1", [("pt", "uc", 270, r"\frac{3\pi}{2}", "g"), ("to", "f", ("m", r"270^\circ=\frac{3\pi}{2}", {"size": 96, "c": "g"}))]),
@@ -122,13 +122,13 @@ SCRIPT = {
         ("b", [("fade", "e1", "uc_ray", "uc_q3"), ("at", 2.3),
                ("m", "e2", [r"750^\circ", r"-2\cdot360^\circ", r"=30^\circ"], R(80, show=[0]))]),
         ("b1", [("rv", "e2", 1), ("ray", "uc", 0, 720, {"rt": 2.0, "c": "s"})]),
-        ("b2", [("rv", "e2", 2), ("ray", "uc", 0, 30, {"lab": r"30^\circ"})]),
+        ("b2", [("rv", "e2", 2), ("ray", "uc", 0, 30, {"lab": r"30^\circ", "rt": 0.6})]),
         ("b3", [("quad", "uc", 1, "b"), ("emo", "y", "nod")]),
         ("c", [("clear",), ("uc", "cl", None, CL), ("ray", "cl", 90, 90, {"c": "b", "arc": False, "rt": 0.3})]),
         ("c1", [("ray", "cl", 90, -270, {"c": "b", "rt": 2.0}), ("tm", "h", "hour", R(56, mscale=1.6))]),
         ("c2", [("m", "t", r"\frac{20}{60}=\frac{1}{3}", R(80))]),
-        ("c3", [("ray", "cl", 90, -30, {"c": "y", "lab": r"120^\circ", "rt": 1.2}),
-                ("m", "an", r"360^\circ:3=120^\circ=\frac{2\pi}{3}", R(64, c="g")), ("emo", "x", "happy")]),
+        ("c3", [("ray", "cl", 90, -30, {"c": "y", "rt": 0.7}),
+                ("m", "an", r"360^\circ:3=120^\circ=\frac{2\pi}{3}", R(64, c="g"))]),
     ],
     "ch8": [
         ("a1", [("m", "fl", r"l=R\cdot\alpha", R(110, c="y")), ("t", "ir", "inrad", R(36, c="s"))]),
