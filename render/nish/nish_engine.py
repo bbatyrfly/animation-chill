@@ -869,7 +869,10 @@ class EScene(NishScene):
             g.add(one)
             if lab:
                 tc = MathTex(r"\cos\alpha", font_size=opt.get("size", 40), color=cos_c).next_to(Line(c0, fx), DOWN, buff=0.12)
-                ts = MathTex(r"\sin\alpha", font_size=opt.get("size", 40), color=sin_c).next_to(Line(fx, P), RIGHT, buff=0.12)
+                ts = MathTex(r"\sin\alpha", font_size=opt.get("size", 40), color=sin_c)
+                ym = R * u[1] / 2                        # подпись синуса — снаружи окружности, на середине катета
+                xo = np.sqrt(max(R * R - ym * ym, 0)) * (1 if u[0] >= 0 else -1)
+                ts.move_to(c0 + np.array([xo + (0.15 + ts.width / 2) * (1 if u[0] >= 0 else -1), ym, 0]))
                 g.add(tc, ts)
         elif what == "P":
             t = MathTex(opt.get("t", r"P(\cos\alpha;\,\sin\alpha)"), font_size=opt.get("size", 40), color=col(opt.get("c", "y")))
