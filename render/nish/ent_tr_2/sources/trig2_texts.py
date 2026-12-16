@@ -26,20 +26,20 @@ NARR = {"ru": {
 
 TX = tx(
     dict(entq="Наибольшее значение?", nosol="решений нет",
-         hw1=["1)", "$\\sin270^\\circ+\\cos180^\\circ"], hw2=["2)", "$4\\cos\\alpha-1", "— наименьшее значение"],
+         hw1=["1)", "$\\sin270^\\circ+\\cos180^\\circ"], hw2=["2)", "$\\min\\,(4\\cos\\alpha-1)"],
          hw3=["3)", "$\\cos540^\\circ"]),
     dict(entq="Ең үлкен мәні?", nosol="шешімі жоқ",
-         hw1=["1)", "$\\sin270^\\circ+\\cos180^\\circ"], hw2=["2)", "$4\\cos\\alpha-1", "— ең кіші мәні"],
+         hw1=["1)", "$\\sin270^\\circ+\\cos180^\\circ"], hw2=["2)", "$\\min\\,(4\\cos\\alpha-1)"],
          hw3=["3)", "$\\cos540^\\circ"]),
 )
 
-UC = {"x": -4.8, "y": -0.3, "keep": True, "r": 1.55}     # окружность слева
+UC = {"x": -4.7, "y": -0.5, "keep": True, "r": 1.9}     # окружность слева
 UC0 = dict(UC, xy=False)
 
 
 def R(size=80, **kw):
     """Формула в правой колонке."""
-    d = {"size": size, "x": -0.1, "maxw": 4.8}
+    d = {"size": size, "x": 0.35, "maxw": 4.3}
     d.update(kw)
     return d
 
@@ -57,13 +57,13 @@ SCRIPT = {
         ("a1", [("m", "s2", r"\sin270^\circ=\,?", C(110))]),
         ("b", [("m", "tr", r"0^\circ<\alpha<90^\circ", C(90, c="s"))]),
         ("c", [("cross", "tr"), ("emo", "x", "confused")]),
-        ("d", [("wait", 0.3), ("clear",), ("uc", "uc", None, dict(UC, x=0.0, y=-0.4)), ("emo", "x", "happy")]),
+        ("d<0.4", [("wait", 0.3), ("clear",), ("uc", "uc", None, dict(UC, x=0.0, y=-0.4)), ("emo", "x", "happy")]),
     ],
     "ch2": [
         ("a", [("uc", "uc", None, UC), ("m", "r1", r"R=1", R(110, c="b"))]),
         ("b", [("pt", "uc", 0, r"(1;\,0)", "y", {"la": 60, "gap": 0.1})]),
         ("b1", [("ray", "uc", 0, 50, {"lab": r"\alpha", "rt": 1.0})]),
-        ("c", [("proj", "uc", 50, "P", {"t": "P", "size": 40, "gap": 0.1})]),
+        ("c", [("wait", 0.5), ("fade", "uc_p0"), ("proj", "uc", 50, "P", {"t": "P", "size": 46, "gap": 0.1})]),
         ("d", [("proj", "uc", 50, "cos"), ("m", "fc", r"\cos\alpha=x", R(100, c="cs"))]),
         ("e", [("proj", "uc", 50, "sin"), ("m", "fs", r"\sin\alpha=y", R(100, c="sn"))]),
         ("f", [("fade", "uc_cos", "uc_sin", "r1"), ("m", "pp", r"P(\cos\alpha;\,\sin\alpha)", R(96, c="y"))]),
@@ -90,18 +90,18 @@ SCRIPT = {
         ("b", [("m", "b1", r"-1\le\sin\alpha\le1", R(96, c="sn")), ("m", "b2", r"-1\le\cos\alpha\le1", R(96, c="cs"))]),
         ("c", [("m", "e", r"\sin x=2", R(100))]),
         ("c1", [("cross", "e"), ("t", "ns", "nosol", R(56, c="r")), ("emo", "x", "shake")]),
-        ("d", [("wait", 0.4), ("fade", "b1", "b2", "e", "e_cross", "ns"), ("at", 2.3),
+        ("d", [("wait", 0.6), ("fade", "b1", "b2", "e", "e_cross", "ns"), ("at", 2.3),
                ("quad", "uc", 2, "o"), ("ray", "uc", 0, 150, {"lab": r"150^\circ", "rt": 1.2})]),
         ("e", [("proj", "uc", 150, "cos", {"lab": False}), ("proj", "uc", 150, "sin", {"lab": False})]),
         ("f", [("m", "f1", r"\cos150^\circ<0", R(100, c="cs"))]),
-        ("g", [("m", "f2", r"\sin150^\circ>0", R(100, c="sn")), ("emo", "x", "happy")]),
+        ("g<0.6", [("m", "f2", r"\sin150^\circ>0", R(100, c="sn")), ("emo", "x", "happy")]),
     ],
     "ch5": [
         ("a", [("uc", "uc", None, UC)]),
         ("b", [("ray", "uc", 0, -90, {"c": "o", "lab": r"-90^\circ", "rt": 1.0})]),
         ("c", [("pt", "uc", -90, r"(0;\,-1)", "o", {"la": -30, "gap": 0.1})]),
         ("d", [("m", "f1", r"\sin(-90^\circ)=-1", R(96, c="o"))]),
-        ("e", [("wait", 0.3), ("fade", "uc_ray", "uc_p-90"), ("ray", "uc", 0, 450, {"lab": r"450^\circ", "rt": 1.6, "lp": (45, 0.45)})]),
+        ("e", [("wait", 0.2), ("fade", "uc_ray", "uc_p-90"), ("ray", "uc", 0, 450, {"lab": r"450^\circ", "rt": 1.2, "lp": (20, 1.32)})]),
         ("e1", [("m", "f2", r"450^\circ=360^\circ+90^\circ", R(90))]),
         ("f", [("pt", "uc", 90, r"(0;\,1)", "y", {"la": 30, "gap": 0.1})]),
         ("g<0.3", [("m", "f3", r"\cos450^\circ=\cos90^\circ=0", R(90, c="g")), ("emo", "x", "happy")]),

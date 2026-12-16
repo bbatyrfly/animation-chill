@@ -825,7 +825,7 @@ class EScene(NishScene):
         opt = opt or {}
         m, c0, R = self._uc(_id)
         dot = Dot(c0 + R * self._u(d), radius=0.08, color=col(c))
-        lb = self._lab(lab, opt.get("size", 30), col(c))
+        lb = self._lab(lab, opt.get("size", 38), col(c))
         u = self._u(opt.get("la", d))               # подпись снаружи: ближний к точке край — на зазоре gap (la — направление)
         ext = abs(u[0]) * lb.width / 2 + abs(u[1]) * lb.height / 2
         lb.move_to(c0 + R * self._u(d) + (opt.get("gap", 0.15) + ext) * u)
@@ -850,29 +850,29 @@ class EScene(NishScene):
             g.add(DashedLine(P, fx, color=GREY_B, stroke_width=3, dash_length=0.08),
                   Line(c0, fx, color=cos_c, stroke_width=9))
             if lab:
-                t = MathTex(opt.get("t", r"\cos\alpha"), font_size=opt.get("size", 34), color=cos_c)
+                t = MathTex(opt.get("t", r"\cos\alpha"), font_size=opt.get("size", 40), color=cos_c)
                 t.next_to(Line(c0, fx), DOWN if u[1] >= 0 else UP, buff=0.12)
                 g.add(t)
         elif what == "sin":
             g.add(DashedLine(P, fy, color=GREY_B, stroke_width=3, dash_length=0.08),
                   Line(c0, fy, color=sin_c, stroke_width=9))
             if lab:
-                t = MathTex(opt.get("t", r"\sin\alpha"), font_size=opt.get("size", 34), color=sin_c)
+                t = MathTex(opt.get("t", r"\sin\alpha"), font_size=opt.get("size", 40), color=sin_c)
                 t.next_to(Line(c0, fy), LEFT if u[0] >= 0 else RIGHT, buff=0.12)
                 g.add(t)
         elif what == "tri":
             g.add(Line(c0, fx, color=cos_c, stroke_width=9), Line(fx, P, color=sin_c, stroke_width=9),
                   Line(c0, P, color=WHITE, stroke_width=6))
-            one = MathTex("1", font_size=opt.get("size", 34), color=WHITE)
+            one = MathTex("1", font_size=opt.get("size", 40), color=WHITE)
             nrm = np.array([-u[1], u[0], 0])
             one.move_to(c0 + 0.5 * (P - c0) + 0.28 * nrm)
             g.add(one)
             if lab:
-                tc = MathTex(r"\cos\alpha", font_size=opt.get("size", 34), color=cos_c).next_to(Line(c0, fx), DOWN, buff=0.12)
-                ts = MathTex(r"\sin\alpha", font_size=opt.get("size", 34), color=sin_c).next_to(Line(fx, P), RIGHT, buff=0.12)
+                tc = MathTex(r"\cos\alpha", font_size=opt.get("size", 40), color=cos_c).next_to(Line(c0, fx), DOWN, buff=0.12)
+                ts = MathTex(r"\sin\alpha", font_size=opt.get("size", 40), color=sin_c).next_to(Line(fx, P), RIGHT, buff=0.12)
                 g.add(tc, ts)
         elif what == "P":
-            t = MathTex(opt.get("t", r"P(\cos\alpha;\,\sin\alpha)"), font_size=opt.get("size", 34), color=col(opt.get("c", "y")))
+            t = MathTex(opt.get("t", r"P(\cos\alpha;\,\sin\alpha)"), font_size=opt.get("size", 40), color=col(opt.get("c", "y")))
             la = self._u(opt.get("la", d))
             ext = abs(la[0]) * t.width / 2 + abs(la[1]) * t.height / 2
             t.move_to(P + (opt.get("gap", 0.15) + ext) * la)
