@@ -39,7 +39,7 @@ from nish_div_common import *  # noqa: F401,F403
 from nish_div_common import make_scenes as _make_scenes
 
 PAL = {"y": YELLOW, "g": C_OK, "r": C_ERR, "o": C_COMP, "b": C_COMMON, "p": C_OUT, "w": WHITE,
-       "s": GREY_B, "t": C_TITLE, "pr": C_PRIME}
+       "s": GREY_B, "t": C_TITLE, "pr": C_PRIME, "cs": "#6F8CFF", "sn": "#FF6B6B"}
 TOP = 2.3          # верх доски
 BOTTOM = -3.75
 LOW = -2.75        # ниже — место рамки правила и «Нажми паузу» (y = -3.25)
@@ -494,6 +494,8 @@ class EScene(NishScene):
             self.uc_ray(*a[1:])
         elif k == "quad":                           # ("quad", uc, номер, цвет) — закрасить четверть с римской цифрой
             self.uc_quad(*a[1:])
+        elif k == "proj":                           # ("proj", uc, угол°, что[, opt]) — cos/sin на осях, треугольник, подпись P
+            self.uc_proj(*a[1:])
         elif k == "pt":                             # ("pt", uc, угол°, tex, цвет[, opt]) — точка на окружности с подписью
             self.uc_pt(*a[1:])
         elif k == "arcR":                           # ("arcR", uc, от°, до°, цвет, подпись[, opt]) — выделить дугу окружности
@@ -824,14 +826,61 @@ class EScene(NishScene):
         m, c0, R = self._uc(_id)
         dot = Dot(c0 + R * self._u(d), radius=0.08, color=col(c))
         lb = self._lab(lab, opt.get("size", 30), col(c))
-        u = self._u(d)                              # подпись снаружи: ближний к точке край — на зазоре gap
+        u = self._u(opt.get("la", d))               # подпись снаружи: ближний к точке край — на зазоре gap (la — направление)
         ext = abs(u[0]) * lb.width / 2 + abs(u[1]) * lb.height / 2
-        lb.move_to(c0 + (R + opt.get("gap", 0.15) + ext) * u)
+        lb.move_to(c0 + R * self._u(d) + (opt.get("gap", 0.15) + ext) * u)
         g = VGroup(dot, lb)
         g._child = True
         m.add(g)
         self.items[f"{_id}_p{d}"] = g
         self.play(FadeIn(dot, scale=1.6), FadeIn(lb), run_time=0.35)
+
+    def uc_proj(self, _id, d, what, opt=None):
+        """cos — отрезок на оси x (синий) и пунктир от точки; sin — на оси y (красный); tri — катеты и гипотенуза 1;
+        P — подпись точки P(cos α; sin α)."""
+        opt = opt or {}
+        m, c0, R = self._uc(_id)
+        u = self._u(d)
+        P = c0 + R * u
+        fx, fy = c0 + R * u[0] * RIGHT, c0 + R * u[1] * UP
+        g = VGroup()
+        cos_c, sin_c = col("cs"), col("sn")
+        lab = opt.get("lab", True)
+        if what == "cos":
+            g.add(DashedLine(P, fx, color=GREY_B, stroke_width=3, dash_length=0.08),
+                  Line(c0, fx, color=cos_c, stroke_width=9))
+            if lab:
+                t = MathTex(opt.get("t", r"\cos\alpha"), font_size=opt.get("size", 34), color=cos_c)
+                t.next_to(Line(c0, fx), DOWN if u[1] >= 0 else UP, buff=0.12)
+                g.add(t)
+        elif what == "sin":
+            g.add(DashedLine(P, fy, color=GREY_B, stroke_width=3, dash_length=0.08),
+                  Line(c0, fy, color=sin_c, stroke_width=9))
+            if lab:
+                t = MathTex(opt.get("t", r"\sin\alpha"), font_size=opt.get("size", 34), color=sin_c)
+                t.next_to(Line(c0, fy), LEFT if u[0] >= 0 else RIGHT, buff=0.12)
+                g.add(t)
+        elif what == "tri":
+            g.add(Line(c0, fx, color=cos_c, stroke_width=9), Line(fx, P, color=sin_c, stroke_width=9),
+                  Line(c0, P, color=WHITE, stroke_width=6))
+            one = MathTex("1", font_size=opt.get("size", 34), color=WHITE)
+            nrm = np.array([-u[1], u[0], 0])
+            one.move_to(c0 + 0.5 * (P - c0) + 0.28 * nrm)
+            g.add(one)
+            if lab:
+                tc = MathTex(r"\cos\alpha", font_size=opt.get("size", 34), color=cos_c).next_to(Line(c0, fx), DOWN, buff=0.12)
+                ts = MathTex(r"\sin\alpha", font_size=opt.get("size", 34), color=sin_c).next_to(Line(fx, P), RIGHT, buff=0.12)
+                g.add(tc, ts)
+        elif what == "P":
+            t = MathTex(opt.get("t", r"P(\cos\alpha;\,\sin\alpha)"), font_size=opt.get("size", 34), color=col(opt.get("c", "y")))
+            la = self._u(opt.get("la", d))
+            ext = abs(la[0]) * t.width / 2 + abs(la[1]) * t.height / 2
+            t.move_to(P + (opt.get("gap", 0.15) + ext) * la)
+            g.add(t)
+        g._child = True
+        m.add(g)
+        self.items[f"{_id}_{what}"] = g
+        self.play(Create(g) if what != "P" else Write(g), run_time=opt.get("rt", 0.7))
 
     def uc_arc(self, _id, d0, d1, c="y", lab=None, opt=None):
         opt = opt or {}
