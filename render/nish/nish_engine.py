@@ -496,6 +496,8 @@ class EScene(NishScene):
             self.uc_quad(*a[1:])
         elif k == "proj":                           # ("proj", uc, угол°, что[, opt]) — cos/sin на осях, треугольник, подпись P
             self.uc_proj(*a[1:])
+        elif k == "tanl":                           # ("tanl", uc, угол°[, до°][, opt]) — линия тангенсов x = 1 и отрезок tg α
+            self.uc_tan(*a[1:])
         elif k == "pt":                             # ("pt", uc, угол°, tex, цвет[, opt]) — точка на окружности с подписью
             self.uc_pt(*a[1:])
         elif k == "arcR":                           # ("arcR", uc, от°, до°, цвет, подпись[, opt]) — выделить дугу окружности
@@ -884,6 +886,57 @@ class EScene(NishScene):
         m.add(g)
         self.items[f"{_id}_{what}"] = g
         self.play(Create(g) if what != "P" else Write(g), run_time=opt.get("rt", 0.7))
+
+    def uc_tan(self, _id, d0, d1=None, opt=None):
+        """Касательная x = 1, луч до неё и отрезок tg α (зелёный). d1 — плавно повернуть угол до d1 (точка уходит вверх)."""
+        if isinstance(d1, dict):
+            d1, opt = None, d1
+        opt = opt or {}
+        m, c0, R = self._uc(_id)
+        top = 3.85 - c0[1]                            # выше кадра не рисуем
+        bot = -3.6 - c0[1]
+        cc = col(opt.get("c", "g"))
+        line = Line(c0 + np.array([R, max(bot, -R - 0.6), 0]), c0 + np.array([R, top, 0]), color=GREY_A, stroke_width=3)
+        cap = MathTex("x=1", font_size=opt.get("size", 36), color=GREY_A).next_to(line.get_start(), DOWN, buff=0.08)
+        u = self._u
+
+        def parts(d):
+            t = np.tan(d * DEGREES)
+            y = float(np.clip(R * t, bot, top))
+            if abs(y) < 1e-3:
+                y = 1e-3
+            T = c0 + np.array([R, y, 0])
+            ray = Line(c0, T, color=GREY_B, stroke_width=3)
+            seg = Line(c0 + R * RIGHT, T, color=cc, stroke_width=9)
+            dot = Dot(T, radius=0.08, color=cc)
+            lab = MathTex(r"\tg\alpha", font_size=opt.get("size", 40), color=cc)
+            lab.next_to(c0 + np.array([R, min(max(y / 2, bot + 0.3), top - 0.3), 0]), RIGHT, buff=0.15)
+            if abs(y) < 0.35:
+                lab.set_opacity(0)
+            return VGroup(ray, seg, dot, lab)
+        if f"{_id}_tline" not in self.items:
+            base = VGroup(line, cap)
+            base._child = True
+            m.add(base)
+            self.items[f"{_id}_tline"] = base
+            self.play(Create(line), FadeIn(cap), run_time=0.6)
+        if opt.get("line"):                         # только касательная x = 1
+            return
+        old = self.items.pop(f"{_id}_tan", None)
+        if old is not None:
+            m.remove(old)
+            self.remove(old)
+        g = parts(d0)
+        g._child = True
+        m.add(g)
+        self.items[f"{_id}_tan"] = g
+        if old is None or d1 is None:
+            self.play(Create(g), run_time=opt.get("rt0", 0.7))
+        else:
+            self.add(g)
+        if d1 is not None:
+            self.play(UpdateFromAlphaFunc(g, lambda mob, al: mob.become(parts(d0 + (d1 - d0) * al))),
+                      run_time=opt.get("rt", 2.0))
 
     def uc_arc(self, _id, d0, d1, c="y", lab=None, opt=None):
         opt = opt or {}

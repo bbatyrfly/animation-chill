@@ -24,6 +24,7 @@ from manim import *
 try:                                    # \cancel — зачёркивание при сокращении дробей
     config.tex_template = TexTemplate()
     config.tex_template.add_to_preamble(r"\usepackage{cancel}")
+    config.tex_template.add_to_preamble(r"\newcommand{\tg}{\operatorname{tg}}\newcommand{\ctg}{\operatorname{ctg}}")
 except Exception:
     pass
 try:
