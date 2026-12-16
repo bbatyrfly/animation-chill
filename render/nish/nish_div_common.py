@@ -265,32 +265,57 @@ class NishScene(Scene):
     def T(self, s, size=34, color=WHITE, **kw):
         return Text(s, font=self.font, font_size=size, color=color, **kw)
 
-    def TM(self, *parts, size=34, color=WHITE, buff=0.2, mscale=1.2):
-        """Строка «текст + формула»: строки с префиксом '$' — MathTex, остальные — Text."""
-        mobs = []
+    def TM(self, *parts, size=34, color=WHITE, buff=0.25, mscale=None):
+        """Строка «текст + формула»: строки с префиксом '$' — MathTex, остальные — Text.
+        Все части стоят на одной базовой линии, цифры формул той же высоты, что цифры текста.
+        Линия берётся по служебному знаку без хвоста («н» / «0»), который потом убирается."""
+        ref_t = self.T("0", size).height
+        ref_m = MathTex("0", font_size=size).height
+        k = ref_t / ref_m if ref_m else 1.2          # подгонка высоты цифр LaTeX к цифрам шрифта
+        mobs, bases = [], []
         for p in parts:
             if isinstance(p, Mobject):
-                mobs.append(p)
-            elif p.startswith("$"):
-                mobs.append(MathTex(p[1:], font_size=size * mscale, color=color))
+                mobs.append(p); bases.append(p.get_bottom()[1]); continue
+            if p.startswith("$"):
+                m = MathTex("0" + p[1:], font_size=size * k, color=color)
+                g = [q for q in m.family_members_with_points() if q is not m]
+                if g:                                # в сухом прогоне знаков нет
+                    lead = min(g, key=lambda q: q.get_left()[0])
+                    b = lead.get_bottom()[1]
+                    for q in m.get_family():
+                        if lead in q.submobjects:
+                            q.remove(lead)
+                else:
+                    b = m.get_bottom()[1]
             else:
-                mobs.append(self.T(p, size, color))
+                m = self.T("н" + p, size, color)
+                if len(m.submobjects):
+                    lead = m[0]
+                    b = lead.get_bottom()[1]
+                    m.remove(lead)
+                else:
+                    b = m.get_bottom()[1]
+            mobs.append(m); bases.append(b - m.get_bottom()[1])     # высота линии над низом объекта
         g = VGroup(*mobs).arrange(RIGHT, buff=buff)
-
-        def base(m):                                 # линия строки: медиана низов знаков (запятые и хвосты букв — меньшинство)
-            ys = sorted(l.get_bottom()[1] for l in m.family_members_with_points() if l.height > 0.02)
-            return ys[(len(ys) - 1) // 2] if ys else m.get_bottom()[1]
-        if len(mobs) > 1:
-            b0 = base(mobs[0])
-            for m in mobs[1:]:
-                m.shift(UP * (b0 - base(m)))
-            for i, p in enumerate(parts[:-1]):       # после двоеточия — заметный пробел
-                if isinstance(p, str) and not p.startswith("$") and p.rstrip().endswith(":"):
-                    for m in mobs[i + 1:]:
-                        m.shift(RIGHT * buff)
+        y0 = mobs[0].get_bottom()[1] + bases[0]
+        for m, b in zip(mobs[1:], bases[1:]):
+            m.shift(UP * (y0 - (m.get_bottom()[1] + b)))
+        for i, p in enumerate(parts[:-1]):           # после двоеточия — заметный пробел
+            if isinstance(p, str) and not p.startswith("$") and p.rstrip().endswith(":"):
+                for m in mobs[i + 1:]:
+                    m.shift(RIGHT * buff)
         return g
 
+    def _hold_check(self, beat, t=None):
+        """Картинка должна постоять ≥ 1 с, прежде чем её уберут. Нехватку печатаем для вставки паузы в звук."""
+        last = getattr(self, "_last_show", None)
+        t = self.now() if t is None else t
+        if last is not None and t - last < 1.0:
+            print(f"[hold] {type(self).__name__} {beat} {1.0 - (t - last):.2f}")
+        self._last_show = None
+
     def at(self, beat):
+        self._beat = beat
         t = self.beats[beat]
         now = self.now()
         if t - now > 1 / 30:
@@ -301,6 +326,7 @@ class NishScene(Scene):
     def finish(self):
         """За 0,7 с до конца главы убрать всё, кроме шапки и персонажей."""
         t = self.end - 0.7
+        self._hold_check("END", t)
         if t - self.now() > 1 / 30:
             self.wait(t - self.now())
         prot = self._protected(with_bubbles=False)

@@ -296,6 +296,14 @@ class EScene(NishScene):
     # ---------------------------------------------------------------- действия
     def do(self, a):
         k = a[0]
+        if k in ("fade", "clear", "sum"):
+            self._hold_check(getattr(self, "_beat", "?"))
+        self._do(a)
+        if k not in ("fade", "clear", "sum", "gap", "at", "emo", "say", "unsay", "pause"):
+            self._last_show = self.now()
+
+    def _do(self, a):
+        k = a[0]
         if k in ("t", "raw", "tm", "m", "fp", "digits", "row", "nl", "bars", "pies", "plane", "poly", "table",
                  "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn", "nest", "lad", "colm", "uc"):
             _id = a[1]
