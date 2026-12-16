@@ -226,6 +226,8 @@ class EScene(NishScene):
             m = self.poly(*arg, **opt)
         elif kind == "table":
             m = self.table(*arg, **opt)
+        elif kind == "ttab":
+            m = self.ttab(*arg, **opt)
         elif kind == "chart":
             m = self.chart(*arg, **opt)
         elif kind == "fn":
@@ -305,7 +307,7 @@ class EScene(NishScene):
     def _do(self, a):
         k = a[0]
         if k in ("t", "raw", "tm", "m", "fp", "digits", "row", "nl", "bars", "pies", "plane", "poly", "table",
-                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn", "nest", "lad", "colm", "uc"):
+                 "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn", "nest", "lad", "colm", "uc", "ttab"):
             _id = a[1]
             opt = a[3] if len(a) > 3 and isinstance(a[3], dict) else (a[-1] if isinstance(a[-1], dict) else {})
             if k == "plane":
@@ -314,7 +316,7 @@ class EScene(NishScene):
                 arg, opt = (a[2], a[3], a[4], a[5]), (a[6] if len(a) > 6 else {})
             elif k in ("poly", "fn"):
                 arg, opt = (a[2], a[3], a[4]), (a[5] if len(a) > 5 else {})
-            elif k == "table":
+            elif k in ("table", "ttab"):
                 arg, opt = (a[2], a[3]), (a[4] if len(a) > 4 else {})
             elif k == "chart":
                 arg, opt = (a[2], a[3]), (a[4] if len(a) > 4 else {})
@@ -335,7 +337,7 @@ class EScene(NishScene):
                 anim = Create(m)
             elif k == "uc":
                 anim = Create(m)
-            elif k in ("nl", "bars", "pies", "plane", "poly", "table", "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "nest"):
+            elif k in ("nl", "bars", "pies", "plane", "poly", "table", "ttab", "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "nest"):
                 anim = Create(m) if k in ("nl", "plane", "poly") else FadeIn(m, shift=UP * 0.15)
             else:
                 anim = FadeIn(m, shift=UP * 0.2)
@@ -498,6 +500,8 @@ class EScene(NishScene):
             self.uc_proj(*a[1:])
         elif k == "tanl":                           # ("tanl", uc, угол°[, до°][, opt]) — линия тангенсов x = 1 и отрезок tg α
             self.uc_tan(*a[1:])
+        elif k == "tfill":                          # ("tfill", таблица, строка, [ячейки], цвет[, opt]) — заполнить строку
+            self.tfill(*a[1:])
         elif k == "pt":                             # ("pt", uc, угол°, tex, цвет[, opt]) — точка на окружности с подписью
             self.uc_pt(*a[1:])
         elif k == "arcR":                           # ("arcR", uc, от°, до°, цвет, подпись[, opt]) — выделить дугу окружности
@@ -1172,6 +1176,80 @@ class EScene(NishScene):
                 g.add(box, m)
                 x += cw[j]
         return g
+
+    def ttab(self, head, rows, cw=1.7, rh=0.95, size=44, hide=(), pre=None, **_):
+        """Таблица значений: шапка (углы) и подписи строк слева; ячейки пустые, их пишет «tfill».
+        hide — строки, скрытые до «tfill ... {"lab": True}»; pre — {строка: [ячейки]} уже заполнено."""
+        g = VGroup()
+        g._rh, g._size, g._box, g._lab, g._cell = rh, size, {}, {}, {}
+        g._hidden = set(hide)
+        nr, nc = len(rows) + 1, len(head)
+        w0 = cw * 0.95
+        for i in range(nr):
+            for j in range(nc):
+                w = w0 if j == 0 else cw
+                x = (0 if j == 0 else w0 + (j - 1) * cw) + w / 2
+                head_cell = i == 0 or j == 0
+                box = Rectangle(width=w, height=rh, stroke_color=GREY_B, stroke_width=2,
+                                fill_color="#22304a" if head_cell else C_CARD, fill_opacity=1).move_to([x, -i * rh, 0])
+                g.add(box)
+                g._box[(i, j)] = box
+                tex = head[j] if i == 0 else (rows[i - 1] if j == 0 else None)
+                if tex is not None:
+                    lb = self.T(self.text_of(tex[1:]), size * 0.8) if tex.startswith("@") else MathTex(tex, font_size=size)
+                    lb.set_color(C_TITLE).move_to(box)
+                    g.add(lb)
+                    g._lab[(i, j)] = lb
+        for i in g._hidden:
+            for j in range(nc):
+                g._box[(i, j)].set_opacity(0)
+            g._lab[(i, 0)].set_opacity(0)
+        for r, cells in (pre or {}).items():
+            for j, tex in enumerate(cells):
+                t = self._tcell(g, r, j + 1, tex, WHITE, scale=1.0)
+                g.add(t)
+                g._cell[(r, j + 1)] = t
+        return g
+
+    def _tcell(self, g, i, j, tex, color, scale=None):
+        box = g._box[(i, j)]
+        k = box.height / g._rh if scale is None else scale
+        if tex in ("-", "—"):
+            t = Line(LEFT * 0.22, RIGHT * 0.22, color=color, stroke_width=4)
+        else:
+            t = MathTex(tex, font_size=g._size, color=color)
+        t.scale(k)
+        if t.width > box.width * 0.88:
+            t.scale_to_fit_width(box.width * 0.88)
+        if t.height > box.height * 0.88:
+            t.scale_to_fit_height(box.height * 0.88)
+        return t.move_to(box)
+
+    def tfill(self, _id, row, cells, c="w", opt=None):
+        """Пишет ячейки строки по очереди; opt: lab — сначала показать скрытую строку, rt — время, from — с какого столбца."""
+        opt = opt or {}
+        g = self.items[_id]
+        anims = []
+        if opt.get("lab") and row in g._hidden:
+            g._hidden.discard(row)
+            parts = [g._box[(row, j)] for j in range(len([1 for (i, _) in g._box if i == row]))] + [g._lab[(row, 0)]]
+            self.play(*[p.animate.set_opacity(1) for p in parts], run_time=0.5)
+        j0 = opt.get("from", 1)
+        new, old = [], []
+        for n, tex in enumerate(cells):
+            j = j0 + n
+            t = self._tcell(g, row, j, tex, col(c))
+            if (row, j) in g._cell:
+                old.append(g._cell[(row, j)])
+                anims.append(ReplacementTransform(g._cell[(row, j)], t))
+            else:
+                anims.append(FadeIn(t, scale=0.6))
+            g.add(t)
+            g._cell[(row, j)] = t
+        if anims:
+            self.play(LaggedStart(*anims, lag_ratio=opt.get("lag", 0.35)), run_time=opt.get("rt", 1.6))
+        for o in old:
+            g.remove(o)
 
     def chart(self, labels, values, c="b", h=2.4, bw=0.7, size=26, base=0, **_):
         b0 = base
