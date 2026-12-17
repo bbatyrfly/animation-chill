@@ -65,7 +65,7 @@ def HL(*sc, id="tri"):
 
 def GIV(id, tex, size=76):
     """Условие задачи — строкой над рисунком."""
-    return ("m", id, tex, {"size": size, "y": 2.05, "c": "y"})
+    return ("m", id, tex, {"size": size, "y": 2.0, "x": 0.1, "maxw": 4.4, "c": "y"})
 
 
 def PYT(id, a, b, x, y, sc):
