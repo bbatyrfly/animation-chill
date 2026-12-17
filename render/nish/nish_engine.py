@@ -327,7 +327,14 @@ class EScene(NishScene):
                 opt = a[-1] if isinstance(a[-1], dict) else {}
             else:
                 arg = a[2]
-            m = self.place(self.mk(k, arg, opt), opt)
+            m = self.mk(k, arg, opt)
+            if opt.get("grp"):                      # строки одного списка — общий размер (по самой широкой)
+                mw = opt.get("maxw", BOARD_W - 0.2)
+                ws = [self.mk(k, g, opt).width for g in opt["grp"]] + [m.width]
+                kk = min([1.0] + [mw / w for w in ws if w > 0])
+                if kk < 1.0:
+                    m.scale(kk)
+            m = self.place(m, opt)
             self.items[_id] = m
             if "show" in opt:                       # пишем только часть объекта, остальное — действием «rv» на нужном слове
                 anim = Write(VGroup(*[self._part(m, i) for i in opt["show"]]))

@@ -42,23 +42,24 @@ HW1 = ["1)", "$c=12,\\ \\alpha=30^\\circ,\\ a-?"]
 HW2 = ["2)", "$b=6,\\ \\alpha=60^\\circ,\\ a-?"]
 HW3 = ["3)", "$a=4,\\ c=8,\\ \\alpha-?"]
 TX = tx(
-    dict(plan="План решения", chk="Проверь себя", pl1=["1)", "рисунок"], pl2=["2)", "что дано и что нужно найти"],
+    dict(plan="План решения", chk="Проверь себя", pl1=["1)", "рисунок"], pl2=["2)", "что дано, что найти"],
          pl3=["3)", "$\\sin,\\ \\cos", "или", "$\\tg"], flow="Рисунок → формула → проверка", hw1=HW1, hw2=HW2, hw3=HW3),
-    dict(plan="Шешу жоспары", chk="Өзіңізді тексеріңіз", pl1=["1)", "сызба"], pl2=["2)", "не берілген, нені табу керек"],
+    dict(plan="Шешу жоспары", chk="Өзіңізді тексеріңіз", pl1=["1)", "сызба"], pl2=["2)", "берілгені мен ізделетіні"],
          pl3=["3)", "$\\sin,\\ \\cos", "немесе", "$\\tg"], flow="Сызба → формула → тексеру", hw1=HW1, hw2=HW2, hw3=HW3),
 )
 
-L = {"x": -4.9, "y": 0.3, "keep": True}
+L = {"x": -4.6, "y": 0.3, "keep": True}
 S3 = 3 ** 0.5
 
 
-def TRI(sides, angs, pts=((0, 0), (3.2, 0), (3.2, 2.0)), scale=1.3, id="tri", **kw):
+def TRI(sides, angs, pts=((0, 0), (3.2, 0), (3.2, 2.0)), scale=1.2, id="tri", **kw):
     d = dict(L, c="s", fill=0.12, size=50, scale=scale, angs=angs)
     d.update(kw)
     return ("poly", id, [list(p) for p in pts], {}, sides, d)
 
 
 ABC = [(1, 2, "a"), (0, 1, "b"), (0, 2, "c")]
+GP = ["pl1", "pl2", "pl3"]
 AL = {0: (r"\alpha", "y")}
 P45 = ((0, 0), (2.8, 0), (2.8, 2.8))
 P60 = ((0, 0), (1.6, 0), (1.6, 1.6 * S3))
@@ -66,7 +67,7 @@ P30 = ((0, 0), (2.0 * S3, 0), (2.0 * S3, 2.0))
 
 
 def R(size=80, **kw):
-    d = {"size": size, "x": 0.3, "maxw": 5.2}
+    d = {"size": size, "x": 0.1, "maxw": 4.4}
     d.update(kw)
     return d
 
@@ -108,9 +109,10 @@ SCRIPT = {
         ("e", [("emo", "x", "happy")]),
     ],
     "ch5": [
-        ("b1", [("m", "c1", r"c=\frac{a}{\sin\alpha}", C(96, c="sn"))]),
-        ("b2", [("m", "c2", r"c=\frac{b}{\cos\alpha}", C(96, c="cs"))]),
-        ("c1", [("m", "b", r"b=\frac{a}{\tg\alpha}", C(96, c="g")), ("emo", "x", "happy")]),
+        ("a", [TRI(ABC, AL)]),
+        ("b1", [("m", "c1", r"c=\frac{a}{\sin\alpha}", R(84, c="sn"))]),
+        ("b2", [("m", "c2", r"c=\frac{b}{\cos\alpha}", R(84, c="cs"))]),
+        ("c1", [("m", "b", r"b=\frac{a}{\tg\alpha}", R(84, c="g")), ("emo", "x", "happy")]),
     ],
     "ch5b": [
         ("a", [TRI([(1, 2, "a"), (0, 2, "c")], {0: (r"30^\circ", "y")}, pts=P30)]),
@@ -119,7 +121,7 @@ SCRIPT = {
         ("c1", [("emo", "x", "happy")]),
     ],
     "ch7": [
-        ("a1", [("m", "g", r"a=7,\ \ \alpha=30^\circ", C(90, c="y"))]),
+        ("a", [("m", "g", r"a=7,\ \ \alpha=30^\circ", C(90, c="y"))]),
         ("b", [("m", "c", [r"c=\frac{7}{\sin30^\circ}", r"=7:\frac{1}{2}=14"], C(84, show=[0]))]),
         ("b1", [("rv", "c", 1), ("col", "c", "g", 1)]),
         ("c", [("wait", 0.5), ("clear",), ("m", "g2", r"b=5,\ \ \alpha=45^\circ", C(90, c="y"))]),
@@ -128,7 +130,7 @@ SCRIPT = {
         ("e1<0.6", [("rv", "h", 1), ("col", "h", "g", 1), ("emo", "x", "happy")]),
     ],
     "ch7b": [
-        ("a1", [("m", "g", r"a=5,\ \ b=5\sqrt{3}", C(90, c="y"))]),
+        ("a", [("m", "g", r"a=5,\ \ b=5\sqrt{3}", C(90, c="y"))]),
         ("b1", [("m", "t", r"\tg\alpha=\frac{5}{5\sqrt{3}}=\frac{\sqrt{3}}{3}", C(84))]),
         ("c", [("m", "a", r"\alpha=30^\circ", C(96, c="g")), ("emo", "x", "happy")]),
         ("d", [("wait", 0.5), ("clear",), ("m", "g2", r"c=4\sqrt{2},\ \ \alpha=45^\circ", C(90, c="y"))]),
@@ -137,15 +139,15 @@ SCRIPT = {
     ],
     "ch7c": [
         ("a", [("t", "pl", "plan", C(64, c="y"))]),
-        ("b", [("tm", "p1", "pl1", C(64))]),
-        ("c", [("tm", "p2", "pl2", C(64))]),
-        ("d", [("tm", "p3", "pl3", C(64)), ("emo", "x", "happy")]),
+        ("b", [("tm", "p1", "pl1", C(64, grp=GP))]),
+        ("c", [("tm", "p2", "pl2", C(64, grp=GP))]),
+        ("d", [("tm", "p3", "pl3", C(64, grp=GP)), ("emo", "x", "happy")]),
     ],
     "ch7d": [
         ("e", [("t", "ch", "chk", C(60, c="y")), ("m", "q1", r"c=16,\ \ \alpha=30^\circ:\ \ a=\,?", C(84)), ("emo", "x", "thinking")]),
         ("f", [("m", "q2", r"c=12,\ \ \alpha=60^\circ:\ \ b=\,?", C(84))]),
-        ("h1", [("to", "q1", ("m", r"a=16\cdot\frac{1}{2}=8", {"size": 84, "c": "g"}))]),
-        ("i1<1.2", [("to", "q2", ("m", r"b=12\cdot\frac{1}{2}=6", {"size": 84, "c": "g"})), ("emo", "x", "happy")]),
+        ("h1", [("m", "a1", r"a=16\cdot\frac{1}{2}=8", C(84, c="g"))]),
+        ("i1<1.2", [("m", "a2", r"b=12\cdot\frac{1}{2}=6", C(84, c="g")), ("emo", "x", "happy")]),
     ],
     "ch8": [
         ("a", [("m", "w1", r"a=\frac{b}{2}", C(96)), ("emo", "x", "thinking")]),

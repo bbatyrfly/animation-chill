@@ -41,28 +41,30 @@ HW2 = ["2)", "$\\frac{\\sin20^\\circ}{\\cos70^\\circ}=\\,?"]
 TX = tx(
     dict(hyp=["$c", "— гипотенуза"], opp=["$a", "— противолежащий"], adj=["$b", "— прилежащий"],
          chk="Проверь себя", op=["$a", "— противолежащий для", "$\\alpha"], ad=["$a", "— прилежащий для", "$\\beta"],
-         hw1=HW1, hw2=HW2, hw3=["3)", "катеты 6 и 8, синус меньшего острого угла — ?"]),
+         hw1=HW1, hw2=HW2, hw3=["3)", "$a=6,\\ b=8,\\ \\alpha", "— меньший угол,", "$\\sin\\alpha-?"]),
     dict(hyp=["$c", "— гипотенуза"], opp=["$a", "— қарсы жатқан"], adj=["$b", "— іргелес"],
          chk="Өзіңізді тексеріңіз", op=["$\\alpha", "үшін", "$a", "— қарсы жатқан"], ad=["$\\beta", "үшін", "$a", "— іргелес"],
-         hw1=HW1, hw2=HW2, hw3=["3)", "катеттер 6 және 8, кіші сүйір бұрыштың синусы — ?"]),
+         hw1=HW1, hw2=HW2, hw3=["3)", "$a=6,\\ b=8,\\ \\alpha", "— кіші бұрыш,", "$\\sin\\alpha-?"]),
 )
 
-L = {"x": -4.9, "y": 0.3, "keep": True}             # чертёж слева
+L = {"x": -4.6, "y": 0.3, "keep": True}             # чертёж слева
 
 
-def TRI(sides, angs, pts=((0, 0), (3.2, 0), (3.2, 2.0)), scale=1.3, **kw):
+def TRI(sides, angs, pts=((0, 0), (3.2, 0), (3.2, 2.0)), scale=1.2, **kw):
     d = dict(L, c="s", fill=0.12, size=50, scale=scale, angs=angs)
     d.update(kw)
     return ("poly", "tri", [list(p) for p in pts], {}, sides, d)
 
 
 ABC = [(1, 2, "a"), (0, 1, "b"), (0, 2, "c")]
+G2 = ["hyp", "opp", "adj"]
+G8 = ["op", "ad"]
 AL = {0: (r"\alpha", "y")}
 
 
 def R(size=80, **kw):
     """Формула справа от чертежа."""
-    d = {"size": size, "x": 0.3, "maxw": 5.2}
+    d = {"size": size, "x": 0.1, "maxw": 4.4}
     d.update(kw)
     return d
 
@@ -77,19 +79,19 @@ S3 = 3 ** 0.5
 SCRIPT = {
     "ch1": [
         ("a", [("poly", "t1", [[0, 0], [S3, 0], [S3, 1]], {}, [(1, 2, "1"), (0, 2, "2")],
-                {"x": -5.6, "y": 0.0, "keep": True, "c": "s", "fill": 0.12, "size": 44, "scale": 1.0, "angs": {0: (r"30^\circ", "y")}})]),
+                {"x": -5.8, "y": 0.0, "keep": True, "c": "s", "fill": 0.12, "size": 44, "scale": 0.85, "angs": {0: (r"30^\circ", "y")}})]),
         ("a1", [("poly", "t2", [[0, 0], [S3, 0], [S3, 1]], {}, [(1, 2, "3"), (0, 2, "6")],
-                 {"x": -2.8, "y": 0.5, "keep": True, "c": "s", "fill": 0.12, "size": 54, "scale": 2.0, "angs": {0: (r"30^\circ", "y")}})]),
+                 {"x": -3.3, "y": 0.5, "keep": True, "c": "s", "fill": 0.12, "size": 54, "scale": 1.8, "angs": {0: (r"30^\circ", "y")}})]),
         ("b", [("emo", "x", "thinking")]),
-        ("c1", [("m", "r", r"\frac{1}{2}=\frac{3}{6}", R(110))]),
+        ("c1", [("m", "r", r"\frac{1}{2}=\frac{3}{6}", R(110, x=0.6, maxw=3.4))]),
         ("d", [("emo", "x", "surprised")]),
-        ("e", [("m", "s", r"\sin30^\circ=\frac{1}{2}", R(96, c="sn")), ("emo", "x", "happy")]),
+        ("e", [("m", "s", r"\sin30^\circ=\frac{1}{2}", R(96, c="sn", x=0.6, maxw=3.4)), ("emo", "x", "happy")]),
     ],
     "ch2": [
         ("a", [TRI(ABC, AL)]),
-        ("b", [("tm", "h", "hyp", R(66))]),
-        ("c", [("tm", "o", "opp", R(66))]),
-        ("d", [("tm", "j", "adj", R(66)), ("emo", "x", "happy")]),
+        ("b", [("tm", "h", "hyp", R(66, grp=G2))]),
+        ("c", [("tm", "o", "opp", R(66, grp=G2))]),
+        ("d", [("tm", "j", "adj", R(66, grp=G2)), ("emo", "x", "happy")]),
     ],
     "ch3": [
         ("a", [TRI(ABC, AL), ("m", "s", r"\sin\alpha=\frac{a}{c}", R(72, c="sn"))]),
@@ -138,16 +140,15 @@ SCRIPT = {
         ("e", [("m", "c2", r"c=\sqrt{49+576}=25", C(84))]),
         ("f", [("m", "s2", r"\sin\alpha=\frac{7}{25}", C(84, c="sn"))]),
         ("f1", [("m", "k2", r"\cos\alpha=\frac{24}{25}", C(84, c="cs"))]),
-        ("g", [("wait", 0.4), ("clear",)]),
-        ("g1", [("m", "tr", r"3,\,4,\,5\qquad 5,\,12,\,13", C(96, c="y")),
-                ("m", "tr2", r"8,\,15,\,17\qquad 7,\,24,\,25", C(96, c="y")), ("emo", "x", "happy")]),
+        ("g", [("wait", 0.4), ("clear",), ("m", "tr", r"3,\,4,\,5\qquad 5,\,12,\,13", C(96, c="y"))]),
+        ("g1", [("m", "tr2", r"8,\,15,\,17\qquad 7,\,24,\,25", C(96, c="y")), ("emo", "x", "happy")]),
         ("h", [("emo", "y", "nod")]),
     ],
     "ch7b": [
-        ("a", [("m", "e3", [r"\tg20^\circ\cdot\tg70^\circ", r"=\tg20^\circ\cdot\ctg20^\circ", r"=1"], C(84, show=[0]))]),
+        ("a", [("m", "e3", r"\tg20^\circ\cdot\tg70^\circ", C(96))]),
         ("b", [("m", "s", r"20^\circ+70^\circ=90^\circ", C(72, c="s"))]),
-        ("c", [("rv", "e3", 1)]),
-        ("d", [("rv", "e3", 2), ("col", "e3", "g", 2), ("emo", "x", "happy")]),
+        ("c", [("m", "e4", [r"=\tg20^\circ\cdot\ctg20^\circ", r"=1"], C(96, show=[0]))]),
+        ("d", [("rv", "e4", 1), ("col", "e4", "g", 1), ("emo", "x", "happy")]),
         ("e", [("wait", 0.5), ("clear",), ("m", "g", r"\sin\alpha=0{,}6", C(96, c="y"))]),
         ("e1", [("m", "q", r"\cos\beta=\,?", C(96))]),
         ("f", [("to", "q", ("m", r"\cos\beta=0{,}6", {"size": 96, "c": "g"})), ("emo", "x", "happy")]),
@@ -161,9 +162,9 @@ SCRIPT = {
         ("e", [("m", "a", r"\cos\alpha=\frac{8}{10}=0{,}8", R(84, c="g"))]),
     ],
     "ch8": [
-        ("a", [TRI([(1, 2, "a"), (0, 1, "b"), (0, 2, "c")], {0: (r"\alpha", "y"), 2: (r"\beta", "o")}), ("emo", "x", "thinking")]),
-        ("c", [("tm", "o", "op", R(60))]),
-        ("c1", [("tm", "p", "ad", R(60))]),
+        ("a", [TRI([(1, 2, "a"), (0, 1, "b"), (0, 2, "c")], {0: (r"\alpha", "y"), 2: (r"\beta", "o")}, y=1.2, scale=1.0), ("emo", "x", "thinking")]),
+        ("c", [("tm", "o", "op", {"size": 60, "y": -0.5, "grp": G8})]),
+        ("c1", [("tm", "p", "ad", {"size": 60, "y": -1.4, "grp": G8})]),
         ("d", [("wait", 0.5), ("clear",), ("m", "r", r"0<\sin\alpha<1", C(96, c="y"))]),
         ("e", [("m", "w", r"\sin\alpha=\frac{13}{5}", C(100)), ("cross", "w")]),
         ("e1", [("emo", "x", "shake")]),
