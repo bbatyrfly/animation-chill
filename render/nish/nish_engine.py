@@ -382,6 +382,20 @@ class EScene(NishScene):
             cr = self.stop(m)
             self.items[a[1] + "_cross"] = cr
             self._attach(a[1], cr)
+        elif k == "hl":                             # ("hl", id, [(i, j)…], [цвет…]) — подсветить стороны фигуры; прежняя подсветка гаснет
+            m = self.items[a[1]]
+            V = m._shape.get_vertices()
+            sides = a[2] if a[2] and isinstance(a[2][0], (list, tuple)) else ([a[2]] if a[2] else [])
+            cs = a[3] if len(a) > 3 and isinstance(a[3], (list, tuple)) else [a[3] if len(a) > 3 else "y"] * len(sides)
+            new = [Line(V[i], V[j], color=col(cc), stroke_width=11) for (i, j), cc in zip(sides, cs)]
+            anims = [FadeOut(x) for x in m._hl] + [Create(x) for x in new]
+            for x in m._hl:
+                m.remove(x)
+            if anims:
+                self.play(*anims, run_time=0.45)
+            for x in new:
+                m.add(x)
+            m._hl = new
         elif k == "cross":
             m = self.items[a[1]]
             cr = Cross(m, stroke_color=C_ERR, stroke_width=6)
@@ -1126,10 +1140,20 @@ class EScene(NishScene):
                 g.add(MathTex(tex, font_size=size, color=col(c)).next_to(p, UR, buff=0.06))
         return g
 
-    def poly(self, pts, names, sides, size=32, scale=1.0, c="b", fill=0.15, angs=None, **_):
+    def poly(self, pts, names, sides, size=32, scale=1.0, c="b", fill=0.15, angs=None, rt=None, asz=None, **_):
         P = [np.array([x * scale, y * scale, 0.0]) for x, y in pts]
         shape = Polygon(*P, stroke_color=col(c), stroke_width=4, fill_color=col(c), fill_opacity=fill)
         g = VGroup(shape)
+        g._shape, g._hl = shape, []
+        if len(P) == 3 and rt is not False:         # прямой угол треугольника — квадратик
+            for i in range(3):
+                a1, a2 = P[i - 1] - P[i], P[(i + 1) % 3] - P[i]
+                a1, a2 = a1 / np.linalg.norm(a1), a2 / np.linalg.norm(a2)
+                if abs(np.dot(a1, a2)) < 0.02:
+                    q = 0.26
+                    sq = VMobject(stroke_color=col(c), stroke_width=3)
+                    sq.set_points_as_corners([P[i] + a1 * q, P[i] + (a1 + a2) * q, P[i] + a2 * q])
+                    g.add(sq)
         cen = sum(P) / len(P)
         for i, nm in (names or {}).items():
             d = P[i] - cen
@@ -1150,9 +1174,15 @@ class EScene(NishScene):
             u = a1 + a2
             u = u / (np.linalg.norm(u) + 1e-9)
             half = np.arccos(np.clip(np.dot(a1, a2), -1, 1)) / 2
-            lb = MathTex(tex, font_size=size - 4, color=col(cc))
-            rad = max(lb.width, lb.height) / 2 + 0.06
-            r = max(0.75, rad / max(np.sin(half), 0.05) + 0.05)
+            lb = MathTex(tex, font_size=asz or round(size * 0.72), color=col(cc))
+            rad = max(lb.width, lb.height) / 2 + 0.04
+            ra = 0.42                                 # дуга угла
+            t1, t2 = np.arctan2(a1[1], a1[0]), np.arctan2(a2[1], a2[0])
+            sw = (t2 - t1) % (2 * np.pi)
+            st = t1 if sw <= np.pi else t2
+            sw = sw if sw <= np.pi else 2 * np.pi - sw
+            g.add(Arc(radius=ra, start_angle=st, angle=sw, arc_center=P[i], color=col(cc), stroke_width=4))
+            r = max(ra + rad + 0.06, rad / max(np.sin(half), 0.05) + 0.03)
             g.add(lb.move_to(P[i] + u * r))
         return g
 

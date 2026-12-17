@@ -59,6 +59,13 @@ def TRI(sides, angs, pts=((0, 0), (3.2, 0), (3.2, 2.0)), scale=1.2, id="tri", **
 
 
 ABC = [(1, 2, "a"), (0, 1, "b"), (0, 2, "c")]
+OP, AD, HY = "sn", "cs", "y"                      # подсветка: противолежащий, прилежащий, гипотенуза
+
+
+def HL(*sc, id="tri"):
+    return ("hl", id, [x for x in sc[0::2]], [x for x in sc[1::2]])
+
+
 GP = ["pl1", "pl2", "pl3"]
 GA = [[r"a=8\cdot\frac{\sqrt{3}}{2}", r"=4\sqrt{3}"], [r"b=8\cdot\frac{1}{2}", r"=4"], r"48+16=64=8^2"]
 AL = {0: (r"\alpha", "y")}
@@ -82,61 +89,63 @@ def C(size=96, **kw):
 TREE = TRI([(0, 1, "9"), (1, 2, "h")], {0: (r"45^\circ", "y")}, pts=P45, c="g")
 SCRIPT = {
     "ch1": [
-        ("a", [TREE]),
-        ("c", [("m", "q", r"h=\,?", R(110, c="y")), ("emo", "x", "thinking")]),
+        ("a", [TREE, HL((0, 1), AD)]),
+        ("c", [("m", "q", r"h=\,?", R(110, c="y")), HL((1, 2), OP), ("emo", "x", "thinking")]),
         ("e", [("emo", "x", "happy")]),
     ],
     "ch2": [
-        ("a", [TRI(ABC, AL), ("m", "s", r"\sin\alpha=\frac{a}{c}", R(84, c="sn"))]),
+        ("a", [TRI(ABC, AL), ("m", "s", r"\sin\alpha=\frac{a}{c}", R(84, c="sn")), HL((1, 2), OP, (0, 2), HY)]),
         ("b", [("m", "f1", r"a=c\cdot\sin\alpha", R(90, c="y"))]),
-        ("c1", [("m", "f2", r"b=c\cdot\cos\alpha", R(90, c="cs"))]),
-        ("d1", [("m", "f3", r"a=b\cdot\tg\alpha", R(90, c="g")), ("emo", "x", "happy")]),
+        ("c1", [("m", "f2", r"b=c\cdot\cos\alpha", R(90, c="cs")), HL((0, 1), AD, (0, 2), HY)]),
+        ("d1", [("m", "f3", r"a=b\cdot\tg\alpha", R(90, c="g")), HL((1, 2), OP, (0, 1), AD), ("emo", "x", "happy")]),
     ],
     "ch3": [
-        ("b", [("m", "s1", r"\sin30^\circ=\frac{1}{2}", C(84, c="sn"))]),
-        ("c", [("m", "s2", r"\sin45^\circ=\frac{\sqrt{2}}{2}", C(84, c="sn"))]),
-        ("d", [("m", "s3", r"\sin60^\circ=\frac{\sqrt{3}}{2}", C(84, c="sn"))]),
-        ("e", [("wait", 0.4), ("clear",), ("m", "c1", r"\cos30^\circ=\frac{\sqrt{3}}{2}", C(84, c="cs")),
-               ("m", "c2", r"\cos45^\circ=\frac{\sqrt{2}}{2}", C(84, c="cs")),
-               ("m", "c3", r"\cos60^\circ=\frac{1}{2}", C(84, c="cs")), ("emo", "x", "happy")]),
+        ("a", [("poly", "t30", [list(p) for p in P30], {}, [], {"x": -5.0, "y": 1.5, "keep": True, "c": "s", "fill": 0.12, "size": 44, "scale": 0.55, "angs": {0: (r"30^\circ", "y")}}), ("poly", "t45", [list(p) for p in P45], {}, [], {"x": -2.25, "y": 1.5, "keep": True, "c": "s", "fill": 0.12, "size": 44, "scale": 0.45, "angs": {0: (r"45^\circ", "y")}}), ("poly", "t60", [list(p) for p in P60], {}, [], {"x": 0.5, "y": 1.5, "keep": True, "c": "s", "fill": 0.12, "size": 44, "scale": 0.55, "angs": {0: (r"60^\circ", "y")}})])
+        ,("b", [("m", "s1", r"\sin30^\circ=\frac{1}{2}", {"size": 60, "x": -5.0, "y": -0.2, "maxw": 2.6, "c": "sn"})])
+        ,("c", [("m", "s2", r"\sin45^\circ=\frac{\sqrt{2}}{2}", {"size": 60, "x": -2.25, "y": -0.2, "maxw": 2.6, "c": "sn"})])
+        ,("d", [("m", "s3", r"\sin60^\circ=\frac{\sqrt{3}}{2}", {"size": 60, "x": 0.5, "y": -0.2, "maxw": 2.6, "c": "sn"})])
+        ,("e", [("m", "c1", r"\cos30^\circ=\frac{\sqrt{3}}{2}", {"size": 60, "x": -5.0, "y": -1.75, "maxw": 2.6, "c": "cs"}), ("m", "c2", r"\cos45^\circ=\frac{\sqrt{2}}{2}", {"size": 60, "x": -2.25, "y": -1.75, "maxw": 2.6, "c": "cs"}), ("m", "c3", r"\cos60^\circ=\frac{1}{2}", {"size": 60, "x": 0.5, "y": -1.75, "maxw": 2.6, "c": "cs"}), ("emo", "x", "happy")]),
     ],
     "ch4": [
         ("a", [TRI([(0, 2, "8"), (1, 2, "a"), (0, 1, "b")], {0: (r"60^\circ", "y")}, pts=P60, scale=1.5)]),
-        ("b", [("m", "a", [r"a=8\cdot\frac{\sqrt{3}}{2}", r"=4\sqrt{3}"], R(84, show=[0], grp=GA))]),
+        ("b", [("m", "a", [r"a=8\cdot\frac{\sqrt{3}}{2}", r"=4\sqrt{3}"], R(84, show=[0], grp=GA)), HL((1, 2), OP, (0, 2), HY)]),
         ("b1", [("rv", "a", 1)]),
-        ("c", [("m", "b", [r"b=8\cdot\frac{1}{2}", r"=4"], R(84, show=[0], grp=GA))]),
+        ("c", [("m", "b", [r"b=8\cdot\frac{1}{2}", r"=4"], R(84, show=[0], grp=GA)), HL((0, 1), AD, (0, 2), HY)]),
         ("c1", [("rv", "b", 1)]),
         ("d1", [("m", "p", r"48+16=64=8^2", R(84, c="g", grp=GA))]),
         ("e", [("emo", "x", "happy")]),
     ],
     "ch5": [
         ("a", [TRI(ABC, AL)]),
-        ("b1", [("m", "c1", r"c=\frac{a}{\sin\alpha}", R(84, c="sn"))]),
-        ("b2", [("m", "c2", r"c=\frac{b}{\cos\alpha}", R(84, c="cs"))]),
-        ("c1", [("m", "b", r"b=\frac{a}{\tg\alpha}", R(84, c="g")), ("emo", "x", "happy")]),
+        ("b1", [("m", "c1", r"c=\frac{a}{\sin\alpha}", R(84, c="sn")), HL((1, 2), OP, (0, 2), HY)]),
+        ("b2", [("m", "c2", r"c=\frac{b}{\cos\alpha}", R(84, c="cs")), HL((0, 1), AD, (0, 2), HY)]),
+        ("c1", [("m", "b", r"b=\frac{a}{\tg\alpha}", R(84, c="g")), HL((1, 2), OP, (0, 1), AD), ("emo", "x", "happy")]),
     ],
     "ch5b": [
-        ("a", [TRI([(1, 2, "a"), (0, 2, "c")], {0: (r"30^\circ", "y")}, pts=P30)]),
-        ("b", [("m", "f1", r"30^\circ:\ \ a=\frac{c}{2}", R(90, c="y"))]),
-        ("c", [("m", "f2", r"45^\circ:\ \ a=b", R(90, c="g"))]),
-        ("c1", [("emo", "x", "happy")]),
+        ("a", [TRI([(1, 2, "a"), (0, 2, "c")], {0: (r"30^\circ", "y")}, pts=P30, y=1.3, scale=1.0)]),
+        ("b", [("m", "f1", r"30^\circ:\ \ a=\frac{c}{2}", R(90, c="y", y=1.3)), HL((1, 2), OP, (0, 2), HY)]),
+        ("c", [TRI([(1, 2, "a"), (0, 1, "b")], {0: (r"45^\circ", "y")}, pts=P45, y=-1.4, scale=0.7, id="t45"), HL(id="tri")]),
+        ("c1<1.6", [("m", "f2", r"45^\circ:\ \ a=b", R(90, c="g", y=-1.4))]),
     ],
     "ch7": [
-        ("a", [("m", "g", r"a=7,\ \ \alpha=30^\circ", C(90, c="y"))]),
-        ("b", [("m", "c", [r"c=\frac{7}{\sin30^\circ}", r"=7:\frac{1}{2}=14"], C(84, show=[0]))]),
-        ("b1", [("rv", "c", 1), ("col", "c", "g", 1)]),
-        ("c", [("wait", 0.5), ("clear",), ("m", "g2", r"b=5,\ \ \alpha=45^\circ", C(90, c="y"))]),
-        ("d", [("m", "a", r"a=5\cdot\tg45^\circ=5", C(84))]),
-        ("e", [("m", "h", [r"c=5:\frac{\sqrt{2}}{2}", r"=5\sqrt{2}"], C(84, show=[0]))]),
-        ("e1<0.6", [("rv", "h", 1), ("col", "h", "g", 1), ("emo", "x", "happy")]),
+        ("a", [TRI([(1, 2, "7"), (0, 2, "c")], {0: (r"30^\circ", "y")}, pts=P30), ("m", "g", r"a=7,\ \ \alpha=30^\circ", R(84, c="y"))]),
+        ("b", [("m", "c", r"c=\frac{7}{\sin30^\circ}", R(84)), HL((1, 2), OP, (0, 2), HY)]),
+        ("b1", [("m", "c2", r"=7:\frac{1}{2}=14", R(84, c="g"))]),
+        ("c", [("wait", 0.5), ("clear",), TRI([(0, 1, "5"), (1, 2, "a"), (0, 2, "c")], {0: (r"45^\circ", "y")}, pts=P45),
+               ("m", "g2", r"b=5,\ \ \alpha=45^\circ", R(84, c="y"))]),
+        ("d", [("m", "a", r"a=5\cdot\tg45^\circ=5", R(84)), HL((1, 2), OP, (0, 1), AD)]),
+        ("e", [("m", "h", r"c=5:\frac{\sqrt{2}}{2}", R(84)), HL((0, 1), AD, (0, 2), HY)]),
+        ("e1<0.6", [("m", "h2", r"=5\sqrt{2}", R(90, c="g")), ("emo", "x", "happy")]),
     ],
     "ch7b": [
-        ("a", [("m", "g", r"a=5,\ \ b=5\sqrt{3}", C(90, c="y"))]),
-        ("b1", [("m", "t", r"\tg\alpha=\frac{5}{5\sqrt{3}}=\frac{\sqrt{3}}{3}", C(84))]),
-        ("c", [("m", "a", r"\alpha=30^\circ", C(96, c="g")), ("emo", "x", "happy")]),
-        ("d", [("wait", 0.5), ("clear",), ("m", "g2", r"c=4\sqrt{2},\ \ \alpha=45^\circ", C(90, c="y"))]),
-        ("e", [("m", "k", r"a=4\sqrt{2}\cdot\frac{\sqrt{2}}{2}", C(84))]),
-        ("f<1.2", [("to", "k", ("m", r"a=4\sqrt{2}\cdot\frac{\sqrt{2}}{2}=4", {"size": 84, "c": "g"})), ("emo", "x", "happy")]),
+        ("a", [TRI([(1, 2, "5"), (0, 1, r"5\sqrt{3}")], AL, pts=P30), ("m", "g", r"a=5,\ \ b=5\sqrt{3}", R(84, c="y"))]),
+        ("b", [HL((1, 2), OP, (0, 1), AD)]),
+        ("b1", [("m", "t", r"\tg\alpha=\frac{5}{5\sqrt{3}}=\frac{\sqrt{3}}{3}", R(84))]),
+        ("c", [("m", "a", r"\alpha=30^\circ", R(96, c="g")), ("emo", "x", "happy")]),
+        ("d", [("wait", 0.5), ("clear",), TRI([(0, 2, r"4\sqrt{2}"), (1, 2, "a")], {0: (r"45^\circ", "y")}, pts=P45),
+               ("m", "g2", r"c=4\sqrt{2},\ \ \alpha=45^\circ", R(84, c="y"))]),
+        ("e", [("m", "k", r"a=4\sqrt{2}\cdot\frac{\sqrt{2}}{2}", R(84)), HL((1, 2), OP, (0, 2), HY)]),
+        ("f<1.2", [("m", "k2", r"=4", R(96, c="g")), ("emo", "x", "happy")]),
     ],
     "ch7c": [
         ("a", [("t", "pl", "plan", C(64, c="y"))]),
@@ -145,44 +154,53 @@ SCRIPT = {
         ("d", [("tm", "p3", "pl3", C(64, grp=GP)), ("emo", "x", "happy")]),
     ],
     "ch7d": [
-        ("e", [("t", "ch", "chk", C(60, c="y")), ("m", "q1", r"c=16,\ \ \alpha=30^\circ:\ \ a=\,?", C(84)), ("emo", "x", "thinking")]),
-        ("f", [("m", "q2", r"c=12,\ \ \alpha=60^\circ:\ \ b=\,?", C(84))]),
-        ("h1", [("m", "a1", r"a=16\cdot\frac{1}{2}=8", C(84, c="g"))]),
-        ("i1<1.2", [("m", "a2", r"b=12\cdot\frac{1}{2}=6", C(84, c="g")), ("emo", "x", "happy")]),
+        ("e", [("t", "ch", "chk", C(60, c="y")),
+               TRI([(0, 2, "16"), (1, 2, "a")], {0: (r"30^\circ", "y")}, pts=P30, y=0.85, scale=0.8, id="t1"),
+               ("m", "q1", r"c=16,\ \alpha=30^\circ:\ a=\,?", R(80, y=0.85)), ("emo", "x", "thinking")]),
+        ("f", [TRI([(0, 2, "12"), (0, 1, "b")], {0: (r"60^\circ", "y")}, pts=P60, y=-1.5, scale=0.72, id="t2"),
+               ("m", "q2", r"c=12,\ \alpha=60^\circ:\ b=\,?", R(80, y=-1.5))]),
+        ("h", [HL((1, 2), OP, (0, 2), HY, id="t1")]),
+        ("h1", [("to", "q1", ("m", r"a=16\cdot\frac{1}{2}=8", {"size": 80, "c": "g"}))]),
+        ("i", [HL((0, 1), AD, (0, 2), HY, id="t2")]),
+        ("i1<1.2", [("to", "q2", ("m", r"b=12\cdot\frac{1}{2}=6", {"size": 80, "c": "g"})), ("emo", "x", "happy")]),
     ],
     "ch8": [
-        ("a", [("m", "w1", r"a=\frac{b}{2}", C(96)), ("emo", "x", "thinking")]),
-        ("b", [("cross", "w1"), ("m", "o1", r"a=\frac{c}{2}", C(96, c="g")), ("emo", "x", "shake")]),
-        ("c", [("wait", 0.4), ("clear",), ("m", "w2", r"b=c\cdot\sin\alpha", C(96))]),
-        ("d", [("cross", "w2"), ("m", "o2", r"b=c\cdot\cos\alpha", C(96, c="g")), ("emo", "x", "happy")]),
+        ("a", [TRI([(1, 2, "a"), (0, 1, "b"), (0, 2, "c")], {0: (r"30^\circ", "y")}, pts=P30),
+               ("m", "w1", r"a=\frac{b}{2}", R(96)), HL((0, 1), "o"), ("emo", "x", "thinking")]),
+        ("b", [("cross", "w1"), ("m", "o1", r"a=\frac{c}{2}", R(96, c="g")), HL((1, 2), OP, (0, 2), HY), ("emo", "x", "shake")]),
+        ("c", [("wait", 0.4), ("clear",), TRI(ABC, AL), ("m", "w2", r"b=c\cdot\sin\alpha", R(96)), HL((0, 1), AD)]),
+        ("d", [("cross", "w2"), ("m", "o2", r"b=c\cdot\cos\alpha", R(96, c="g")), HL((0, 1), AD, (0, 2), HY), ("emo", "x", "happy")]),
     ],
     "ch8b": [
-        ("a1", [("m", "t", r"\tg\alpha=\frac{h}{t}", C(96, c="y"))]),
-        ("b", [("m", "r1", r"45^\circ:\ \ h=t", C(84))]),
-        ("c", [("m", "r2", r"60^\circ:\ \ h=t\sqrt{3}", C(84))]),
-        ("d", [("m", "r3", r"30^\circ:\ \ h=\frac{t}{\sqrt{3}}", C(84)), ("emo", "y", "nod")]),
+        ("a1", [TRI([(0, 1, "t"), (1, 2, "h")], AL), ("m", "t", r"\tg\alpha=\frac{h}{t}", R(96, c="y")), HL((1, 2), OP, (0, 1), AD)]),
+        ("b", [("m", "r1", r"45^\circ:\ \ h=t", R(84))]),
+        ("c", [("m", "r2", r"60^\circ:\ \ h=t\sqrt{3}", R(84))]),
+        ("d", [("m", "r3", r"30^\circ:\ \ h=\frac{t}{\sqrt{3}}", R(84)), ("emo", "y", "nod")]),
     ],
     "ch9": [
         ("a", [TREE]),
+        ("a1", [HL((0, 1), AD, (1, 2), OP)]),
         ("b", [("m", "h", r"h=9\cdot\tg45^\circ", R(84))]),
         ("b1", [("m", "h2", r"h=9", R(110, c="g")), ("emo", "x", "happy")]),
         ("c", [("wait", 0.5), ("clear",), TRI([(0, 2, "5"), (1, 2, "h")], {0: (r"60^\circ", "y")}, pts=P60, id="lad", c="o", scale=1.5)]),
+        ("d", [HL((0, 2), HY, (1, 2), OP, id="lad")]),
         ("e", [("m", "l1", r"h=5\cdot\sin60^\circ", R(84))]),
         ("f", [("m", "l2", r"=\frac{5\sqrt{3}}{2}", R(84))]),
         ("g", [("m", "l3", r"\approx4{,}3", R(96, c="g")), ("emo", "x", "happy")]),
     ],
     "ch9b": [
         ("a1", [TRI([(0, 1, "30"), (1, 2, "h")], {0: (r"30^\circ", "y")}, pts=P30, id="tw")]),
+        ("b", [HL((0, 1), AD, (1, 2), OP, id="tw")]),
         ("c", [("m", "t1", r"h=30\cdot\tg30^\circ", R(84))]),
         ("d", [("m", "t2", r"=30\cdot\frac{\sqrt{3}}{3}", R(84))]),
         ("e", [("m", "t3", r"=10\sqrt{3}", R(90))]),
         ("e1<0.5", [("m", "t4", r"\approx17{,}3", R(96, c="g")), ("emo", "x", "happy")]),
     ],
     "ch9c": [
-        ("a1", [("m", "f1", r"a=c\cdot\sin\alpha", C(84, c="sn"))]),
-        ("a2", [("m", "f2", r"b=c\cdot\cos\alpha", C(84, c="cs"))]),
-        ("b", [("m", "f3", r"a=b\cdot\tg\alpha", C(84, c="g"))]),
-        ("c", [("t", "fl", "flow", C(56, c="y")), ("emo", "x", "happy")]),
+        ("a1", [TRI(ABC, AL), ("m", "f1", r"a=c\cdot\sin\alpha", R(84, c="sn")), HL((1, 2), OP, (0, 2), HY)]),
+        ("a2", [("m", "f2", r"b=c\cdot\cos\alpha", R(84, c="cs")), HL((0, 1), AD, (0, 2), HY)]),
+        ("b", [("m", "f3", r"a=b\cdot\tg\alpha", R(84, c="g")), HL((1, 2), OP, (0, 1), AD)]),
+        ("c", [("t", "fl", "flow", {"size": 56, "c": "y", "y": -2.3}), ("emo", "x", "happy")]),
         ("d", [("emo", "y", "nod")]),
     ],
 }
