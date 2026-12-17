@@ -90,9 +90,9 @@ SCRIPT = {
     ],
     "ch2": [
         ("a", [TRI(ABC, AL, y=1.3, scale=1.0)]),
-        ("b", [("tm", "h", "hyp", {"size": 60, "y": -0.3, "grp": G2})]),
-        ("c", [("tm", "o", "opp", {"size": 60, "y": -1.05, "grp": G2})]),
-        ("d", [("tm", "j", "adj", {"size": 60, "y": -1.8, "grp": G2}), ("emo", "x", "happy")]),
+        ("b", [("tm", "h", "hyp", {"size": 60, "y": -0.6, "grp": G2})]),
+        ("c", [("tm", "o", "opp", {"size": 60, "y": -1.3, "grp": G2})]),
+        ("d", [("tm", "j", "adj", {"size": 60, "y": -2.0, "grp": G2}), ("emo", "x", "happy")]),
     ],
     "ch3": [
         ("a", [TRI(ABC, AL), ("m", "s", r"\sin\alpha=\frac{a}{c}", R(72, c="sn"))]),
