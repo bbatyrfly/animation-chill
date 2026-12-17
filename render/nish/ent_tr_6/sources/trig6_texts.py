@@ -104,7 +104,7 @@ SCRIPT = {
         ("d1", [("m", "f3", r"a=b\cdot\tg\alpha", R(90, c="g")), HL((1, 2), OP, (0, 1), AD), ("emo", "x", "happy")]),
     ],
     "ch3": [
-        ("a", [("poly", "t30", [list(p) for p in P30], {}, [], {"x": -5.3, "y": 1.55, "keep": True, "c": "s", "fill": 0.12, "size": 48, "scale": 0.55, "angs": {0: (r"30^\circ", "y")}}), ("poly", "t45", [list(p) for p in P45], {}, [], {"x": -5.3, "y": 0.0, "keep": True, "c": "s", "fill": 0.12, "size": 48, "scale": 0.5, "angs": {0: (r"45^\circ", "y")}}), ("poly", "t60", [list(p) for p in P60], {}, [], {"x": -5.3, "y": -1.6, "keep": True, "c": "s", "fill": 0.12, "size": 48, "scale": 0.55, "angs": {0: (r"60^\circ", "y")}})]),
+        ("a", [("poly", "t30", [list(p) for p in P30], {}, [], {"x": -5.3, "y": 1.55, "keep": True, "c": "s", "fill": 0.12, "size": 48, "scale": 0.55, "angs": {0: (r"30^\circ", "y")}}), ("poly", "t45", [list(p) for p in P45], {}, [], {"x": -5.3, "y": 0.0, "keep": True, "c": "s", "fill": 0.12, "size": 48, "scale": 0.5, "angs": {0: (r"45^\circ", "y")}}), ("poly", "t60", [list(p) for p in P60], {}, [], {"x": -5.3, "y": -1.6, "keep": True, "c": "s", "fill": 0.12, "size": 48, "scale": 0.55, "asz": 26, "angs": {0: (r"60^\circ", "y")}})]),
         ("b", [("m", "s1", r"\sin30^\circ=\frac{1}{2}", {"size": 64, "x": -2.4, "y": 1.55, "maxw": 2.9, "c": "sn"})]),
         ("c", [("m", "s2", r"\sin45^\circ=\frac{\sqrt{2}}{2}", {"size": 64, "x": -2.4, "y": 0.0, "maxw": 2.9, "c": "sn"})]),
         ("d", [("m", "s3", r"\sin60^\circ=\frac{\sqrt{3}}{2}", {"size": 64, "x": -2.4, "y": -1.6, "maxw": 2.9, "c": "sn"})]),
