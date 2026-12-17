@@ -1174,14 +1174,14 @@ class EScene(NishScene):
             u = a1 + a2
             u = u / (np.linalg.norm(u) + 1e-9)
             half = np.arccos(np.clip(np.dot(a1, a2), -1, 1)) / 2
-            lb = MathTex(tex, font_size=asz or round(size * 0.72), color=col(cc))
+            lb = MathTex(tex, font_size=asz or round(size * 0.8), color=col(cc))
             rad = max(lb.width, lb.height) / 2 + 0.04
-            ra = 0.42                                 # дуга угла
+            ra = 0.55                                 # дуга угла
             t1, t2 = np.arctan2(a1[1], a1[0]), np.arctan2(a2[1], a2[0])
             sw = (t2 - t1) % (2 * np.pi)
             st = t1 if sw <= np.pi else t2
             sw = sw if sw <= np.pi else 2 * np.pi - sw
-            g.add(Arc(radius=ra, start_angle=st, angle=sw, arc_center=P[i], color=col(cc), stroke_width=4))
+            g.add(Arc(radius=ra, start_angle=st, angle=sw, arc_center=P[i], color=col(cc), stroke_width=5))
             r = max(ra + rad + 0.06, rad / max(np.sin(half), 0.05) + 0.03)
             g.add(lb.move_to(P[i] + u * r))
         return g
