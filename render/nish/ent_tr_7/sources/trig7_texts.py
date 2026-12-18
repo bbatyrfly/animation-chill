@@ -85,6 +85,15 @@ def T36(**kw):
     return ("poly", "tri", HALF, {}, [(0, 1, "1"), (1, 2, r"\sqrt3"), (2, 0, "2")], d)
 
 
+def RW(size=78, **kw):
+    """Широкая правая колонка — рядом с уменьшенным чертежом (TS, SQ45)."""
+    return R(size, x=-0.3, maxw=4.9, **kw)
+
+
+def TS():
+    return T36(scale=1.15, x=-4.95)
+
+
 SCRIPT = {
     "ch1": [
         ("t0", [("ttab", "tb", HEAD, ROWS3, dict(TB, rt=1.0))]),
@@ -166,20 +175,20 @@ SCRIPT = {
         ("e", [("rv", "r2", 1), ("col", "r2", "g", 1), ("emo", "x", "happy")]),
     ],
     "ch8": [
-        ("a", [T36(), ("m", "w", r"\sin30^\circ=\frac{\sqrt3}{2}", R(80)), ("cross", "w"), ("emo", "x", "shake")]),
-        ("b", [("m", "ok", r"\sin30^\circ=\frac{1}{2}", R(80, c="g")), HL((0, 1), OP), ("emo", "x", "happy")]),
-        ("c", [("m", "cmp", r"\frac{1}{2}<\frac{\sqrt3}{2}", R(80, c="y"))]),
-        ("d", [("wait", 0.4), ("keep", "tri"), ("m", "t3", r"\tg30^\circ=\frac{\sqrt3}{3}\approx0{,}58", R(76, c="g")),
+        ("a", [TS(), ("m", "w", r"\sin30^\circ=\frac{\sqrt3}{2}", RW(88)), ("cross", "w"), ("emo", "x", "shake")]),
+        ("b", [("m", "ok", r"\sin30^\circ=\frac{1}{2}", RW(88, c="g")), HL((0, 1), OP), ("emo", "x", "happy")]),
+        ("c", [("m", "cmp", r"\frac{1}{2}<\frac{\sqrt3}{2}", RW(88, c="y"))]),
+        ("d", [("wait", 0.4), ("keep", "tri"), ("m", "t3", r"\tg30^\circ=\frac{\sqrt3}{3}\approx0{,}58", RW(84, c="g")),
                HL((0, 1), OP, (1, 2), AD)]),
-        ("d1", [("m", "t6", r"\tg60^\circ=\sqrt3\approx1{,}73", R(76, c="o")), ("emo", "y", "nod")]),
+        ("d1", [("m", "t6", r"\tg60^\circ=\sqrt3\approx1{,}73", RW(84, c="o")), ("emo", "y", "nod")]),
     ],
     "ch8b": [
-        ("a1", [T36(), ("m", "s", r"30^\circ+60^\circ=90^\circ", R(76))]),
-        ("b<0.3", [("m", "p1", r"\sin30^\circ=\cos60^\circ=\frac{1}{2}", R(76, c="sn")), HL((0, 1), OP, (2, 0), HY)]),
-        ("b1<0.5", [("m", "p2", r"\sin60^\circ=\cos30^\circ=\frac{\sqrt3}{2}", R(76, c="cs")), HL((1, 2), OP, (2, 0), HY)]),
+        ("a1", [TS(), ("m", "s", r"30^\circ+60^\circ=90^\circ", RW(84))]),
+        ("b<0.3", [("m", "p1", r"\sin30^\circ=\cos60^\circ=\frac{1}{2}", RW(84, c="sn")), HL((0, 1), OP, (2, 0), HY)]),
+        ("b1<0.5", [("m", "p2", r"\sin60^\circ=\cos30^\circ=\frac{\sqrt3}{2}", RW(84, c="cs")), HL((1, 2), OP, (2, 0), HY)]),
         ("c", [("wait", 0.45), ("clear",), ("poly", "tri", SQT, {}, [(0, 1, "1"), (1, 2, "1"), (0, 2, r"\sqrt2")],
-                                             dict(FIG, angs={0: (r"45^\circ", "y")}, ghost=SQG)),
-               ("m", "p3", r"\sin45^\circ=\cos45^\circ=\frac{\sqrt2}{2}", R(76, c="g"))]),
+                                             dict(FIG, scale=1.15, x=-5.05, angs={0: (r"45^\circ", "y")}, ghost=SQG)),
+               ("m", "p3", r"\sin45^\circ=\cos45^\circ=\frac{\sqrt2}{2}", RW(84, c="g"))]),
         ("d", [("wait", 0.3), ("clear",), ("m", "three", r"\frac{1}{2},\qquad\frac{\sqrt2}{2},\qquad\frac{\sqrt3}{2}", C(120, c="y")),
                ("emo", "x", "happy")]),
     ],

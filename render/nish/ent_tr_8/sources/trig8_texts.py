@@ -79,8 +79,15 @@ def SG(n, plus):
     return ("quad", "uc", n, "g" if plus else "o", {"t": "+" if plus else "-", "tc": "w", "size": 46})
 
 
+def Q(n, deg):
+    """Четверть с римской цифрой в стороне от луча deg° (в большей из двух частей четверти)."""
+    a0 = 90 * (n - 1)
+    la = (a0 + deg) / 2 if deg - a0 >= a0 + 90 - deg else (deg + a0 + 90) / 2
+    return ("quad", "uc", n, "b", {"la": la, "lr": 0.66})
+
+
 def TO(i, tex, size=80, c="g"):
-    return ("to", i, ("m", tex, {"size": size, "c": c}))
+    return ("to", i, ("m", tex, {"size": size, "c": c, "flow": True}))
 
 
 SCRIPT = {
@@ -121,14 +128,14 @@ SCRIPT = {
     ],
     "ch5": [
         ("a", [("uc", "uc", None, UC), RAY(150)]),
-        ("b", [("quad", "uc", 2, "b")]),
+        ("b", [Q(2, 150)]),
         ("b1", [REF(150, 180), ("m", "r", r"180^\circ-150^\circ=30^\circ", R(68, c="g"))]),
         ("c", [("m", "s", r"\sin150^\circ=\sin30^\circ", R(72, c="sn"))]),
         ("c1", [TO("s", r"\sin150^\circ=\frac{1}{2}", 76, "sn")]),
         ("d", [("m", "k", r"\cos150^\circ=-\cos30^\circ", R(72, c="cs"))]),
         ("d1", [TO("k", r"\cos150^\circ=-\frac{\sqrt3}{2}", 76, "cs")]),
         ("e", [("wait", 0.4), ("keep", "uc"), RAY(225), ("m", "q", r"\cos225^\circ=\,?", R(84, c="y"))]),
-        ("f", [("quad", "uc", 3, "b")]),
+        ("f", [Q(3, 225)]),
         ("f1", [REF(180, 225), ("m", "r", r"225^\circ-180^\circ=45^\circ", R(68, c="g"))]),
         ("g", [TO("q", r"\cos225^\circ=-\cos45^\circ", 76, "w")]),
         ("h", [("m", "ans", r"=-\frac{\sqrt2}{2}", R(96, c="g")), ("emo", "x", "happy")]),
@@ -145,30 +152,30 @@ SCRIPT = {
         ("a", [("uc", "uc", None, UC)]),
         ("b", [("m", "q", r"\cos\frac{5\pi}{4}", R(84, c="y"))]),
         ("b1", [("m", "dg", r"\frac{5\pi}{4}=225^\circ", R(68, c="s")), RAY(225, lab=r"\frac{5\pi}{4}")]),
-        ("b2", [("quad", "uc", 3, "b"), REF(180, 225, r"\frac{\pi}{4}")]),
+        ("b2", [Q(3, 225), REF(180, 225, r"\frac{\pi}{4}")]),
         ("c", [("m", "ans", r"=-\cos\frac{\pi}{4}=-\frac{\sqrt2}{2}", R(80, c="g")), ("emo", "x", "happy")]),
         ("d", [("wait", 0.3), ("keep", "uc"), ("m", "q", r"\tg\frac{5\pi}{3}", R(84, c="y"))]),
         ("d1", [("m", "dg", r"\frac{5\pi}{3}=300^\circ", R(68, c="s")), RAY(300, lab=r"\frac{5\pi}{3}")]),
-        ("d2", [("quad", "uc", 4, "b"), REF(300, 360, r"\frac{\pi}{3}")]),
+        ("d2", [Q(4, 300), REF(300, 360, r"\frac{\pi}{3}")]),
         ("e<0.12", [("m", "ans", r"=-\tg\frac{\pi}{3}=-\sqrt3", R(80, c="g")), ("emo", "y", "nod")]),
     ],
     "ch7b": [
         ("a", [("uc", "uc", None, UC), RAY(135), ("m", "q", r"\tg135^\circ", R(88, c="y"))]),
-        ("a1", [("quad", "uc", 2, "b"), ("m", "sg", r"\mathrm{II}:\ \ \tg\alpha<0", R(68, c="o"))]),
+        ("a1", [Q(2, 135), ("m", "sg", r"\mathrm{II}:\ \ \tg\alpha<0", R(68, c="o"))]),
         ("a2", [REF(135, 180)]),
         ("a3", [("m", "ans", r"=-\tg45^\circ=-1", R(84, c="g")), ("emo", "x", "happy")]),
         ("b", [("wait", 0.3), ("keep", "uc"), RAY(300), ("m", "q", r"\sin300^\circ", R(88, c="y"))]),
-        ("b1", [("quad", "uc", 4, "b"), ("m", "sg", r"\mathrm{IV}:\ \ \sin\alpha<0", R(68, c="o"))]),
+        ("b1", [Q(4, 300), ("m", "sg", r"\mathrm{IV}:\ \ \sin\alpha<0", R(68, c="o"))]),
         ("b2", [REF(300, 360)]),
         ("b3", [("m", "ans", r"=-\sin60^\circ=-\frac{\sqrt3}{2}", R(80, c="g")), ("emo", "y", "nod")]),
         ("c", [("wait", 0.3), ("keep", "uc"), RAY(210), ("m", "q", r"\tg210^\circ", R(88, c="y"))]),
-        ("c1", [("quad", "uc", 3, "b"), ("m", "sg", r"\mathrm{III}:\ \ \tg\alpha>0", R(68, c="g"))]),
+        ("c1", [Q(3, 210), ("m", "sg", r"\mathrm{III}:\ \ \tg\alpha>0", R(68, c="g"))]),
         ("c2", [REF(180, 210)]),
         ("c3", [("m", "ans", r"=\tg30^\circ=\frac{\sqrt3}{3}", R(80, c="g")), ("emo", "x", "happy")]),
     ],
     "ch7c": [
         ("d", [("uc", "uc", None, UC), ("m", "q", r"\cos\frac{2\pi}{3}", R(88, c="y"))]),
-        ("d1", [RAY(120), ("quad", "uc", 2, "b"), ("m", "dg", r"\frac{2\pi}{3}=120^\circ", R(68, c="s"))]),
+        ("d1", [RAY(120), Q(2, 120), ("m", "dg", r"\frac{2\pi}{3}=120^\circ", R(68, c="s"))]),
         ("d2", [REF(120, 180)]),
         ("d3", [("m", "ans", r"=-\cos60^\circ=-\frac{1}{2}", R(80, c="g")), ("emo", "x", "happy")]),
         ("e", [("wait", 0.3), ("keep", "uc")]),
@@ -180,10 +187,10 @@ SCRIPT = {
     "ch7d": [
         ("a", [("uc", "uc", None, UC), ("t", "ch", "chk", R(56, c="y"))]),
         ("a1", [("m", "q1", r"\cos135^\circ=\,?", R(84)), ("m", "q2", r"\sin240^\circ=\,?", R(84)), ("emo", "x", "thinking")]),
-        ("c", [RAY(135), ("quad", "uc", 2, "b")]),
+        ("c", [RAY(135), Q(2, 135)]),
         ("c1", [REF(135, 180)]),
         ("c2", [TO("q1", r"\cos135^\circ=-\frac{\sqrt2}{2}", 80)]),
-        ("d", [("fade", "uc_q2", "uc_a0"), RAY(240), ("quad", "uc", 3, "b")]),
+        ("d", [("fade", "uc_q2", "uc_a0"), RAY(240), Q(3, 240)]),
         ("d1", [REF(180, 240)]),
         ("d2", [TO("q2", r"\sin240^\circ=-\frac{\sqrt3}{2}", 80), ("emo", "x", "happy")]),
     ],
@@ -200,15 +207,15 @@ SCRIPT = {
         ("b2", [("m", "k3", r"\frac{k\pi}{3}\ \to\ 60^\circ", C(92)), ("emo", "y", "nod")]),
         ("c", [("wait", 0.2), ("clear",), ("uc", "uc", None, UC), ("m", "q", r"\sin\frac{7\pi}{6}", R(88, c="y"))]),
         ("c1", [("m", "dg", r"\frac{\pi}{6}=30^\circ", R(68, c="s"))]),
-        ("c2", [RAY(210, lab=r"\frac{7\pi}{6}"), ("quad", "uc", 3, "b"), REF(180, 210, r"\frac{\pi}{6}")]),
+        ("c2", [RAY(210, lab=r"\frac{7\pi}{6}", lp=(232, 1.3)), Q(3, 210), REF(180, 210, r"\frac{\pi}{6}")]),
         ("d", [("m", "ans", r"=-\sin\frac{\pi}{6}=-\frac{1}{2}", R(80, c="g")), ("emo", "x", "happy")]),
     ],
     "ch9": [
         ("a1", [("uc", "uc", None, UC), ("m", "q", r"\sin330^\circ+\cos240^\circ", R(72, c="y"))]),
-        ("b", [RAY(330), ("quad", "uc", 4, "b")]),
+        ("b", [RAY(330), Q(4, 330)]),
         ("b1", [REF(330, 360)]),
         ("b2", [("m", "v1", r"\sin330^\circ=-\frac{1}{2}", R(72, c="sn"))]),
-        ("c", [("fade", "uc_q4", "uc_a0"), RAY(240), ("quad", "uc", 3, "b")]),
+        ("c", [("fade", "uc_q4", "uc_a0"), RAY(240), Q(3, 240)]),
         ("c1", [REF(180, 240)]),
         ("c2", [("m", "v2", r"\cos240^\circ=-\frac{1}{2}", R(72, c="cs"))]),
         ("d<0.58", [("m", "ans", r"-\frac{1}{2}-\frac{1}{2}=-1", R(84, c="g")), ("emo", "x", "happy")]),
@@ -225,7 +232,7 @@ SCRIPT = {
     ],
     "ch9c": [
         ("a1", [("uc", "uc", None, UC), RAY(210)]),
-        ("b", [("tm", "t1", "sm1", R(60, grp=["sm1", "st2"])), ("quad", "uc", 3, "b")]),
+        ("b", [("tm", "t1", "sm1", R(60, grp=["sm1", "st2"])), Q(3, 210)]),
         ("c", [("tm", "t2", "st2", R(60, grp=["sm1", "st2"])), REF(180, 210)]),
         ("c1<0.6", [("m", "ans", r"\sin210^\circ=-\frac{1}{2}", R(80, c="g")), ("emo", "x", "happy")]),
     ],

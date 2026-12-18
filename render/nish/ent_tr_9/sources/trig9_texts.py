@@ -78,7 +78,7 @@ def RAY(deg, lab=None, d0=0, **kw):
 
 
 def TO(i, tex, size=80, c="g"):
-    return ("to", i, ("m", tex, {"size": size, "c": c}))
+    return ("to", i, ("m", tex, {"size": size, "c": c, "flow": True}))
 
 
 PA = {"lab": False, "id": "a"}
@@ -89,8 +89,8 @@ SCRIPT = {
         ("a", [("uc", "uc", None, UC), ("m", "q1", r"\sin750^\circ=\,?", R(84, c="y"))]),
         ("b", [("m", "q2", r"\cos(-60^\circ)=\,?", R(84, c="y")), ("emo", "x", "thinking")]),
         ("c", [RAY(750, lp=(62, 1.42), rt=1.3), RAY(-60, c="o", keep=True, rt=0.7)]),
-        ("d1<0.7", [("t", "e", "evn", R(60, c="g"))]),
-        ("d2<0.75", [("t", "p", "per", R(60, c="g"))]),
+        ("d1<0.7", [("t", "e", "evn", R(60, c="g", grp=["per"]))]),
+        ("d2<0.75", [("t", "p", "per", R(60, c="g", grp=["evn"]))]),
     ],
     "ch2": [
         ("a", [("uc", "uc", None, UC), RAY(40, r"\alpha")]),
@@ -117,7 +117,7 @@ SCRIPT = {
         ("a1", [("m", "st", r"750^\circ-2\cdot360^\circ=30^\circ", R(68, c="s"))]),
         ("a2", [("m", "an", r"=\sin30^\circ", R(84))]),
         ("a3", [TO("an", r"=\sin30^\circ=\frac{1}{2}", 84), ("emo", "x", "happy")]),
-        ("b", [("wait", 0.3), ("keep", "uc"), RAY(1125, lp=(75, 1.42)), ("m", "q", r"\tg1125^\circ", R(88, c="y"))]),
+        ("b", [("wait", 0.3), ("keep", "uc"), RAY(1125, lp=(25, 1.45)), ("m", "q", r"\tg1125^\circ", R(88, c="y"))]),
         ("b1", [("m", "st", r"1125^\circ-6\cdot180^\circ=45^\circ", R(68, c="s"))]),
         ("b2", [("m", "an", r"=\tg45^\circ", R(84))]),
         ("b3", [TO("an", r"=\tg45^\circ=1", 84), ("emo", "y", "nod")]),
@@ -145,8 +145,8 @@ SCRIPT = {
         ("e", [("t", "of", "oddf", C(60, c="g")), ("emo", "x", "happy")]),
     ],
     "ch7": [
-        ("a", [("uc", "uc", None, UC), ("m", "r", r"\ctg(-\alpha)=-\ctg\alpha", R(76, c="o"))]),
-        ("a1", [RAY(-45, c="o"), ("m", "e", r"\ctg(-45^\circ)=-\ctg45^\circ", R(68))]),
+        ("a", [("uc", "uc", None, UC), ("m", "r", r"\ctg(-\alpha)=-\ctg\alpha", R(76, c="o", grp=[r"\ctg(-45^\circ)=-\ctg45^\circ"]))]),
+        ("a1", [RAY(-45, c="o"), ("m", "e", r"\ctg(-45^\circ)=-\ctg45^\circ", R(76, grp=[r"\ctg(-\alpha)=-\ctg\alpha"]))]),
         ("a2", [("m", "an", r"=-1", R(96, c="g")), ("emo", "x", "happy")]),
         ("b", [("wait", 0.3), ("keep", "uc"), ("m", "q", r"\sin\frac{13\pi}{6}", R(88, c="y"))]),
         ("b1", [RAY(390, r"\frac{13\pi}{6}", lp=(62, 1.45)), ("m", "st", r"\frac{13\pi}{6}=2\pi+\frac{\pi}{6}", R(72, c="s"))]),
@@ -160,8 +160,8 @@ SCRIPT = {
     ],
     "ch7b": [
         ("d1", [("uc", "uc", None, UC), ("m", "q", r"\sin390^\circ+\cos(-60^\circ)", R(68, c="y"))]),
-        ("d2", [RAY(390, lp=(62, 1.42)), ("m", "v1", r"\sin390^\circ=\sin30^\circ=\frac{1}{2}", R(64, c="sn"))]),
-        ("d3", [RAY(-60, c="o", keep=True), ("m", "v2", r"\cos(-60^\circ)=\cos60^\circ=\frac{1}{2}", R(64, c="cs"))]),
+        ("d2", [RAY(390, lp=(62, 1.42)), ("m", "v1", r"\sin390^\circ=\sin30^\circ=\frac{1}{2}", R(64, c="sn", grp=[r"\cos(-60^\circ)=\cos60^\circ=\frac{1}{2}"]))]),
+        ("d3", [RAY(-60, c="o", keep=True), ("m", "v2", r"\cos(-60^\circ)=\cos60^\circ=\frac{1}{2}", R(64, c="cs", grp=[r"\sin390^\circ=\sin30^\circ=\frac{1}{2}"]))]),
         ("d4", [("m", "an", r"\frac{1}{2}+\frac{1}{2}=1", R(84, c="g"))]),
         ("e1<0.5", [("clear",), ("m", "y", r"y=\sin x\cdot\cos x", C(96, c="y")), ("emo", "x", "thinking")]),
         ("e2", [("m", "y1", r"y(-x)=\sin(-x)\cdot\cos(-x)", C(80))]),
@@ -174,7 +174,7 @@ SCRIPT = {
         ("a1", [("m", "q1", r"\sin(-60^\circ)=\,?", R(80)), ("m", "q2", r"\cos405^\circ=\,?", R(80)), ("emo", "x", "thinking")]),
         ("c", [RAY(-60, c="o")]),
         ("c1", [TO("q1", r"\sin(-60^\circ)=-\frac{\sqrt3}{2}", 76)]),
-        ("d", [RAY(405, lp=(75, 1.42))]),
+        ("d", [RAY(405, lp=(25, 1.45))]),
         ("d1", [("m", "st", r"405^\circ-360^\circ=45^\circ", R(64, c="s"))]),
         ("d2", [TO("q2", r"\cos405^\circ=\frac{\sqrt2}{2}", 76), ("emo", "x", "happy")]),
     ],
@@ -187,7 +187,7 @@ SCRIPT = {
     ],
     "ch8b": [
         ("a1", [("uc", "uc", None, UC), ("m", "q", r"\sin1500^\circ", R(88, c="y"))]),
-        ("b", [RAY(1500, lp=(88, 1.4), rt=2.6), ("m", "st", r"1500^\circ=4\cdot360^\circ+60^\circ", R(68, c="s"))]),
+        ("b", [RAY(1500, lp=(38, 1.42), rt=2.6), ("m", "st", r"1500^\circ=4\cdot360^\circ+60^\circ", R(68, c="s"))]),
         ("c", [("m", "an", r"=\sin60^\circ", R(84))]),
         ("c1", [TO("an", r"=\sin60^\circ=\frac{\sqrt3}{2}", 84), ("emo", "x", "happy")]),
         ("d", [("m", "tg", r"\tg,\ \ctg:\ \ 180^\circ", R(72, c="o"))]),

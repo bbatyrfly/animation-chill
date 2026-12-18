@@ -248,6 +248,7 @@ class EScene(NishScene):
     def place(self, m, opt=None):
         opt = opt or {}
         fit(m, opt.get("maxw", BOARD_W - 0.2))
+        m._maxw = opt.get("maxw", BOARD_W - 0.2)
         x = opt.get("x", BOARD_CX)
         if "y" in opt:
             m.move_to([x, opt["y"], 0])
@@ -492,7 +493,21 @@ class EScene(NishScene):
             fit(new)
             sc = min(1.0, old.height / new.height) if any(it is old for it in self.stack) and old.height < new.height \
                 and old.width < BOARD_W - 0.3 and new.height > 0 else 1.0
-            if opt.get("top"):                      # растущий объект (столбик деления): верх на месте, ниже сдвигается курсор
+            extra = []
+            if opt.get("flow"):                     # строка в колонке: верх на месте, ширина по колонке, нижние строки сдвигаются
+                new._maxw = opt.get("maxw", getattr(old, "_maxw", BOARD_W - 0.2))
+                fit(new, new._maxw)
+                new.move_to(old).align_to(old, UP)
+                dh = new.height - old.height
+                idx = [i for i, it in enumerate(self.stack) if it is old]
+                if idx and dh > 0.02:
+                    below = self.stack[idx[0] + 1:]
+                    extra = [it.animate.shift(DOWN * dh) for it in below]
+                    self.cur -= dh
+                    low = min([new.get_bottom()[1]] + [it.get_bottom()[1] - dh for it in below])
+                    if low < LOW - 0.05:
+                        print(f"[!] доска переполнена {type(self).__name__}: низ {low:.2f}")
+            elif opt.get("top"):                    # растущий объект (столбик деления): верх на месте, ниже сдвигается курсор
                 new.move_to(old).align_to(old, UP)
                 self.cur = min(self.cur, new.get_bottom()[1] - 0.28)
             else:
@@ -501,7 +516,7 @@ class EScene(NishScene):
                 if it is old:
                     self.stack[i] = new
             self.items[a[1]] = new
-            self.play(ReplacementTransform(old, new), run_time=0.7)
+            self.play(ReplacementTransform(old, new), *extra, run_time=0.7)
         elif k == "fill":                            # ("fill", id, [(номер части, заливка[, обводка]), …]) — изменить заливку колец «nest»
             g = self.items[a[1]]
             self.play(*[g[p[0]].animate.set_fill(opacity=p[1]).set_stroke(opacity=p[2] if len(p) > 2 else 1)
@@ -876,7 +891,7 @@ class EScene(NishScene):
             lb = self._lab(opt["t"], opt.get("size", 40), col(opt.get("tc", c)))
         else:
             lb = MathTex(["I", "II", "III", "IV"][n - 1], font_size=44, color=col(c))
-        lb.move_to(c0 + 0.6 * R * self._u(45 + 90 * (n - 1)))
+        lb.move_to(c0 + opt.get("lr", 0.6) * R * self._u(opt.get("la", 45 + 90 * (n - 1))))   # la, lr — куда поставить подпись
         g = VGroup(sec, lb)
         g._child = True
         m.add(g)
