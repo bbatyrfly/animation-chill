@@ -105,10 +105,10 @@ SCRIPT = {
     ],
     "ch3": [
         ("a", [("poly", "t30", [list(p) for p in P30], {}, [], {"x": -5.3, "y": 1.55, "keep": True, "c": "s", "fill": 0.12, "size": 48, "scale": 0.55, "angs": {0: (r"30^\circ", "y")}}), ("poly", "t45", [list(p) for p in P45], {}, [], {"x": -5.3, "y": 0.0, "keep": True, "c": "s", "fill": 0.12, "size": 48, "scale": 0.5, "angs": {0: (r"45^\circ", "y")}}), ("poly", "t60", [list(p) for p in P60], {}, [], {"x": -5.3, "y": -1.6, "keep": True, "c": "s", "fill": 0.12, "size": 48, "scale": 0.55, "asz": 26, "angs": {0: (r"60^\circ", "y")}})]),
-        ("b", [("m", "s1", r"\sin30^\circ=\frac{1}{2}", {"size": 64, "x": -2.4, "y": 1.55, "maxw": 2.9, "c": "sn"})]),
-        ("c", [("m", "s2", r"\sin45^\circ=\frac{\sqrt{2}}{2}", {"size": 64, "x": -2.4, "y": 0.0, "maxw": 2.9, "c": "sn"})]),
-        ("d", [("m", "s3", r"\sin60^\circ=\frac{\sqrt{3}}{2}", {"size": 64, "x": -2.4, "y": -1.6, "maxw": 2.9, "c": "sn"})]),
-        ("e", [("m", "c1", r"\cos30^\circ=\frac{\sqrt{3}}{2}", {"size": 64, "x": 0.7, "y": 1.55, "maxw": 2.9, "c": "cs"}), ("m", "c2", r"\cos45^\circ=\frac{\sqrt{2}}{2}", {"size": 64, "x": 0.7, "y": 0.0, "maxw": 2.9, "c": "cs"}), ("m", "c3", r"\cos60^\circ=\frac{1}{2}", {"size": 64, "x": 0.7, "y": -1.6, "maxw": 2.9, "c": "cs"}), ("emo", "x", "happy")]),
+        ("b", [("m", "s1", r"\sin30^\circ=\frac{1}{2}", {"size": 64, "x": -2.6, "y": 1.55, "maxw": 2.9, "c": "sn"})]),
+        ("c", [("m", "s2", r"\sin45^\circ=\frac{\sqrt{2}}{2}", {"size": 64, "x": -2.6, "y": 0.0, "maxw": 2.9, "c": "sn"})]),
+        ("d", [("m", "s3", r"\sin60^\circ=\frac{\sqrt{3}}{2}", {"size": 64, "x": -2.6, "y": -1.6, "maxw": 2.9, "c": "sn"})]),
+        ("e", [("m", "c1", r"\cos30^\circ=\frac{\sqrt{3}}{2}", {"size": 64, "x": 1.2, "y": 1.55, "maxw": 2.9, "c": "cs"}), ("m", "c2", r"\cos45^\circ=\frac{\sqrt{2}}{2}", {"size": 64, "x": 1.2, "y": 0.0, "maxw": 2.9, "c": "cs"}), ("m", "c3", r"\cos60^\circ=\frac{1}{2}", {"size": 64, "x": 1.2, "y": -1.6, "maxw": 2.9, "c": "cs"}), ("emo", "x", "happy")]),
     ],
     "ch4": [
         ("a", [TRI([(0, 2, "8"), (1, 2, "a"), (0, 1, "b")], {0: (r"60^\circ", "y")}, pts=P60, scale=1.5)]),
@@ -145,7 +145,7 @@ SCRIPT = {
         ("a", [TRI([(1, 2, "5"), (0, 1, r"5\sqrt{3}")], AL, pts=P30), GIV("g", r"a=5,\ \ b=5\sqrt{3}")]),
         ("b", [HL((1, 2), OP, (0, 1), AD)]),
         ("b1", [("m", "t", r"\tg\alpha=\frac{5}{5\sqrt{3}}", R(84))]),
-        ("c", [("m", "t2", r"=\frac{\sqrt{3}}{3}", R(84)), ("m", "a", r"\alpha=30^\circ", R(96, c="g")), ("emo", "x", "happy")]),
+        ("c", [("to", "t", ("m", r"\tg\alpha=\frac{\sqrt{3}}{3}", {"size": 84})), ("m", "a", r"\alpha=30^\circ", R(96, c="g")), ("emo", "x", "happy")]),
         ("d", [("wait", 0.5), ("clear",), TRI([(0, 2, r"4\sqrt{2}"), (1, 2, "a")], {0: (r"45^\circ", "y")}, pts=P45),
                GIV("g2", r"c=4\sqrt{2},\ \ \alpha=45^\circ")]),
         ("e", [("m", "k", r"a=4\sqrt{2}\cdot\frac{\sqrt{2}}{2}", R(84)), HL((1, 2), OP, (0, 2), HY)]),

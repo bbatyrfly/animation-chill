@@ -97,7 +97,7 @@ S3 = 3 ** 0.5
 SCRIPT = {
     "ch1": [
         ("a", [("poly", "t1", [[0, 0], [S3, 0], [S3, 1]], {}, [(1, 2, "1"), (0, 2, "2")],
-                {"x": -5.8, "y": 0.0, "keep": True, "c": "s", "fill": 0.12, "size": 44, "scale": 0.85, "angs": {0: (r"30^\circ", "y")}})]),
+                {"x": -6.0, "y": 0.0, "keep": True, "c": "s", "fill": 0.12, "size": 44, "asz": 24, "scale": 0.85, "angs": {0: (r"30^\circ", "y")}})]),
         ("a1", [("poly", "t2", [[0, 0], [S3, 0], [S3, 1]], {}, [(1, 2, "3"), (0, 2, "6")],
                  {"x": -3.3, "y": 0.5, "keep": True, "c": "s", "fill": 0.12, "size": 54, "scale": 1.8, "angs": {0: (r"30^\circ", "y")}})]),
         ("b", [("emo", "x", "thinking")]),
@@ -107,9 +107,9 @@ SCRIPT = {
     ],
     "ch2": [
         ("a", [TRI(ABC, AL, y=1.3, scale=1.0)]),
-        ("b", [("tm", "h", "hyp", {"size": 60, "y": -0.6, "grp": G2}), HL((0, 2), HY)]),
-        ("c", [("tm", "o", "opp", {"size": 60, "y": -1.3, "grp": G2}), HL((1, 2), OP)]),
-        ("d", [("tm", "j", "adj", {"size": 60, "y": -2.0, "grp": G2}), HL((0, 1), AD), ("emo", "x", "happy")]),
+        ("b", [("tm", "h", "hyp", {"size": 56, "y": -0.45, "grp": G2}), HL((0, 2), HY)]),
+        ("c", [("tm", "o", "opp", {"size": 56, "y": -1.3, "grp": G2}), HL((1, 2), OP)]),
+        ("d", [("tm", "j", "adj", {"size": 56, "y": -2.15, "grp": G2}), HL((0, 1), AD), ("emo", "x", "happy")]),
     ],
     "ch3": [
         ("a", [TRI(ABC, AL), ("m", "s", r"\sin\alpha=\frac{a}{c}", R(72, c="sn")), HL((1, 2), OP, (0, 2), HY)]),
@@ -163,7 +163,7 @@ SCRIPT = {
         ("f", [("m", "s2", r"\sin\alpha=\frac{7}{25}", R(80, c="sn")), HL((1, 2), OP, (0, 2), HY)]),
         ("f1", [("m", "k2", r"\cos\alpha=\frac{24}{25}", R(80, c="cs")), HL((0, 1), AD, (0, 2), HY)]),
         ("g", [("wait", 0.4), ("clear",), PYT("p1", 3, 4, -4.6, 1.1, 0.75), PYT("p2", 5, 12, -0.1, 1.1, 0.28)]),
-        ("g1", [PYT("p3", 8, 15, -4.6, -1.55, 0.21), PYT("p4", 7, 24, -0.1, -1.45, 0.14), ("emo", "x", "happy")]),
+        ("g1", [PYT("p3", 8, 15, -4.6, -1.55, 0.21), PYT("p4", 24, 7, 0.3, -1.45, 0.08), ("emo", "x", "happy")]),
         ("h", [("emo", "y", "nod")]),
     ],
     "ch7b": [
@@ -217,14 +217,14 @@ SCRIPT = {
         ("c", [("m", "k", r"a=3k,\ \ b=4k", R(84))]),
         ("d", [("m", "e", r"c=5k=20", R(84)), HL((0, 2), HY)]),
         ("d1", [("m", "e2", r"k=4", R(84))]),
-        ("e", [("m", "ans", r"a=12,\ \ b=16", R(88, c="g")), HL((1, 2), OP, (0, 1), AD), ("emo", "x", "happy")]),
+        ("e", [("to", "k", ("m", r"a=12,\ \ b=16", {"size": 88, "c": "g"})), HL((1, 2), OP, (0, 1), AD), ("emo", "x", "happy")]),
     ],
     "ch9c": [
-        ("a1", [TRI(ABC, AL), ("m", "s", r"\sin\alpha=\frac{a}{c}", R(76, c="sn")), HL((1, 2), OP, (0, 2), HY)]),
-        ("a2", [("m", "c", r"\cos\alpha=\frac{b}{c}", R(76, c="cs")), HL((0, 1), AD, (0, 2), HY)]),
-        ("a3", [("m", "t", r"\tg\alpha=\frac{a}{b}", R(76, c="g")), HL((1, 2), OP, (0, 1), AD)]),
+        ("a1", [TRI(ABC, AL), ("m", "s", r"\sin\alpha=\frac{a}{c}", R(66, c="sn")), HL((1, 2), OP, (0, 2), HY)]),
+        ("a2", [("m", "c", r"\cos\alpha=\frac{b}{c}", R(66, c="cs")), HL((0, 1), AD, (0, 2), HY)]),
+        ("a3", [("m", "t", r"\tg\alpha=\frac{a}{b}", R(66, c="g")), HL((1, 2), OP, (0, 1), AD)]),
         ("b", [("emo", "x", "happy")]),
-        ("c", [("m", "f", r"\sin\alpha=\cos(90^\circ-\alpha)", R(76, c="y")), ("box", "f", 0, "y"), ("emo", "y", "nod")]),
+        ("c", [("m", "f", r"\sin\alpha=\cos(90^\circ-\alpha)", R(68, c="y")), ("box", "f", 0, "y"), ("emo", "y", "nod")]),
     ],
 }
 
