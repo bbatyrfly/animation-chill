@@ -1161,7 +1161,10 @@ class EScene(NishScene):
             g.add(MathTex(nm, font_size=size).move_to(P[i] + d * 0.32))
         for i, j, tex in (sides or []):
             mid = (P[i] + P[j]) / 2
-            d = mid - cen
+            e = P[j] - P[i]
+            d = np.array([-e[1], e[0], 0.0])           # нормаль к стороне, наружу от центра
+            if np.dot(d, mid - cen) < 0:
+                d = -d
             d = d / (np.linalg.norm(d) + 1e-9)
             lb = MathTex(tex, font_size=size - 2, color=YELLOW)
             ext = abs(d[0]) * lb.width / 2 + abs(d[1]) * lb.height / 2   # зазор от стороны до ближнего края подписи
