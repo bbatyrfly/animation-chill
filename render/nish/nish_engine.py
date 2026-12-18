@@ -540,6 +540,36 @@ class EScene(NishScene):
                     ms.append(self.items.pop(i))
             if ms:
                 self.play(*[FadeOut(m) for m in ms], run_time=0.4)
+        elif k == "keep":                           # ("keep", id…) — убрать с доски всё, кроме названных объектов; курсор — наверх
+            keep = set(a[1:])
+            ms = [self.items.pop(i) for i in list(self.items) if i not in keep]
+            for m in ms:
+                for it in self.items.values():
+                    if m in it.submobjects:
+                        it.remove(m)
+                    if getattr(it, "rg", None) is m:
+                        it.rg = None
+            self.stack = [it for it in self.stack if any(it is v for v in self.items.values())]
+            self.cur = min([TOP] + [it.get_bottom()[1] - 0.28 for it in self.stack])
+            if ms:
+                self.play(*[FadeOut(m) for m in ms], run_time=0.4)
+        elif k == "plab":                           # ("plab", фигура, i, j, tex[, цвет]) — дописать подпись стороны
+            m = self.items[a[1]]
+            V = np.array(m._shape.get_vertices())
+            if V.ndim < 2:                              # заглушка manim в прогоне без рендера
+                V = np.zeros((8, 3))
+            cen = sum(V) / len(V)
+            mid = (V[a[2]] + V[a[3]]) / 2
+            e = V[a[3]] - V[a[2]]
+            d = np.array([-e[1], e[0], 0.0])
+            if np.dot(d, mid - cen) < 0:
+                d = -d
+            d = d / (np.linalg.norm(d) + 1e-9)
+            lb = MathTex(a[4], font_size=getattr(m, "_size", 46) - 2, color=col(a[5]) if len(a) > 5 else YELLOW)
+            ext = abs(d[0]) * lb.width / 2 + abs(d[1]) * lb.height / 2
+            lb.move_to(mid + d * (0.14 + ext))
+            m.add(lb)
+            self.play(FadeIn(lb, scale=0.7), run_time=0.4)
         elif k == "wait":                           # ("wait", с) — подержать картинку перед следующим действием
             self.wait(a[1])
         elif k == "clear":
@@ -841,7 +871,12 @@ class EScene(NishScene):
         m, c0, R = self._uc(_id)
         sec = AnnularSector(inner_radius=0, outer_radius=R, angle=PI / 2, start_angle=(n - 1) * PI / 2, arc_center=c0,
                             fill_color=col(c), fill_opacity=0.32, stroke_width=0)
-        lb = MathTex(["I", "II", "III", "IV"][n - 1], font_size=44, color=col(c)).move_to(c0 + 0.6 * R * self._u(45 + 90 * (n - 1)))
+        opt = opt or {}
+        if opt.get("t"):                              # своя подпись четверти: знак, функция, слово
+            lb = self._lab(opt["t"], opt.get("size", 40), col(opt.get("tc", c)))
+        else:
+            lb = MathTex(["I", "II", "III", "IV"][n - 1], font_size=44, color=col(c))
+        lb.move_to(c0 + 0.6 * R * self._u(45 + 90 * (n - 1)))
         g = VGroup(sec, lb)
         g._child = True
         m.add(g)
@@ -909,7 +944,7 @@ class EScene(NishScene):
             g.add(t)
         g._child = True
         m.add(g)
-        self.items[f"{_id}_{what}"] = g
+        self.items[f"{_id}_{what}{opt.get('id', '')}"] = g
         self.play(Create(g) if what != "P" else Write(g), run_time=opt.get("rt", 0.7))
 
     def uc_tan(self, _id, d0, d1=None, opt=None):
@@ -1144,7 +1179,11 @@ class EScene(NishScene):
         P = [np.array([x * scale, y * scale, 0.0]) for x, y in pts]
         shape = Polygon(*P, stroke_color=col(c), stroke_width=4, fill_color=col(c), fill_opacity=fill)
         g = VGroup(shape)
-        g._shape, g._hl = shape, []
+        g._shape, g._hl, g._size = shape, [], size
+        for gp in (_.get("ghost") or []):               # пунктирный контур рядом (вторая половина фигуры)
+            G = [np.array([x * scale, y * scale, 0.0]) for x, y in gp]
+            for q0, q1 in zip(G, G[1:]):
+                g.add(DashedLine(q0, q1, color=GREY_B, stroke_width=3, dash_length=0.1))
         if len(P) == 3 and rt is not False:         # прямой угол треугольника — квадратик
             for i in range(3):
                 a1, a2 = P[i - 1] - P[i], P[(i + 1) % 3] - P[i]
