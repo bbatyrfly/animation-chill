@@ -35,8 +35,8 @@ NARR = {"ru": {
 HWS = dict(hw1=["1)", "$\\tg15^\\circ"], hw2=["2)", "$\\frac{\\tg70^\\circ-\\tg10^\\circ}{1+\\tg70^\\circ\\tg10^\\circ}"],
            hw3=["3)", "$\\tg\\alpha=3:\\ \\ \\tg(\\alpha-45^\\circ)"])
 TX = tx(
-    dict(chk="Проверь себя", num="в числителе — как в скобке", den="в знаменателе — противоположный", **HWS),
-    dict(chk="Өзіңізді тексеріңіз", num="алымында — жақшадағыдай", den="бөлімінде — қарама-қарсы", **HWS),
+    dict(chk="Проверь себя", num="числитель: знак как в скобке", den="знаменатель: знак наоборот", **HWS),
+    dict(chk="Өзіңізді тексеріңіз", num="алымы: таңба жақшадағыдай", den="бөлімі: таңба қарама-қарсы", **HWS),
 )
 
 UC = {"x": -4.5, "y": -0.2, "keep": True, "r": 1.55}     # окружность слева
@@ -73,7 +73,7 @@ TD = r"\tg(\alpha-\beta)=\frac{\tg\alpha-\tg\beta}{1+\tg\alpha\tg\beta}"
 SCRIPT = {
     "ch1": [
         ("a", [("uc", "uc", None, UC), ("m", "q", r"\tg75^\circ=\,?", R(88, c="y"))]),
-        ("b", [RAY(45, rt=0.4), RAY(75, d0=45, c="o", keep=True, lp=(92, 1.3), rt=0.4)]),
+        ("b", [RAY(45, rt=0.4), RAY(75, d0=45, c="o", keep=True, lp=(64, 1.45), rt=0.4)]),
         ("c<2.2", [("m", "s", r"\tg75^\circ=\frac{\sin75^\circ}{\cos75^\circ}", R(72)), ("emo", "x", "thinking")]),
         ("d", [("m", "h", r"\tg(\alpha+\beta)=\,?", R(80, c="g"))]),
         ("d1", [("emo", "x", "happy")]),
@@ -81,12 +81,11 @@ SCRIPT = {
     "ch2": [
         ("a", [("m", "fs", TS, C(84, c="y"))]),
         ("b", [("m", "fd", TD, C(84, c="g"))]),
-        ("c", [("t", "n1", "num", C(52))]),
-        ("c1<0.4", [("t", "n2", "den", C(52)), ("emo", "y", "nod")]),
+        ("c", [("t", "n1", "num", C(46))]),
+        ("c1<0.4", [("t", "n2", "den", C(46)), ("emo", "y", "nod")]),
         ("d", [("wait", 0.2), ("clear",)]),
-        ("d1", [("m", "o1", r"\tg(\alpha+\beta)=\frac{\sin(\alpha+\beta)}{\cos(\alpha+\beta)}", C(72)),
-                ("m", "o2", r"=\frac{\sin\alpha\cos\beta+\cos\alpha\sin\beta}{\cos\alpha\cos\beta-\sin\alpha\sin\beta}", C(68))]),
-        ("d2", [("m", "dv", r":\ \cos\alpha\cos\beta", C(64, c="s")), ("m", "o3", r"=\frac{\tg\alpha+\tg\beta}{1-\tg\alpha\tg\beta}", C(76, c="g"))]),
+        ("d1", [("m", "o1", r"\tg(\alpha+\beta)=\frac{\sin\alpha\cos\beta+\cos\alpha\sin\beta}{\cos\alpha\cos\beta-\sin\alpha\sin\beta}", C(76))]),
+        ("d2", [("m", "dv", r":\ \cos\alpha\cos\beta", C(72, c="s")), ("m", "o3", r"=\frac{\tg\alpha+\tg\beta}{1-\tg\alpha\tg\beta}", C(84, c="g"))]),
     ],
     "ch3": [
         ("a", [("m", "q", r"\tg75^\circ=\tg(45^\circ+30^\circ)", C(84, c="y"))]),
@@ -127,7 +126,7 @@ SCRIPT = {
         ("b1", [("m", "g2", r"\alpha+\beta=45^\circ,\quad\tg\alpha=\frac{1}{3}", C(80, c="y"))]),
         ("b2", [("m", "q2", r"\tg\beta=\,?", C(84))]),
         ("b3", [("m", "s", r"\beta=45^\circ-\alpha", C(80, c="s"))]),
-        ("c", [TO("q2", r"\tg\beta=\frac{1-\frac{1}{3}}{1+\frac{1}{3}}", 80, "w")]),
+        ("c", [("clear",), ("m", "tb", r"\tg\beta=\tg(45^\circ-\alpha)=\frac{1-\frac{1}{3}}{1+\frac{1}{3}}", C(80))]),
         ("c1", [("m", "s2", [r"=\frac{2}{3}:\frac{4}{3}", r"=\frac{1}{2}"], C(84, show=[0]))]),
         ("c2<0.07", [("rv", "s2", 1), ("col", "s2", "g", 1), ("emo", "y", "nod")]),
     ],
@@ -157,7 +156,7 @@ SCRIPT = {
         ("a2", [("m", "q", r"\alpha+\beta=\,?", C(84)), ("emo", "x", "thinking")]),
         ("b1", [("m", "s", r"\tg(\alpha+\beta)=\frac{2+3}{1-2\cdot3}", C(80))]),
         ("b2", [TO("s", r"\tg(\alpha+\beta)=\frac{2+3}{1-2\cdot3}=-1", 80, "w")]),
-        ("c", [("wait", 0.2), ("clear",), ("uc", "uc", None, UC), ("quad", "uc", 1, "b"), ("quad", "uc", 2, "b"),
+        ("c", [("wait", 0.2), ("clear",), ("uc", "uc", None, UC), ("quad", "uc", 1, "b"), ("quad", "uc", 2, "b", {"la": 162, "lr": 0.68}),
                ("m", "rg", r"0^\circ<\alpha+\beta<180^\circ", R(64))]),
         ("d", [("m", "tm", r"\tg(\alpha+\beta)=-1", R(72, c="s"))]),
         ("d1<1.44", [RAY(135, lp=(118, 1.32), rt=0.5), ("m", "an", r"\alpha+\beta=135^\circ", R(76, c="g"))]),

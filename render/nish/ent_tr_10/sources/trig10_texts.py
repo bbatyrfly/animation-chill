@@ -85,7 +85,7 @@ TF = [[0, 0], [3, 0], [3, 4]]          # cos φ = 3/5, sin φ = 4/5
 SCRIPT = {
     "ch1": [
         ("a", [("uc", "uc", None, UC), ("m", "q", r"\sin75^\circ=\,?", R(88, c="y"))]),
-        ("b", [RAY(45, rt=0.5), RAY(75, d0=45, c="o", keep=True, lp=(92, 1.3), rt=0.5),
+        ("b", [RAY(45, rt=0.5), RAY(75, d0=45, c="o", keep=True, lp=(64, 1.45), rt=0.5),
                ("m", "s", r"75^\circ=45^\circ+30^\circ", R(72, c="s"))]),
         ("c", [("m", "w", r"\sin45^\circ+\sin30^\circ\ ?", R(72)), ("emo", "x", "thinking")]),
         ("d", [("wait", 0.2), ("clear",), ("m", "t1", [r"\sin(30^\circ+60^\circ)", r"=\sin90^\circ=1"], C(84, show=[0]))]),
@@ -163,7 +163,8 @@ SCRIPT = {
         ("d", [("m", "s3", r"5(\cos\varphi\sin x+\sin\varphi\cos x)", R(64, x=-0.7, maxw=5.4)),
                ("m", "s4", r"=5\sin(x+\varphi)", R(84, x=-0.7, maxw=5.4, c="g"))]),
         ("e", [TO("s4", r"=5\sin(x+\varphi)\le5", 84), ("emo", "x", "happy")]),
-        ("f", [("m", "rule", r"a\sin x+b\cos x\le\sqrt{a^2+b^2}", R(68, x=-0.7, maxw=5.4, c="y"))]),
+        ("f", [("wait", 0.15), ("clear",), ("m", "rule", r"a\sin x+b\cos x\le\sqrt{a^2+b^2}", C(84, c="y")),
+               ("m", "r5", r"3\sin x+4\cos x\le5", C(84, c="g"))]),
     ],
     "ch7c": [
         ("a", [("t", "ch", "chk", C(56, c="y"))]),
@@ -186,9 +187,9 @@ SCRIPT = {
         ("b2", [("m", "ex", r"\cos\cdot\cos+\sin\cdot\sin=\cos(\alpha-\beta)", C(68, c="s")), ("emo", "y", "nod")]),
     ],
     "ch9": [
-        ("a1", [("poly", "ta", TA, {}, [(1, 2, "3"), (2, 0, "5")], dict(FIG, x=-5.6, y=-0.2, scale=0.5, angs={0: (r"\alpha", "y")})),
+        ("a1", [("poly", "ta", TA, {}, [(1, 2, "3"), (2, 0, "5")], dict(FIG, x=-5.6, y=-0.2, scale=0.58, angs={0: (r"\alpha", "y")})),
                 ("m", "g1", r"\sin\alpha=\frac{3}{5}", R(72, c="y"))]),
-        ("a2", [("poly", "tb", TB, {}, [(0, 1, "5"), (2, 0, "13")], dict(FIG, x=-3.3, y=-0.2, scale=0.19, angs={0: (r"\beta", "y")})),
+        ("a2", [("poly", "tb", TB, {}, [(0, 1, "5"), (2, 0, "13")], dict(FIG, x=-3.2, y=-0.2, scale=0.23, angs={0: (r"\beta", "y")})),
                 ("m", "g2", r"\cos\beta=\frac{5}{13}", R(72, c="y"))]),
         ("a4", [("m", "q", r"\sin(\alpha+\beta)=\,?", R(72)), ("emo", "x", "thinking")]),
         ("b", [("keep", "ta", "tb")]),
@@ -201,8 +202,8 @@ SCRIPT = {
     ],
     "ch9b": [
         ("a1", [("m", "q", r"\left(2\sin40^\circ\cos20^\circ+2\cos40^\circ\sin20^\circ\right)^2", C(68, c="y"))]),
-        ("b", [("m", "s1", r"=\left(2(\sin40^\circ\cos20^\circ+\cos40^\circ\sin20^\circ)\right)^2", C(64))]),
-        ("b1", [("m", "s2", r"=\left(2\sin60^\circ\right)^2", C(84))]),
+        ("b", [("m", "s2", r"=\left(2\sin(40^\circ+20^\circ)\right)^2", C(84))]),
+        ("b1", [TO("s2", r"=\left(2\sin60^\circ\right)^2", 84, "w")]),
         ("c", [("m", "s3", r"=\left(2\cdot\frac{\sqrt3}{2}\right)^2=\left(\sqrt3\right)^2", C(80))]),
         ("d<0.24", [("m", "an", r"=3", C(100, c="g")), ("emo", "x", "happy")]),
     ],
