@@ -1,0 +1,36 @@
+name: render-scene
+on:
+  push:
+    branches: [render-analysis]
+    paths: ['render/scene/**', '.github/workflows/render-scene.yml']
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: System packages
+        timeout-minutes: 40
+        run: |
+          for i in 1 2 3; do
+            sudo timeout 300 apt-get update -qq && \
+            sudo timeout 720 apt-get install -y -qq -o Acquire::http::Timeout=30 -o Acquire::Retries=3 \
+              ffmpeg libcairo2-dev libpango1.0-dev pkg-config \
+              texlive-latex-base texlive-latex-extra texlive-fonts-recommended texlive-science dvisvgm cm-super >/dev/null \
+            && break
+            sleep 10
+          done
+      - run: pip install -q manim==0.19.0
+      - name: Render
+        working-directory: render/scene
+        run: |
+          for f in *.py; do manim -qh --media_dir media "$f" 2>&1 | tail -20; done
+          mkdir -p out && find media/videos -name "*.mp4" -not -path "*partial*" -exec cp {} out/ \;
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scene
+          path: render/scene/out/
