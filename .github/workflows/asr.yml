@@ -1,0 +1,24 @@
+name: asr-check
+on: { push: { branches: [asr-check] } }
+jobs:
+  asr:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { n: [11,12,13,14,15,16,17,18,19,20,21,22,23,24], l: [ru, kz] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q faster-whisper
+      - run: |
+          python - <<'P'
+          import json,os
+          n,l="${{ matrix.n }}","${{ matrix.l }}"; f=f"a/{n}_{l}.mp3"
+          if os.path.exists(f):
+              from faster_whisper import WhisperModel
+              m=WhisperModel("large-v3",device="cpu",compute_type="int8",cpu_threads=4)
+              s,_=m.transcribe(f,language={"ru":"ru","kz":"kk"}[l],word_timestamps=True,condition_on_previous_text=False,beam_size=1,vad_filter=True)
+              json.dump([[w.word,round(w.start,2),round(w.end,2)] for x in s for w in x.words],open(f"{n}_{l}.json","w"),ensure_ascii=False)
+          P
+      - uses: actions/upload-artifact@v4
+        with: { name: "asr_${{ matrix.n }}_${{ matrix.l }}", path: "*.json" }
