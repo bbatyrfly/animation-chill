@@ -522,7 +522,7 @@ class EScene(NishScene):
             spec = a[2]
             opt = spec[2] if len(spec) > 2 else {}
             new = self.mk(spec[0], spec[1], opt)
-            fit(new)
+            fit(new, opt.get("maxw", getattr(old, "_maxw", BOARD_W - 0.2)))
             sc = min(1.0, old.height / new.height) if any(it is old for it in self.stack) and old.height < new.height \
                 and old.width < BOARD_W - 0.3 and new.height > 0 else 1.0
             extra = []
