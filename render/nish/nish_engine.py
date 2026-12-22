@@ -80,9 +80,41 @@ class EScene(NishScene):
             elif k == 0 and self.TXT.META.get("minimal") and self.title is not None:
                 self.play(FadeOut(self.title), run_time=0.4)
                 self.title = None
+            if self.TXT.META.get("fit"):                # мало времени до следующего слова — действия быстрее, но не меньше 0,35
+                nb = steps[k + 1][0] if k + 1 < len(steps) else None
+                tn = (self.beats[nb.split("<")[0]] - (float(nb.split("<")[1]) if "<" in nb else 0)) if nb else self.end - 1.4
+                if nb and any(x[0] in ("clear", "keep", "fade") for x in steps[k + 1][1]):
+                    tn -= 0.95                          # перед очисткой доски результат должен постоять секунду
+                est = sum(self._est(a) for a in actions)
+                self._k = max(0.35, min(1.0, (tn - self.now() - 0.05) / est)) if est > 0 else 1.0
             for a in actions:
                 self.do(a)
+            self._k = 1.0
         self.finish()
+
+    _k = 1.0
+
+    def _est(self, a):
+        """Примерная длительность действия, с."""
+        o = a[-1] if isinstance(a[-1], dict) else {}
+        k = a[0]
+        if k == "ray":
+            return o.get("rt", 0.8) + (0.3 if o.get("lab") else 0) + (0 if o.get("keep") else 0.25)
+        if k in ("wait",):
+            return a[1]
+        return o.get("rt") or {"m": 0.6, "t": 0.6, "tm": 0.6, "uc": 0.6, "pt": 0.35, "arcR": 0.6, "proj": 0.7, "chord": 0.5, "dia": 0.5,
+                               "to": 0.7, "emo": 0.4, "clear": 0.5, "keep": 0.4, "fade": 0.4, "quad": 0.45, "poly": 0.9, "fn": 1.0,
+                               "cross": 0.5, "plab": 0.4, "hl": 0.45, "tanl": 1.3, "col": 0.4, "box": 0.4}.get(k, 0.6)
+
+    def play(self, *an, **kw):
+        if self._k < 1.0 and "run_time" in kw:
+            kw["run_time"] = max(0.12, kw["run_time"] * self._k)
+        return super().play(*an, **kw)
+
+    def wait(self, *a, **kw):
+        if self._k < 1.0 and a and a[0] <= 0.31:
+            a = (max(0.05, a[0] * self._k),) + tuple(a[1:])
+        return super().wait(*a, **kw)
 
     # ---------------------------------------------------------------- построение объектов
     def text_of(self, key):
@@ -540,6 +572,10 @@ class EScene(NishScene):
             self.tfill(*a[1:])
         elif k == "pt":                             # ("pt", uc, угол°, tex, цвет[, opt]) — точка на окружности с подписью
             self.uc_pt(*a[1:])
+        elif k == "chord":                          # ("chord", uc, "y"|"x", значение, подпись, цвет[, opt]) — прямая y = a или x = a через окружность
+            self.uc_chord(*a[1:])
+        elif k == "dia":                            # ("dia", uc, угол°, цвет[, подпись[, opt]]) — прямая через центр (корни тангенса)
+            self.uc_dia(*a[1:])
         elif k == "arcR":                           # ("arcR", uc, от°, до°, цвет, подпись[, opt]) — выделить дугу окружности
             self.uc_arc(*a[1:])
         elif k == "fade":
@@ -887,11 +923,14 @@ class EScene(NishScene):
         sec = AnnularSector(inner_radius=0, outer_radius=R, angle=PI / 2, start_angle=(n - 1) * PI / 2, arc_center=c0,
                             fill_color=col(c), fill_opacity=0.32, stroke_width=0)
         opt = opt or {}
-        if opt.get("t"):                              # своя подпись четверти: знак, функция, слово
+        if opt.get("t") == "-":                       # без подписи
+            lb = VGroup()
+        elif opt.get("t"):                            # своя подпись четверти: знак, функция, слово
             lb = self._lab(opt["t"], opt.get("size", 40), col(opt.get("tc", c)))
         else:
             lb = MathTex(["I", "II", "III", "IV"][n - 1], font_size=44, color=col(c))
-        lb.move_to(c0 + opt.get("lr", 0.6) * R * self._u(opt.get("la", 45 + 90 * (n - 1))))   # la, lr — куда поставить подпись
+        if len(lb) or opt.get("t") != "-":
+            lb.move_to(c0 + opt.get("lr", 0.6) * R * self._u(opt.get("la", 45 + 90 * (n - 1))))   # la, lr — куда поставить подпись
         g = VGroup(sec, lb)
         g._child = True
         m.add(g)
@@ -902,6 +941,15 @@ class EScene(NishScene):
         opt = opt or {}
         m, c0, R = self._uc(_id)
         dot = Dot(c0 + R * self._u(d), radius=0.08, color=col(c))
+        if opt.get("hollow"):
+            dot = Circle(radius=0.09, color=col(c), stroke_width=4, fill_color=BG, fill_opacity=1).move_to(c0 + R * self._u(d))
+        if not lab:
+            g = VGroup(dot)
+            g._child = True
+            m.add(g)
+            self.items[f"{_id}_p{d}"] = g
+            self.play(FadeIn(dot, scale=1.6), run_time=0.35)
+            return
         lb = self._lab(lab, opt.get("size", 38), col(c))
         u = self._u(opt.get("la", d))               # подпись снаружи: ближний к точке край — на зазоре gap (la — направление)
         ext = abs(u[0]) * lb.width / 2 + abs(u[1]) * lb.height / 2
@@ -1012,6 +1060,33 @@ class EScene(NishScene):
         if d1 is not None:
             self.play(UpdateFromAlphaFunc(g, lambda mob, al: mob.become(parts(d0 + (d1 - d0) * al))),
                       run_time=opt.get("rt", 2.0))
+
+    def uc_chord(self, _id, ax, v, lab, c="s", opt=None):
+        opt = opt or {}
+        m, c0, R = self._uc(_id)
+        e = R + 0.3
+        p, q = ((c0 + np.array([-e, v * R, 0]), c0 + np.array([e, v * R, 0])) if ax == "y"
+                else (c0 + np.array([v * R, -e, 0]), c0 + np.array([v * R, e, 0])))
+        g = VGroup(Line(p, q, color=col(c), stroke_width=4))
+        if lab:
+            lb = self._lab(lab, opt.get("size", 30), col(c))
+            side = opt.get("side", RIGHT if ax == "y" else UP)
+            lb.next_to(q if ax == "x" or side is RIGHT else p, side, buff=0.1)
+            g.add(lb)
+        g._child = True
+        m.add(g)
+        self.items[f"{_id}_ch{ax}{v:.2f}"] = g
+        self.play(Create(g[0]), *[FadeIn(x) for x in g[1:]], run_time=opt.get("rt", 0.5))
+
+    def uc_dia(self, _id, d, c="g", lab=None, opt=None):
+        opt = opt or {}
+        m, c0, R = self._uc(_id)
+        u = self._u(d)
+        g = VGroup(Line(c0 - (R + 0.15) * u, c0 + (R + 0.15) * u, color=col(c), stroke_width=4))
+        g._child = True
+        m.add(g)
+        self.items[f"{_id}_di{d}"] = g
+        self.play(Create(g), run_time=opt.get("rt", 0.5))
 
     def uc_arc(self, _id, d0, d1, c="y", lab=None, opt=None):
         opt = opt or {}
@@ -1372,6 +1447,8 @@ class EScene(NishScene):
 
 
 def make_scenes_engine(txt, lang, modname, project):
+    global TOP
+    TOP = txt.META.get("top", 2.3)                     # верх доски: без шапки можно выше
     chapters = []
     for ch in txt.NARR["ru"]:
         chapters.append(type(f"E{ch}", (EScene,), {"CH": ch, "TXT": txt, "PROJECT": project}))
