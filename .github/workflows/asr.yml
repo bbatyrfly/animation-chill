@@ -3,8 +3,8 @@ on: { push: { branches: [asr-check] } }
 jobs:
   asr:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    strategy: { fail-fast: false, matrix: { n: [98,99], l: [ru] } }
+    timeout-minutes: 90
+    strategy: { fail-fast: false, matrix: { u: [3_2,4_1,4_2,5_1,5_2,6_1,6_2,7_1,7_2,7_3,7_4,7_5,8_1,8_2] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -12,13 +12,13 @@ jobs:
       - run: pip install -q faster-whisper 'av<16'
       - run: |
           python - <<'P'
-          import json,os
-          n,l="${{ matrix.n }}","${{ matrix.l }}"; f=f"a/{n}_{l}.mp3"
-          if os.path.exists(f):
-              from faster_whisper import WhisperModel
-              m=WhisperModel("large-v3",device="cpu",compute_type="int8",cpu_threads=4)
-              s,_=m.transcribe(f,language={"ru":"ru","kz":"kk"}[l],word_timestamps=True,condition_on_previous_text=False,beam_size=1,vad_filter=True)
-              json.dump([[w.word,round(w.start,2),round(w.end,2)] for x in s for w in x.words],open(f"{n}_{l}.json","w"),ensure_ascii=False)
+          import json,glob
+          from faster_whisper import WhisperModel
+          m=WhisperModel("large-v3",device="cpu",compute_type="int8",cpu_threads=4); o={}
+          for f in sorted(glob.glob("k/${{ matrix.u }}_kz/*.mp3")):
+              s,_=m.transcribe(f,language="kk",condition_on_previous_text=False,beam_size=2,without_timestamps=True)
+              o[f.split("/")[-1][:-4]]=" ".join(x.text for x in s)
+          json.dump(o,open("k_${{ matrix.u }}.json","w"),ensure_ascii=False)
           P
       - uses: actions/upload-artifact@v4
-        with: { name: "asr_${{ matrix.n }}_${{ matrix.l }}", path: "*.json" }
+        with: { name: "k_${{ matrix.u }}", path: "k_*.json" }
