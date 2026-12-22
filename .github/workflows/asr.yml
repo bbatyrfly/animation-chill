@@ -4,7 +4,7 @@ jobs:
   asr:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
-    strategy: { fail-fast: false, matrix: { u: [4_1,4_2,5_1,5_2,6_1,6_2,7_1,7_2,7_3,7_4,7_5,8_1,8_2] } }
+    strategy: { fail-fast: false, matrix: { u: [z] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -15,8 +15,8 @@ jobs:
           import json,glob
           from faster_whisper import WhisperModel
           m=WhisperModel("large-v3",device="cpu",compute_type="int8",cpu_threads=4); o={}
-          for f in sorted(glob.glob("k/${{ matrix.u }}_ru/*.mp3")):
-              s,_=m.transcribe(f,language="ru",condition_on_previous_text=False,beam_size=2,without_timestamps=True)
+          for f in sorted(glob.glob("k/${{ matrix.u }}_kz/*.mp3")):
+              s,_=m.transcribe(f,language="kk",condition_on_previous_text=False,beam_size=2,without_timestamps=True)
               o[f.split("/")[-1][:-4]]=" ".join(x.text for x in s)
           json.dump(o,open("k_${{ matrix.u }}.json","w"),ensure_ascii=False)
           P
