@@ -77,6 +77,8 @@ jobs:
         with: { path: 'render/result/${{ github.run_id }}', merge-multiple: true }
       - name: Commit results
         run: |
+          # финалы 1080p в репозиторий не кладём (слишком тяжёлые) — они в artifacts
+          if [ "$(cat render/nish/quality.txt)" = "-qh" ]; then echo "финал: только artifacts"; exit 0; fi
           git config user.name "render-bot"
           git config user.email "render-bot@users.noreply.github.com"
           echo "run ${{ github.run_id }} $(date -u)" > render/result/${{ github.run_id }}/RUN.txt
