@@ -31,12 +31,14 @@
   opt — словарь: size, c (цвет), y, x, w (ширина), gap, lead (подпись слева, ключ TX)
 Цвета: y жёлтый, g зелёный (верно), r красный (ошибка), o оранжевый, b голубой, p розовый, w белый, s серый.
 """
+import json
 import math
 from fractions import Fraction
 
 import numpy as np
 from nish_div_common import *  # noqa: F401,F403
 from nish_div_common import make_scenes as _make_scenes
+from nish_fly import Fly
 
 PAL = {"y": YELLOW, "g": C_OK, "r": C_ERR, "o": C_COMP, "b": C_COMMON, "p": C_OUT, "w": WHITE,
        "s": GREY_B, "t": C_TITLE, "pr": C_PRIME, "cs": "#6F8CFF", "sn": "#FF6B6B"}
@@ -56,9 +58,43 @@ def _has_cyr(s):
     return any("а" <= ch.lower() <= "я" or ch in "ёәғқңөұүһі" for ch in s)
 
 
-class EScene(NishScene):
+class EScene(Fly, NishScene):
     SCRIPT = None
     HW = None
+
+    # ---------------------------------------------------------------- паузы «Запиши»
+    HOLD_TX = {"ru": "Запиши", "kz": "Жазып алыңыз"}
+
+    def _holds(self, until):
+        """Тишина перед очисткой доски: картинка стоит, внизу подпись и убывающая полоска."""
+        if not hasattr(self, "_hl"):
+            f = self.PROJECT / "audio" / f"timings_{self.LANG}.json" if self.PROJECT else None
+            self._hl = list(json.loads(f.read_text(encoding="utf-8")).get(self.CH, {}).get("holds", [])) if f and f.exists() else []
+        while self._hl and self._hl[0][0] < until - 0.5:
+            a, b = self._hl.pop(0)
+            b = min(b, until) - 0.15
+            if a + 0.2 > self.now():
+                self.wait(a + 0.2 - self.now())
+            T = b - self.now()
+            if T < 1.2:
+                continue
+            tx = self.T(self.HOLD_TX[self.LANG], 34, GREY_A)
+            tx.move_to([BOARD_L + 0.3, -3.35, 0], aligned_edge=LEFT)
+            x0 = tx.get_right()[0] + 0.35
+            bg = Line([x0, -3.4, 0], [x0 + 3.2, -3.4, 0], color=GREY_D, stroke_width=8)
+            fg = Line([x0, -3.4, 0], [x0 + 3.2, -3.4, 0], color=C_OK, stroke_width=8)
+            self.play(FadeIn(tx), FadeIn(bg), FadeIn(fg), run_time=0.3)
+            self.play(fg.animate.put_start_and_end_on([x0, -3.4, 0], [x0 + 0.02, -3.4, 0]), run_time=T - 0.55, rate_func=linear)
+            self.play(FadeOut(tx), FadeOut(bg), FadeOut(fg), run_time=0.25)
+            self._last_show = None
+
+    def at(self, beat):
+        self._holds(self.beats[beat.split("<")[0]])
+        super().at(beat)
+
+    def finish(self):
+        self._holds(self.end - 0.3)
+        super().finish()
 
     # ---------------------------------------------------------------- запуск
     def construct(self):
@@ -102,6 +138,8 @@ class EScene(NishScene):
             return o.get("rt", 0.8) + (0.3 if o.get("lab") else 0) + (0 if o.get("keep") else 0.25)
         if k in ("wait",):
             return a[1]
+        if self.TXT.META.get("fly") and k in self.FLY_T:
+            return self.FLY_T[k]
         return o.get("rt") or {"m": 0.6, "t": 0.6, "tm": 0.6, "uc": 0.6, "pt": 0.35, "arcR": 0.6, "proj": 0.7, "chord": 0.5, "dia": 0.5,
                                "to": 0.7, "emo": 0.4, "clear": 0.5, "keep": 0.4, "fade": 0.4, "quad": 0.45, "poly": 0.9, "fn": 1.0,
                                "cross": 0.5, "plab": 0.4, "hl": 0.45, "tanl": 1.3, "col": 0.4, "box": 0.4}.get(k, 0.6)
@@ -339,6 +377,8 @@ class EScene(NishScene):
 
     def _do(self, a):
         k = a[0]
+        if self.TXT.META.get("fly") and self.fly_do(a):          # движения формул по смыслу (nish_fly.py)
+            return
         if k in ("t", "raw", "tm", "m", "fp", "digits", "row", "nl", "bars", "pies", "plane", "poly", "table",
                  "chart", "grid", "clock", "circ", "cube", "net", "lines", "venn", "fn", "nest", "lad", "colm", "uc", "ttab"):
             _id = a[1]
