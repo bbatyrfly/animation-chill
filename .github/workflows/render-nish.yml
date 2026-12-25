@@ -15,10 +15,13 @@ jobs:
     runs-on: ubuntu-24.04
     outputs:
       videos: ${{ steps.v.outputs.videos }}
+      langs: ${{ steps.v.outputs.langs }}
     steps:
       - uses: actions/checkout@v4
       - id: v
-        run: echo "videos=$(grep -v '^#' render/nish/videos.txt | grep . | jq -R . | jq -cs .)" >> $GITHUB_OUTPUT
+        run: |
+          echo "videos=$(grep -v '^#' render/nish/videos.txt | grep . | jq -R . | jq -cs .)" >> $GITHUB_OUTPUT
+          echo "langs=$(cat render/nish/langs.txt 2>/dev/null || echo '["ru","kz"]')" >> $GITHUB_OUTPUT
   render:
     needs: list
     runs-on: ubuntu-24.04
@@ -27,7 +30,7 @@ jobs:
       fail-fast: false
       matrix:
         video: ${{ fromJson(needs.list.outputs.videos) }}
-        lang: [ru, kz]
+        lang: ${{ fromJson(needs.list.outputs.langs) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
