@@ -4,7 +4,7 @@ jobs:
   asr:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
-    strategy: { fail-fast: false, matrix: { u: [chk_kz] } }
+    strategy: { fail-fast: false, matrix: { u: [a41_ru, a41_kz] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -17,10 +17,7 @@ jobs:
           m=WhisperModel("large-v3",device="cpu",compute_type="int8",cpu_threads=4); o={}
           for f in sorted(glob.glob("k/${{ matrix.u }}/*.mp3")):
               s,_=m.transcribe(f,language="${{ matrix.u }}"[-2:].replace("kz","kk"),condition_on_previous_text=False,beam_size=5,without_timestamps=True)
-              r=[" ".join(x.text for x in s)]
-              for kw in ({"temperature":0.4,"beam_size":1},{"initial_prompt":"Екі түбір асты бес қосу он екі қосу үш, жауабы жиырма жеті.","beam_size":5}):
-                  s,_=m.transcribe(f,language="kk",condition_on_previous_text=False,without_timestamps=True,**kw); r.append(" ".join(x.text for x in s))
-              o[f.split("/")[-1][:-4]]=r
+              o[f.split("/")[-1][:-4]]=" ".join(x.text for x in s)
           json.dump(o,open("k_${{ matrix.u }}.json","w"),ensure_ascii=False)
           P
       - uses: actions/upload-artifact@v4
