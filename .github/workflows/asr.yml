@@ -4,7 +4,7 @@ jobs:
   asr:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
-    strategy: { fail-fast: false, matrix: { u: [n3007_kz, n3008_kz, n4001_kz, n4002_kz, n4003_kz, n4004_kz, n4005_kz, n4006_kz] } }
+    strategy: { fail-fast: false, matrix: { u: [n4001_kz, n4003_kz, n4004_kz, n4005_kz, n4006_kz] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
